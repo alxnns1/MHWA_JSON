@@ -1,0 +1,140 @@
+{
+  "resource_names": [
+    "Motion/Enemy/em0167/00/em0167_00.motbank"
+  ],
+  "children": [
+    {
+      "hash": 171102536,
+      "name": "GameDesign/Enemy/Em0167/00/Action/Em0167_00_ActionParam.user"
+    },
+    {
+      "hash": 2804663564,
+      "name": "GameDesign/Enemy/Em0167/00/Action/Em0167_00_ActionID.user"
+    },
+    {
+      "hash": 4121874154,
+      "name": "Motion/Enemy/em0167/00/em0167_00_meb.user"
+    },
+    {
+      "hash": 3607999196,
+      "name": "Motion/Enemy/em0167/00/em0167_00_mcb.user"
+    },
+    {
+      "hash": 3083631360,
+      "name": "GameDesign/Enemy/Em0167/00/Animation/IkControl/Em0167_00_IkCtrlSetup.user"
+    },
+    {
+      "hash": 1409813978,
+      "name": "Motion/Enemy/Decorate/AnimationLOD/EmAnimationLod_Boss_Fly.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_ActionDataSetHolder": [
+        {
+          "_DataSet": [
+            {
+              "_Param": {
+                "index": 1,
+                "type": "ace.user_data.ActionParam",
+                "path": "GameDesign/Enemy/Em0167/00/Action/Em0167_00_ActionParam.user"
+              },
+              "_ID": {
+                "_ActionID": {
+                  "index": 2,
+                  "type": "ace.user_data.ActionID",
+                  "path": "GameDesign/Enemy/Em0167/00/Action/Em0167_00_ActionID.user"
+                },
+                "_ExportGuid": "c643cada-e80e-0fe1-0a90-6ab2103d7ea8"
+              }
+            },
+            {
+              "_Param": {},
+              "_ID": {
+                "_ActionID": {},
+                "_ExportGuid": "00000000-0000-0000-0000-000000000000"
+              }
+            },
+            {
+              "_Param": {},
+              "_ID": {
+                "_ActionID": {},
+                "_ExportGuid": "00000000-0000-0000-0000-000000000000"
+              }
+            },
+            {
+              "_Param": {},
+              "_ID": {
+                "_ActionID": {},
+                "_ExportGuid": "00000000-0000-0000-0000-000000000000"
+              }
+            }
+          ]
+        },
+        {
+          "_DataSet": [
+            {
+              "_Param": {},
+              "_ID": {
+                "_ActionID": {},
+                "_ExportGuid": "00000000-0000-0000-0000-000000000000"
+              }
+            },
+            {
+              "_Param": {},
+              "_ID": {
+                "_ActionID": {},
+                "_ExportGuid": "00000000-0000-0000-0000-000000000000"
+              }
+            },
+            {
+              "_Param": {},
+              "_ID": {
+                "_ActionID": {},
+                "_ExportGuid": "00000000-0000-0000-0000-000000000000"
+              }
+            },
+            {
+              "_Param": {},
+              "_ID": {
+                "_ActionID": {},
+                "_ExportGuid": "00000000-0000-0000-0000-000000000000"
+              }
+            }
+          ]
+        }
+      ],
+      "_MotionBankAssetsList": [
+        {
+          "_MotionBank": "Motion/Enemy/em0167/00/em0167_00.motbank",
+          "_MotionExtendBank": {
+            "index": 9,
+            "type": "ace.user_data.MotionExtendBank",
+            "path": "Motion/Enemy/em0167/00/em0167_00_meb.user"
+          },
+          "_MotionConnectBank": {
+            "index": 10,
+            "type": "ace.user_data.MotionConnectBank",
+            "path": "Motion/Enemy/em0167/00/em0167_00_mcb.user"
+          },
+          "_Order": 0
+        }
+      ],
+      "_JointGroup": {},
+      "_CharacterClimbParam": [],
+      "_CharacterClimbLandMoveParam": [],
+      "_JointControllerSetupParam": {},
+      "_IkControllerSetupParam": {
+        "index": 12,
+        "type": "ace.user_data.IkCtrlSetupParam",
+        "path": "GameDesign/Enemy/Em0167/00/Animation/IkControl/Em0167_00_IkCtrlSetup.user"
+      },
+      "_AnimationLodParam": {
+        "index": 13,
+        "type": "app.user_data.CharacterAnimationLodParameter",
+        "path": "Motion/Enemy/Decorate/AnimationLOD/EmAnimationLod_Boss_Fly.user"
+      },
+      "_KeepOffsetFilter": {}
+    }
+  ]
+}

@@ -1,0 +1,139 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 3955274629,
+      "name": "GameDesign/NPC/Data/Casting/ut104_01/Railgun/JyuMrv_ut104_01_Railgun_LookRailgun_01.user"
+    },
+    {
+      "hash": 3955274629,
+      "name": "GameDesign/NPC/Data/Casting/ut104_01/Railgun/JyuMrv_ut104_01_Railgun_LookRailgun_02.user"
+    },
+    {
+      "hash": 3955274629,
+      "name": "GameDesign/NPC/Data/Casting/ut104_01/Railgun/JyuMrv_ut104_01_Railgun_LookCave.user"
+    },
+    {
+      "hash": 3955274629,
+      "name": "GameDesign/NPC/Data/Casting/ut104_01/Railgun/JyuMrv_ut104_01_Railgun_Wander.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_DataList": [
+        {
+          "_IsTaskAsset": true,
+          "_TaskAsset": {
+            "index": 1,
+            "type": "app.user_data.NpcTaskData",
+            "path": "GameDesign/NPC/Data/Casting/ut104_01/Railgun/JyuMrv_ut104_01_Railgun_LookRailgun_01.user"
+          },
+          "_CombiAsset": {},
+          "_TargetFixed": {
+            "_FixedID": -1
+          },
+          "_EnvironmentBit": {
+            "_Ruin": true,
+            "_BeforeAbnormal": true,
+            "_Abnormal": false,
+            "_AfterAbnormal": true,
+            "_Fertility": true
+          },
+          "_Schedule": "NONE",
+          "_RandomWeight": 50,
+          "_ActionTime": {
+            "start": 50.0,
+            "end": 0.0
+          },
+          "_IsOnceDay": false,
+          "_MediatorKey_Place": "INVALID"
+        },
+        {
+          "_IsTaskAsset": true,
+          "_TaskAsset": {
+            "index": 7,
+            "type": "app.user_data.NpcTaskData",
+            "path": "GameDesign/NPC/Data/Casting/ut104_01/Railgun/JyuMrv_ut104_01_Railgun_LookRailgun_02.user"
+          },
+          "_CombiAsset": {},
+          "_TargetFixed": {
+            "_FixedID": -1
+          },
+          "_EnvironmentBit": {
+            "_Ruin": true,
+            "_BeforeAbnormal": true,
+            "_Abnormal": false,
+            "_AfterAbnormal": true,
+            "_Fertility": true
+          },
+          "_Schedule": "NONE",
+          "_RandomWeight": 100,
+          "_ActionTime": {
+            "start": 100.0,
+            "end": 50.0
+          },
+          "_IsOnceDay": false,
+          "_MediatorKey_Place": "INVALID"
+        },
+        {
+          "_IsTaskAsset": true,
+          "_TaskAsset": {
+            "index": 9,
+            "type": "app.user_data.NpcTaskData",
+            "path": "GameDesign/NPC/Data/Casting/ut104_01/Railgun/JyuMrv_ut104_01_Railgun_LookCave.user"
+          },
+          "_CombiAsset": {},
+          "_TargetFixed": {
+            "_FixedID": -1
+          },
+          "_EnvironmentBit": {
+            "_Ruin": true,
+            "_BeforeAbnormal": true,
+            "_Abnormal": false,
+            "_AfterAbnormal": true,
+            "_Fertility": true
+          },
+          "_Schedule": "NONE",
+          "_RandomWeight": 50,
+          "_ActionTime": {
+            "start": 30.0,
+            "end": 20.0
+          },
+          "_IsOnceDay": false,
+          "_MediatorKey_Place": "INVALID"
+        },
+        {
+          "_IsTaskAsset": true,
+          "_TaskAsset": {
+            "index": 11,
+            "type": "app.user_data.NpcTaskData",
+            "path": "GameDesign/NPC/Data/Casting/ut104_01/Railgun/JyuMrv_ut104_01_Railgun_Wander.user"
+          },
+          "_CombiAsset": {},
+          "_TargetFixed": {
+            "_FixedID": -1
+          },
+          "_EnvironmentBit": {
+            "_Ruin": true,
+            "_BeforeAbnormal": true,
+            "_Abnormal": false,
+            "_AfterAbnormal": true,
+            "_Fertility": true
+          },
+          "_Schedule": "NONE",
+          "_RandomWeight": 75,
+          "_ActionTime": {
+            "start": 120.0,
+            "end": 30.0
+          },
+          "_IsOnceDay": false,
+          "_MediatorKey_Place": "INVALID"
+        }
+      ],
+      "_SettingData": {
+        "_TargetList": [],
+        "_Priority": -1
+      }
+    }
+  ]
+}

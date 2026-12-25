@@ -1,0 +1,138 @@
+{
+  "resource_names": [
+    "Motion/NPC/Custom/U00002.motbank"
+  ],
+  "children": [
+    {
+      "hash": 4121874154,
+      "name": "Motion/NPC/Custom/U00002_meb.user"
+    },
+    {
+      "hash": 3607999196,
+      "name": "Motion/NPC/Custom/U00002_mcb.user"
+    },
+    {
+      "hash": 458457751,
+      "name": "GameDesign/NPC/CommonData/LookAt/_Package/NpcLookAtParamPackage.user"
+    },
+    {
+      "hash": 673715640,
+      "name": "GameDesign/NPC/CommonData/GoaTreeSet/HumUnq_U00001_GoaTreeSet.user"
+    },
+    {
+      "hash": 411769682,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/_Package/NpcFsmActionPackages_Human_Advisor.user"
+    },
+    {
+      "hash": 2743879391,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/_Package/NpcFsmActionPackages_Human_st101_Sub.user"
+    },
+    {
+      "hash": 3902529030,
+      "name": "GameDesign/NPC/Data/AIGoalAction/_Package/NpcAIGoalActionPackages_HumAdl_BC.user"
+    },
+    {
+      "hash": 2987761147,
+      "name": "GameDesign/NPC/Data/AIGoalAction/_Package/NpcAIGoalMovePackages_HumAdl_BC.user"
+    },
+    {
+      "hash": 2558777933,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/_VariousData/HoldPackage/NpcHoldMotionPackages_HumAdl_BC.user"
+    },
+    {
+      "hash": 4259951099,
+      "name": "Motion/NPC/Decorate/RetargetRig/_RetargetParameter/NpcRetargetControlParameter_HumCmn.user"
+    },
+    {
+      "hash": 3556670329,
+      "name": "Motion/NPC/Decorate/RetargetRig/ApplyParameter/_Package/NpcRetargetFactorPackages_Visual.user"
+    },
+    {
+      "hash": 3573756684,
+      "name": "GameDesign/NPC/Data/Combination/_MotionPack/Combi_Basic_HumAdl_MotionPack_Sub.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_MotionBankAssetsList": [
+        {
+          "_MotionBank": "Motion/NPC/Custom/U00002.motbank",
+          "_MotionExtendBank": {
+            "index": 1,
+            "type": "ace.user_data.MotionExtendBank",
+            "path": "Motion/NPC/Custom/U00002_meb.user"
+          },
+          "_MotionConnectBank": {
+            "index": 2,
+            "type": "ace.user_data.MotionConnectBank",
+            "path": "Motion/NPC/Custom/U00002_mcb.user"
+          },
+          "_Order": 0
+        }
+      ],
+      "_MotionBankAssetsList_Talk": [],
+      "_MotionBankAssetsList_CharaEdit": [],
+      "_PreloadMotionPack": {},
+      "_MotionAdditionBankList": [],
+      "_MotionAdditionHolder": {
+        "_HolderList": []
+      },
+      "_LookAtParamPackage": {
+        "index": 5,
+        "type": "app.user_data.NpcLookAtParamPackage",
+        "path": "GameDesign/NPC/CommonData/LookAt/_Package/NpcLookAtParamPackage.user"
+      },
+      "_GoaTreeSet": {
+        "index": 6,
+        "type": "app.user_data.NpcGoaTreeSet",
+        "path": "GameDesign/NPC/CommonData/GoaTreeSet/HumUnq_U00001_GoaTreeSet.user"
+      },
+      "_Category": "HUMAN_U00001",
+      "_FsmActionPackages": {
+        "index": 8,
+        "type": "app.user_data.NpcFsmLikeActionPackages",
+        "path": "GameDesign/NPC/Data/FsmLikeAction/_Package/NpcFsmActionPackages_Human_Advisor.user"
+      },
+      "_FsmActionPackages_Sub": {
+        "index": 9,
+        "type": "app.user_data.NpcFsmLikeActionPackages_Sub",
+        "path": "GameDesign/NPC/Data/FsmLikeAction/_Package/NpcFsmActionPackages_Human_st101_Sub.user"
+      },
+      "_AIGoalActionPackages": {
+        "index": 10,
+        "type": "app.user_data.NpcAIGoalActionPackages",
+        "path": "GameDesign/NPC/Data/AIGoalAction/_Package/NpcAIGoalActionPackages_HumAdl_BC.user"
+      },
+      "_AIGoalMovePackages": {
+        "index": 11,
+        "type": "app.user_data.NpcAIGoalMovePackages",
+        "path": "GameDesign/NPC/Data/AIGoalAction/_Package/NpcAIGoalMovePackages_HumAdl_BC.user"
+      },
+      "_HoldMotionPackages": {
+        "index": 12,
+        "type": "app.user_data.NpcHoldMotionPackages",
+        "path": "GameDesign/NPC/Data/FsmLikeAction/_VariousData/HoldPackage/NpcHoldMotionPackages_HumAdl_BC.user"
+      },
+      "_GeneralGestureReactionPackages": {},
+      "_RetargetCtrlParam": {
+        "index": 13,
+        "type": "ace.retarget.user_data.RetargetControlParameter",
+        "path": "Motion/NPC/Decorate/RetargetRig/_RetargetParameter/NpcRetargetControlParameter_HumCmn.user"
+      },
+      "_PartsReduction": {},
+      "_RetargetFactorPackages_Visual": {
+        "index": 14,
+        "type": "app.user_data.NpcRetargetFactorPackages",
+        "path": "Motion/NPC/Decorate/RetargetRig/ApplyParameter/_Package/NpcRetargetFactorPackages_Visual.user"
+      },
+      "_RetargetFactorPackages_Environment": {},
+      "_SeatingCorrectionParameter": {},
+      "_AttachHoldMotionPack": {},
+      "_MotionPack_Sub": {
+        "index": 15,
+        "type": "app.user_data.NpcMotionPack_Sub",
+        "path": "GameDesign/NPC/Data/Combination/_MotionPack/Combi_Basic_HumAdl_MotionPack_Sub.user"
+      }
+    }
+  ]
+}

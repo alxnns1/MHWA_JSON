@@ -1,0 +1,378 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 570898789,
+      "name": "GameDesign/NPC/Data/Casting/Extra00/_PackageList/NpcCastingPackageList_Ex00_st101_Village.user"
+    },
+    {
+      "hash": 570898789,
+      "name": "GameDesign/NPC/Data/Casting/Extra00/_PackageList/NpcCastingPackageList_Ex00_st102_Explore.user"
+    },
+    {
+      "hash": 570898789,
+      "name": "GameDesign/NPC/Data/Casting/Extra00/_PackageList/NpcCastingPackageList_Ex00_st103_Village.user"
+    },
+    {
+      "hash": 570898789,
+      "name": "GameDesign/NPC/Data/Casting/Extra00/_PackageList/NpcCastingPackageList_Ex00_st103_Explore_02.user"
+    },
+    {
+      "hash": 570898789,
+      "name": "GameDesign/NPC/Data/Casting/Extra00/_PackageList/NpcCastingPackageList_Ex00_st103_Explore_01.user"
+    },
+    {
+      "hash": 570898789,
+      "name": "GameDesign/NPC/Data/Casting/Extra00/_PackageList/NpcCastingPackageList_Ex00_st104_Explore.user"
+    },
+    {
+      "hash": 570898789,
+      "name": "GameDesign/NPC/Data/Casting/Extra00/_PackageList/NpcCastingPackageList_Ex00_st105_Explore.user"
+    },
+    {
+      "hash": 570898789,
+      "name": "GameDesign/NPC/Data/Casting/Extra00/_PackageList/NpcCastingPackageList_Ex00_st105_Explore_Secret.user"
+    },
+    {
+      "hash": 570898789,
+      "name": "GameDesign/NPC/Data/Casting/Extra00/_PackageList/NpcCastingPackageList_Ex00_st104_Village.user"
+    },
+    {
+      "hash": 892370745,
+      "name": "GameDesign/NPC/Data/Casting/Extra00/_PackageList/_NpcMediatorKeyList_Ex00_st104_Village.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_StagePack": {
+        "_St101": {
+          "_AreaList": [
+            {
+              "_CenterPos": [
+                -820.5196,
+                16.903719,
+                1043.8309,
+                0.0
+              ],
+              "_InstantiateRange": 100.0,
+              "_CastingPackageList": {
+                "index": 1,
+                "type": "app.user_data.NpcCastingPackageList",
+                "path": "GameDesign/NPC/Data/Casting/Extra00/_PackageList/NpcCastingPackageList_Ex00_st101_Village.user"
+              },
+              "_CoolTime": {
+                "start": 1440.0,
+                "end": 0.0
+              },
+              "_Probability": 15,
+              "_EnvironmentBit": {
+                "_Ruin": false,
+                "_BeforeAbnormal": false,
+                "_Abnormal": true,
+                "_AfterAbnormal": false,
+                "_Fertility": false
+              },
+              "_Schedule": "NONE",
+              "_TargetGroupType": "INVALID",
+              "_TargetGroupMediatorKeyList": {},
+              "_NGArea": false,
+              "_MobNpcList": [],
+              "_MobNpcNum": -1
+            }
+          ]
+        },
+        "_St102": {
+          "_AreaList": [
+            {
+              "_CenterPos": [
+                385.00247,
+                16.082561,
+                -144.52081,
+                0.0
+              ],
+              "_InstantiateRange": 50.0,
+              "_CastingPackageList": {
+                "index": 6,
+                "type": "app.user_data.NpcCastingPackageList",
+                "path": "GameDesign/NPC/Data/Casting/Extra00/_PackageList/NpcCastingPackageList_Ex00_st102_Explore.user"
+              },
+              "_CoolTime": {
+                "start": 1440.0,
+                "end": 0.0
+              },
+              "_Probability": 10,
+              "_EnvironmentBit": {
+                "_Ruin": true,
+                "_BeforeAbnormal": true,
+                "_Abnormal": true,
+                "_AfterAbnormal": true,
+                "_Fertility": true
+              },
+              "_Schedule": "NONE",
+              "_TargetGroupType": "INVALID",
+              "_TargetGroupMediatorKeyList": {},
+              "_NGArea": false,
+              "_MobNpcList": [
+                {
+                  "_NpcID": "NPC320_12_102"
+                }
+              ],
+              "_MobNpcNum": -1
+            }
+          ]
+        },
+        "_St103": {
+          "_AreaList": [
+            {
+              "_CenterPos": [
+                1092.2181,
+                -90.44943,
+                -237.38353,
+                0.0
+              ],
+              "_InstantiateRange": 120.0,
+              "_CastingPackageList": {
+                "index": 12,
+                "type": "app.user_data.NpcCastingPackageList",
+                "path": "GameDesign/NPC/Data/Casting/Extra00/_PackageList/NpcCastingPackageList_Ex00_st103_Village.user"
+              },
+              "_CoolTime": {
+                "start": 1440.0,
+                "end": 0.0
+              },
+              "_Probability": 2,
+              "_EnvironmentBit": {
+                "_Ruin": true,
+                "_BeforeAbnormal": true,
+                "_Abnormal": true,
+                "_AfterAbnormal": true,
+                "_Fertility": true
+              },
+              "_Schedule": "NONE",
+              "_TargetGroupType": "INVALID",
+              "_TargetGroupMediatorKeyList": {},
+              "_NGArea": true,
+              "_MobNpcList": [],
+              "_MobNpcNum": -1
+            },
+            {
+              "_CenterPos": [
+                676.9935,
+                -208.49573,
+                -38.069305,
+                0.0
+              ],
+              "_InstantiateRange": 70.0,
+              "_CastingPackageList": {
+                "index": 14,
+                "type": "app.user_data.NpcCastingPackageList",
+                "path": "GameDesign/NPC/Data/Casting/Extra00/_PackageList/NpcCastingPackageList_Ex00_st103_Explore_02.user"
+              },
+              "_CoolTime": {
+                "start": 1440.0,
+                "end": 0.0
+              },
+              "_Probability": 5,
+              "_EnvironmentBit": {
+                "_Ruin": true,
+                "_BeforeAbnormal": true,
+                "_Abnormal": true,
+                "_AfterAbnormal": true,
+                "_Fertility": true
+              },
+              "_Schedule": "NONE",
+              "_TargetGroupType": "INVALID",
+              "_TargetGroupMediatorKeyList": {},
+              "_NGArea": true,
+              "_MobNpcList": [],
+              "_MobNpcNum": -1
+            },
+            {
+              "_CenterPos": [
+                834.7818,
+                -191.09267,
+                130.29668,
+                0.0
+              ],
+              "_InstantiateRange": 140.0,
+              "_CastingPackageList": {
+                "index": 16,
+                "type": "app.user_data.NpcCastingPackageList",
+                "path": "GameDesign/NPC/Data/Casting/Extra00/_PackageList/NpcCastingPackageList_Ex00_st103_Explore_01.user"
+              },
+              "_CoolTime": {
+                "start": 1440.0,
+                "end": 0.0
+              },
+              "_Probability": 15,
+              "_EnvironmentBit": {
+                "_Ruin": true,
+                "_BeforeAbnormal": true,
+                "_Abnormal": true,
+                "_AfterAbnormal": true,
+                "_Fertility": true
+              },
+              "_Schedule": "NONE",
+              "_TargetGroupType": "INVALID",
+              "_TargetGroupMediatorKeyList": {},
+              "_NGArea": true,
+              "_MobNpcList": [],
+              "_MobNpcNum": -1
+            }
+          ]
+        },
+        "_St104": {
+          "_AreaList": [
+            {
+              "_CenterPos": [
+                -827.956,
+                120.24814,
+                195.18979,
+                0.0
+              ],
+              "_InstantiateRange": 50.0,
+              "_CastingPackageList": {
+                "index": 19,
+                "type": "app.user_data.NpcCastingPackageList",
+                "path": "GameDesign/NPC/Data/Casting/Extra00/_PackageList/NpcCastingPackageList_Ex00_st104_Explore.user"
+              },
+              "_CoolTime": {
+                "start": 1440.0,
+                "end": 0.0
+              },
+              "_Probability": 15,
+              "_EnvironmentBit": {
+                "_Ruin": false,
+                "_BeforeAbnormal": false,
+                "_Abnormal": true,
+                "_AfterAbnormal": false,
+                "_Fertility": false
+              },
+              "_Schedule": "NONE",
+              "_TargetGroupType": "INVALID",
+              "_TargetGroupMediatorKeyList": {},
+              "_NGArea": false,
+              "_MobNpcList": [],
+              "_MobNpcNum": -1
+            }
+          ]
+        },
+        "_St105": {
+          "_AreaList": [
+            {
+              "_CenterPos": [
+                38.855503,
+                -317.40118,
+                -3.4538512,
+                0.0
+              ],
+              "_InstantiateRange": 60.0,
+              "_CastingPackageList": {
+                "index": 22,
+                "type": "app.user_data.NpcCastingPackageList",
+                "path": "GameDesign/NPC/Data/Casting/Extra00/_PackageList/NpcCastingPackageList_Ex00_st105_Explore.user"
+              },
+              "_CoolTime": {
+                "start": 1440.0,
+                "end": 0.0
+              },
+              "_Probability": 15,
+              "_EnvironmentBit": {
+                "_Ruin": true,
+                "_BeforeAbnormal": true,
+                "_Abnormal": true,
+                "_AfterAbnormal": true,
+                "_Fertility": true
+              },
+              "_Schedule": "NONE",
+              "_TargetGroupType": "INVALID",
+              "_TargetGroupMediatorKeyList": {},
+              "_NGArea": false,
+              "_MobNpcList": [],
+              "_MobNpcNum": -1
+            },
+            {
+              "_CenterPos": [
+                -20.042507,
+                -150.09555,
+                -95.91197,
+                0.0
+              ],
+              "_InstantiateRange": 60.0,
+              "_CastingPackageList": {
+                "index": 24,
+                "type": "app.user_data.NpcCastingPackageList",
+                "path": "GameDesign/NPC/Data/Casting/Extra00/_PackageList/NpcCastingPackageList_Ex00_st105_Explore_Secret.user"
+              },
+              "_CoolTime": {
+                "start": 1440.0,
+                "end": 0.0
+              },
+              "_Probability": 5,
+              "_EnvironmentBit": {
+                "_Ruin": true,
+                "_BeforeAbnormal": true,
+                "_Abnormal": true,
+                "_AfterAbnormal": true,
+                "_Fertility": true
+              },
+              "_Schedule": "NONE",
+              "_TargetGroupType": "INVALID",
+              "_TargetGroupMediatorKeyList": {},
+              "_NGArea": true,
+              "_MobNpcList": [],
+              "_MobNpcNum": -1
+            }
+          ]
+        },
+        "_St404": {
+          "_AreaList": [
+            {
+              "_CenterPos": [
+                107.843315,
+                260.7108,
+                780.313,
+                0.0
+              ],
+              "_InstantiateRange": 200.0,
+              "_CastingPackageList": {
+                "index": 27,
+                "type": "app.user_data.NpcCastingPackageList",
+                "path": "GameDesign/NPC/Data/Casting/Extra00/_PackageList/NpcCastingPackageList_Ex00_st104_Village.user"
+              },
+              "_CoolTime": {
+                "start": 1440.0,
+                "end": 0.0
+              },
+              "_Probability": 10,
+              "_EnvironmentBit": {
+                "_Ruin": true,
+                "_BeforeAbnormal": true,
+                "_Abnormal": true,
+                "_AfterAbnormal": true,
+                "_Fertility": true
+              },
+              "_Schedule": "NONE",
+              "_TargetGroupType": "ST402",
+              "_TargetGroupMediatorKeyList": {
+                "index": 28,
+                "type": "app.user_data.NpcMediatorKeyList",
+                "path": "GameDesign/NPC/Data/Casting/Extra00/_PackageList/_NpcMediatorKeyList_Ex00_st104_Village.user"
+              },
+              "_NGArea": false,
+              "_MobNpcList": [],
+              "_MobNpcNum": -1
+            }
+          ]
+        },
+        "_St503": {
+          "_AreaList": []
+        }
+      },
+      "_Setting": {
+        "_NpcID": "NPC101_50_024",
+        "_InstantiateDeleteMarginRange": 25.0
+      }
+    }
+  ]
+}

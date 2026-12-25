@@ -1,0 +1,49 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 4621999,
+      "name": "GameDesign/NPC/Data/Gesture/_BTable/Common/NpcBTable_BumpedSingle.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_Type": {
+        "_Param": {
+          "_LookAtTime": {
+            "start": 2.0,
+            "end": 1.5
+          },
+          "_LookAtParamSet": {
+            "_AdjustTypeFixed": "HEAD"
+          },
+          "_Priority": "GESTURE"
+        }
+      },
+      "_Common": {
+        "_BTable": {
+          "index": 6,
+          "type": "ace.btable.user_data.BTable",
+          "path": "GameDesign/NPC/Data/Gesture/_BTable/Common/NpcBTable_BumpedSingle.user"
+        },
+        "_CoolTime": {
+          "start": 0.5,
+          "end": 0.25
+        },
+        "_Probability": 100,
+        "_Category": "BUMPED",
+        "_TagBit": "BUMPED|ATTENTION_PL"
+      },
+      "_Meta": {
+        "STRUCT__MaxNum__HasValue": false,
+        "STRUCT__MaxNum__Value": 1,
+        "_ValidRange": 5.0,
+        "_ValidTime": {
+          "start": 0.2,
+          "end": 0.3
+        }
+      },
+      "_Hash": 1113419523
+    }
+  ]
+}

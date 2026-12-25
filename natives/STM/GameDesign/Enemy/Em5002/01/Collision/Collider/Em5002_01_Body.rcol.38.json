@@ -1,0 +1,198 @@
+{
+  "version": 38,
+  "header": {
+    "magic": [
+      82,
+      67,
+      79,
+      76
+    ],
+    "group_count": 2,
+    "user_data_count": 2,
+    "unknown_count": 1,
+    "request_set_count": 2,
+    "max_request_set_id": 1,
+    "ignore_tag_count": 0,
+    "auto_generate_joint_count": 0,
+    "user_data_size": 284,
+    "status": 0,
+    "resource_info_count": 0,
+    "user_data_info_count": 1,
+    "groups_offset": 112,
+    "data_offset": 592,
+    "request_set_offset": 880,
+    "ignore_tag_offset": 1008,
+    "auto_generate_joint_offset": 1008,
+    "resource_info_table": 1008,
+    "user_data_info_table": 1008
+  },
+  "groups": [
+    {
+      "info": {
+        "guid": "7f45bfd4-c0e5-48aa-a229-a814d5d0f6f3",
+        "name": "",
+        "name_hash": 3452854233,
+        "shape_count": 1,
+        "mirror_shape_count": 0,
+        "mask_guid_count": 1,
+        "shapes_offset": 272,
+        "layer_index": 0,
+        "mask_bits": 0,
+        "mask_guid_offset": 976,
+        "layer_guid": "f26ddf73-ea95-4cc4-9f5e-d297b199ed89",
+        "mask_guids": [
+          "58107451-ff67-4a8b-8ddf-aebf4db168b6"
+        ]
+      },
+      "shapes": [
+        {
+          "info": {
+            "guid": "f4b384c8-e1e8-4e69-b396-47da0ec06fe3",
+            "name": "",
+            "name_hash": 2180083513,
+            "status": 0,
+            "layer_index": 0,
+            "attribute": -1,
+            "skip_id_bits": 0,
+            "shape_type": 1,
+            "ignore_tag_bits": 0,
+            "primary_joint_name": "",
+            "secondary_joint_name": "",
+            "primary_joint_name_hash": 2180083513,
+            "secondary_joint_name_hash": 2180083513
+          },
+          "data": {
+            "kind": "sphere",
+            "center": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "radius": 0.4
+          }
+        }
+      ],
+      "mirror_shapes": []
+    },
+    {
+      "info": {
+        "guid": "48aa2302-2558-4e18-af8f-05e351040660",
+        "name": "",
+        "name_hash": 3152696465,
+        "shape_count": 1,
+        "mirror_shape_count": 0,
+        "mask_guid_count": 1,
+        "shapes_offset": 432,
+        "layer_index": 0,
+        "mask_bits": 0,
+        "mask_guid_offset": 992,
+        "layer_guid": "f26ddf73-ea95-4cc4-9f5e-d297b199ed89",
+        "mask_guids": [
+          "db2ab7d0-3eba-4816-95ac-13ceb94506e8"
+        ]
+      },
+      "shapes": [
+        {
+          "info": {
+            "guid": "a6f8b819-9b87-41a1-b956-a24001affb9f",
+            "name": "",
+            "name_hash": 2180083513,
+            "status": 0,
+            "layer_index": 0,
+            "attribute": -1,
+            "skip_id_bits": 0,
+            "shape_type": 1,
+            "ignore_tag_bits": 0,
+            "primary_joint_name": "",
+            "secondary_joint_name": "",
+            "primary_joint_name_hash": 2180083513,
+            "secondary_joint_name_hash": 2180083513
+          },
+          "data": {
+            "kind": "sphere",
+            "center": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "radius": 1.0
+          }
+        }
+      ],
+      "mirror_shapes": []
+    }
+  ],
+  "request_sets": [
+    {
+      "info": {
+        "id": 0,
+        "id_raw": 0,
+        "group_index": 1,
+        "request_set_user_data_index": 0,
+        "group_user_data_index_start": 1,
+        "request_set_index": 0,
+        "status": 0,
+        "name": "",
+        "name_hash": 1256050230,
+        "key_name": "Damage_Honey",
+        "key_hash": 690226827
+      },
+      "shape_guids": []
+    },
+    {
+      "info": {
+        "id": 1,
+        "id_raw": 1,
+        "group_index": 0,
+        "request_set_user_data_index": 2,
+        "group_user_data_index_start": 3,
+        "request_set_index": 1,
+        "status": 0,
+        "name": "",
+        "name_hash": 3478755365,
+        "key_name": "Damage_NoHoney",
+        "key_hash": 2080676870
+      },
+      "shape_guids": []
+    }
+  ],
+  "ignore_tags": [],
+  "auto_generate_joints": [],
+  "resource_infos": [],
+  "rsz": [
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 0,
+      "_PriorityFixed": "PRIO_8",
+      "_IsSensorCollision": false,
+      "_IsArrowFlipCollision": false,
+      "_Parts": {
+        "_Category": "PARTS",
+        "_PartsDataGuid": "57fa08e5-3045-442b-9af2-e1ffde0b0338"
+      }
+    },
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 0
+    },
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 1,
+      "_PriorityFixed": "PRIO_8",
+      "_IsSensorCollision": false,
+      "_IsArrowFlipCollision": false,
+      "_Parts": {
+        "_Category": "PARTS",
+        "_PartsDataGuid": "57fa08e5-3045-442b-9af2-e1ffde0b0338"
+      }
+    },
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 1
+    }
+  ]
+}

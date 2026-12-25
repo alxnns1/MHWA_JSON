@@ -1,0 +1,66 @@
+{
+  "resource_names": [],
+  "children": [],
+  "rsz": [
+    {
+      "_FadeInTime": 0.2,
+      "_FadeOutTime": 0.5,
+      "_Sections": [
+        {
+          "_EndJointName": {
+            "_Hash": 4209243923
+          },
+          "_EndNextJointName": {
+            "_Hash": 3235504597
+          },
+          "_SectionLength": 14,
+          "_LengthRateMinThreshold": 0.8,
+          "_LengthRateMaxThreshold": 1.1,
+          "_ConstantlyStretched": false,
+          "_DisallowMoveEndJoint": false,
+          "_OverwriteDampingParam": {
+            "_Damping": 0.95,
+            "_TimeScale": 1.0
+          }
+        },
+        {
+          "_EndJointName": {
+            "_Hash": 1108738855
+          },
+          "_EndNextJointName": {
+            "_Hash": 0
+          },
+          "_SectionLength": 12,
+          "_LengthRateMinThreshold": 0.8,
+          "_LengthRateMaxThreshold": 1.1,
+          "_ConstantlyStretched": false,
+          "_DisallowMoveEndJoint": false,
+          "_OverwriteDampingParam": {
+            "_Damping": 0.95,
+            "_TimeScale": 1.0
+          }
+        }
+      ],
+      "_IsDistanceRated": false,
+      "_MaxSpeedMeterPerSecond": 0.0,
+      "_DistanceRatedCurve": [
+        {
+          "time": 1.0,
+          "val": [
+            1e-45,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "time": 0.0,
+          "val": [
+            0.007812501,
+            0.0,
+            0.0
+          ]
+        }
+      ]
+    }
+  ]
+}

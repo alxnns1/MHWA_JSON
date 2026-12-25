@@ -1,0 +1,67 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 1086757291,
+      "name": "GameDesign/NPC/Partner/CommonData/Desire/Pack/Advisor_Life_DesirePack.user"
+    },
+    {
+      "hash": 1086757291,
+      "name": "GameDesign/NPC/Partner/CommonData/Desire/Pack/Advisor_Tent_DesirePack.user"
+    },
+    {
+      "hash": 1086757291,
+      "name": "GameDesign/NPC/Partner/CommonData/Desire/Pack/Advisor_Quest_DesirePack.user"
+    },
+    {
+      "hash": 1959574914,
+      "name": "GameDesign/NPC/Partner/CommonData/EnumMaker/NpcDesireGroup_Advisor.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_DataList": [
+        {
+          "_DesirePack": {
+            "index": 1,
+            "type": "app.user_data.NpcDesirePack",
+            "path": "GameDesign/NPC/Partner/CommonData/Desire/Pack/Advisor_Life_DesirePack.user"
+          },
+          "_UpdateAiStates": [
+            "LIFE"
+          ],
+          "_EnumFixedID": 1
+        },
+        {
+          "_DesirePack": {
+            "index": 3,
+            "type": "app.user_data.NpcDesirePack",
+            "path": "GameDesign/NPC/Partner/CommonData/Desire/Pack/Advisor_Tent_DesirePack.user"
+          },
+          "_UpdateAiStates": [
+            "TENT"
+          ],
+          "_EnumFixedID": 2
+        },
+        {
+          "_DesirePack": {
+            "index": 5,
+            "type": "app.user_data.NpcDesirePack",
+            "path": "GameDesign/NPC/Partner/CommonData/Desire/Pack/Advisor_Quest_DesirePack.user"
+          },
+          "_UpdateAiStates": [
+            "EXPLORE",
+            "CAUTION"
+          ],
+          "_EnumFixedID": 3
+        }
+      ],
+      "_DesireGroupEnum": {
+        "index": 7,
+        "type": "ace.user_data.EnumMaker",
+        "path": "GameDesign/NPC/Partner/CommonData/EnumMaker/NpcDesireGroup_Advisor.user"
+      },
+      "_OwnerType": "ADVISOR"
+    }
+  ]
+}

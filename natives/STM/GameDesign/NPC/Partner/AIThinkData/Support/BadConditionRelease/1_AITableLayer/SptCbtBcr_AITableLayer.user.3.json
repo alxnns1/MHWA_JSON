@@ -1,0 +1,104 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 1778747021,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Support/BadConditionRelease/2_AITableAction/SptCbtBcr_UseItem_AITableAction.user"
+    },
+    {
+      "hash": 1778747021,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Support/BadConditionRelease/2_AITableAction/SptCmnBcr_UseItemImmediately_AITableAction.user"
+    },
+    {
+      "hash": 1778747021,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Support/BadConditionRelease/2_AITableAction/SptCbtBcr_Rolling_AITableAction.user"
+    },
+    {
+      "hash": 1778747021,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Support/BadConditionRelease/2_AITableAction/SptCbtBcr_WeOffRolling_AITableAction.user"
+    },
+    {
+      "hash": 2297270106,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Support/BadConditionRelease/1_AITableLayer/SptBcr_LeverMashing_AITableLayer.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_ConditionParams": [
+        {
+          "_Param": {
+            "_DesireFixedID": "CMN_BADCONDITION_RELEASE_SELF"
+          },
+          "_Inverse": false,
+          "_IsContinue": false
+        },
+        {
+          "_Param": {
+            "_HealthThreshold": 50.0,
+            "_CompareType": "LESS_OR_EQUAL"
+          },
+          "_Inverse": false,
+          "_IsContinue": false
+        },
+        {
+          "_Param": {},
+          "_Inverse": true,
+          "_IsContinue": false
+        },
+        {
+          "_Param": {},
+          "_Inverse": true,
+          "_IsContinue": false
+        }
+      ],
+      "_TableHolder": {
+        "_Setting": {
+          "_LayerType": "FROM_TOP",
+          "_DisableInterrupt": false
+        },
+        "_TableList": [
+          {
+            "_InstanceGuid": "ea701fa9-c472-47f8-b5f8-b190e4f0a6df",
+            "_TableData": {
+              "index": 8,
+              "type": "app.user_data.NpcAITableActionData",
+              "path": "GameDesign/NPC/Partner/AIThinkData/Support/BadConditionRelease/2_AITableAction/SptCbtBcr_UseItem_AITableAction.user"
+            }
+          },
+          {
+            "_InstanceGuid": "6caaa485-234a-4a42-a4a1-f4d0ad3c30a1",
+            "_TableData": {
+              "index": 10,
+              "type": "app.user_data.NpcAITableActionData",
+              "path": "GameDesign/NPC/Partner/AIThinkData/Support/BadConditionRelease/2_AITableAction/SptCmnBcr_UseItemImmediately_AITableAction.user"
+            }
+          },
+          {
+            "_InstanceGuid": "a929adff-22cd-4aa7-a9ec-adafa91517a1",
+            "_TableData": {
+              "index": 12,
+              "type": "app.user_data.NpcAITableActionData",
+              "path": "GameDesign/NPC/Partner/AIThinkData/Support/BadConditionRelease/2_AITableAction/SptCbtBcr_Rolling_AITableAction.user"
+            }
+          },
+          {
+            "_InstanceGuid": "bf7b8160-929f-4c93-866e-02ce3eb579f6",
+            "_TableData": {
+              "index": 14,
+              "type": "app.user_data.NpcAITableActionData",
+              "path": "GameDesign/NPC/Partner/AIThinkData/Support/BadConditionRelease/2_AITableAction/SptCbtBcr_WeOffRolling_AITableAction.user"
+            }
+          },
+          {
+            "_InstanceGuid": "2afa13a0-cb98-4e85-8b23-e989a401d539",
+            "_TableData": {
+              "index": 16,
+              "type": "app.user_data.NpcAITableLayerData",
+              "path": "GameDesign/NPC/Partner/AIThinkData/Support/BadConditionRelease/1_AITableLayer/SptBcr_LeverMashing_AITableLayer.user"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

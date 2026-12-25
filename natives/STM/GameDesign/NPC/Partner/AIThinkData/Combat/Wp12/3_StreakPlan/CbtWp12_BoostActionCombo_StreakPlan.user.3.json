@@ -1,0 +1,178 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 4191357875,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Combat/Wp12/4_StreakAction/CbtWp12_RailGunShoot_StreakAction.user"
+    },
+    {
+      "hash": 4191357875,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Combat/Wp12/4_StreakAction/CbtWp12_RailGunFinish_Left_StreakAction.user"
+    },
+    {
+      "hash": 4191357875,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Combat/Wp12/4_StreakAction/CbtWp12_RailGunFinish_Right_StreakAction.user"
+    },
+    {
+      "hash": 4191357875,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Combat/Wp12/4_StreakAction/CbtWp12_RailGunCancel_StreakAction.user"
+    },
+    {
+      "hash": 4191357875,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Combat/Wp12/4_StreakAction/CbtWp12_RailGunCancel_Dist_StreakAction.user"
+    },
+    {
+      "hash": 4191357875,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Combat/Wp12/4_StreakAction/CbtWp12_BoostReloadAfterAction_StreakAction.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_ActionDataList": {
+        "_DataArray": [
+          {
+            "_InstanceGuid": "20273745-224c-03cc-27bb-020fe34a5c6d",
+            "_ActionData": {
+              "index": 1,
+              "type": "app.user_data.NpcStreakActionData",
+              "path": "GameDesign/NPC/Partner/AIThinkData/Combat/Wp12/4_StreakAction/CbtWp12_RailGunShoot_StreakAction.user"
+            },
+            "_DerivedAction_Combo": {
+              "_DerivedActionParams": [
+                {
+                  "_ActionGuid": "7b998186-a6c3-0708-25a2-b8b353bda97e",
+                  "_RandomWeight": 50
+                },
+                {
+                  "_ActionGuid": "868f0bd0-37d9-067f-1f36-d91e9cc34889",
+                  "_RandomWeight": 50
+                }
+              ]
+            },
+            "_DerivedAction_Interrupt": {
+              "_DerivedActionParams": [
+                {
+                  "_ActionGuid": "94d6c1c7-0f53-07ef-2b71-7058e7e955b2",
+                  "_RandomWeight": -1
+                },
+                {
+                  "_ActionGuid": "c6162aca-3fab-030a-364c-cc3650718979",
+                  "_RandomWeight": -1
+                }
+              ]
+            }
+          },
+          {
+            "_InstanceGuid": "7b998186-a6c3-0708-25a2-b8b353bda97e",
+            "_ActionData": {
+              "index": 9,
+              "type": "app.user_data.NpcStreakActionData",
+              "path": "GameDesign/NPC/Partner/AIThinkData/Combat/Wp12/4_StreakAction/CbtWp12_RailGunFinish_Left_StreakAction.user"
+            },
+            "_DerivedAction_Combo": {
+              "_DerivedActionParams": [
+                {
+                  "_ActionGuid": "13d2116b-5f75-0609-1d70-592268b82f07",
+                  "_RandomWeight": -1
+                }
+              ]
+            },
+            "_DerivedAction_Interrupt": {
+              "_DerivedActionParams": []
+            }
+          },
+          {
+            "_InstanceGuid": "868f0bd0-37d9-067f-1f36-d91e9cc34889",
+            "_ActionData": {
+              "index": 14,
+              "type": "app.user_data.NpcStreakActionData",
+              "path": "GameDesign/NPC/Partner/AIThinkData/Combat/Wp12/4_StreakAction/CbtWp12_RailGunFinish_Right_StreakAction.user"
+            },
+            "_DerivedAction_Combo": {
+              "_DerivedActionParams": [
+                {
+                  "_ActionGuid": "13d2116b-5f75-0609-1d70-592268b82f07",
+                  "_RandomWeight": -1
+                }
+              ]
+            },
+            "_DerivedAction_Interrupt": {
+              "_DerivedActionParams": []
+            }
+          },
+          {
+            "_InstanceGuid": "94d6c1c7-0f53-07ef-2b71-7058e7e955b2",
+            "_ActionData": {
+              "index": 16,
+              "type": "app.user_data.NpcStreakActionData",
+              "path": "GameDesign/NPC/Partner/AIThinkData/Combat/Wp12/4_StreakAction/CbtWp12_RailGunCancel_StreakAction.user"
+            },
+            "_DerivedAction_Combo": {
+              "_DerivedActionParams": [
+                {
+                  "_ActionGuid": "13d2116b-5f75-0609-1d70-592268b82f07",
+                  "_RandomWeight": -1
+                }
+              ]
+            },
+            "_DerivedAction_Interrupt": {
+              "_DerivedActionParams": []
+            }
+          },
+          {
+            "_InstanceGuid": "c6162aca-3fab-030a-364c-cc3650718979",
+            "_ActionData": {
+              "index": 18,
+              "type": "app.user_data.NpcStreakActionData",
+              "path": "GameDesign/NPC/Partner/AIThinkData/Combat/Wp12/4_StreakAction/CbtWp12_RailGunCancel_Dist_StreakAction.user"
+            },
+            "_DerivedAction_Combo": {
+              "_DerivedActionParams": [
+                {
+                  "_ActionGuid": "13d2116b-5f75-0609-1d70-592268b82f07",
+                  "_RandomWeight": -1
+                }
+              ]
+            },
+            "_DerivedAction_Interrupt": {
+              "_DerivedActionParams": []
+            }
+          },
+          {
+            "_InstanceGuid": "13d2116b-5f75-0609-1d70-592268b82f07",
+            "_ActionData": {
+              "index": 20,
+              "type": "app.user_data.NpcStreakActionData",
+              "path": "GameDesign/NPC/Partner/AIThinkData/Combat/Wp12/4_StreakAction/CbtWp12_BoostReloadAfterAction_StreakAction.user"
+            },
+            "_DerivedAction_Combo": {
+              "_DerivedActionParams": []
+            },
+            "_DerivedAction_Interrupt": {
+              "_DerivedActionParams": []
+            }
+          }
+        ]
+      },
+      "_DerivedAction_Activate": {
+        "_DerivedActionParams": []
+      },
+      "_DerivedAction_Activate_WpOn": {
+        "_DerivedActionParams": [
+          {
+            "_ActionGuid": "20273745-224c-03cc-27bb-020fe34a5c6d",
+            "_RandomWeight": -1
+          }
+        ]
+      },
+      "_DerivedAction_Activate_Breaked": {
+        "_DerivedActionParams": []
+      },
+      "_DerivedAction_Always": {
+        "_DerivedActionParams": []
+      },
+      "_TargetType": "COMBAT_ENEMY",
+      "_TargetPartsType": "NEAR_PARTS"
+    }
+  ]
+}

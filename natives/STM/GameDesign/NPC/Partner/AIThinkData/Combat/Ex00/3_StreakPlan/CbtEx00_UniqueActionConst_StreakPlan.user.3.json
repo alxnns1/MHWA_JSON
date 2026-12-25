@@ -1,0 +1,50 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 4191357875,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Combat/Wait/4_StreakAction/CbtWait_Idle_StreakAction.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_ActionDataList": {
+        "_DataArray": [
+          {
+            "_InstanceGuid": "2c8bdb11-024b-438c-a508-918bba75f756",
+            "_ActionData": {
+              "index": 1,
+              "type": "app.user_data.NpcStreakActionData",
+              "path": "GameDesign/NPC/Partner/AIThinkData/Combat/Wait/4_StreakAction/CbtWait_Idle_StreakAction.user"
+            },
+            "_DerivedAction_Combo": {
+              "_DerivedActionParams": []
+            },
+            "_DerivedAction_Interrupt": {
+              "_DerivedActionParams": []
+            }
+          }
+        ]
+      },
+      "_DerivedAction_Activate": {
+        "_DerivedActionParams": [
+          {
+            "_ActionGuid": "2c8bdb11-024b-438c-a508-918bba75f756",
+            "_RandomWeight": 50
+          }
+        ]
+      },
+      "_DerivedAction_Activate_WpOn": {
+        "_DerivedActionParams": []
+      },
+      "_DerivedAction_Activate_Breaked": {
+        "_DerivedActionParams": []
+      },
+      "_DerivedAction_Always": {
+        "_DerivedActionParams": []
+      },
+      "_TargetType": "COMBAT_ENEMY",
+      "_TargetPartsType": "NEAR_PARTS"
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 3314998623,
+      "name": "GameDesign/NPC/Partner/CommonData/PointQuery/Advisor/AdvFlw_PL_Idle_PQSScoringData.user"
+    },
+    {
+      "hash": 3667756143,
+      "name": "GameDesign/NPC/Partner/CommonData/PointQuery/Advisor/AdvCmn_Default_PQSRelayingData.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_TerminateType": "AIM_EXECUTED",
+      "_ActionEffectParam": {
+        "_Param": {}
+      },
+      "_LStickEffectParam": {
+        "_Param": {
+          "_Reach": 0.0,
+          "_ContinueMove": true,
+          "_StopWhenReached": false,
+          "_MoveType": "FOLLOW",
+          "_UseAIMoveEnd": false,
+          "_FixedSpeedLv": "INVALID",
+          "_IsMoveStopTurn": false,
+          "_StopTurnDir": "PL_AXIS_Z",
+          "_DegRange": {
+            "start": 0.0,
+            "end": 180.0
+          },
+          "_IsOverwritePartsType": false,
+          "_OverwritePartsType": "NEAR_PARTS",
+          "_TargetParam": {
+            "_ScoringData": {
+              "index": 4,
+              "type": "app.user_data.NpcPQSScoringData",
+              "path": "GameDesign/NPC/Partner/CommonData/PointQuery/Advisor/AdvFlw_PL_Idle_PQSScoringData.user"
+            },
+            "_VerticalData": {},
+            "_RelayingData": {
+              "index": 5,
+              "type": "app.user_data.NpcPQSRelayingData",
+              "path": "GameDesign/NPC/Partner/CommonData/PointQuery/Advisor/AdvCmn_Default_PQSRelayingData.user"
+            },
+            "_RouteType": "RELAYING_ROUTE",
+            "_DirectionType": "INVALID",
+            "_EnvLayer": "LARGE",
+            "_IsEnableJointTarget": false,
+            "_AbsolutelyOverwrite": false,
+            "_JudgeLength": 3.0,
+            "_IsPredictMove": false,
+            "STRUCT__UseRootPointWhenTargetFar__HasValue": false,
+            "STRUCT__UseRootPointWhenTargetFar__Value": 0.0
+          }
+        }
+      },
+      "_AimEffectParam": {
+        "_Param": {
+          "_DelayTime": 0.0,
+          "_IsAlphaZero": false,
+          "_IsDisableAlphaFade": false,
+          "_IsAlphaZero_Porter": false,
+          "_IsDisableAlphaFade_Porter": false,
+          "_WaitTime": {
+            "start": 8.0,
+            "end": 5.0
+          }
+        }
+      },
+      "_EvaluatorParams": [
+        {
+          "_Param": {
+            "_Range": {
+              "start": 0.0,
+              "end": 45.0
+            }
+          },
+          "_Inverse": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,159 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 4191357875,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Hunting/Damage/4_StreakAction/HntDamage_CatchBossGrab_StreakAction.user"
+    },
+    {
+      "hash": 4191357875,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Hunting/Damage/4_StreakAction/HntDamage_CatchBossSlam_StreakAction.user"
+    },
+    {
+      "hash": 4191357875,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Hunting/Damage/4_StreakAction/HntDamage_CatchBossDodge_StreakAction.user"
+    },
+    {
+      "hash": 4191357875,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Hunting/Damage/4_StreakAction/HntDamage_CatchBossSlinger_StreakAction.user"
+    },
+    {
+      "hash": 4191357875,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Hunting/Damage/4_StreakAction/HntDamage_CatchBossSlinger2_StreakAction.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_ActionDataList": {
+        "_DataArray": [
+          {
+            "_InstanceGuid": "8f89859b-7337-4a9d-9186-4ef7a4259d3b",
+            "_ActionData": {
+              "index": 1,
+              "type": "app.user_data.NpcStreakActionData",
+              "path": "GameDesign/NPC/Partner/AIThinkData/Hunting/Damage/4_StreakAction/HntDamage_CatchBossGrab_StreakAction.user"
+            },
+            "_DerivedAction_Combo": {
+              "_DerivedActionParams": []
+            },
+            "_DerivedAction_Interrupt": {
+              "_DerivedActionParams": [
+                {
+                  "_ActionGuid": "ed96702b-a052-40a1-be48-457d41314617",
+                  "_RandomWeight": -1
+                }
+              ]
+            }
+          },
+          {
+            "_InstanceGuid": "bbc0700e-73d3-41bd-8f54-76debda04553",
+            "_ActionData": {
+              "index": 6,
+              "type": "app.user_data.NpcStreakActionData",
+              "path": "GameDesign/NPC/Partner/AIThinkData/Hunting/Damage/4_StreakAction/HntDamage_CatchBossSlam_StreakAction.user"
+            },
+            "_DerivedAction_Combo": {
+              "_DerivedActionParams": []
+            },
+            "_DerivedAction_Interrupt": {
+              "_DerivedActionParams": [
+                {
+                  "_ActionGuid": "f64115dd-0a1b-42c6-b7fd-c97a648d998f",
+                  "_RandomWeight": -1
+                },
+                {
+                  "_ActionGuid": "c1ec9755-9784-489f-aa43-783d0e6a0a38",
+                  "_RandomWeight": -1
+                }
+              ]
+            }
+          },
+          {
+            "_InstanceGuid": "c1ec9755-9784-489f-aa43-783d0e6a0a38",
+            "_ActionData": {
+              "index": 11,
+              "type": "app.user_data.NpcStreakActionData",
+              "path": "GameDesign/NPC/Partner/AIThinkData/Hunting/Damage/4_StreakAction/HntDamage_CatchBossDodge_StreakAction.user"
+            },
+            "_DerivedAction_Combo": {
+              "_DerivedActionParams": []
+            },
+            "_DerivedAction_Interrupt": {
+              "_DerivedActionParams": []
+            }
+          },
+          {
+            "_InstanceGuid": "f64115dd-0a1b-42c6-b7fd-c97a648d998f",
+            "_ActionData": {
+              "index": 13,
+              "type": "app.user_data.NpcStreakActionData",
+              "path": "GameDesign/NPC/Partner/AIThinkData/Hunting/Damage/4_StreakAction/HntDamage_CatchBossSlinger_StreakAction.user"
+            },
+            "_DerivedAction_Combo": {
+              "_DerivedActionParams": [
+                {
+                  "_ActionGuid": "bbc0700e-73d3-41bd-8f54-76debda04553",
+                  "_RandomWeight": -1
+                }
+              ]
+            },
+            "_DerivedAction_Interrupt": {
+              "_DerivedActionParams": []
+            }
+          },
+          {
+            "_InstanceGuid": "ed96702b-a052-40a1-be48-457d41314617",
+            "_ActionData": {
+              "index": 17,
+              "type": "app.user_data.NpcStreakActionData",
+              "path": "GameDesign/NPC/Partner/AIThinkData/Hunting/Damage/4_StreakAction/HntDamage_CatchBossSlinger2_StreakAction.user"
+            },
+            "_DerivedAction_Combo": {
+              "_DerivedActionParams": [
+                {
+                  "_ActionGuid": "8f89859b-7337-4a9d-9186-4ef7a4259d3b",
+                  "_RandomWeight": -1
+                }
+              ]
+            },
+            "_DerivedAction_Interrupt": {
+              "_DerivedActionParams": []
+            }
+          }
+        ]
+      },
+      "_DerivedAction_Activate": {
+        "_DerivedActionParams": [
+          {
+            "_ActionGuid": "bbc0700e-73d3-41bd-8f54-76debda04553",
+            "_RandomWeight": -1
+          },
+          {
+            "_ActionGuid": "8f89859b-7337-4a9d-9186-4ef7a4259d3b",
+            "_RandomWeight": -1
+          }
+        ]
+      },
+      "_DerivedAction_Activate_WpOn": {
+        "_DerivedActionParams": [
+          {
+            "_ActionGuid": "bbc0700e-73d3-41bd-8f54-76debda04553",
+            "_RandomWeight": -1
+          },
+          {
+            "_ActionGuid": "8f89859b-7337-4a9d-9186-4ef7a4259d3b",
+            "_RandomWeight": -1
+          }
+        ]
+      },
+      "_DerivedAction_Activate_Breaked": {
+        "_DerivedActionParams": []
+      },
+      "_DerivedAction_Always": {
+        "_DerivedActionParams": []
+      },
+      "_TargetType": "COMBAT_ENEMY",
+      "_TargetPartsType": "ROOT"
+    }
+  ]
+}

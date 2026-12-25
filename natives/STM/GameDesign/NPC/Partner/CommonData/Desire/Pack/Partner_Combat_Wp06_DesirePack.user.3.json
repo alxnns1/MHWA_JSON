@@ -1,0 +1,98 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 1375765233,
+      "name": "GameDesign/NPC/Partner/CommonData/Desire/Param/Combat/Combat_Wp06_StepAdjust_DesireParam.user"
+    },
+    {
+      "hash": 1375765233,
+      "name": "GameDesign/NPC/Partner/CommonData/Desire/Param/Combat/Combat_Wp06_PowerGuard_Basic_DesireParam.user"
+    },
+    {
+      "hash": 1375765233,
+      "name": "GameDesign/NPC/Partner/CommonData/Desire/Param/Combat/Combat_Wp06_PowerGuard_Special_DesireParam.user"
+    },
+    {
+      "hash": 1375765233,
+      "name": "GameDesign/NPC/Partner/CommonData/Desire/Param/Combat/Combat_Wp06_CounterGuard_Special_DesireParam.user"
+    },
+    {
+      "hash": 1375765233,
+      "name": "GameDesign/NPC/Partner/CommonData/Desire/Param/Combat/Combat_Wp06_EnemyForceFlinch_DesireParam.user"
+    },
+    {
+      "hash": 1959574914,
+      "name": "GameDesign/NPC/Partner/CommonData/EnumMaker/NpcDesire_Partner_Combat_Wp06.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_DataList": [
+        {
+          "_DesireParam": {
+            "index": 1,
+            "type": "app.user_data.NpcDesireParam",
+            "path": "GameDesign/NPC/Partner/CommonData/Desire/Param/Combat/Combat_Wp06_StepAdjust_DesireParam.user"
+          },
+          "_IsEnable": true,
+          "_Category": "INVALID",
+          "_RetryCount": 1,
+          "_EnumFixedID": 1
+        },
+        {
+          "_DesireParam": {
+            "index": 4,
+            "type": "app.user_data.NpcDesireParam",
+            "path": "GameDesign/NPC/Partner/CommonData/Desire/Param/Combat/Combat_Wp06_PowerGuard_Basic_DesireParam.user"
+          },
+          "_IsEnable": true,
+          "_Category": "INVALID",
+          "_RetryCount": 1,
+          "_EnumFixedID": 2
+        },
+        {
+          "_DesireParam": {
+            "index": 6,
+            "type": "app.user_data.NpcDesireParam",
+            "path": "GameDesign/NPC/Partner/CommonData/Desire/Param/Combat/Combat_Wp06_PowerGuard_Special_DesireParam.user"
+          },
+          "_IsEnable": true,
+          "_Category": "INVALID",
+          "_RetryCount": 1,
+          "_EnumFixedID": 3
+        },
+        {
+          "_DesireParam": {
+            "index": 8,
+            "type": "app.user_data.NpcDesireParam",
+            "path": "GameDesign/NPC/Partner/CommonData/Desire/Param/Combat/Combat_Wp06_CounterGuard_Special_DesireParam.user"
+          },
+          "_IsEnable": true,
+          "_Category": "INVALID",
+          "_RetryCount": 1,
+          "_EnumFixedID": 5
+        },
+        {
+          "_DesireParam": {
+            "index": 10,
+            "type": "app.user_data.NpcDesireParam",
+            "path": "GameDesign/NPC/Partner/CommonData/Desire/Param/Combat/Combat_Wp06_EnemyForceFlinch_DesireParam.user"
+          },
+          "_IsEnable": true,
+          "_Category": "INVALID",
+          "_RetryCount": 1,
+          "_EnumFixedID": 4
+        }
+      ],
+      "_TimerParam": {
+        "_Param": {}
+      },
+      "_DesireEnum": {
+        "index": 14,
+        "type": "ace.user_data.EnumMaker",
+        "path": "GameDesign/NPC/Partner/CommonData/EnumMaker/NpcDesire_Partner_Combat_Wp06.user"
+      }
+    }
+  ]
+}

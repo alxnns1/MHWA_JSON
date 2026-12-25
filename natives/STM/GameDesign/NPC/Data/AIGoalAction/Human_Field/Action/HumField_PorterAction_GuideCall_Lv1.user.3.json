@@ -1,0 +1,89 @@
+{
+  "resource_names": [],
+  "children": [],
+  "rsz": [
+    {
+      "_SelfGuid": "4f592a93-88a1-48fe-8ac6-36178a975d46",
+      "_RootGoalNameHash": {
+        "_Hash": 4175418299
+      },
+      "_ParentAssetList": [],
+      "_CustomGoalList": [],
+      "_GoalList": [
+        {
+          "_GoalNameHash": {
+            "_Hash": 4175418299
+          },
+          "_BuildType": "SET",
+          "_SubGoalSelectType": "MOST_DESIRABILITY",
+          "_EndlessLoop": false,
+          "_ParallelWhenInterrupted": false,
+          "_UseableToReferent": false,
+          "_OverridableToReferent": false,
+          "_GoalParam": {
+            "_SubGoalWrapper": {
+              "_SubGoalList": [
+                {
+                  "_AssetGuid": "4f592a93-88a1-48fe-8ac6-36178a975d46",
+                  "_GoalNameHash": {
+                    "_Hash": 3857478761
+                  },
+                  "_JustOnce": false,
+                  "_Inverse": false,
+                  "_IgnoreInterrupt": false,
+                  "_EvaluatorParam": {}
+                }
+              ],
+              "_InterruptGoalList": []
+            }
+          },
+          "_GoalEffectParams": []
+        },
+        {
+          "_GoalNameHash": {
+            "_Hash": 3857478761
+          },
+          "_BuildType": "SET",
+          "_SubGoalSelectType": "MOST_DESIRABILITY",
+          "_EndlessLoop": false,
+          "_ParallelWhenInterrupted": false,
+          "_UseableToReferent": false,
+          "_OverridableToReferent": false,
+          "_GoalParam": {
+            "_SubGoalWrapper": {
+              "_SubGoalList": [],
+              "_InterruptGoalList": []
+            },
+            "_TimeMin": 5.0,
+            "_TimeMax": 10.0
+          },
+          "_GoalEffectParams": [
+            {
+              "_Param": {
+                "_SpeedLv": "STOP"
+              }
+            },
+            {
+              "_Param": {
+                "STRUCT__OverwriteSpeedLv__HasValue": false,
+                "STRUCT__OverwriteSpeedLv__Value": "STOP",
+                "_IsTerminatedEffect": false
+              }
+            },
+            {
+              "_Param": {
+                "_ActionSelector": {
+                  "_Category": 0,
+                  "_ActionID": 1580511744,
+                  "_UseVariation": false,
+                  "_Variation": "VARI_0"
+                },
+                "_ImmediateActionSet": false
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,169 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 4191357875,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Advisor/_Common/4_StreakAction/AdvCmn_MoveNearTarget_StreakAction.user"
+    },
+    {
+      "hash": 4191357875,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Advisor/Support/4_StreakAction/AdvSpt_Survey_Access_StreakAction.user"
+    },
+    {
+      "hash": 4191357875,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Advisor/Support/4_StreakAction/AdvSpt_Survey_Approach_StreakAction.user"
+    },
+    {
+      "hash": 4191357875,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Advisor/Support/4_StreakAction/AdvSpt_SurveyHagitoriBoss_Action_StreakAction.user"
+    },
+    {
+      "hash": 4191357875,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Advisor/_Common/4_StreakAction/AdvCmn_ToTerminate_Default_StreakAction.user"
+    },
+    {
+      "hash": 4191357875,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Advisor/_Common/4_StreakAction/AdvCmn_ToTerminate_Interrupt_StreakAction.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_ActionDataList": {
+        "_DataArray": [
+          {
+            "_InstanceGuid": "2b611832-b80a-4aff-a176-ee58cbf961f8",
+            "_ActionData": {
+              "index": 1,
+              "type": "app.user_data.NpcStreakActionData",
+              "path": "GameDesign/NPC/Partner/AIThinkData/Advisor/_Common/4_StreakAction/AdvCmn_MoveNearTarget_StreakAction.user"
+            },
+            "_DerivedAction_Combo": {
+              "_DerivedActionParams": []
+            },
+            "_DerivedAction_Interrupt": {
+              "_DerivedActionParams": [
+                {
+                  "_ActionGuid": "add5b246-cc61-4088-a315-f2cf8b38da8e",
+                  "_RandomWeight": 50
+                }
+              ]
+            }
+          },
+          {
+            "_InstanceGuid": "add5b246-cc61-4088-a315-f2cf8b38da8e",
+            "_ActionData": {
+              "index": 6,
+              "type": "app.user_data.NpcStreakActionData",
+              "path": "GameDesign/NPC/Partner/AIThinkData/Advisor/Support/4_StreakAction/AdvSpt_Survey_Access_StreakAction.user"
+            },
+            "_DerivedAction_Combo": {
+              "_DerivedActionParams": [
+                {
+                  "_ActionGuid": "46019c2b-f2cf-42d2-a020-6052cac991c7",
+                  "_RandomWeight": 50
+                }
+              ]
+            },
+            "_DerivedAction_Interrupt": {
+              "_DerivedActionParams": []
+            }
+          },
+          {
+            "_InstanceGuid": "46019c2b-f2cf-42d2-a020-6052cac991c7",
+            "_ActionData": {
+              "index": 10,
+              "type": "app.user_data.NpcStreakActionData",
+              "path": "GameDesign/NPC/Partner/AIThinkData/Advisor/Support/4_StreakAction/AdvSpt_Survey_Approach_StreakAction.user"
+            },
+            "_DerivedAction_Combo": {
+              "_DerivedActionParams": [
+                {
+                  "_ActionGuid": "52400176-6efa-431e-85e7-182811e51e94",
+                  "_RandomWeight": 50
+                }
+              ]
+            },
+            "_DerivedAction_Interrupt": {
+              "_DerivedActionParams": []
+            }
+          },
+          {
+            "_InstanceGuid": "52400176-6efa-431e-85e7-182811e51e94",
+            "_ActionData": {
+              "index": 14,
+              "type": "app.user_data.NpcStreakActionData",
+              "path": "GameDesign/NPC/Partner/AIThinkData/Advisor/Support/4_StreakAction/AdvSpt_SurveyHagitoriBoss_Action_StreakAction.user"
+            },
+            "_DerivedAction_Combo": {
+              "_DerivedActionParams": [
+                {
+                  "_ActionGuid": "762a64d3-434a-4266-ba99-53211e15c616",
+                  "_RandomWeight": 50
+                }
+              ]
+            },
+            "_DerivedAction_Interrupt": {
+              "_DerivedActionParams": [
+                {
+                  "_ActionGuid": "ba758365-a3ba-4389-804b-e5d4380c632d",
+                  "_RandomWeight": 50
+                }
+              ]
+            }
+          },
+          {
+            "_InstanceGuid": "762a64d3-434a-4266-ba99-53211e15c616",
+            "_ActionData": {
+              "index": 20,
+              "type": "app.user_data.NpcStreakActionData",
+              "path": "GameDesign/NPC/Partner/AIThinkData/Advisor/_Common/4_StreakAction/AdvCmn_ToTerminate_Default_StreakAction.user"
+            },
+            "_DerivedAction_Combo": {
+              "_DerivedActionParams": []
+            },
+            "_DerivedAction_Interrupt": {
+              "_DerivedActionParams": []
+            }
+          },
+          {
+            "_InstanceGuid": "ba758365-a3ba-4389-804b-e5d4380c632d",
+            "_ActionData": {
+              "index": 22,
+              "type": "app.user_data.NpcStreakActionData",
+              "path": "GameDesign/NPC/Partner/AIThinkData/Advisor/_Common/4_StreakAction/AdvCmn_ToTerminate_Interrupt_StreakAction.user"
+            },
+            "_DerivedAction_Combo": {
+              "_DerivedActionParams": []
+            },
+            "_DerivedAction_Interrupt": {
+              "_DerivedActionParams": []
+            }
+          }
+        ]
+      },
+      "_DerivedAction_Activate": {
+        "_DerivedActionParams": [
+          {
+            "_ActionGuid": "add5b246-cc61-4088-a315-f2cf8b38da8e",
+            "_RandomWeight": -1
+          },
+          {
+            "_ActionGuid": "2b611832-b80a-4aff-a176-ee58cbf961f8",
+            "_RandomWeight": 50
+          }
+        ]
+      },
+      "_DerivedAction_Activate_WpOn": {
+        "_DerivedActionParams": []
+      },
+      "_DerivedAction_Activate_Breaked": {
+        "_DerivedActionParams": []
+      },
+      "_DerivedAction_Always": {
+        "_DerivedActionParams": []
+      },
+      "_TargetType": "HAGITORI_ENEMY",
+      "_TargetPartsType": "HEAD"
+    }
+  ]
+}

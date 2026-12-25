@@ -1,0 +1,86 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 4191357875,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Hunting/_Common/4_StreakAction/HntCmn_PorterRide_StreakAction.user"
+    },
+    {
+      "hash": 4191357875,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Hunting/Caution/4_StreakAction/HntCaution_ClimbFence_StreakAction.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_ActionDataList": {
+        "_DataArray": [
+          {
+            "_InstanceGuid": "b3cff517-cfdb-014a-07dc-8c12fb5f30f6",
+            "_ActionData": {
+              "index": 1,
+              "type": "app.user_data.NpcStreakActionData",
+              "path": "GameDesign/NPC/Partner/AIThinkData/Hunting/_Common/4_StreakAction/HntCmn_PorterRide_StreakAction.user"
+            },
+            "_DerivedAction_Combo": {
+              "_DerivedActionParams": [
+                {
+                  "_ActionGuid": "aeaecc85-2ced-4df5-b1d0-75f011cc8c0d",
+                  "_RandomWeight": -1
+                }
+              ]
+            },
+            "_DerivedAction_Interrupt": {
+              "_DerivedActionParams": []
+            }
+          },
+          {
+            "_InstanceGuid": "aeaecc85-2ced-4df5-b1d0-75f011cc8c0d",
+            "_ActionData": {
+              "index": 6,
+              "type": "app.user_data.NpcStreakActionData",
+              "path": "GameDesign/NPC/Partner/AIThinkData/Hunting/Caution/4_StreakAction/HntCaution_ClimbFence_StreakAction.user"
+            },
+            "_DerivedAction_Combo": {
+              "_DerivedActionParams": []
+            },
+            "_DerivedAction_Interrupt": {
+              "_DerivedActionParams": []
+            }
+          }
+        ]
+      },
+      "_DerivedAction_Activate": {
+        "_DerivedActionParams": [
+          {
+            "_ActionGuid": "b3cff517-cfdb-014a-07dc-8c12fb5f30f6",
+            "_RandomWeight": -1
+          },
+          {
+            "_ActionGuid": "aeaecc85-2ced-4df5-b1d0-75f011cc8c0d",
+            "_RandomWeight": -1
+          }
+        ]
+      },
+      "_DerivedAction_Activate_WpOn": {
+        "_DerivedActionParams": [
+          {
+            "_ActionGuid": "b3cff517-cfdb-014a-07dc-8c12fb5f30f6",
+            "_RandomWeight": -1
+          },
+          {
+            "_ActionGuid": "aeaecc85-2ced-4df5-b1d0-75f011cc8c0d",
+            "_RandomWeight": -1
+          }
+        ]
+      },
+      "_DerivedAction_Activate_Breaked": {
+        "_DerivedActionParams": []
+      },
+      "_DerivedAction_Always": {
+        "_DerivedActionParams": []
+      },
+      "_TargetType": "COMBAT_ENEMY",
+      "_TargetPartsType": "NEAR_PARTS"
+    }
+  ]
+}

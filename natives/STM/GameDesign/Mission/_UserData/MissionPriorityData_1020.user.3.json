@@ -1,0 +1,50 @@
+{
+  "resource_names": [],
+  "children": [],
+  "rsz": [
+    {
+      "_PriorityPackList": [
+        {
+          "_MissionID": "MISSION_720010",
+          "_Priority": "B",
+          "_TriggerPackList": [
+            {
+              "_Trigger": "ADVISER_0",
+              "_DiaID": "Dia_stCh7200_Ms720010_0010"
+            }
+          ],
+          "_DisablePackList": [
+            {
+              "_Condition": "ACCEPT_QUEST_FLAG_ON",
+              "_IsNot": false,
+              "_MissionID": "MISSION_720015",
+              "_ObjectiveId": -1
+            }
+          ]
+        },
+        {
+          "_MissionID": "MISSION_720020",
+          "_Priority": "B",
+          "_TriggerPackList": [
+            {
+              "_Trigger": "ADVISER_0",
+              "_DiaID": "Dia_stCh7201_Ms720020_0010"
+            },
+            {
+              "_Trigger": "ADVISER_1",
+              "_DiaID": "Dia_stCh7201_Ms720020_0011"
+            }
+          ],
+          "_DisablePackList": [
+            {
+              "_Condition": "ACCEPT_QUEST_FLAG_ON",
+              "_IsNot": false,
+              "_MissionID": "MISSION_720025",
+              "_ObjectiveId": -1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

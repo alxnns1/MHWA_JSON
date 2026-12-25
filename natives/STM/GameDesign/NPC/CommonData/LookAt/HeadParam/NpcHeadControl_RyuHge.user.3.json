@@ -1,0 +1,231 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 290158795,
+      "name": "GameDesign/Player/ActionData/Common/GlobalParam/Part/Eye/HunterEyeControlParam.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_Interpolation": {
+        "_FadeInSpeed": 10.0,
+        "_FadeOutSpeed": 10.0,
+        "_DampingX": {
+          "_Damping": 0.8,
+          "_TimeScale": 1.25
+        },
+        "_DampingY": {
+          "_Damping": 0.8,
+          "_TimeScale": 1.25
+        },
+        "_DampingBasisAxis": {
+          "_Damping": 0.8,
+          "_TimeScale": 1.25
+        },
+        "_DampingMotionBasis": {
+          "_Damping": 1.0,
+          "_TimeScale": 1.0
+        },
+        "_DampingMotionBasisMode": {
+          "_Damping": 0.95,
+          "_TimeScale": 1.0
+        },
+        "_MaxBasisErrorRad": 0.5235988
+      },
+      "_Limit": {
+        "_LeftY": 60.0,
+        "_RightY": 60.0,
+        "_UpX": 25.0,
+        "_DownX": 25.0,
+        "_UpX_MinRate": 0.35,
+        "_DownX_MinRate": 0.2,
+        "_MaxMoveSpeed": 0.0
+      },
+      "_LRChangeOffsetDeg": 25.0,
+      "_EnableLimitCorrection": true,
+      "_LimitCorrectionRange": {
+        "start": -20.0,
+        "end": 20.0
+      },
+      "_LimitCorrectionMaxAmount": {
+        "_LeftY": 40.0,
+        "_RightY": 40.0,
+        "_UpX": 20.0,
+        "_DownX": 20.0,
+        "_UpX_MinRate": 0.35,
+        "_DownX_MinRate": 0.12,
+        "_MaxMoveSpeed": 0.0
+      },
+      "_DetailParam": [
+        {
+          "_ParamChangeDuration": 0.5,
+          "_BlendRateMax": 0.75,
+          "_MoveDegX": 0.0,
+          "_MoveDegY": 0.0,
+          "_MotionRateX": 0.5,
+          "_MotionRateY": 0.0,
+          "_MotionRateZ": 1.0,
+          "_BlendRatePattern": "EaseType",
+          "_EaseType": "Linear",
+          "_EasingSpeed": 1.0,
+          "_SpringConst": 5.5,
+          "_DampingConst": 4.75,
+          "_AnimationCurve": [
+            {
+              "time": 0.0,
+              "val": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "time": 0.0,
+              "val": [
+                2.0,
+                0.0,
+                0.0
+              ]
+            }
+          ]
+        },
+        {
+          "_ParamChangeDuration": 0.5,
+          "_BlendRateMax": 0.75,
+          "_MoveDegX": 0.0,
+          "_MoveDegY": 0.0,
+          "_MotionRateX": 0.5,
+          "_MotionRateY": 0.0,
+          "_MotionRateZ": 1.0,
+          "_BlendRatePattern": "EaseType",
+          "_EaseType": "Linear",
+          "_EasingSpeed": 1.0,
+          "_SpringConst": 5.5,
+          "_DampingConst": 4.75,
+          "_AnimationCurve": [
+            {
+              "time": 0.0,
+              "val": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "time": 0.0,
+              "val": [
+                2.0,
+                0.0,
+                0.0
+              ]
+            }
+          ]
+        },
+        {
+          "_ParamChangeDuration": 0.5,
+          "_BlendRateMax": 0.75,
+          "_MoveDegX": 0.0,
+          "_MoveDegY": 0.0,
+          "_MotionRateX": 1.0,
+          "_MotionRateY": 0.0,
+          "_MotionRateZ": 1.0,
+          "_BlendRatePattern": "EaseType",
+          "_EaseType": "Linear",
+          "_EasingSpeed": 1.0,
+          "_SpringConst": 5.5,
+          "_DampingConst": 4.75,
+          "_AnimationCurve": [
+            {
+              "time": 0.0,
+              "val": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "time": 0.0,
+              "val": [
+                2.0,
+                0.0,
+                0.0
+              ]
+            }
+          ]
+        },
+        {
+          "_ParamChangeDuration": 0.5,
+          "_BlendRateMax": 1.0,
+          "_MoveDegX": 0.0,
+          "_MoveDegY": 0.0,
+          "_MotionRateX": 1.0,
+          "_MotionRateY": 1.0,
+          "_MotionRateZ": 1.0,
+          "_BlendRatePattern": "Damping",
+          "_EaseType": "Linear",
+          "_EasingSpeed": 1.0,
+          "_SpringConst": 2.0,
+          "_DampingConst": 4.75,
+          "_AnimationCurve": [
+            {
+              "time": 0.0,
+              "val": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "time": 0.0,
+              "val": [
+                2.0,
+                0.0,
+                0.0
+              ]
+            }
+          ]
+        }
+      ],
+      "_Neck0Rate": 0.6,
+      "_Neck1Rate": 0.8,
+      "_EyeGazeRate": [
+        0.6,
+        0.4,
+        0.0,
+        0.0
+      ],
+      "_EnableRefocus": false,
+      "_RefocusSpan": {
+        "start": 1.0,
+        "end": 0.0
+      },
+      "_StableAngularVelocity": 15.0,
+      "_RefocusEndDampingParam": {
+        "_Damping": 0.95,
+        "_TimeScale": 1.0
+      },
+      "_BaseAxisRaiseRate": 0.5,
+      "_HeadYRotationOrder": 0.85,
+      "_EnableHeadYRotationOrderCorrection": true,
+      "_HeadYRotationOrderCorrectionRange": {
+        "start": -60.0,
+        "end": 80.0
+      },
+      "_HeadYRotationOrderCorrectionMaxAmount": 0.2,
+      "_LRChangeIntervalTime": 2.5,
+      "_EyeParam": {
+        "index": 11,
+        "type": "app.user_data.EyeControlParam",
+        "path": "GameDesign/Player/ActionData/Common/GlobalParam/Part/Eye/HunterEyeControlParam.user"
+      },
+      "_PostureBasis": "HEAD",
+      "_MotionBasisMode": "CHEST_DIRECT",
+      "_RootToHeadJointMaskId": 26,
+      "_OverwriteDampingParam": {
+        "_Damping": 0.95,
+        "_TimeScale": 1.0
+      }
+    }
+  ]
+}

@@ -1,0 +1,5344 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 1959574914,
+      "name": "GameDesign/NPC/Partner/CommonData/EnumMaker/NpcSpeechSituation_Advisor.user"
+    },
+    {
+      "hash": 1959574914,
+      "name": "GameDesign/NPC/Partner/CommonData/EnumMaker/NpcSpeechGroup_Advisor.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_DataList": [
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "_NotifyType": "QUEST_START",
+                "_IsDeactiveFlag": true
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "_UniqueType": "UNIQUE_01"
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {},
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 60.0,
+            "end": 0.0
+          },
+          "_SubCategoryFixed": "ADV_QUEST_START",
+          "_EnumFixedID": 163
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "_NotifyType": "QUEST_START",
+                "_IsDeactiveFlag": true
+              },
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 60.0,
+            "end": 0.0
+          },
+          "_SubCategoryFixed": "ADV_QUEST_START",
+          "_EnumFixedID": 0
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "DelayTime": 3.0,
+                "IsSeamlessStart": false
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {},
+              "_Inverse": true
+            },
+            {
+              "_Param": {
+                "_UniqueType": "UNIQUE_01"
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {},
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 60.0,
+            "end": 0.0
+          },
+          "_SubCategoryFixed": "ADV_QUEST_END",
+          "_EnumFixedID": 162
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "DelayTime": 3.0,
+                "IsSeamlessStart": true
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {},
+              "_Inverse": true
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 60.0,
+            "end": 0.0
+          },
+          "_SubCategoryFixed": "ADV_QUEST_END",
+          "_EnumFixedID": 6
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "DelayTime": 3.0,
+                "IsSeamlessStart": false
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {},
+              "_Inverse": true
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 60.0,
+            "end": 0.0
+          },
+          "_SubCategoryFixed": "ADV_QUEST_END",
+          "_EnumFixedID": 5
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "_ReturnTimeRange": {
+                  "start": 25,
+                  "end": 25
+                }
+              },
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 60.0,
+            "end": 0.0
+          },
+          "_SubCategoryFixed": "ADV_VARIETY",
+          "_EnumFixedID": 164
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "ItemArray": [
+                  "ITEM_0231"
+                ],
+                "SupplyTiming": "FIRST",
+                "DelayTime": 1.0
+              },
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 60.0,
+            "end": 0.0
+          },
+          "_SubCategoryFixed": "ADV_SUPPLY",
+          "_EnumFixedID": 8
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "ItemArray": [
+                  "ITEM_0005",
+                  "ITEM_0002",
+                  "ITEM_0014",
+                  "ITEM_0153",
+                  "ITEM_0205",
+                  "ITEM_0093",
+                  "ITEM_0238"
+                ],
+                "SupplyTiming": "FIRST",
+                "DelayTime": 1.0
+              },
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 60.0,
+            "end": 0.0
+          },
+          "_SubCategoryFixed": "ADV_SUPPLY",
+          "_EnumFixedID": 9
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "ItemArray": [],
+                "SupplyTiming": "FIRST",
+                "DelayTime": 1.0
+              },
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 3600.0,
+            "end": 0.0
+          },
+          "_SubCategoryFixed": "ADV_SUPPLY",
+          "_EnumFixedID": 7
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "ItemArray": [],
+                "SupplyTiming": "ADD",
+                "DelayTime": 1.0
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {},
+              "_Inverse": true
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 1800.0,
+            "end": 3000.0
+          },
+          "_SubCategoryFixed": "ADV_SUPPLY",
+          "_EnumFixedID": 10
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {},
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 7200.0,
+            "end": 0.0
+          },
+          "_SubCategoryFixed": "ADV_SUPPLY",
+          "_EnumFixedID": 11
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {},
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 300.0,
+            "end": 0.0
+          },
+          "_SubCategoryFixed": "ADV_ITEM_NOTIFY",
+          "_EnumFixedID": 12
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {},
+              "_Inverse": false
+            },
+            {
+              "_Param": {},
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 300.0,
+            "end": 0.0
+          },
+          "_SubCategoryFixed": "ADV_ITEM_NOTIFY",
+          "_EnumFixedID": 158
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {},
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 300.0,
+            "end": 0.0
+          },
+          "_SubCategoryFixed": "ADV_ITEM_NOTIFY",
+          "_EnumFixedID": 13
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {},
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 3600.0,
+            "end": 0.0
+          },
+          "_SubCategoryFixed": "ADV_ITEM_NOTIFY",
+          "_EnumFixedID": 14
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "_NotifyType": "WISH_LIST_COMPLETE",
+                "_IsDeactiveFlag": true
+              },
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 2700.0,
+            "end": 2700.0
+          },
+          "_SubCategoryFixed": "ADV_ITEM_NOTIFY",
+          "_EnumFixedID": 126
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "_NotifyType": "WISH_LIST_GET",
+                "_IsDeactiveFlag": true
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {},
+              "_Inverse": true
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 2700.0,
+            "end": 2700.0
+          },
+          "_SubCategoryFixed": "ADV_ITEM_NOTIFY",
+          "_EnumFixedID": 136
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "_StatusType": "HOT",
+                "_Time": 8.0
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {},
+              "_Inverse": true
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 300.0,
+            "end": 600.0
+          },
+          "_SubCategoryFixed": "ADV_PL_STATUS",
+          "_EnumFixedID": 142
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "_StatusType": "COLD",
+                "_Time": 8.0
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {},
+              "_Inverse": true
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 300.0,
+            "end": 600.0
+          },
+          "_SubCategoryFixed": "ADV_PL_STATUS",
+          "_EnumFixedID": 143
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "_Time": 20.0,
+                "_LowerKireaji": "ORANGE",
+                "_LowerDiff": 2,
+                "_LowerRate": 0.85
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {},
+              "_Inverse": true
+            },
+            {
+              "_Param": {
+                "checkSkillArray": [
+                  "HunterSkill_020"
+                ]
+              },
+              "_Inverse": true
+            },
+            {
+              "_Param": {
+                "_ReturnTimeRange": {
+                  "start": 0,
+                  "end": 100
+                }
+              },
+              "_Inverse": true
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 300.0,
+            "end": 600.0
+          },
+          "_SubCategoryFixed": "ADV_PL_STATUS",
+          "_EnumFixedID": 156
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "_Time": 20.0,
+                "_LowerKireaji": "ORANGE",
+                "_LowerDiff": 2,
+                "_LowerRate": 0.85
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {},
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "checkSkillArray": [
+                  "HunterSkill_020"
+                ]
+              },
+              "_Inverse": true
+            },
+            {
+              "_Param": {
+                "_ReturnTimeRange": {
+                  "start": 0,
+                  "end": 100
+                }
+              },
+              "_Inverse": true
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 300.0,
+            "end": 600.0
+          },
+          "_SubCategoryFixed": "ADV_PL_STATUS",
+          "_EnumFixedID": 157
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {},
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 300.0,
+            "end": 600.0
+          },
+          "_SubCategoryFixed": "ADV_PL_STATUS",
+          "_EnumFixedID": 159
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {},
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "_Time": 120.0
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "_StaminaMaxCheckNum": 75
+              },
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 300.0,
+            "end": 600.0
+          },
+          "_SubCategoryFixed": "ADV_PL_STATUS",
+          "_EnumFixedID": 160
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "IsSleepSurveyTarget": false
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "_ReturnTimeRange": {
+                  "start": 0,
+                  "end": 100
+                }
+              },
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 1800.0,
+            "end": 0.0
+          },
+          "_SubCategoryFixed": "ADV_SURVY",
+          "_EnumFixedID": 17
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "IsSleepSurveyTarget": true
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "_ReturnTimeRange": {
+                  "start": 0,
+                  "end": 100
+                }
+              },
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 600.0,
+            "end": 0.0
+          },
+          "_SubCategoryFixed": "ADV_SURVY",
+          "_EnumFixedID": 18
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "_HitCount": 1
+              },
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 600.0,
+            "end": 0.0
+          },
+          "_SubCategoryFixed": "ADV_SURVY",
+          "_EnumFixedID": 19
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "_DieCountRange": {
+                  "start": 3,
+                  "end": 2
+                }
+              },
+              "_Inverse": true
+            },
+            {
+              "_Param": {},
+              "_Inverse": false
+            },
+            {
+              "_Param": {},
+              "_Inverse": true
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 600.0,
+            "end": 0.0
+          },
+          "_SubCategoryFixed": "ADV_ITEM_NOTIFY",
+          "_EnumFixedID": 15
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "_DialogueID": "Dia_NPC102_00_001_OnQuest_0051"
+              },
+              "_Inverse": true
+            },
+            {
+              "_Param": {
+                "_IsBoss": true,
+                "_EnemyID": "EM0160_00_0",
+                "_Range": 50.0,
+                "_IsIgnoreTargetEnemy": true
+              },
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 3600.0,
+            "end": 0.0
+          },
+          "_SubCategoryFixed": "ADV_FIRST_ENCOUNT",
+          "_EnumFixedID": 107
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "_IsBoss": true,
+                "_EnemyID": "EM0160_00_0",
+                "_Range": 50.0,
+                "_IsIgnoreTargetEnemy": true
+              },
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 3600.0,
+            "end": 0.0
+          },
+          "_SubCategoryFixed": "ADV_FIRST_ENCOUNT",
+          "_EnumFixedID": 28
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {},
+              "_Inverse": true
+            },
+            {
+              "_Param": {
+                "_DialogueID": "Dia_NPC102_00_001_OnQuest_0047"
+              },
+              "_Inverse": true
+            },
+            {
+              "_Param": {
+                "_MissionID": "MISSION_006010"
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "_IsBoss": true,
+                "_EnemyID": "EM0156_00_0",
+                "_Range": 50.0,
+                "_IsIgnoreTargetEnemy": true
+              },
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 3600.0,
+            "end": 0.0
+          },
+          "_SubCategoryFixed": "ADV_FIRST_ENCOUNT",
+          "_EnumFixedID": 108
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {},
+              "_Inverse": true
+            },
+            {
+              "_Param": {
+                "_MissionID": "MISSION_006010"
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "_IsBoss": true,
+                "_EnemyID": "EM0156_00_0",
+                "_Range": 50.0,
+                "_IsIgnoreTargetEnemy": true
+              },
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 3600.0,
+            "end": 0.0
+          },
+          "_SubCategoryFixed": "ADV_FIRST_ENCOUNT",
+          "_EnumFixedID": 24
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {},
+              "_Inverse": true
+            },
+            {
+              "_Param": {
+                "_DialogueID": "Dia_NPC102_00_001_OnQuest_0048"
+              },
+              "_Inverse": true
+            },
+            {
+              "_Param": {
+                "_IsBoss": true,
+                "_EnemyID": "EM0157_00_0",
+                "_Range": 50.0,
+                "_IsIgnoreTargetEnemy": true
+              },
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 3600.0,
+            "end": 0.0
+          },
+          "_SubCategoryFixed": "ADV_FIRST_ENCOUNT",
+          "_EnumFixedID": 109
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {},
+              "_Inverse": true
+            },
+            {
+              "_Param": {
+                "_IsBoss": true,
+                "_EnemyID": "EM0157_00_0",
+                "_Range": 50.0,
+                "_IsIgnoreTargetEnemy": true
+              },
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 3600.0,
+            "end": 0.0
+          },
+          "_SubCategoryFixed": "ADV_FIRST_ENCOUNT",
+          "_EnumFixedID": 25
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {},
+              "_Inverse": true
+            },
+            {
+              "_Param": {
+                "_DialogueID": "Dia_NPC102_00_001_OnQuest_0049"
+              },
+              "_Inverse": true
+            },
+            {
+              "_Param": {
+                "_IsBoss": true,
+                "_EnemyID": "EM0158_00_0",
+                "_Range": 50.0,
+                "_IsIgnoreTargetEnemy": true
+              },
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 3600.0,
+            "end": 0.0
+          },
+          "_SubCategoryFixed": "ADV_FIRST_ENCOUNT",
+          "_EnumFixedID": 110
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {},
+              "_Inverse": true
+            },
+            {
+              "_Param": {
+                "_IsBoss": true,
+                "_EnemyID": "EM0158_00_0",
+                "_Range": 50.0,
+                "_IsIgnoreTargetEnemy": true
+              },
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 3600.0,
+            "end": 0.0
+          },
+          "_SubCategoryFixed": "ADV_FIRST_ENCOUNT",
+          "_EnumFixedID": 26
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "_DialogueID": "Dia_NPC102_00_001_OnQuest_0050"
+              },
+              "_Inverse": true
+            },
+            {
+              "_Param": {
+                "_IsBoss": true,
+                "_EnemyID": "EM0162_00_0",
+                "_Range": 50.0,
+                "_IsIgnoreTargetEnemy": true
+              },
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 3600.0,
+            "end": 0.0
+          },
+          "_SubCategoryFixed": "ADV_FIRST_ENCOUNT",
+          "_EnumFixedID": 111
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "_IsBoss": true,
+                "_EnemyID": "EM0162_00_0",
+                "_Range": 50.0,
+                "_IsIgnoreTargetEnemy": true
+              },
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 3600.0,
+            "end": 0.0
+          },
+          "_SubCategoryFixed": "ADV_FIRST_ENCOUNT",
+          "_EnumFixedID": 27
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "_HR": 41,
+                "_CompareType": "BELOW"
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "_Range": 50.0
+              },
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 1800.0,
+            "end": 1800.0
+          },
+          "_SubCategoryFixed": "ADV_FIRST_ENCOUNT",
+          "_EnumFixedID": 101
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "_HR": 50,
+                "_CompareType": "BELOW"
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "_Range": 50.0,
+                "_LegendaryID": "NORMAL",
+                "_IgnoreEnemyIDArray": [
+                  "EM0001_00_0",
+                  "EM0008_00_0",
+                  "EM0009_00_0",
+                  "EM0021_00_0",
+                  "EM0151_00_0",
+                  "EM0152_00_0",
+                  "EM0153_00_0",
+                  "EM0154_00_0",
+                  "EM0155_00_0",
+                  "EM0161_00_0"
+                ]
+              },
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 1800.0,
+            "end": 1200.0
+          },
+          "_SubCategoryFixed": "ADV_FIRST_ENCOUNT",
+          "_EnumFixedID": 102
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "_Range": 50.0
+              },
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 3600.0,
+            "end": 0.0
+          },
+          "_SubCategoryFixed": "ADV_FIRST_ENCOUNT",
+          "_EnumFixedID": 103
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {},
+              "_Inverse": true
+            },
+            {
+              "_Param": {
+                "EnvType": "FERTILITY",
+                "_EnvRate": 0.0,
+                "_CheckRateOnly": false
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "_IsBoss": false,
+                "_EnemyID": "EM1160_00_0",
+                "_Range": 30.0,
+                "_IsIgnoreTargetEnemy": true
+              },
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 3600.0,
+            "end": 0.0
+          },
+          "_SubCategoryFixed": "ADV_FIRST_ENCOUNT",
+          "_EnumFixedID": 104
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {},
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "_Range": {
+                  "start": 0.0,
+                  "end": 30.0
+                }
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "_LandMarkType": "TESLA_COIL",
+                "_IsPlayerCheck": false,
+                "_IsOnlyPlayerCheck": false,
+                "_IsCheckInCameraFrustum": false,
+                "_CameraFrontAngle": {
+                  "start": 0.0,
+                  "end": 180.0
+                }
+              },
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 3600.0,
+            "end": 0.0
+          },
+          "_SubCategoryFixed": "ADV_FIRST_ENCOUNT",
+          "_EnumFixedID": 37
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {},
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "_Range": {
+                  "start": 0.0,
+                  "end": 30.0
+                }
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "_LandMarkType": "DAM",
+                "_IsPlayerCheck": false,
+                "_IsOnlyPlayerCheck": false,
+                "_IsCheckInCameraFrustum": false,
+                "_CameraFrontAngle": {
+                  "start": 0.0,
+                  "end": 180.0
+                }
+              },
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 3600.0,
+            "end": 0.0
+          },
+          "_SubCategoryFixed": "ADV_FIRST_ENCOUNT",
+          "_EnumFixedID": 38
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {},
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "_Range": {
+                  "start": 0.0,
+                  "end": 30.0
+                }
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "_LandMarkType": "RUINS_DWELLINGS",
+                "_IsPlayerCheck": false,
+                "_IsOnlyPlayerCheck": false,
+                "_IsCheckInCameraFrustum": false,
+                "_CameraFrontAngle": {
+                  "start": 0.0,
+                  "end": 180.0
+                }
+              },
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 3600.0,
+            "end": 0.0
+          },
+          "_SubCategoryFixed": "ADV_FIRST_ENCOUNT",
+          "_EnumFixedID": 118
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {},
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "_Range": {
+                  "start": 0.0,
+                  "end": 30.0
+                }
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "_LandMarkType": "SUBMERGED_RUINS",
+                "_IsPlayerCheck": false,
+                "_IsOnlyPlayerCheck": false,
+                "_IsCheckInCameraFrustum": false,
+                "_CameraFrontAngle": {
+                  "start": 0.0,
+                  "end": 180.0
+                }
+              },
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 3600.0,
+            "end": 0.0
+          },
+          "_SubCategoryFixed": "ADV_FIRST_ENCOUNT",
+          "_EnumFixedID": 119
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {},
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "_LandMarkType": "ABURA_EGG",
+                "_IsPlayerCheck": false,
+                "_IsOnlyPlayerCheck": false,
+                "_IsCheckInCameraFrustum": false,
+                "_CameraFrontAngle": {
+                  "start": 0.0,
+                  "end": 180.0
+                }
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "_MissionID": "MISSION_003260"
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "_EnemyID": "EM0158_00_0",
+                "_IsLegends": true
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "EnvType": "ABNORMAL",
+                "_EnvRate": 0.0,
+                "_CheckRateOnly": false
+              },
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 3600.0,
+            "end": 0.0
+          },
+          "_SubCategoryFixed": "ADV_FIRST_ENCOUNT",
+          "_EnumFixedID": 40
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {},
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "_Range": {
+                  "start": 0.0,
+                  "end": 30.0
+                }
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "_LandMarkType": "OIL_BUILDING",
+                "_IsPlayerCheck": false,
+                "_IsOnlyPlayerCheck": false,
+                "_IsCheckInCameraFrustum": false,
+                "_CameraFrontAngle": {
+                  "start": 0.0,
+                  "end": 180.0
+                }
+              },
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 3600.0,
+            "end": 0.0
+          },
+          "_SubCategoryFixed": "ADV_FIRST_ENCOUNT",
+          "_EnumFixedID": 120
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {},
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "_Range": {
+                  "start": 0.0,
+                  "end": 30.0
+                }
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "_LandMarkType": "FACTORY",
+                "_IsPlayerCheck": false,
+                "_IsOnlyPlayerCheck": false,
+                "_IsCheckInCameraFrustum": false,
+                "_CameraFrontAngle": {
+                  "start": 0.0,
+                  "end": 180.0
+                }
+              },
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 3600.0,
+            "end": 0.0
+          },
+          "_SubCategoryFixed": "ADV_FIRST_ENCOUNT",
+          "_EnumFixedID": 39
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {},
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "_Range": {
+                  "start": 0.0,
+                  "end": 30.0
+                }
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "_LandMarkType": "BRIDGE",
+                "_IsPlayerCheck": false,
+                "_IsOnlyPlayerCheck": false,
+                "_IsCheckInCameraFrustum": false,
+                "_CameraFrontAngle": {
+                  "start": 0.0,
+                  "end": 180.0
+                }
+              },
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 3600.0,
+            "end": 0.0
+          },
+          "_SubCategoryFixed": "ADV_FIRST_ENCOUNT",
+          "_EnumFixedID": 41
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {},
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "_Range": {
+                  "start": 0.0,
+                  "end": 30.0
+                }
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "_LandMarkType": "INNER_WALL",
+                "_IsPlayerCheck": false,
+                "_IsOnlyPlayerCheck": false,
+                "_IsCheckInCameraFrustum": false,
+                "_CameraFrontAngle": {
+                  "start": 0.0,
+                  "end": 180.0
+                }
+              },
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 3600.0,
+            "end": 0.0
+          },
+          "_SubCategoryFixed": "ADV_FIRST_ENCOUNT",
+          "_EnumFixedID": 121
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {},
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "_Range": {
+                  "start": 0.0,
+                  "end": 30.0
+                }
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "_LandMarkType": "RAIL_GUN",
+                "_IsPlayerCheck": false,
+                "_IsOnlyPlayerCheck": false,
+                "_IsCheckInCameraFrustum": false,
+                "_CameraFrontAngle": {
+                  "start": 0.0,
+                  "end": 180.0
+                }
+              },
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 3600.0,
+            "end": 0.0
+          },
+          "_SubCategoryFixed": "ADV_FIRST_ENCOUNT",
+          "_EnumFixedID": 122
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {},
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "_Range": {
+                  "start": 0.0,
+                  "end": 30.0
+                }
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "_LandMarkType": "RURO_DWELLINGS",
+                "_IsPlayerCheck": true,
+                "_IsOnlyPlayerCheck": true,
+                "_IsCheckInCameraFrustum": false,
+                "_CameraFrontAngle": {
+                  "start": 0.0,
+                  "end": 180.0
+                }
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "_Range": 50.0,
+                "_UnitIdList": [
+                  "UT104_01"
+                ],
+                "_CheckIgnoreLifeArea": false
+              },
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 3600.0,
+            "end": 0.0
+          },
+          "_SubCategoryFixed": "ADV_FIRST_ENCOUNT",
+          "_EnumFixedID": 123
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {},
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "_Range": {
+                  "start": 0.0,
+                  "end": 30.0
+                }
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "_LandMarkType": "BRACE",
+                "_IsPlayerCheck": false,
+                "_IsOnlyPlayerCheck": false,
+                "_IsCheckInCameraFrustum": false,
+                "_CameraFrontAngle": {
+                  "start": 0.0,
+                  "end": 180.0
+                }
+              },
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 3600.0,
+            "end": 0.0
+          },
+          "_SubCategoryFixed": "ADV_FIRST_ENCOUNT",
+          "_EnumFixedID": 42
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {},
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "_Range": {
+                  "start": 0.0,
+                  "end": 30.0
+                }
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "_LandMarkType": "LAND_SPINE",
+                "_IsPlayerCheck": false,
+                "_IsOnlyPlayerCheck": false,
+                "_IsCheckInCameraFrustum": false,
+                "_CameraFrontAngle": {
+                  "start": 0.0,
+                  "end": 180.0
+                }
+              },
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 3600.0,
+            "end": 0.0
+          },
+          "_SubCategoryFixed": "ADV_FIRST_ENCOUNT",
+          "_EnumFixedID": 113
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {},
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "_Range": {
+                  "start": 0.0,
+                  "end": 30.0
+                }
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "_LandMarkType": "GIANT_TREE",
+                "_IsPlayerCheck": false,
+                "_IsOnlyPlayerCheck": false,
+                "_IsCheckInCameraFrustum": false,
+                "_CameraFrontAngle": {
+                  "start": 0.0,
+                  "end": 180.0
+                }
+              },
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 3600.0,
+            "end": 0.0
+          },
+          "_SubCategoryFixed": "ADV_FIRST_ENCOUNT",
+          "_EnumFixedID": 114
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {},
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "_Range": {
+                  "start": 0.0,
+                  "end": 30.0
+                }
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {},
+              "_Inverse": true
+            },
+            {
+              "_Param": {
+                "_Range": 40.0,
+                "_UnitIdList": [
+                  "UT101_01",
+                  "UT101_02"
+                ],
+                "_CheckIgnoreLifeArea": true
+              },
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 3600.0,
+            "end": 0.0
+          },
+          "_SubCategoryFixed": "ADV_FIRST_ENCOUNT",
+          "_EnumFixedID": 43
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {},
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "_Range": {
+                  "start": 0.0,
+                  "end": 30.0
+                }
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {},
+              "_Inverse": true
+            },
+            {
+              "_Param": {
+                "_Range": 40.0,
+                "_UnitIdList": [
+                  "UT102_01",
+                  "UT102_02",
+                  "UT102_03"
+                ],
+                "_CheckIgnoreLifeArea": true
+              },
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 3600.0,
+            "end": 0.0
+          },
+          "_SubCategoryFixed": "ADV_FIRST_ENCOUNT",
+          "_EnumFixedID": 44
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {},
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "_Range": {
+                  "start": 0.0,
+                  "end": 30.0
+                }
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {},
+              "_Inverse": true
+            },
+            {
+              "_Param": {
+                "_Range": 40.0,
+                "_UnitIdList": [
+                  "UT103_02"
+                ],
+                "_CheckIgnoreLifeArea": true
+              },
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 3600.0,
+            "end": 0.0
+          },
+          "_SubCategoryFixed": "ADV_FIRST_ENCOUNT",
+          "_EnumFixedID": 45
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {},
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "_Range": {
+                  "start": 0.0,
+                  "end": 30.0
+                }
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {},
+              "_Inverse": true
+            },
+            {
+              "_Param": {
+                "_Range": 40.0,
+                "_UnitIdList": [
+                  "UT103_01"
+                ],
+                "_CheckIgnoreLifeArea": true
+              },
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 3600.0,
+            "end": 0.0
+          },
+          "_SubCategoryFixed": "ADV_FIRST_ENCOUNT",
+          "_EnumFixedID": 46
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {},
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "_Range": {
+                  "start": 0.0,
+                  "end": 30.0
+                }
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {},
+              "_Inverse": true
+            },
+            {
+              "_Param": {
+                "_Range": 40.0,
+                "_UnitIdList": [
+                  "UT103_03"
+                ],
+                "_CheckIgnoreLifeArea": true
+              },
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 3600.0,
+            "end": 0.0
+          },
+          "_SubCategoryFixed": "ADV_FIRST_ENCOUNT",
+          "_EnumFixedID": 47
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {},
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "_Range": {
+                  "start": 0.0,
+                  "end": 30.0
+                }
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {},
+              "_Inverse": true
+            },
+            {
+              "_Param": {
+                "_Range": 40.0,
+                "_UnitIdList": [
+                  "UT104_01"
+                ],
+                "_CheckIgnoreLifeArea": true
+              },
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 3600.0,
+            "end": 0.0
+          },
+          "_SubCategoryFixed": "ADV_FIRST_ENCOUNT",
+          "_EnumFixedID": 48
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {},
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "_Range": {
+                  "start": 0.0,
+                  "end": 30.0
+                }
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {},
+              "_Inverse": true
+            },
+            {
+              "_Param": {
+                "_Range": 40.0,
+                "_UnitIdList": [
+                  "UT105_01"
+                ],
+                "_CheckIgnoreLifeArea": true
+              },
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 3600.0,
+            "end": 0.0
+          },
+          "_SubCategoryFixed": "ADV_FIRST_ENCOUNT",
+          "_EnumFixedID": 49
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "_Range": 30.0
+              },
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 60.0,
+            "end": 0.0
+          },
+          "_SubCategoryFixed": "ADV_DENGER",
+          "_EnumFixedID": 16
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {},
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 30.0,
+            "end": 0.0
+          },
+          "_SubCategoryFixed": "ADV_DENGER",
+          "_EnumFixedID": 60
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {},
+              "_Inverse": true
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 30.0,
+            "end": 0.0
+          },
+          "_SubCategoryFixed": "ADV_DENGER",
+          "_EnumFixedID": 61
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "_Range": 50.0
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {},
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "_Range": {
+                  "start": 0.0,
+                  "end": 30.0
+                }
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "EnvType": "ABNORMAL",
+                "_EnvRate": 0.0,
+                "_CheckRateOnly": false
+              },
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 3600.0,
+            "end": 0.0
+          },
+          "_SubCategoryFixed": "ADV_FIRST_ENCOUNT",
+          "_EnumFixedID": 29
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "EnvType": "ABNORMAL",
+                "_EnvRate": 0.0,
+                "_CheckRateOnly": false
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {},
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "_Range": {
+                  "start": 0.0,
+                  "end": 30.0
+                }
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {},
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 3600.0,
+            "end": 0.0
+          },
+          "_SubCategoryFixed": "ADV_FIRST_ENCOUNT",
+          "_EnumFixedID": 30
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "_LandMarkType": "PRESS_FACTORY",
+                "_IsPlayerCheck": false,
+                "_IsOnlyPlayerCheck": false,
+                "_IsCheckInCameraFrustum": false,
+                "_CameraFrontAngle": {
+                  "start": 0.0,
+                  "end": 180.0
+                }
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {},
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "_Range": {
+                  "start": 0.0,
+                  "end": 30.0
+                }
+              },
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 3600.0,
+            "end": 0.0
+          },
+          "_SubCategoryFixed": "ADV_FIRST_ENCOUNT",
+          "_EnumFixedID": 31
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "_LandMarkType": "FLOATING",
+                "_IsPlayerCheck": false,
+                "_IsOnlyPlayerCheck": false,
+                "_IsCheckInCameraFrustum": false,
+                "_CameraFrontAngle": {
+                  "start": 0.0,
+                  "end": 180.0
+                }
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {},
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "_Range": {
+                  "start": 0.0,
+                  "end": 30.0
+                }
+              },
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 3600.0,
+            "end": 0.0
+          },
+          "_SubCategoryFixed": "ADV_FIRST_ENCOUNT",
+          "_EnumFixedID": 32
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {},
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "_IsOnlyZako": true,
+                "_Range": 30.0
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "_Range": {
+                  "start": 0.0,
+                  "end": 30.0
+                }
+              },
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 3600.0,
+            "end": 0.0
+          },
+          "_SubCategoryFixed": "ADV_FIRST_ENCOUNT",
+          "_EnumFixedID": 112
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {},
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "_Range": {
+                  "start": 0.0,
+                  "end": 30.0
+                }
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "_IsOnlyZako": false,
+                "_Range": 30.0
+              },
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 3600.0,
+            "end": 0.0
+          },
+          "_SubCategoryFixed": "ADV_FIRST_ENCOUNT",
+          "_EnumFixedID": 33
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "EnvType": "ABNORMAL",
+                "_EnvRate": 0.0,
+                "_CheckRateOnly": false
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {},
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "_Range": {
+                  "start": 0.0,
+                  "end": 30.0
+                }
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "_LandMarkType": "ELECTRICAL_FLOOR",
+                "_IsPlayerCheck": false,
+                "_IsOnlyPlayerCheck": false,
+                "_IsCheckInCameraFrustum": false,
+                "_CameraFrontAngle": {
+                  "start": 0.0,
+                  "end": 180.0
+                }
+              },
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 3600.0,
+            "end": 0.0
+          },
+          "_SubCategoryFixed": "ADV_FIRST_ENCOUNT",
+          "_EnumFixedID": 34
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "_Range": 30.0
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {},
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "_Range": {
+                  "start": 0.0,
+                  "end": 30.0
+                }
+              },
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 3600.0,
+            "end": 0.0
+          },
+          "_SubCategoryFixed": "ADV_FIRST_ENCOUNT",
+          "_EnumFixedID": 100
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {},
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 3600.0,
+            "end": 0.0
+          },
+          "_SubCategoryFixed": "ADV_OTHER",
+          "_EnumFixedID": 35
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "_ItemID": "ITEM_0500"
+              },
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 3600.0,
+            "end": 0.0
+          },
+          "_SubCategoryFixed": "ADV_OTHER",
+          "_EnumFixedID": 36
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {},
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "RagTime": 7.0
+              },
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 3600.0,
+            "end": 0.0
+          },
+          "_SubCategoryFixed": "ADV_OTHER",
+          "_EnumFixedID": 63
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "_Range": 15.0,
+                "_AnimalFixedID": [
+                  "EM5200_09_0"
+                ],
+                "_IsCheckInCameraFrustum": true
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {},
+              "_Inverse": true
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 300.0,
+            "end": 0.0
+          },
+          "_SubCategoryFixed": "ADV_ANIMAL",
+          "_EnumFixedID": 50
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "_Range": 15.0,
+                "_AnimalFixedID": [
+                  "EM5203_09_0"
+                ],
+                "_IsCheckInCameraFrustum": true
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {},
+              "_Inverse": true
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 300.0,
+            "end": 0.0
+          },
+          "_SubCategoryFixed": "ADV_ANIMAL",
+          "_EnumFixedID": 51
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "_Range": 15.0,
+                "_AnimalFixedID": [
+                  "EM5204_19_0"
+                ],
+                "_IsCheckInCameraFrustum": true
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {},
+              "_Inverse": true
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 300.0,
+            "end": 0.0
+          },
+          "_SubCategoryFixed": "ADV_ANIMAL",
+          "_EnumFixedID": 52
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "_Range": 15.0,
+                "_AnimalFixedID": [
+                  "EM5211_09_0"
+                ],
+                "_IsCheckInCameraFrustum": true
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {},
+              "_Inverse": true
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 300.0,
+            "end": 0.0
+          },
+          "_SubCategoryFixed": "ADV_ANIMAL",
+          "_EnumFixedID": 53
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "_Range": 15.0,
+                "_AnimalFixedID": [
+                  "EM5218_09_0"
+                ],
+                "_IsCheckInCameraFrustum": true
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {},
+              "_Inverse": true
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 300.0,
+            "end": 0.0
+          },
+          "_SubCategoryFixed": "ADV_ANIMAL",
+          "_EnumFixedID": 54
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "_Range": 15.0,
+                "_AnimalFixedID": [
+                  "EM5219_00_0"
+                ],
+                "_IsCheckInCameraFrustum": true
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {},
+              "_Inverse": true
+            }
+          ],
+          "_IsEnable": false,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 300.0,
+            "end": 0.0
+          },
+          "_SubCategoryFixed": "ADV_ANIMAL",
+          "_EnumFixedID": 55
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "_Range": 15.0,
+                "_AnimalFixedID": [
+                  "EM5221_09_0"
+                ],
+                "_IsCheckInCameraFrustum": true
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {},
+              "_Inverse": true
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 300.0,
+            "end": 0.0
+          },
+          "_SubCategoryFixed": "ADV_ANIMAL",
+          "_EnumFixedID": 56
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "_Range": 15.0,
+                "_AnimalFixedID": [
+                  "EM5208_20_0"
+                ],
+                "_IsCheckInCameraFrustum": true
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {},
+              "_Inverse": true
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 300.0,
+            "end": 0.0
+          },
+          "_SubCategoryFixed": "ADV_ANIMAL",
+          "_EnumFixedID": 57
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "_Range": 15.0,
+                "_AnimalFixedID": [
+                  "EM5216_09_0"
+                ],
+                "_IsCheckInCameraFrustum": true
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {},
+              "_Inverse": true
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 300.0,
+            "end": 0.0
+          },
+          "_SubCategoryFixed": "ADV_ANIMAL",
+          "_EnumFixedID": 59
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "_Range": 30.0,
+                "_AnimalFixedID": [
+                  "EM5317_00_0"
+                ],
+                "_IsCheckInCameraFrustum": true
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {},
+              "_Inverse": true
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 300.0,
+            "end": 0.0
+          },
+          "_SubCategoryFixed": "ADV_ANIMAL",
+          "_EnumFixedID": 285
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "_Range": 30.0,
+                "_AnimalFixedID": [
+                  "EM5317_09_0"
+                ],
+                "_IsCheckInCameraFrustum": true
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {},
+              "_Inverse": true
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 300.0,
+            "end": 0.0
+          },
+          "_SubCategoryFixed": "ADV_ANIMAL",
+          "_EnumFixedID": 286
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "_Range": 30.0,
+                "_AnimalFixedID": [
+                  "EM5318_00_0"
+                ],
+                "_IsCheckInCameraFrustum": true
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {},
+              "_Inverse": true
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 300.0,
+            "end": 0.0
+          },
+          "_SubCategoryFixed": "ADV_ANIMAL",
+          "_EnumFixedID": 287
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "_Range": 50.0
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {},
+              "_Inverse": true
+            },
+            {
+              "_Param": {
+                "_StageType": "ST502",
+                "_IgnoreLifeAreaCheck": false
+              },
+              "_Inverse": true
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 300.0,
+            "end": 0.0
+          },
+          "_SubCategoryFixed": "ADV_ANIMAL",
+          "_EnumFixedID": 276
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "_Range": 15.0,
+                "_AnimalFixedID": [
+                  "EM5313_00_0",
+                  "EM5322_00_0"
+                ],
+                "_IsCheckInCameraFrustum": true
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {},
+              "_Inverse": true
+            },
+            {
+              "_Param": {
+                "_StageType": "ST502",
+                "_IgnoreLifeAreaCheck": false
+              },
+              "_Inverse": true
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 300.0,
+            "end": 0.0
+          },
+          "_SubCategoryFixed": "ADV_ANIMAL",
+          "_EnumFixedID": 58
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "_Range": 15.0,
+                "_AnimalFixedID": [
+                  "EM5002_01_0"
+                ],
+                "_IsCheckInCameraFrustum": true
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "EnvType": "FERTILITY",
+                "_EnvRate": 0.0,
+                "_CheckRateOnly": false
+              },
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 300.0,
+            "end": 0.0
+          },
+          "_SubCategoryFixed": "ADV_ANIMAL",
+          "_EnumFixedID": 93
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "_QuestType": "TRANSPORT"
+              },
+              "_Inverse": true
+            },
+            {
+              "_Param": {
+                "_IsStartCheck": true
+              },
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 3600.0,
+            "end": 0.0
+          },
+          "_SubCategoryFixed": "ADV_OTHER",
+          "_EnumFixedID": 20
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "_QuestType": "TRANSPORT"
+              },
+              "_Inverse": true
+            },
+            {
+              "_Param": {
+                "_IsStartCheck": false
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {},
+              "_Inverse": true
+            },
+            {
+              "_Param": {
+                "_EnemyIDList": [
+                  "EM0001_00_0",
+                  "EM0002_00_0"
+                ]
+              },
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 300.0,
+            "end": 0.0
+          },
+          "_SubCategoryFixed": "ADV_OTHER",
+          "_EnumFixedID": 21
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "_QuestType": "TRANSPORT"
+              },
+              "_Inverse": true
+            },
+            {
+              "_Param": {},
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "DelayTime": 0.0,
+                "IsSeamlessStart": false
+              },
+              "_Inverse": true
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 60.0,
+            "end": 0.0
+          },
+          "_SubCategoryFixed": "ADV_OTHER",
+          "_EnumFixedID": 22
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "_QuestType": "TRANSPORT"
+              },
+              "_Inverse": true
+            },
+            {
+              "_Param": {},
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 600.0,
+            "end": 0.0
+          },
+          "_SubCategoryFixed": "ADV_OTHER",
+          "_EnumFixedID": 23
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "_Action": "GRILL",
+                "_Result": "PERFECT"
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {},
+              "_Inverse": true
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 60.0,
+            "end": 0.0
+          },
+          "_SubCategoryFixed": "ADV_VARIETY",
+          "_EnumFixedID": 65
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "_Action": "GRILL",
+                "_Result": "NORMAL"
+              },
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 120.0,
+            "end": 0.0
+          },
+          "_SubCategoryFixed": "ADV_VARIETY",
+          "_EnumFixedID": 66
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "_Action": "GRILL",
+                "_Result": "FAILD"
+              },
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 120.0,
+            "end": 0.0
+          },
+          "_SubCategoryFixed": "ADV_VARIETY",
+          "_EnumFixedID": 67
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "_Action": "GRILL_OLD",
+                "_Result": "NORMAL"
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {},
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 30.0,
+            "end": 90.0
+          },
+          "_SubCategoryFixed": "ADV_VARIETY",
+          "_EnumFixedID": 145
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "_Action": "GRILL_OLD",
+                "_Result": "FAILD"
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {},
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 30.0,
+            "end": 90.0
+          },
+          "_SubCategoryFixed": "ADV_VARIETY",
+          "_EnumFixedID": 146
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "_FishID": [
+                  "EM5304_00_0",
+                  "EM5305_00_0",
+                  "EM5312_00_0",
+                  "EM5315_00_0",
+                  "EM5316_00_0"
+                ]
+              },
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 120.0,
+            "end": 0.0
+          },
+          "_SubCategoryFixed": "ADV_VARIETY",
+          "_EnumFixedID": 68
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "_FishID": [
+                  "EM5313_00_0",
+                  "EM5317_00_0",
+                  "EM5317_09_0",
+                  "EM5318_00_0"
+                ]
+              },
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 120.0,
+            "end": 0.0
+          },
+          "_SubCategoryFixed": "ADV_VARIETY",
+          "_EnumFixedID": 69
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {},
+              "_Inverse": true
+            },
+            {
+              "_Param": {
+                "_EnvType": "ABNORMAL",
+                "_IsDelay": false,
+                "_DelayTime": 0.5,
+                "_EnableTime": 2.0
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "_StageType": "ST105",
+                "_IgnoreLifeAreaCheck": false
+              },
+              "_Inverse": true
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 600.0,
+            "end": 0.0
+          },
+          "_SubCategoryFixed": "ADV_ENV_INFO",
+          "_EnumFixedID": 87
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {},
+              "_Inverse": true
+            },
+            {
+              "_Param": {},
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "_LandMarkType": "ST101_VILLAGE",
+                "_IsPlayerCheck": true,
+                "_IsOnlyPlayerCheck": false,
+                "_IsCheckInCameraFrustum": false,
+                "_CameraFrontAngle": {
+                  "start": 0.0,
+                  "end": 180.0
+                }
+              },
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 300.0,
+            "end": 0.0
+          },
+          "_SubCategoryFixed": "ADV_DIA_VILLAGE",
+          "_EnumFixedID": 62
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {},
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "_AreaNo": [
+                  14,
+                  15
+                ]
+              },
+              "_Inverse": true
+            },
+            {
+              "_Param": {},
+              "_Inverse": true
+            },
+            {
+              "_Param": {},
+              "_Inverse": true
+            },
+            {
+              "_Param": {
+                "_PreEnvType": "ABNORMAL",
+                "_EnvType": "FERTILITY",
+                "_IsDelay": true,
+                "_DelayTime": 4.0,
+                "_EnableTime": 6.0
+              },
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 300.0,
+            "end": 0.0
+          },
+          "_SubCategoryFixed": "ADV_DIA_EXPLORE",
+          "_EnumFixedID": 70
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "_StageType": "ST101",
+                "_StayTime": 180.0,
+                "_IgnoreLifeAreaCheck": true
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {},
+              "_Inverse": true
+            },
+            {
+              "_Param": {},
+              "_Inverse": true
+            },
+            {
+              "_Param": {},
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 300.0,
+            "end": 300.0
+          },
+          "_SubCategoryFixed": "ADV_DIA_EXPLORE",
+          "_EnumFixedID": 72
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "_StageType": "ST102",
+                "_StayTime": 180.0,
+                "_IgnoreLifeAreaCheck": true
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {},
+              "_Inverse": true
+            },
+            {
+              "_Param": {},
+              "_Inverse": true
+            },
+            {
+              "_Param": {},
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 300.0,
+            "end": 300.0
+          },
+          "_SubCategoryFixed": "ADV_DIA_EXPLORE",
+          "_EnumFixedID": 71
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "_StageType": "ST103",
+                "_StayTime": 180.0,
+                "_IgnoreLifeAreaCheck": true
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {},
+              "_Inverse": true
+            },
+            {
+              "_Param": {},
+              "_Inverse": true
+            },
+            {
+              "_Param": {},
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 300.0,
+            "end": 300.0
+          },
+          "_SubCategoryFixed": "ADV_DIA_EXPLORE",
+          "_EnumFixedID": 74
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "_StageType": "ST104",
+                "_StayTime": 180.0,
+                "_IgnoreLifeAreaCheck": false
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {},
+              "_Inverse": true
+            },
+            {
+              "_Param": {},
+              "_Inverse": true
+            },
+            {
+              "_Param": {},
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 300.0,
+            "end": 300.0
+          },
+          "_SubCategoryFixed": "ADV_DIA_EXPLORE",
+          "_EnumFixedID": 76
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "_StageType": "ST105",
+                "_StayTime": 180.0,
+                "_IgnoreLifeAreaCheck": true
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {},
+              "_Inverse": true
+            },
+            {
+              "_Param": {},
+              "_Inverse": true
+            },
+            {
+              "_Param": {},
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 300.0,
+            "end": 300.0
+          },
+          "_SubCategoryFixed": "ADV_DIA_EXPLORE",
+          "_EnumFixedID": 79
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {},
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "_Range": {
+                  "start": 0.0,
+                  "end": 30.0
+                }
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {},
+              "_Inverse": true
+            },
+            {
+              "_Param": {
+                "_Timing": "START",
+                "_AIState": "TENT",
+                "_IsOnceSameTarget": false
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {},
+              "_Inverse": true
+            },
+            {
+              "_Param": {},
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "_IDList": [
+                  "MISSION_003235"
+                ]
+              },
+              "_Inverse": true
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 600.0,
+            "end": 0.0
+          },
+          "_SubCategoryFixed": "ADV_DIA_CAMP",
+          "_EnumFixedID": 83
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {},
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "_Range": {
+                  "start": 0.0,
+                  "end": 30.0
+                }
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {},
+              "_Inverse": true
+            },
+            {
+              "_Param": {
+                "_Timing": "START",
+                "_AIState": "TENT",
+                "_IsOnceSameTarget": false
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {},
+              "_Inverse": true
+            },
+            {
+              "_Param": {
+                "_IDList": [
+                  "MISSION_003235"
+                ]
+              },
+              "_Inverse": true
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 600.0,
+            "end": 0.0
+          },
+          "_SubCategoryFixed": "ADV_DIA_CAMP",
+          "_EnumFixedID": 81
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {},
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "_LifeAreaType": "BC"
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {},
+              "_Inverse": true
+            },
+            {
+              "_Param": {
+                "_IDList": [
+                  "MISSION_003235"
+                ]
+              },
+              "_Inverse": true
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 600.0,
+            "end": 0.0
+          },
+          "_SubCategoryFixed": "ADV_DIA_CAMP",
+          "_EnumFixedID": 82
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {},
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "_LifeAreaType": "VILLAGE"
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "_Timing": "START",
+                "_AIState": "LIFE",
+                "_IsOnceSameTarget": false
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {},
+              "_Inverse": true
+            },
+            {
+              "_Param": {},
+              "_Inverse": true
+            },
+            {
+              "_Param": {
+                "_StageType": "ST104",
+                "_IgnoreLifeAreaCheck": false
+              },
+              "_Inverse": true
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 300.0,
+            "end": 0.0
+          },
+          "_SubCategoryFixed": "ADV_DIA_VILLAGE",
+          "_EnumFixedID": 124
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {},
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "_DieCountRange": {
+                  "start": 0,
+                  "end": 1
+                }
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "_IDList": [
+                  "MISSION_740025"
+                ]
+              },
+              "_Inverse": true
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 600.0,
+            "end": 0.0
+          },
+          "_SubCategoryFixed": "ADV_OTHER",
+          "_EnumFixedID": 91
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "_NotifyType": "QUEST_FAILED",
+                "_IsDeactiveFlag": true
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {},
+              "_Inverse": true
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 1800.0,
+            "end": 0.0
+          },
+          "_SubCategoryFixed": "ADV_OTHER",
+          "_EnumFixedID": 92
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "_StageType": "ST101",
+                "_IgnoreLifeAreaCheck": true
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {},
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "_GroundType": "SAND"
+              },
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 3600.0,
+            "end": 0.0
+          },
+          "_SubCategoryFixed": "ADV_FIELD_INFO",
+          "_EnumFixedID": 98
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "_StageType": "ST103",
+                "_IgnoreLifeAreaCheck": true
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {},
+              "_Inverse": true
+            },
+            {
+              "_Param": {
+                "_GroundType": "OIL"
+              },
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 3600.0,
+            "end": 0.0
+          },
+          "_SubCategoryFixed": "ADV_FIELD_INFO",
+          "_EnumFixedID": 97
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "_GroundType": "MAGMA"
+              },
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 3600.0,
+            "end": 0.0
+          },
+          "_SubCategoryFixed": "ADV_FIELD_INFO",
+          "_EnumFixedID": 99
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "_NotifyType": "DISABLE_ATTACK_QUEST_START",
+                "_IsDeactiveFlag": true
+              },
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 300.0,
+            "end": 0.0
+          },
+          "_SubCategoryFixed": "ADV_EX_INFO",
+          "_EnumFixedID": 94
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {},
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 300.0,
+            "end": 0.0
+          },
+          "_SubCategoryFixed": "ADV_EX_INFO",
+          "_EnumFixedID": 95
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "_NotifyType": "RECOMMEND_EM",
+                "_IsDeactiveFlag": true
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {},
+              "_Inverse": true
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 300.0,
+            "end": 0.0
+          },
+          "_SubCategoryFixed": "ADV_EX_INFO",
+          "_EnumFixedID": 96
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "_Env": "ANY",
+                "Time": 180.0
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {},
+              "_Inverse": true
+            },
+            {
+              "_Param": {},
+              "_Inverse": true
+            },
+            {
+              "_Param": {
+                "_Range": {
+                  "start": 0.0,
+                  "end": 30.0
+                }
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "EnvType": "FERTILITY",
+                "_EnvRate": 0.0,
+                "_CheckRateOnly": false
+              },
+              "_Inverse": true
+            },
+            {
+              "_Param": {},
+              "_Inverse": true
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 300.0,
+            "end": 0.0
+          },
+          "_SubCategoryFixed": "ADV_VARIETY",
+          "_EnumFixedID": 105
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "_BlockDelayTime": 1.0
+              },
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 3600.0,
+            "end": 3600.0
+          },
+          "_SubCategoryFixed": "ADV_VARIETY",
+          "_EnumFixedID": 106
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "_ItemID": "ITEM_0097"
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "_Vari": "VARI_02"
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "_AIStateListFixed": [
+                  "COMBAT",
+                  "CAUTION"
+                ]
+              },
+              "_Inverse": true
+            },
+            {
+              "_Param": {
+                "_Range": {
+                  "start": 0.0,
+                  "end": 20.0
+                }
+              },
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 1800.0,
+            "end": 0.0
+          },
+          "_SubCategoryFixed": "ADV_VARIETY",
+          "_EnumFixedID": 130
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "_NotifyType": "OPTION01_REACTION",
+                "_IsDeactiveFlag": true
+              },
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 300.0,
+            "end": 0.0
+          },
+          "_SubCategoryFixed": "ADV_VARIETY",
+          "_EnumFixedID": 131
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "_NotifyType": "OPTION02_COMM",
+                "_IsDeactiveFlag": true
+              },
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 30.0,
+            "end": 30.0
+          },
+          "_SubCategoryFixed": "ADV_VARIETY",
+          "_EnumFixedID": 152
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "_NotifyType": "OPTION02_ENTER",
+                "_IsDeactiveFlag": true
+              },
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 300.0,
+            "end": 0.0
+          },
+          "_SubCategoryFixed": "ADV_VARIETY",
+          "_EnumFixedID": 150
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "_NotifyType": "OPTION02_REACTION",
+                "_IsDeactiveFlag": true
+              },
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 300.0,
+            "end": 0.0
+          },
+          "_SubCategoryFixed": "ADV_VARIETY",
+          "_EnumFixedID": 148
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "_NotifyType": "CAMP_EDIT_REACTION",
+                "_IsDeactiveFlag": false
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "_NotifyType": "OPTION03_ENTER",
+                "_IsDeactiveFlag": true
+              },
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 30.0,
+            "end": 30.0
+          },
+          "_SubCategoryFixed": "ADV_VARIETY",
+          "_EnumFixedID": 153
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "_NotifyType": "OPTION03_ENTER",
+                "_IsDeactiveFlag": true
+              },
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 300.0,
+            "end": 0.0
+          },
+          "_SubCategoryFixed": "ADV_VARIETY",
+          "_EnumFixedID": 149
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "_NotifyType": "PLAYER_TENT_AREA_ENTER",
+                "_IsDeactiveFlag": true
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "_CheckRare": true,
+                "_CheckUnique": true
+              },
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 300.0,
+            "end": 180.0
+          },
+          "_SubCategoryFixed": "ADV_VARIETY",
+          "_EnumFixedID": 154
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {},
+              "_Inverse": false
+            },
+            {
+              "_Param": {},
+              "_Inverse": true
+            },
+            {
+              "_Param": {
+                "_CheckLifeArea": true,
+                "_CheckCamp": true
+              },
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 300.0,
+            "end": 600.0
+          },
+          "_SubCategoryFixed": "ADV_VARIETY",
+          "_EnumFixedID": 155
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {},
+              "_Inverse": false
+            },
+            {
+              "_Param": {},
+              "_Inverse": true
+            },
+            {
+              "_Param": {
+                "_CheckLifeArea": true,
+                "_CheckCamp": true
+              },
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 300.0,
+            "end": 600.0
+          },
+          "_SubCategoryFixed": "ADV_VARIETY",
+          "_EnumFixedID": 161
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {},
+              "_Inverse": false
+            },
+            {
+              "_Param": {},
+              "_Inverse": true
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 30.0,
+            "end": 30.0
+          },
+          "_SubCategoryFixed": "ADV_VARIETY",
+          "_EnumFixedID": 137
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {},
+              "_Inverse": false
+            },
+            {
+              "_Param": {},
+              "_Inverse": true
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 1800.0,
+            "end": 5400.0
+          },
+          "_SubCategoryFixed": "ADV_VARIETY",
+          "_EnumFixedID": 141
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "_NotifyType": "PLAYER_TENT_EXIT",
+                "_IsDeactiveFlag": true
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "_CheckRare": false,
+                "_CheckUnique": false
+              },
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 300.0,
+            "end": 180.0
+          },
+          "_SubCategoryFixed": "ADV_VARIETY",
+          "_EnumFixedID": 151
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {},
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 3600.0,
+            "end": 3600.0
+          },
+          "_SubCategoryFixed": "ADV_EM_STATUS",
+          "_EnumFixedID": 133
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "_IsAny": true,
+                "_SeasonEventID": "SPRING|SUMMER|WINTER|AUTUMN_AFTER"
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "_NotifyType": "PLAYER_TENT_EXIT",
+                "_IsDeactiveFlag": true
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {},
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "_Range": {
+                  "start": 0.0,
+                  "end": 10.0
+                }
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "_StageType": "ST502",
+                "_IgnoreLifeAreaCheck": false
+              },
+              "_Inverse": true
+            },
+            {
+              "_Param": {
+                "_Flag": "STORY_000107"
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {},
+              "_Inverse": true
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 7200.0,
+            "end": 0.0
+          },
+          "_SubCategoryFixed": "ADV_EVENT_INFO",
+          "_EnumFixedID": 132
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {},
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "_QuestType": "CAPTURE"
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {},
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "_IDList": [
+                  "MISSION_006015"
+                ]
+              },
+              "_Inverse": true
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 1800.0,
+            "end": 1800.0
+          },
+          "_SubCategoryFixed": "ADV_ENEMY_INFO",
+          "_EnumFixedID": 138
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {},
+              "_Inverse": true
+            },
+            {
+              "_Param": {},
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "_QuestType": "CAPTURE"
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "_IDList": [
+                  "MISSION_006015"
+                ]
+              },
+              "_Inverse": true
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 1800.0,
+            "end": 1800.0
+          },
+          "_SubCategoryFixed": "ADV_ENEMY_INFO",
+          "_EnumFixedID": 139
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "_Flag": "STORY_000146"
+              },
+              "_Inverse": true
+            },
+            {
+              "_Param": {
+                "Time": 5400.0
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {},
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "_LifeAreaType": "BC"
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {},
+              "_Inverse": true
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 3600.0,
+            "end": 3600.0
+          },
+          "_SubCategoryFixed": "ADV_VARIETY",
+          "_EnumFixedID": 140
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "_NotifyType": "SIGN_REACTION",
+                "_IsDeactiveFlag": true
+              },
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 120.0,
+            "end": 120.0
+          },
+          "_SubCategoryFixed": "ADV_OTHER",
+          "_EnumFixedID": 144
+        }
+      ],
+      "_SpeechSituationEnum": {
+        "index": 538,
+        "type": "ace.user_data.EnumMaker",
+        "path": "GameDesign/NPC/Partner/CommonData/EnumMaker/NpcSpeechSituation_Advisor.user"
+      },
+      "_GroupList": [
+        {
+          "_DataHolders": [
+            {
+              "_SpeechFixedID": 0
+            },
+            {
+              "_SpeechFixedID": 163
+            },
+            {
+              "_SpeechFixedID": 6
+            },
+            {
+              "_SpeechFixedID": 5
+            },
+            {
+              "_SpeechFixedID": 162
+            },
+            {
+              "_SpeechFixedID": 164
+            },
+            {
+              "_SpeechFixedID": 8
+            },
+            {
+              "_SpeechFixedID": 9
+            },
+            {
+              "_SpeechFixedID": 7
+            },
+            {
+              "_SpeechFixedID": 10
+            },
+            {
+              "_SpeechFixedID": 91
+            },
+            {
+              "_SpeechFixedID": 133
+            },
+            {
+              "_SpeechFixedID": 138
+            },
+            {
+              "_SpeechFixedID": 164
+            }
+          ],
+          "_ConditionParams": [
+            {
+              "_Param": {},
+              "_Inverse": false
+            },
+            {
+              "_Param": {},
+              "_Inverse": true
+            }
+          ],
+          "_EnumFixedID": 0
+        },
+        {
+          "_DataHolders": [
+            {
+              "_SpeechFixedID": 11
+            },
+            {
+              "_SpeechFixedID": 12
+            },
+            {
+              "_SpeechFixedID": 158
+            },
+            {
+              "_SpeechFixedID": 13
+            },
+            {
+              "_SpeechFixedID": 14
+            },
+            {
+              "_SpeechFixedID": 126
+            },
+            {
+              "_SpeechFixedID": 136
+            },
+            {
+              "_SpeechFixedID": 17
+            },
+            {
+              "_SpeechFixedID": 18
+            },
+            {
+              "_SpeechFixedID": 19
+            },
+            {
+              "_SpeechFixedID": 16
+            },
+            {
+              "_SpeechFixedID": 35
+            },
+            {
+              "_SpeechFixedID": 36
+            },
+            {
+              "_SpeechFixedID": 142
+            },
+            {
+              "_SpeechFixedID": 143
+            },
+            {
+              "_SpeechFixedID": 156
+            },
+            {
+              "_SpeechFixedID": 157
+            },
+            {
+              "_SpeechFixedID": 159
+            },
+            {
+              "_SpeechFixedID": 160
+            }
+          ],
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "_Range": {
+                  "start": 0.0,
+                  "end": 50.0
+                }
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {},
+              "_Inverse": true
+            }
+          ],
+          "_EnumFixedID": 3
+        },
+        {
+          "_DataHolders": [
+            {
+              "_SpeechFixedID": 108
+            },
+            {
+              "_SpeechFixedID": 24
+            },
+            {
+              "_SpeechFixedID": 37
+            },
+            {
+              "_SpeechFixedID": 43
+            },
+            {
+              "_SpeechFixedID": 29
+            },
+            {
+              "_SpeechFixedID": 34
+            },
+            {
+              "_SpeechFixedID": 62
+            },
+            {
+              "_SpeechFixedID": 70
+            },
+            {
+              "_SpeechFixedID": 72
+            },
+            {
+              "_SpeechFixedID": 98
+            }
+          ],
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "_StageType": "ST101",
+                "_IgnoreLifeAreaCheck": false
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {},
+              "_Inverse": true
+            }
+          ],
+          "_EnumFixedID": 5
+        },
+        {
+          "_DataHolders": [
+            {
+              "_SpeechFixedID": 109
+            },
+            {
+              "_SpeechFixedID": 25
+            },
+            {
+              "_SpeechFixedID": 38
+            },
+            {
+              "_SpeechFixedID": 118
+            },
+            {
+              "_SpeechFixedID": 119
+            },
+            {
+              "_SpeechFixedID": 44
+            },
+            {
+              "_SpeechFixedID": 30
+            },
+            {
+              "_SpeechFixedID": 73
+            },
+            {
+              "_SpeechFixedID": 71
+            },
+            {
+              "_SpeechFixedID": 128
+            }
+          ],
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "_StageType": "ST102",
+                "_IgnoreLifeAreaCheck": false
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {},
+              "_Inverse": true
+            }
+          ],
+          "_EnumFixedID": 6
+        },
+        {
+          "_DataHolders": [
+            {
+              "_SpeechFixedID": 110
+            },
+            {
+              "_SpeechFixedID": 26
+            },
+            {
+              "_SpeechFixedID": 104
+            },
+            {
+              "_SpeechFixedID": 40
+            },
+            {
+              "_SpeechFixedID": 120
+            },
+            {
+              "_SpeechFixedID": 39
+            },
+            {
+              "_SpeechFixedID": 45
+            },
+            {
+              "_SpeechFixedID": 46
+            },
+            {
+              "_SpeechFixedID": 47
+            },
+            {
+              "_SpeechFixedID": 31
+            },
+            {
+              "_SpeechFixedID": 75
+            },
+            {
+              "_SpeechFixedID": 74
+            },
+            {
+              "_SpeechFixedID": 97
+            },
+            {
+              "_SpeechFixedID": 129
+            }
+          ],
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "_StageType": "ST103",
+                "_IgnoreLifeAreaCheck": false
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {},
+              "_Inverse": true
+            }
+          ],
+          "_EnumFixedID": 7
+        },
+        {
+          "_DataHolders": [
+            {
+              "_SpeechFixedID": 41
+            },
+            {
+              "_SpeechFixedID": 121
+            },
+            {
+              "_SpeechFixedID": 122
+            },
+            {
+              "_SpeechFixedID": 123
+            },
+            {
+              "_SpeechFixedID": 48
+            },
+            {
+              "_SpeechFixedID": 32
+            },
+            {
+              "_SpeechFixedID": 78
+            },
+            {
+              "_SpeechFixedID": 77
+            },
+            {
+              "_SpeechFixedID": 76
+            }
+          ],
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "_StageType": "ST104",
+                "_IgnoreLifeAreaCheck": false
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {},
+              "_Inverse": true
+            }
+          ],
+          "_EnumFixedID": 8
+        },
+        {
+          "_DataHolders": [
+            {
+              "_SpeechFixedID": 42
+            },
+            {
+              "_SpeechFixedID": 113
+            },
+            {
+              "_SpeechFixedID": 114
+            },
+            {
+              "_SpeechFixedID": 49
+            },
+            {
+              "_SpeechFixedID": 112
+            },
+            {
+              "_SpeechFixedID": 33
+            },
+            {
+              "_SpeechFixedID": 100
+            },
+            {
+              "_SpeechFixedID": 80
+            },
+            {
+              "_SpeechFixedID": 79
+            }
+          ],
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "_StageType": "ST105",
+                "_IgnoreLifeAreaCheck": false
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {},
+              "_Inverse": true
+            }
+          ],
+          "_EnumFixedID": 9
+        },
+        {
+          "_DataHolders": [
+            {
+              "_SpeechFixedID": 166
+            },
+            {
+              "_SpeechFixedID": 169
+            },
+            {
+              "_SpeechFixedID": 170
+            },
+            {
+              "_SpeechFixedID": 292
+            }
+          ],
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "_StageType": "ST406",
+                "_IgnoreLifeAreaCheck": false
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {},
+              "_Inverse": true
+            }
+          ],
+          "_EnumFixedID": 16
+        },
+        {
+          "_DataHolders": [
+            {
+              "_SpeechFixedID": 172
+            },
+            {
+              "_SpeechFixedID": 171
+            },
+            {
+              "_SpeechFixedID": 176
+            },
+            {
+              "_SpeechFixedID": 177
+            },
+            {
+              "_SpeechFixedID": 182
+            },
+            {
+              "_SpeechFixedID": 185
+            },
+            {
+              "_SpeechFixedID": 179
+            },
+            {
+              "_SpeechFixedID": 184
+            },
+            {
+              "_SpeechFixedID": 180
+            },
+            {
+              "_SpeechFixedID": 183
+            },
+            {
+              "_SpeechFixedID": 181
+            },
+            {
+              "_SpeechFixedID": 178
+            },
+            {
+              "_SpeechFixedID": 298
+            },
+            {
+              "_SpeechFixedID": 297
+            }
+          ],
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "_StageType": "ST106",
+                "_IgnoreLifeAreaCheck": false
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {},
+              "_Inverse": true
+            }
+          ],
+          "_EnumFixedID": 15
+        },
+        {
+          "_DataHolders": [
+            {
+              "_SpeechFixedID": 60
+            },
+            {
+              "_SpeechFixedID": 61
+            }
+          ],
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "_AIStateListFixed": [
+                  "TENT"
+                ]
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {},
+              "_Inverse": false
+            },
+            {
+              "_Param": {},
+              "_Inverse": true
+            }
+          ],
+          "_EnumFixedID": 10
+        },
+        {
+          "_DataHolders": [
+            {
+              "_SpeechFixedID": 50
+            },
+            {
+              "_SpeechFixedID": 51
+            },
+            {
+              "_SpeechFixedID": 52
+            },
+            {
+              "_SpeechFixedID": 53
+            },
+            {
+              "_SpeechFixedID": 54
+            },
+            {
+              "_SpeechFixedID": 55
+            },
+            {
+              "_SpeechFixedID": 56
+            },
+            {
+              "_SpeechFixedID": 57
+            },
+            {
+              "_SpeechFixedID": 59
+            },
+            {
+              "_SpeechFixedID": 285
+            },
+            {
+              "_SpeechFixedID": 286
+            },
+            {
+              "_SpeechFixedID": 287
+            },
+            {
+              "_SpeechFixedID": 276
+            },
+            {
+              "_SpeechFixedID": 58
+            },
+            {
+              "_SpeechFixedID": 93
+            },
+            {
+              "_SpeechFixedID": 215
+            },
+            {
+              "_SpeechFixedID": 226
+            },
+            {
+              "_SpeechFixedID": 225
+            },
+            {
+              "_SpeechFixedID": 224
+            },
+            {
+              "_SpeechFixedID": 223
+            },
+            {
+              "_SpeechFixedID": 232
+            },
+            {
+              "_SpeechFixedID": 231
+            },
+            {
+              "_SpeechFixedID": 230
+            },
+            {
+              "_SpeechFixedID": 229
+            },
+            {
+              "_SpeechFixedID": 228
+            },
+            {
+              "_SpeechFixedID": 227
+            },
+            {
+              "_SpeechFixedID": 222
+            },
+            {
+              "_SpeechFixedID": 221
+            },
+            {
+              "_SpeechFixedID": 220
+            },
+            {
+              "_SpeechFixedID": 219
+            },
+            {
+              "_SpeechFixedID": 218
+            },
+            {
+              "_SpeechFixedID": 217
+            },
+            {
+              "_SpeechFixedID": 216
+            },
+            {
+              "_SpeechFixedID": 214
+            },
+            {
+              "_SpeechFixedID": 236
+            },
+            {
+              "_SpeechFixedID": 237
+            },
+            {
+              "_SpeechFixedID": 193
+            },
+            {
+              "_SpeechFixedID": 192
+            },
+            {
+              "_SpeechFixedID": 191
+            },
+            {
+              "_SpeechFixedID": 206
+            },
+            {
+              "_SpeechFixedID": 210
+            },
+            {
+              "_SpeechFixedID": 257
+            },
+            {
+              "_SpeechFixedID": 256
+            },
+            {
+              "_SpeechFixedID": 255
+            },
+            {
+              "_SpeechFixedID": 254
+            },
+            {
+              "_SpeechFixedID": 253
+            },
+            {
+              "_SpeechFixedID": 252
+            },
+            {
+              "_SpeechFixedID": 278
+            },
+            {
+              "_SpeechFixedID": 294
+            },
+            {
+              "_SpeechFixedID": 293
+            }
+          ],
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "_Range": {
+                  "start": 0.0,
+                  "end": 50.0
+                }
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {},
+              "_Inverse": false
+            },
+            {
+              "_Param": {},
+              "_Inverse": true
+            },
+            {
+              "_Param": {},
+              "_Inverse": false
+            },
+            {
+              "_Param": {},
+              "_Inverse": true
+            },
+            {
+              "_Param": {},
+              "_Inverse": true
+            }
+          ],
+          "_EnumFixedID": 11
+        },
+        {
+          "_DataHolders": [
+            {
+              "_SpeechFixedID": 187
+            },
+            {
+              "_SpeechFixedID": 188
+            },
+            {
+              "_SpeechFixedID": 194
+            },
+            {
+              "_SpeechFixedID": 200
+            },
+            {
+              "_SpeechFixedID": 199
+            },
+            {
+              "_SpeechFixedID": 198
+            },
+            {
+              "_SpeechFixedID": 197
+            },
+            {
+              "_SpeechFixedID": 196
+            },
+            {
+              "_SpeechFixedID": 195
+            },
+            {
+              "_SpeechFixedID": 190
+            },
+            {
+              "_SpeechFixedID": 212
+            },
+            {
+              "_SpeechFixedID": 211
+            },
+            {
+              "_SpeechFixedID": 186
+            },
+            {
+              "_SpeechFixedID": 240
+            },
+            {
+              "_SpeechFixedID": 247
+            },
+            {
+              "_SpeechFixedID": 239
+            },
+            {
+              "_SpeechFixedID": 291
+            }
+          ],
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "_Range": {
+                  "start": 0.0,
+                  "end": 50.0
+                }
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {},
+              "_Inverse": true
+            },
+            {
+              "_Param": {},
+              "_Inverse": false
+            },
+            {
+              "_Param": {},
+              "_Inverse": false
+            }
+          ],
+          "_EnumFixedID": 17
+        },
+        {
+          "_DataHolders": [
+            {
+              "_SpeechFixedID": 251
+            },
+            {
+              "_SpeechFixedID": 249
+            },
+            {
+              "_SpeechFixedID": 250
+            },
+            {
+              "_SpeechFixedID": 248
+            }
+          ],
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "_Range": {
+                  "start": 0.0,
+                  "end": 50.0
+                }
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {},
+              "_Inverse": true
+            },
+            {
+              "_Param": {},
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "_NotifyType": "PL_ANIMAL_FAILURE",
+                "_IsDeactiveFlag": true
+              },
+              "_Inverse": false
+            }
+          ],
+          "_EnumFixedID": 18
+        },
+        {
+          "_DataHolders": [
+            {
+              "_SpeechFixedID": 20
+            },
+            {
+              "_SpeechFixedID": 21
+            },
+            {
+              "_SpeechFixedID": 22
+            },
+            {
+              "_SpeechFixedID": 23
+            }
+          ],
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "_Range": {
+                  "start": 0.0,
+                  "end": 50.0
+                }
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {},
+              "_Inverse": true
+            }
+          ],
+          "_EnumFixedID": 12
+        },
+        {
+          "_DataHolders": [
+            {
+              "_SpeechFixedID": 65
+            },
+            {
+              "_SpeechFixedID": 66
+            },
+            {
+              "_SpeechFixedID": 67
+            },
+            {
+              "_SpeechFixedID": 145
+            },
+            {
+              "_SpeechFixedID": 146
+            },
+            {
+              "_SpeechFixedID": 68
+            },
+            {
+              "_SpeechFixedID": 69
+            },
+            {
+              "_SpeechFixedID": 82
+            },
+            {
+              "_SpeechFixedID": 125
+            },
+            {
+              "_SpeechFixedID": 127
+            },
+            {
+              "_SpeechFixedID": 124
+            },
+            {
+              "_SpeechFixedID": 106
+            }
+          ],
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "_Range": {
+                  "start": 0.0,
+                  "end": 50.0
+                }
+              },
+              "_Inverse": false
+            }
+          ],
+          "_EnumFixedID": 13
+        },
+        {
+          "_DataHolders": [
+            {
+              "_SpeechFixedID": 271
+            },
+            {
+              "_SpeechFixedID": 273
+            },
+            {
+              "_SpeechFixedID": 267
+            }
+          ],
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "_Range": {
+                  "start": 0.0,
+                  "end": 50.0
+                }
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {},
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "_Items": [
+                  {
+                    "_CapturedKindNum": 4,
+                    "_Probability": 50
+                  },
+                  {
+                    "_CapturedKindNum": 6,
+                    "_Probability": 25
+                  },
+                  {
+                    "_CapturedKindNum": 10,
+                    "_Probability": 10
+                  }
+                ]
+              },
+              "_Inverse": false
+            }
+          ],
+          "_EnumFixedID": 20
+        },
+        {
+          "_DataHolders": [
+            {
+              "_SpeechFixedID": 274
+            },
+            {
+              "_SpeechFixedID": 269
+            },
+            {
+              "_SpeechFixedID": 272
+            },
+            {
+              "_SpeechFixedID": 275
+            },
+            {
+              "_SpeechFixedID": 268
+            },
+            {
+              "_SpeechFixedID": 270
+            }
+          ],
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "_Range": {
+                  "start": 0.0,
+                  "end": 50.0
+                }
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {},
+              "_Inverse": false
+            }
+          ],
+          "_EnumFixedID": 21
+        },
+        {
+          "_DataHolders": [
+            {
+              "_SpeechFixedID": 107
+            },
+            {
+              "_SpeechFixedID": 28
+            },
+            {
+              "_SpeechFixedID": 111
+            },
+            {
+              "_SpeechFixedID": 27
+            },
+            {
+              "_SpeechFixedID": 101
+            },
+            {
+              "_SpeechFixedID": 102
+            },
+            {
+              "_SpeechFixedID": 103
+            },
+            {
+              "_SpeechFixedID": 83
+            },
+            {
+              "_SpeechFixedID": 81
+            },
+            {
+              "_SpeechFixedID": 99
+            },
+            {
+              "_SpeechFixedID": 96
+            },
+            {
+              "_SpeechFixedID": 265
+            },
+            {
+              "_SpeechFixedID": 263
+            },
+            {
+              "_SpeechFixedID": 262
+            },
+            {
+              "_SpeechFixedID": 261
+            },
+            {
+              "_SpeechFixedID": 260
+            },
+            {
+              "_SpeechFixedID": 259
+            },
+            {
+              "_SpeechFixedID": 296
+            },
+            {
+              "_SpeechFixedID": 295
+            },
+            {
+              "_SpeechFixedID": 258
+            },
+            {
+              "_SpeechFixedID": 266
+            }
+          ],
+          "_ConditionParams": [
+            {
+              "_Param": {},
+              "_Inverse": true
+            },
+            {
+              "_Param": {},
+              "_Inverse": true
+            },
+            {
+              "_Param": {
+                "_AIStateListFixed": [
+                  "LIFE"
+                ]
+              },
+              "_Inverse": true
+            }
+          ],
+          "_EnumFixedID": 14
+        },
+        {
+          "_DataHolders": [
+            {
+              "_SpeechFixedID": 15
+            },
+            {
+              "_SpeechFixedID": 63
+            },
+            {
+              "_SpeechFixedID": 87
+            },
+            {
+              "_SpeechFixedID": 92
+            },
+            {
+              "_SpeechFixedID": 94
+            },
+            {
+              "_SpeechFixedID": 95
+            },
+            {
+              "_SpeechFixedID": 105
+            },
+            {
+              "_SpeechFixedID": 130
+            },
+            {
+              "_SpeechFixedID": 131
+            },
+            {
+              "_SpeechFixedID": 150
+            },
+            {
+              "_SpeechFixedID": 152
+            },
+            {
+              "_SpeechFixedID": 148
+            },
+            {
+              "_SpeechFixedID": 149
+            },
+            {
+              "_SpeechFixedID": 153
+            },
+            {
+              "_SpeechFixedID": 151
+            },
+            {
+              "_SpeechFixedID": 154
+            },
+            {
+              "_SpeechFixedID": 137
+            },
+            {
+              "_SpeechFixedID": 132
+            },
+            {
+              "_SpeechFixedID": 140
+            },
+            {
+              "_SpeechFixedID": 141
+            },
+            {
+              "_SpeechFixedID": 144
+            },
+            {
+              "_SpeechFixedID": 155
+            },
+            {
+              "_SpeechFixedID": 161
+            },
+            {
+              "_SpeechFixedID": 165
+            }
+          ],
+          "_ConditionParams": [
+            {
+              "_Param": {},
+              "_Inverse": false
+            },
+            {
+              "_Param": {},
+              "_Inverse": true
+            }
+          ],
+          "_EnumFixedID": 4
+        }
+      ],
+      "_GroupEnum": {
+        "index": 845,
+        "type": "ace.user_data.EnumMaker",
+        "path": "GameDesign/NPC/Partner/CommonData/EnumMaker/NpcSpeechGroup_Advisor.user"
+      },
+      "_ConditionList": [
+        {
+          "_Param": {},
+          "_Inverse": true
+        },
+        {
+          "_Param": {},
+          "_Inverse": true
+        },
+        {
+          "_Param": {},
+          "_Inverse": true
+        },
+        {
+          "_Param": {},
+          "_Inverse": true
+        }
+      ],
+      "_JudgeTime": 0.2
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "resource_names": [],
+  "children": [],
+  "rsz": [
+    {
+      "headJointName": "Head",
+      "hipJointName": "Hip",
+      "frontSpine": {
+        "endJointName": "Head",
+        "jointParams": [
+          {
+            "ratio": 0.02
+          },
+          {
+            "ratio": 0.02
+          },
+          {
+            "ratio": 0.1
+          },
+          {
+            "ratio": 0.0
+          },
+          {
+            "ratio": -0.1
+          }
+        ]
+      },
+      "backSpine": {
+        "endJointName": "Tail3",
+        "jointParams": [
+          {
+            "ratio": 0.06
+          },
+          {
+            "ratio": 0.05
+          },
+          {
+            "ratio": 0.05
+          },
+          {
+            "ratio": 0.05
+          },
+          {
+            "ratio": 0.0
+          }
+        ]
+      },
+      "frontLeftLeg": {
+        "endJointName": "L_Hand0",
+        "jointCount": 4,
+        "disableEndEffector": false
+      },
+      "frontRightLeg": {
+        "endJointName": "R_Hand0",
+        "jointCount": 4,
+        "disableEndEffector": false
+      },
+      "backLeftLeg": {
+        "endJointName": "L_Foot0",
+        "jointCount": 4,
+        "disableEndEffector": false
+      },
+      "backRightLeg": {
+        "endJointName": "R_Foot0",
+        "jointCount": 4,
+        "disableEndEffector": false
+      }
+    }
+  ]
+}

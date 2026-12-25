@@ -1,0 +1,132 @@
+{
+  "resource_names": [],
+  "children": [],
+  "rsz": [
+    {
+      "_DefaultParam": {
+        "_CoolTime": {
+          "_Complete": {
+            "start": 0.0,
+            "end": 0.0
+          },
+          "_Cancel": {
+            "start": 0.0,
+            "end": 0.0
+          },
+          "_Group": {
+            "start": 0.0,
+            "end": 0.0
+          }
+        },
+        "_StartConditionParams": [
+          {
+            "_Param": {},
+            "_Inverse": false
+          }
+        ],
+        "_EndConditionParams": [],
+        "_ContinueConditionParams": []
+      },
+      "_OverwriteKindParams": [
+        {
+          "_Param": {
+            "_CoolTime": {
+              "_Complete": {
+                "start": 150.0,
+                "end": 60.0
+              },
+              "_Cancel": {
+                "start": 30.0,
+                "end": 30.0
+              },
+              "_Group": {
+                "start": 60.0,
+                "end": 120.0
+              }
+            },
+            "_StartConditionParams": [
+              {
+                "_Param": {},
+                "_Inverse": false
+              },
+              {
+                "_Param": {
+                  "_ItemID": "ITEM_0091"
+                },
+                "_Inverse": false
+              },
+              {
+                "_Param": {
+                  "_AmmoType": "SONIC",
+                  "_CheckEnableShoot": true
+                },
+                "_Inverse": false
+              },
+              {
+                "_Param": {},
+                "_Inverse": true
+              },
+              {
+                "_Param": {
+                  "_Condition": "EAR",
+                  "_ResistLevel": "ZERO"
+                },
+                "_Inverse": false
+              },
+              {
+                "_Param": {
+                  "_Condition": "EAR"
+                },
+                "_Inverse": true
+              },
+              {
+                "_Param": {},
+                "_Inverse": false
+              },
+              {
+                "_Param": {
+                  "ItemType": "SONIC"
+                },
+                "_Inverse": false
+              },
+              {
+                "_Param": {
+                  "_Range": {
+                    "start": 0.0,
+                    "end": 50.0
+                  }
+                },
+                "_Inverse": false
+              },
+              {
+                "_Param": {
+                  "_TargetType": "TARGET_EM",
+                  "_IsDungTarget": false,
+                  "_TargetEnemyRange": 0.0,
+                  "_SlingerTargetRange": 0.0,
+                  "_PlToGM039Range": {
+                    "start": 0.0,
+                    "end": 0.0
+                  }
+                },
+                "_Inverse": false
+              }
+            ],
+            "_EndConditionParams": [
+              {
+                "_Param": {
+                  "_IsWeakAmmo": false,
+                  "_AmmoType": "SONIC"
+                },
+                "_Inverse": false
+              }
+            ],
+            "_ContinueConditionParams": []
+          },
+          "_KindType": "UTILITY_ITEM",
+          "_KindLv": "LV2"
+        }
+      ]
+    }
+  ]
+}

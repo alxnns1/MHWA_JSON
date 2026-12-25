@@ -1,0 +1,83 @@
+{
+  "resource_names": [
+    "GameDesign/Accessory/_Prefab/Player/Acc001_023.pfb"
+  ],
+  "children": [],
+  "rsz": [
+    {
+      "_Accessories": [
+        {
+          "_Prefab": {
+            "Standby": true,
+            "Path": "GameDesign/Accessory/_Prefab/Player/Acc001_023.pfb"
+          },
+          "_Offset": {
+            "UseOffset": false,
+            "OffsetOrder": "ROT_POS",
+            "STRUCT_Coord_Position": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "STRUCT_Coord_Rotation": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "PositionOffsetCtrl": "LOCAL",
+            "RotationOffsetCtrl": "LOCAL"
+          },
+          "_AllowDisableMotionByAnimationLOD": false,
+          "_DeadStopOnInvisible": false,
+          "_States": [
+            {
+              "_Guid": "8a8ff872-670a-49eb-9b86-28cf17262282",
+              "_Tag": "VISIBLE",
+              "_Actions": [
+                {
+                  "_Visibility": "VISIBLE"
+                }
+              ],
+              "_StandAloneActions": []
+            },
+            {
+              "_Guid": "a59425d4-58e7-41ac-ab85-68677ba29acb",
+              "_Tag": "HIDE",
+              "_Actions": [
+                {
+                  "_Visibility": "HIDDEN"
+                }
+              ],
+              "_StandAloneActions": []
+            }
+          ]
+        }
+      ],
+      "_JointConsts": [
+        {
+          "_Guid": "4c8c28dc-c979-4fe9-9fda-4c1bac4ff179",
+          "_Data": {
+            "_JointName": {
+              "_Hash": 0
+            },
+            "_OffsetPosition": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "_IgnoreJointRotation": false,
+            "_OffsetRotationDegree": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

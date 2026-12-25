@@ -1,0 +1,81 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 318229359,
+      "name": "GameDesign/NPC/Data/AIGoaTree/Alone/JyuMrv_Alone_Gather_Guard.user"
+    },
+    {
+      "hash": 318229359,
+      "name": "GameDesign/NPC/Data/AIGoaTree/Alone/JyuMrv_Alone_Gather_Explorer.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_SelfGuid": "8bba8724-a2d4-4258-b1f2-ce19f0ea2296",
+      "_RootGoalNameHash": {
+        "_Hash": 4175418299
+      },
+      "_ParentAssetList": [
+        {
+          "_Asset": {
+            "index": 2,
+            "type": "goatree.user_data.GoalDefinition",
+            "path": "GameDesign/NPC/Data/AIGoaTree/Alone/JyuMrv_Alone_Gather_Guard.user"
+          }
+        },
+        {
+          "_Asset": {
+            "index": 4,
+            "type": "goatree.user_data.GoalDefinition",
+            "path": "GameDesign/NPC/Data/AIGoaTree/Alone/JyuMrv_Alone_Gather_Explorer.user"
+          }
+        }
+      ],
+      "_CustomGoalList": [],
+      "_GoalList": [
+        {
+          "_GoalNameHash": {
+            "_Hash": 4175418299
+          },
+          "_BuildType": "SET",
+          "_SubGoalSelectType": "MOST_DESIRABILITY",
+          "_EndlessLoop": false,
+          "_ParallelWhenInterrupted": false,
+          "_UseableToReferent": false,
+          "_OverridableToReferent": false,
+          "_GoalParam": {
+            "_SubGoalWrapper": {
+              "_SubGoalList": [
+                {
+                  "_AssetGuid": "e32f8de3-48cb-4ef6-9a3d-d6f0630ef015",
+                  "_GoalNameHash": {
+                    "_Hash": 4175418299
+                  },
+                  "_JustOnce": false,
+                  "_Inverse": false,
+                  "_IgnoreInterrupt": false,
+                  "_EvaluatorParam": {
+                    "_NpcID": "NPC320_51_008"
+                  }
+                },
+                {
+                  "_AssetGuid": "59b49bf2-d543-4b91-894c-ac76eebb6f4d",
+                  "_GoalNameHash": {
+                    "_Hash": 4175418299
+                  },
+                  "_JustOnce": false,
+                  "_Inverse": false,
+                  "_IgnoreInterrupt": false,
+                  "_EvaluatorParam": {}
+                }
+              ],
+              "_InterruptGoalList": []
+            }
+          },
+          "_GoalEffectParams": []
+        }
+      ]
+    }
+  ]
+}

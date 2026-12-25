@@ -1,0 +1,51 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 77626988,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Combat/Wp12/3_StreakPlan/CbtWp12_TargetDown_StreakPlan.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_ConditionParams": [
+        {
+          "_Param": {
+            "_ShellType": "RYUUGEKI"
+          },
+          "_Inverse": false,
+          "_IsContinue": false
+        },
+        {
+          "_Param": {
+            "_Category": 0,
+            "_ID": 19
+          },
+          "_Inverse": false,
+          "_IsContinue": false
+        },
+        {
+          "_Param": {
+            "_CompareType": "GREATER_OR_EQUAL",
+            "_DownTime": 2.0
+          },
+          "_Inverse": false,
+          "_IsContinue": false
+        }
+      ],
+      "_ActionSetting": {
+        "_ForceInterrupt": false,
+        "_TableEnd": false
+      },
+      "_Param": {
+        "_Param": {
+          "_StreakPlanData": {
+            "index": 9,
+            "type": "app.user_data.NpcStreakPlanData",
+            "path": "GameDesign/NPC/Partner/AIThinkData/Combat/Wp12/3_StreakPlan/CbtWp12_TargetDown_StreakPlan.user"
+          }
+        }
+      }
+    }
+  ]
+}

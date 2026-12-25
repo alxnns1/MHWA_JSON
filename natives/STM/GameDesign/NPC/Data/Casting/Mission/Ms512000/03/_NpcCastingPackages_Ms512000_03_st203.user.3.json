@@ -1,0 +1,112 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 3955274629,
+      "name": "GameDesign/NPC/Data/Casting/Mission/Ms512000/03/HumAdl_st203_Ms512000_03_023.user"
+    },
+    {
+      "hash": 3955274629,
+      "name": "GameDesign/NPC/Data/GroupAIEvent/st103/OilFes_CollectPhase/HumAdl_st103_Festival_Picker_Oil_2.user"
+    },
+    {
+      "hash": 2982144844,
+      "name": "GameDesign/NPC/Data/Combination/3_Direct/Combi313_012/Combi313_012_pkg_L.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_DataList": [
+        {
+          "_IsTaskAsset": true,
+          "_TaskAsset": {
+            "index": 1,
+            "type": "app.user_data.NpcTaskData",
+            "path": "GameDesign/NPC/Data/Casting/Mission/Ms512000/03/HumAdl_st203_Ms512000_03_023.user"
+          },
+          "_CombiAsset": {},
+          "_TargetFixed": {
+            "_FixedID": 228308800
+          },
+          "_EnvironmentBit": {
+            "_Ruin": true,
+            "_BeforeAbnormal": true,
+            "_Abnormal": false,
+            "_AfterAbnormal": false,
+            "_Fertility": true
+          },
+          "_Schedule": "NONE",
+          "_RandomWeight": -1,
+          "_ActionTime": {
+            "start": 0.0,
+            "end": 0.0
+          },
+          "_IsOnceDay": false,
+          "_MediatorKey_Place": "INVALID"
+        },
+        {
+          "_IsTaskAsset": true,
+          "_TaskAsset": {
+            "index": 7,
+            "type": "app.user_data.NpcTaskData",
+            "path": "GameDesign/NPC/Data/GroupAIEvent/st103/OilFes_CollectPhase/HumAdl_st103_Festival_Picker_Oil_2.user"
+          },
+          "_CombiAsset": {},
+          "_TargetFixed": {
+            "_FixedID": 228308800
+          },
+          "_EnvironmentBit": {
+            "_Ruin": false,
+            "_BeforeAbnormal": false,
+            "_Abnormal": false,
+            "_AfterAbnormal": true,
+            "_Fertility": false
+          },
+          "_Schedule": "NONE",
+          "_RandomWeight": -1,
+          "_ActionTime": {
+            "start": 0.0,
+            "end": 0.0
+          },
+          "_IsOnceDay": false,
+          "_MediatorKey_Place": "INVALID"
+        },
+        {
+          "_IsTaskAsset": false,
+          "_TaskAsset": {},
+          "_CombiAsset": {
+            "index": 10,
+            "type": "app.user_data.NpcCombinationPackage",
+            "path": "GameDesign/NPC/Data/Combination/3_Direct/Combi313_012/Combi313_012_pkg_L.user"
+          },
+          "_TargetFixed": {
+            "_FixedID": 228308800
+          },
+          "_EnvironmentBit": {
+            "_Ruin": false,
+            "_BeforeAbnormal": false,
+            "_Abnormal": true,
+            "_AfterAbnormal": false,
+            "_Fertility": false
+          },
+          "_Schedule": "NONE",
+          "_RandomWeight": -1,
+          "_ActionTime": {
+            "start": 0.0,
+            "end": 0.0
+          },
+          "_IsOnceDay": false,
+          "_MediatorKey_Place": "INVALID"
+        }
+      ],
+      "_SettingData": {
+        "_TargetList": [
+          {
+            "_FixedID": 228308800
+          }
+        ],
+        "_Priority": -1
+      }
+    }
+  ]
+}

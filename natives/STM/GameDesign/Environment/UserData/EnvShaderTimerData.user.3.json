@@ -1,0 +1,356 @@
+{
+  "resource_names": [],
+  "children": [],
+  "rsz": [
+    {
+      "_TimerDataList": [
+        {
+          "_FixedID": 0,
+          "_TargetStageBit": {
+            "_Value": [
+              "INVALID",
+              "ST101",
+              "ST102",
+              "ST103",
+              "ST104",
+              "ST105"
+            ],
+            "_MaxElement": 6
+          },
+          "_StateDatas": [
+            {
+              "_EnvironmentState": "RUIN",
+              "_Speed": 5.0,
+              "_TransitionTime": 0.0
+            },
+            {
+              "_EnvironmentState": "ABNORMAL",
+              "_Speed": 5.0,
+              "_TransitionTime": 0.0
+            },
+            {
+              "_EnvironmentState": "FERTILITY",
+              "_Speed": 5.0,
+              "_TransitionTime": 0.0
+            }
+          ]
+        },
+        {
+          "_FixedID": 1,
+          "_TargetStageBit": {
+            "_Value": [
+              "ST102"
+            ],
+            "_MaxElement": 6
+          },
+          "_StateDatas": [
+            {
+              "_EnvironmentState": "RUIN",
+              "_Speed": 5.0,
+              "_TransitionTime": 15.0
+            },
+            {
+              "_EnvironmentState": "ABNORMAL",
+              "_Speed": 5.0,
+              "_TransitionTime": 0.0
+            },
+            {
+              "_EnvironmentState": "FERTILITY",
+              "_Speed": 0.0,
+              "_TransitionTime": 15.0
+            }
+          ]
+        },
+        {
+          "_FixedID": 2,
+          "_TargetStageBit": {
+            "_Value": [
+              "ST102",
+              "ST103"
+            ],
+            "_MaxElement": 6
+          },
+          "_StateDatas": [
+            {
+              "_EnvironmentState": "RUIN",
+              "_Speed": 8.0,
+              "_TransitionTime": 0.0
+            },
+            {
+              "_EnvironmentState": "ABNORMAL",
+              "_Speed": 20.0,
+              "_TransitionTime": 60.0
+            },
+            {
+              "_EnvironmentState": "FERTILITY",
+              "_Speed": 8.0,
+              "_TransitionTime": 10.0
+            }
+          ]
+        },
+        {
+          "_FixedID": 3,
+          "_TargetStageBit": {
+            "_Value": [
+              "ST103"
+            ],
+            "_MaxElement": 6
+          },
+          "_StateDatas": [
+            {
+              "_EnvironmentState": "RUIN",
+              "_Speed": 0.75,
+              "_TransitionTime": 10.0
+            },
+            {
+              "_EnvironmentState": "ABNORMAL",
+              "_Speed": 5.0,
+              "_TransitionTime": 0.0
+            },
+            {
+              "_EnvironmentState": "FERTILITY",
+              "_Speed": 2.0,
+              "_TransitionTime": 0.0
+            }
+          ]
+        },
+        {
+          "_FixedID": 7,
+          "_TargetStageBit": {
+            "_Value": [
+              "ST103",
+              "ST104"
+            ],
+            "_MaxElement": 6
+          },
+          "_StateDatas": [
+            {
+              "_EnvironmentState": "RUIN",
+              "_Speed": 16.0,
+              "_TransitionTime": 10.0
+            },
+            {
+              "_EnvironmentState": "ABNORMAL",
+              "_Speed": 16.0,
+              "_TransitionTime": 0.0
+            },
+            {
+              "_EnvironmentState": "FERTILITY",
+              "_Speed": 5.0,
+              "_TransitionTime": 15.0
+            }
+          ]
+        },
+        {
+          "_FixedID": 6,
+          "_TargetStageBit": {
+            "_Value": [
+              "ST103",
+              "ST104"
+            ],
+            "_MaxElement": 6
+          },
+          "_StateDatas": [
+            {
+              "_EnvironmentState": "RUIN",
+              "_Speed": 16.0,
+              "_TransitionTime": 10.0
+            },
+            {
+              "_EnvironmentState": "ABNORMAL",
+              "_Speed": 16.0,
+              "_TransitionTime": 0.0
+            },
+            {
+              "_EnvironmentState": "FERTILITY",
+              "_Speed": 5.0,
+              "_TransitionTime": 15.0
+            }
+          ]
+        },
+        {
+          "_FixedID": 4,
+          "_TargetStageBit": {
+            "_Value": [
+              "ST103"
+            ],
+            "_MaxElement": 6
+          },
+          "_StateDatas": [
+            {
+              "_EnvironmentState": "RUIN",
+              "_Speed": 5.0,
+              "_TransitionTime": 10.0
+            },
+            {
+              "_EnvironmentState": "ABNORMAL",
+              "_Speed": 5.0,
+              "_TransitionTime": 10.0
+            },
+            {
+              "_EnvironmentState": "FERTILITY",
+              "_Speed": 3.0,
+              "_TransitionTime": 10.0
+            }
+          ]
+        },
+        {
+          "_FixedID": 5,
+          "_TargetStageBit": {
+            "_Value": [
+              "ST103"
+            ],
+            "_MaxElement": 6
+          },
+          "_StateDatas": [
+            {
+              "_EnvironmentState": "RUIN",
+              "_Speed": 0.0,
+              "_TransitionTime": 10.0
+            },
+            {
+              "_EnvironmentState": "ABNORMAL",
+              "_Speed": 5.0,
+              "_TransitionTime": 15.0
+            },
+            {
+              "_EnvironmentState": "FERTILITY",
+              "_Speed": 0.0,
+              "_TransitionTime": 10.0
+            }
+          ]
+        },
+        {
+          "_FixedID": 12,
+          "_TargetStageBit": {
+            "_Value": [
+              "ST103"
+            ],
+            "_MaxElement": 6
+          },
+          "_StateDatas": [
+            {
+              "_EnvironmentState": "RUIN",
+              "_Speed": 8.0,
+              "_TransitionTime": 20.0
+            },
+            {
+              "_EnvironmentState": "ABNORMAL",
+              "_Speed": 12.0,
+              "_TransitionTime": 10.0
+            },
+            {
+              "_EnvironmentState": "FERTILITY",
+              "_Speed": 6.0,
+              "_TransitionTime": 20.0
+            }
+          ]
+        },
+        {
+          "_FixedID": 8,
+          "_TargetStageBit": {
+            "_Value": [
+              "ST103"
+            ],
+            "_MaxElement": 6
+          },
+          "_StateDatas": [
+            {
+              "_EnvironmentState": "RUIN",
+              "_Speed": 5.0,
+              "_TransitionTime": 25.0
+            },
+            {
+              "_EnvironmentState": "ABNORMAL",
+              "_Speed": 5.0,
+              "_TransitionTime": 0.0
+            },
+            {
+              "_EnvironmentState": "FERTILITY",
+              "_Speed": 0.0,
+              "_TransitionTime": 3.0
+            }
+          ]
+        },
+        {
+          "_FixedID": 9,
+          "_TargetStageBit": {
+            "_Value": [
+              "ST103"
+            ],
+            "_MaxElement": 6
+          },
+          "_StateDatas": [
+            {
+              "_EnvironmentState": "RUIN",
+              "_Speed": 5.0,
+              "_TransitionTime": 0.0
+            },
+            {
+              "_EnvironmentState": "ABNORMAL",
+              "_Speed": 5.0,
+              "_TransitionTime": 0.0
+            },
+            {
+              "_EnvironmentState": "FERTILITY",
+              "_Speed": 5.0,
+              "_TransitionTime": 0.0
+            }
+          ]
+        },
+        {
+          "_FixedID": 10,
+          "_TargetStageBit": {
+            "_Value": [
+              "ST103"
+            ],
+            "_MaxElement": 6
+          },
+          "_StateDatas": [
+            {
+              "_EnvironmentState": "RUIN",
+              "_Speed": 0.0,
+              "_TransitionTime": 10.0
+            },
+            {
+              "_EnvironmentState": "ABNORMAL",
+              "_Speed": 0.0,
+              "_TransitionTime": 0.0
+            },
+            {
+              "_EnvironmentState": "FERTILITY",
+              "_Speed": 8.0,
+              "_TransitionTime": 10.0
+            }
+          ]
+        },
+        {
+          "_FixedID": 11,
+          "_TargetStageBit": {
+            "_Value": [
+              "ST103"
+            ],
+            "_MaxElement": 6
+          },
+          "_StateDatas": [
+            {
+              "_EnvironmentState": "RUIN",
+              "_Speed": 8.0,
+              "_TransitionTime": 15.0
+            },
+            {
+              "_EnvironmentState": "ABNORMAL",
+              "_Speed": 8.0,
+              "_TransitionTime": 0.0
+            },
+            {
+              "_EnvironmentState": "FERTILITY",
+              "_Speed": 0.0,
+              "_TransitionTime": 7.5
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

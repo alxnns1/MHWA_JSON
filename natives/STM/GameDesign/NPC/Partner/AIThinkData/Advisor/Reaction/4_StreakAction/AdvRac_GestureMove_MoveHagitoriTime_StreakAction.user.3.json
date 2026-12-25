@@ -1,0 +1,62 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 3314998623,
+      "name": "GameDesign/NPC/Partner/CommonData/PointQuery/Advisor/AdvRac_GestureMoveHagitoriTime_PQSScoringData.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_TerminateType": "LSTICK_EXECUTED",
+      "_ActionEffectParam": {
+        "_Param": {}
+      },
+      "_LStickEffectParam": {
+        "_Param": {
+          "_Reach": 3.0,
+          "_ContinueMove": false,
+          "_StopWhenReached": false,
+          "_MoveType": "HUNTER_ACTING",
+          "_UseAIMoveEnd": true,
+          "_FixedSpeedLv": "RUN",
+          "_IsMoveStopTurn": false,
+          "_StopTurnDir": "PL_AXIS_Z",
+          "_DegRange": {
+            "start": 0.0,
+            "end": 180.0
+          },
+          "_IsOverwritePartsType": false,
+          "_OverwritePartsType": "NEAR_PARTS",
+          "_TargetParam": {
+            "_ScoringData": {
+              "index": 4,
+              "type": "app.user_data.NpcPQSScoringData",
+              "path": "GameDesign/NPC/Partner/CommonData/PointQuery/Advisor/AdvRac_GestureMoveHagitoriTime_PQSScoringData.user"
+            },
+            "_VerticalData": {},
+            "_RelayingData": {},
+            "_RouteType": "HIGHSCORE_POINT",
+            "_DirectionType": "TARGET_AXIS_Z",
+            "_EnvLayer": "SHORT",
+            "_IsEnableJointTarget": false,
+            "_AbsolutelyOverwrite": false,
+            "_JudgeLength": 2.0,
+            "_IsPredictMove": false,
+            "STRUCT__UseRootPointWhenTargetFar__HasValue": false,
+            "STRUCT__UseRootPointWhenTargetFar__Value": 0.0
+          }
+        }
+      },
+      "_AimEffectParam": {
+        "_Param": {}
+      },
+      "_EvaluatorParams": [
+        {
+          "_Param": {},
+          "_Inverse": false
+        }
+      ]
+    }
+  ]
+}

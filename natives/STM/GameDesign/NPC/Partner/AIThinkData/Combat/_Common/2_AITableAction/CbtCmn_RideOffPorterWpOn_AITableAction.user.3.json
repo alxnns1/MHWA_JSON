@@ -1,0 +1,128 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 77626988,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Combat/_Common/3_StreakPlan/CbtCmn_RideOffWpOn_StreakPlan.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_ConditionParams": [
+        {
+          "_Param": {
+            "_IsCheckIgnore": true,
+            "_IsUseMargin": false,
+            "_IsUseReactionNotify": false,
+            "_IsUseReactionNotifySelf": false,
+            "_IsUseEx00": false,
+            "_MarginTimeRange": {
+              "start": 0.0,
+              "end": 0.0
+            }
+          },
+          "_Inverse": true,
+          "_IsContinue": false
+        },
+        {
+          "_Param": {},
+          "_Inverse": false,
+          "_IsContinue": false
+        },
+        {
+          "_Param": {},
+          "_Inverse": false,
+          "_IsContinue": false
+        },
+        {
+          "_Param": {
+            "_ParameterType": "PORTER_JUMP_ATTACK",
+            "_Percentage": 100
+          },
+          "_Inverse": false,
+          "_IsContinue": false
+        },
+        {
+          "_Param": {},
+          "_Inverse": true,
+          "_IsContinue": false
+        },
+        {
+          "_Param": {
+            "_CheckFlyingTime": false,
+            "_TimeRange": {
+              "start": 0.0,
+              "end": 0.0
+            }
+          },
+          "_Inverse": true,
+          "_IsContinue": false
+        },
+        {
+          "_Param": {},
+          "_Inverse": true,
+          "_IsContinue": false
+        },
+        {
+          "_Param": {
+            "_Condition": "RIDE"
+          },
+          "_Inverse": false,
+          "_IsContinue": false
+        },
+        {
+          "_Param": {
+            "_CountRange": {
+              "start": 0,
+              "end": 0
+            }
+          },
+          "_Inverse": false,
+          "_IsContinue": false
+        },
+        {
+          "_Param": {},
+          "_Inverse": true,
+          "_IsContinue": false
+        },
+        {
+          "_Param": {
+            "_Condition": [
+              "PARALYSE",
+              "PARALYSE_EM",
+              "STUN",
+              "STUN_EM"
+            ]
+          },
+          "_Inverse": true,
+          "_IsContinue": false
+        },
+        {
+          "_Param": {},
+          "_Inverse": true,
+          "_IsContinue": false
+        }
+      ],
+      "_ActionSetting": {
+        "_ForceInterrupt": false,
+        "_TableEnd": false
+      },
+      "_Param": {
+        "_Param": {
+          "_CommonData": {
+            "index": 26,
+            "type": "app.user_data.NpcStreakPlanData",
+            "path": "GameDesign/NPC/Partner/AIThinkData/Combat/_Common/3_StreakPlan/CbtCmn_RideOffWpOn_StreakPlan.user"
+          },
+          "_Wp00Data": {},
+          "_Wp01Data": {},
+          "_Wp04Data": {},
+          "_Wp05Data": {},
+          "_Wp06Data": {},
+          "_Wp12Data": {},
+          "_Wp13Data": {}
+        }
+      }
+    }
+  ]
+}

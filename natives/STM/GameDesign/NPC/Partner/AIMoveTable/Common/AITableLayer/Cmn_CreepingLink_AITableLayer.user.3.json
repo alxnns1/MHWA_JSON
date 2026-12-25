@@ -1,0 +1,50 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 1778747021,
+      "name": "GameDesign/NPC/Partner/AIMoveTable/NpcAction/AITableAction/CmnLink_AdvisorStop_AITableAction.user"
+    },
+    {
+      "hash": 1778747021,
+      "name": "GameDesign/NPC/Partner/AIMoveTable/Common/AITableAction/Cmn_Run_AITableAction.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_ConditionParams": [
+        {
+          "_Param": {
+            "_NaviAttr": "CREEPING"
+          },
+          "_Inverse": false,
+          "_IsContinue": false
+        }
+      ],
+      "_TableHolder": {
+        "_Setting": {
+          "_LayerType": "FROM_TOP",
+          "_DisableInterrupt": false
+        },
+        "_TableList": [
+          {
+            "_InstanceGuid": "7e0d0fb8-d123-4c3e-ace3-5ae94d9bc211",
+            "_TableData": {
+              "index": 4,
+              "type": "app.user_data.NpcAITableActionData",
+              "path": "GameDesign/NPC/Partner/AIMoveTable/NpcAction/AITableAction/CmnLink_AdvisorStop_AITableAction.user"
+            }
+          },
+          {
+            "_InstanceGuid": "03cbe4c1-2f91-4921-b18a-a57fd48aabee",
+            "_TableData": {
+              "index": 6,
+              "type": "app.user_data.NpcAITableActionData",
+              "path": "GameDesign/NPC/Partner/AIMoveTable/Common/AITableAction/Cmn_Run_AITableAction.user"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "resource_names": [
+    "GameDesign/NPC/Data/Combination/3_Direct/Combi311_015/Combi311_015_fsm.fsmv2"
+  ],
+  "children": [],
+  "rsz": [
+    {
+      "_ParamHolder": {
+        "_Value": {
+          "_Fsm": "GameDesign/NPC/Data/Combination/3_Direct/Combi311_015/Combi311_015_fsm.fsmv2",
+          "_DisableTalk": true,
+          "_CanInterrupt": true,
+          "_IsInterruptEnd": true,
+          "_InterruptEndTime": {
+            "start": 2.0,
+            "end": 3.0
+          },
+          "_DisableUpstreamSkip": false,
+          "_CenterData": {
+            "_Pos": [
+              -824.8008,
+              11.70788,
+              1014.254,
+              0.0
+            ],
+            "_DegY": 0
+          },
+          "_Range": 2.0,
+          "_DestType": "WORLD",
+          "_CombiType": "INVALID",
+          "_ForceBind": false,
+          "_Situations": [
+            {
+              "_Character": {
+                "_DestData": {
+                  "_Pos": [
+                    -768.0,
+                    0.0,
+                    896.0,
+                    0.0
+                  ],
+                  "_DegY": 0
+                },
+                "_PorterID": "PT01_11_001",
+                "_VisualChecker": {
+                  "_ScaleType": "NOT_SUPPORTED"
+                },
+                "_IsTerminateAction": false,
+                "_MotionPack": {}
+              }
+            },
+            {
+              "_Character": {
+                "_DestData": {
+                  "_Pos": [
+                    -768.0,
+                    0.0,
+                    896.0,
+                    0.0
+                  ],
+                  "_DegY": 0
+                },
+                "_VisualChecker": {
+                  "_SkeletonType": "HUMAN_ADL",
+                  "_Gender": "NOTHING",
+                  "_ParamPackOwCategory": "INVALID",
+                  "_VisualType": {
+                    "_Species": 3,
+                    "_ModelKindFixedID": -1
+                  },
+                  "_ID": "INVALID"
+                },
+                "_IsTerminateAction": true,
+                "_MotionPack_Base": {},
+                "_MotionPack_Sub": {},
+                "_IsMotionPackFullLoad": false,
+                "_Accessories": {
+                  "_AccessoryTypes": [
+                    65535,
+                    65535,
+                    65535
+                  ]
+                }
+              }
+            }
+          ],
+          "_LookAtDestinations": [],
+          "_IsBind": true
+        }
+      }
+    }
+  ]
+}

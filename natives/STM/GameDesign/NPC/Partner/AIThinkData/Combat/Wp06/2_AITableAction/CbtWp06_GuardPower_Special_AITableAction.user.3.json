@@ -1,0 +1,73 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 77626988,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Combat/Wp06/3_StreakPlan/CbtWp06_Passive_GuardPower_StreakPlan.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_ConditionParams": [
+        {
+          "_Param": {
+            "_IgnoreSoftCC": false,
+            "_IgnoreHardCC": true
+          },
+          "_Inverse": false,
+          "_IsContinue": false
+        },
+        {
+          "_Param": {
+            "_Range": {
+              "start": 0.0,
+              "end": 200.0
+            },
+            "_Deg": 180.0
+          },
+          "_Inverse": false,
+          "_IsContinue": false
+        },
+        {
+          "_Param": {
+            "_GuardType": "COUNTER_GUARD",
+            "_PreGuardFrame": 90.0
+          },
+          "_Inverse": true,
+          "_IsContinue": false
+        },
+        {
+          "_Param": {
+            "_GuardType": "POWER_GUARD",
+            "_PreGuardFrame": 90.0
+          },
+          "_Inverse": false,
+          "_IsContinue": false
+        },
+        {
+          "_Param": {
+            "_PowerRange": {
+              "start": 40.0,
+              "end": 60.0
+            }
+          },
+          "_Inverse": false,
+          "_IsContinue": false
+        }
+      ],
+      "_ActionSetting": {
+        "_ForceInterrupt": true,
+        "_TableEnd": false
+      },
+      "_Param": {
+        "_Param": {
+          "_StreakPlanData": {
+            "index": 12,
+            "type": "app.user_data.NpcStreakPlanData",
+            "path": "GameDesign/NPC/Partner/AIThinkData/Combat/Wp06/3_StreakPlan/CbtWp06_Passive_GuardPower_StreakPlan.user"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 77626988,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Advisor/Support/3_StreakPlan/AdvSpt_LostItem_StreakPlan.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_ConditionParams": [
+        {
+          "_Param": {
+            "_DesireFixedID": "NOTIFY_POP_LOST_ITEM"
+          },
+          "_Inverse": false,
+          "_IsContinue": false
+        },
+        {
+          "_Param": {
+            "_NotifyType": "REMIND_LOST_ITEM"
+          },
+          "_Inverse": false,
+          "_IsContinue": false
+        },
+        {
+          "_Param": {},
+          "_Inverse": false,
+          "_IsContinue": false
+        }
+      ],
+      "_ActionSetting": {
+        "_ForceInterrupt": false,
+        "_TableEnd": false
+      },
+      "_Param": {
+        "_Param": {
+          "_StreakPlanData": {
+            "index": 8,
+            "type": "app.user_data.NpcStreakPlanData",
+            "path": "GameDesign/NPC/Partner/AIThinkData/Advisor/Support/3_StreakPlan/AdvSpt_LostItem_StreakPlan.user"
+          }
+        }
+      }
+    }
+  ]
+}

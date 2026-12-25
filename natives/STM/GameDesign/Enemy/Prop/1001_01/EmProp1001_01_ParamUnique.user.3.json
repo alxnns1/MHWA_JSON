@@ -1,0 +1,505 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 2804663564,
+      "name": "GameDesign/Enemy/Prop/1001_00/EmProp1001_00_ActionID.user"
+    },
+    {
+      "hash": 171102536,
+      "name": "GameDesign/Enemy/Prop/1001_00/EmProp1001_00_ActionParam.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_Info": {
+        "DecoParam": {
+          "RoutinePackList": [
+            {
+              "Comment": "荒廃のみ通常",
+              "ActionLotteryTiming": {
+                "LeastPointNum": 3,
+                "Prob": 70.0
+              },
+              "_ActionPackList": {
+                "_ParamList": [
+                  {
+                    "EnumValue": "RUIN",
+                    "Enable": true,
+                    "ActionList": [
+                      {
+                        "ActionName": "滑空移動",
+                        "ActionGuid": "88033c79-aafb-4cb0-a44f-925e83c5e434",
+                        "Prob": 30
+                      },
+                      {
+                        "ActionName": "ホバー索敵",
+                        "ActionGuid": "d70d10e8-1b29-4740-be12-e9f672921a8c",
+                        "Prob": 40
+                      },
+                      {
+                        "ActionName": "ホバー待機",
+                        "ActionGuid": "79adabca-79cf-4d47-9f21-e91a637cfab5",
+                        "Prob": 30
+                      }
+                    ]
+                  },
+                  {
+                    "EnumValue": "ABNORMAL",
+                    "Enable": false,
+                    "ActionList": [
+                      {
+                        "ActionName": "滑空移動",
+                        "ActionGuid": "88033c79-aafb-4cb0-a44f-925e83c5e434",
+                        "Prob": 10
+                      },
+                      {
+                        "ActionName": "ホバー移動",
+                        "ActionGuid": "189bf41b-50fc-4ae5-b1a6-0e1c5a941bfd",
+                        "Prob": 60
+                      },
+                      {
+                        "ActionName": "ホバー索敵",
+                        "ActionGuid": "d70d10e8-1b29-4740-be12-e9f672921a8c",
+                        "Prob": 20
+                      },
+                      {
+                        "ActionName": "ホバー待機",
+                        "ActionGuid": "79adabca-79cf-4d47-9f21-e91a637cfab5",
+                        "Prob": 10
+                      }
+                    ]
+                  },
+                  {
+                    "EnumValue": "FERTILITY",
+                    "Enable": false,
+                    "ActionList": [
+                      {
+                        "ActionName": "滑空移動",
+                        "ActionGuid": "88033c79-aafb-4cb0-a44f-925e83c5e434",
+                        "Prob": 10
+                      },
+                      {
+                        "ActionName": "ホバー移動",
+                        "ActionGuid": "189bf41b-50fc-4ae5-b1a6-0e1c5a941bfd",
+                        "Prob": 60
+                      },
+                      {
+                        "ActionName": "ホバー索敵",
+                        "ActionGuid": "d70d10e8-1b29-4740-be12-e9f672921a8c",
+                        "Prob": 20
+                      },
+                      {
+                        "ActionName": "ホバー待機",
+                        "ActionGuid": "79adabca-79cf-4d47-9f21-e91a637cfab5",
+                        "Prob": 10
+                      }
+                    ]
+                  }
+                ]
+              }
+            },
+            {
+              "Comment": "豊穣のみ通常",
+              "ActionLotteryTiming": {
+                "LeastPointNum": 3,
+                "Prob": 70.0
+              },
+              "_ActionPackList": {
+                "_ParamList": [
+                  {
+                    "EnumValue": "RUIN",
+                    "Enable": false,
+                    "ActionList": [
+                      {
+                        "ActionName": "ホバー移動",
+                        "ActionGuid": "189bf41b-50fc-4ae5-b1a6-0e1c5a941bfd",
+                        "Prob": 50
+                      },
+                      {
+                        "ActionName": "滑空移動",
+                        "ActionGuid": "88033c79-aafb-4cb0-a44f-925e83c5e434",
+                        "Prob": 50
+                      }
+                    ]
+                  },
+                  {
+                    "EnumValue": "ABNORMAL",
+                    "Enable": false,
+                    "ActionList": [
+                      {
+                        "ActionName": "ホバー移動",
+                        "ActionGuid": "189bf41b-50fc-4ae5-b1a6-0e1c5a941bfd",
+                        "Prob": 0
+                      }
+                    ]
+                  },
+                  {
+                    "EnumValue": "FERTILITY",
+                    "Enable": true,
+                    "ActionList": [
+                      {
+                        "ActionName": "滑空移動",
+                        "ActionGuid": "88033c79-aafb-4cb0-a44f-925e83c5e434",
+                        "Prob": 30
+                      },
+                      {
+                        "ActionName": "ホバー索敵",
+                        "ActionGuid": "d70d10e8-1b29-4740-be12-e9f672921a8c",
+                        "Prob": 50
+                      },
+                      {
+                        "ActionName": "ホバー待機",
+                        "ActionGuid": "79adabca-79cf-4d47-9f21-e91a637cfab5",
+                        "Prob": 20
+                      }
+                    ]
+                  }
+                ]
+              }
+            },
+            {
+              "Comment": "荒廃のみ走り屋",
+              "ActionLotteryTiming": {
+                "LeastPointNum": 4,
+                "Prob": 80.0
+              },
+              "_ActionPackList": {
+                "_ParamList": [
+                  {
+                    "EnumValue": "RUIN",
+                    "Enable": true,
+                    "ActionList": [
+                      {
+                        "ActionName": "滑空移動",
+                        "ActionGuid": "88033c79-aafb-4cb0-a44f-925e83c5e434",
+                        "Prob": 50
+                      },
+                      {
+                        "ActionName": "ホバー索敵",
+                        "ActionGuid": "d70d10e8-1b29-4740-be12-e9f672921a8c",
+                        "Prob": 25
+                      },
+                      {
+                        "ActionName": "ホバー待機",
+                        "ActionGuid": "79adabca-79cf-4d47-9f21-e91a637cfab5",
+                        "Prob": 25
+                      }
+                    ]
+                  },
+                  {
+                    "EnumValue": "ABNORMAL",
+                    "Enable": false,
+                    "ActionList": []
+                  },
+                  {
+                    "EnumValue": "FERTILITY",
+                    "Enable": false,
+                    "ActionList": []
+                  }
+                ]
+              }
+            },
+            {
+              "Comment": "荒廃豊穣走り屋",
+              "ActionLotteryTiming": {
+                "LeastPointNum": 4,
+                "Prob": 80.0
+              },
+              "_ActionPackList": {
+                "_ParamList": [
+                  {
+                    "EnumValue": "RUIN",
+                    "Enable": true,
+                    "ActionList": [
+                      {
+                        "ActionName": "滑空移動",
+                        "ActionGuid": "88033c79-aafb-4cb0-a44f-925e83c5e434",
+                        "Prob": 50
+                      },
+                      {
+                        "ActionName": "ホバー索敵",
+                        "ActionGuid": "d70d10e8-1b29-4740-be12-e9f672921a8c",
+                        "Prob": 25
+                      },
+                      {
+                        "ActionName": "ホバー待機",
+                        "ActionGuid": "79adabca-79cf-4d47-9f21-e91a637cfab5",
+                        "Prob": 25
+                      }
+                    ]
+                  },
+                  {
+                    "EnumValue": "ABNORMAL",
+                    "Enable": false,
+                    "ActionList": []
+                  },
+                  {
+                    "EnumValue": "FERTILITY",
+                    "Enable": true,
+                    "ActionList": [
+                      {
+                        "ActionName": "滑空移動",
+                        "ActionGuid": "88033c79-aafb-4cb0-a44f-925e83c5e434",
+                        "Prob": 55
+                      },
+                      {
+                        "ActionName": "ホバー索敵",
+                        "ActionGuid": "d70d10e8-1b29-4740-be12-e9f672921a8c",
+                        "Prob": 30
+                      },
+                      {
+                        "ActionName": "ホバー待機",
+                        "ActionGuid": "79adabca-79cf-4d47-9f21-e91a637cfab5",
+                        "Prob": 15
+                      }
+                    ]
+                  }
+                ]
+              }
+            },
+            {
+              "Comment": "荒廃豊穣ホバー",
+              "ActionLotteryTiming": {
+                "LeastPointNum": 5,
+                "Prob": 80.0
+              },
+              "_ActionPackList": {
+                "_ParamList": [
+                  {
+                    "EnumValue": "RUIN",
+                    "Enable": true,
+                    "ActionList": [
+                      {
+                        "ActionName": "滑空移動",
+                        "ActionGuid": "88033c79-aafb-4cb0-a44f-925e83c5e434",
+                        "Prob": 10
+                      },
+                      {
+                        "ActionName": "ホバー索敵",
+                        "ActionGuid": "d70d10e8-1b29-4740-be12-e9f672921a8c",
+                        "Prob": 20
+                      },
+                      {
+                        "ActionName": "ホバー移動",
+                        "ActionGuid": "189bf41b-50fc-4ae5-b1a6-0e1c5a941bfd",
+                        "Prob": 55
+                      },
+                      {
+                        "ActionName": "ホバー待機",
+                        "ActionGuid": "79adabca-79cf-4d47-9f21-e91a637cfab5",
+                        "Prob": 15
+                      }
+                    ]
+                  },
+                  {
+                    "EnumValue": "ABNORMAL",
+                    "Enable": false,
+                    "ActionList": []
+                  },
+                  {
+                    "EnumValue": "FERTILITY",
+                    "Enable": true,
+                    "ActionList": [
+                      {
+                        "ActionName": "滑空移動",
+                        "ActionGuid": "88033c79-aafb-4cb0-a44f-925e83c5e434",
+                        "Prob": 15
+                      },
+                      {
+                        "ActionName": "ホバー索敵",
+                        "ActionGuid": "d70d10e8-1b29-4740-be12-e9f672921a8c",
+                        "Prob": 25
+                      },
+                      {
+                        "ActionName": "ホバー移動",
+                        "ActionGuid": "189bf41b-50fc-4ae5-b1a6-0e1c5a941bfd",
+                        "Prob": 50
+                      },
+                      {
+                        "ActionName": "ホバー待機",
+                        "ActionGuid": "79adabca-79cf-4d47-9f21-e91a637cfab5",
+                        "Prob": 10
+                      }
+                    ]
+                  }
+                ]
+              }
+            },
+            {
+              "Comment": "異常のみ通常",
+              "ActionLotteryTiming": {
+                "LeastPointNum": 3,
+                "Prob": 70.0
+              },
+              "_ActionPackList": {
+                "_ParamList": [
+                  {
+                    "EnumValue": "RUIN",
+                    "Enable": false,
+                    "ActionList": []
+                  },
+                  {
+                    "EnumValue": "ABNORMAL",
+                    "Enable": true,
+                    "ActionList": [
+                      {
+                        "ActionName": "滑空移動",
+                        "ActionGuid": "88033c79-aafb-4cb0-a44f-925e83c5e434",
+                        "Prob": 20
+                      },
+                      {
+                        "ActionName": "ホバー索敵",
+                        "ActionGuid": "d70d10e8-1b29-4740-be12-e9f672921a8c",
+                        "Prob": 40
+                      },
+                      {
+                        "ActionName": "ホバー待機",
+                        "ActionGuid": "79adabca-79cf-4d47-9f21-e91a637cfab5",
+                        "Prob": 40
+                      }
+                    ]
+                  },
+                  {
+                    "EnumValue": "FERTILITY",
+                    "Enable": false,
+                    "ActionList": []
+                  }
+                ]
+              }
+            },
+            {
+              "Comment": "異常のみホバー",
+              "ActionLotteryTiming": {
+                "LeastPointNum": 5,
+                "Prob": 80.0
+              },
+              "_ActionPackList": {
+                "_ParamList": [
+                  {
+                    "EnumValue": "RUIN",
+                    "Enable": false,
+                    "ActionList": []
+                  },
+                  {
+                    "EnumValue": "ABNORMAL",
+                    "Enable": true,
+                    "ActionList": [
+                      {
+                        "ActionName": "ホバー索敵",
+                        "ActionGuid": "d70d10e8-1b29-4740-be12-e9f672921a8c",
+                        "Prob": 35
+                      },
+                      {
+                        "ActionName": "ホバー移動",
+                        "ActionGuid": "189bf41b-50fc-4ae5-b1a6-0e1c5a941bfd",
+                        "Prob": 40
+                      },
+                      {
+                        "ActionName": "ホバー待機",
+                        "ActionGuid": "79adabca-79cf-4d47-9f21-e91a637cfab5",
+                        "Prob": 25
+                      }
+                    ]
+                  },
+                  {
+                    "EnumValue": "FERTILITY",
+                    "Enable": false,
+                    "ActionList": []
+                  }
+                ]
+              }
+            },
+            {
+              "Comment": "走り屋",
+              "ActionLotteryTiming": {
+                "LeastPointNum": 5,
+                "Prob": 100.0
+              },
+              "_ActionPackList": {
+                "_ParamList": [
+                  {
+                    "EnumValue": "RUIN",
+                    "Enable": true,
+                    "ActionList": [
+                      {
+                        "ActionName": "滑空移動",
+                        "ActionGuid": "88033c79-aafb-4cb0-a44f-925e83c5e434",
+                        "Prob": 80
+                      },
+                      {
+                        "ActionName": "ホバー索敵",
+                        "ActionGuid": "d70d10e8-1b29-4740-be12-e9f672921a8c",
+                        "Prob": 10
+                      },
+                      {
+                        "ActionName": "ホバー待機",
+                        "ActionGuid": "79adabca-79cf-4d47-9f21-e91a637cfab5",
+                        "Prob": 10
+                      }
+                    ]
+                  },
+                  {
+                    "EnumValue": "ABNORMAL",
+                    "Enable": true,
+                    "ActionList": [
+                      {
+                        "ActionName": "滑空移動",
+                        "ActionGuid": "88033c79-aafb-4cb0-a44f-925e83c5e434",
+                        "Prob": 85
+                      },
+                      {
+                        "ActionName": "ホバー索敵",
+                        "ActionGuid": "d70d10e8-1b29-4740-be12-e9f672921a8c",
+                        "Prob": 10
+                      },
+                      {
+                        "ActionName": "ホバー待機",
+                        "ActionGuid": "79adabca-79cf-4d47-9f21-e91a637cfab5",
+                        "Prob": 5
+                      }
+                    ]
+                  },
+                  {
+                    "EnumValue": "FERTILITY",
+                    "Enable": true,
+                    "ActionList": [
+                      {
+                        "ActionName": "滑空移動",
+                        "ActionGuid": "88033c79-aafb-4cb0-a44f-925e83c5e434",
+                        "Prob": 80
+                      },
+                      {
+                        "ActionName": "ホバー索敵",
+                        "ActionGuid": "d70d10e8-1b29-4740-be12-e9f672921a8c",
+                        "Prob": 15
+                      },
+                      {
+                        "ActionName": "ホバー待機",
+                        "ActionGuid": "79adabca-79cf-4d47-9f21-e91a637cfab5",
+                        "Prob": 5
+                      }
+                    ]
+                  }
+                ]
+              }
+            }
+          ],
+          "ActionID": {
+            "_ActionID": {
+              "index": 67,
+              "type": "ace.user_data.ActionID",
+              "path": "GameDesign/Enemy/Prop/1001_00/EmProp1001_00_ActionID.user"
+            },
+            "_ExportGuid": "70fecd17-b485-4bc1-b031-f2e6560ea3d8"
+          },
+          "ActionParam": {
+            "index": 69,
+            "type": "ace.user_data.ActionParam",
+            "path": "GameDesign/Enemy/Prop/1001_00/EmProp1001_00_ActionParam.user"
+          }
+        }
+      }
+    }
+  ]
+}

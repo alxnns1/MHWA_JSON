@@ -1,0 +1,288 @@
+{
+  "resource_names": [],
+  "children": [],
+  "rsz": [
+    {
+      "_DefaultParam": {
+        "_CoolTime": {
+          "_Complete": {
+            "start": 0.0,
+            "end": 0.0
+          },
+          "_Cancel": {
+            "start": 0.0,
+            "end": 0.0
+          },
+          "_Group": {
+            "start": 0.0,
+            "end": 0.0
+          }
+        },
+        "_StartConditionParams": [
+          {
+            "_Param": {},
+            "_Inverse": false
+          }
+        ],
+        "_EndConditionParams": [],
+        "_ContinueConditionParams": []
+      },
+      "_OverwriteKindParams": [
+        {
+          "_Param": {
+            "_CoolTime": {
+              "_Complete": {
+                "start": 480.0,
+                "end": 90.0
+              },
+              "_Cancel": {
+                "start": 30.0,
+                "end": 30.0
+              },
+              "_Group": {
+                "start": 450.0,
+                "end": 60.0
+              }
+            },
+            "_StartConditionParams": [
+              {
+                "_Param": {},
+                "_Inverse": true
+              },
+              {
+                "_Param": {},
+                "_Inverse": false
+              },
+              {
+                "_Param": {},
+                "_Inverse": true
+              },
+              {
+                "_Param": {},
+                "_Inverse": true
+              },
+              {
+                "_Param": {},
+                "_Inverse": true
+              },
+              {
+                "_Param": {
+                  "_Range": {
+                    "start": 3.0,
+                    "end": 27.0
+                  }
+                },
+                "_Inverse": false
+              },
+              {
+                "_Param": {
+                  "_Range": {
+                    "start": 20.0,
+                    "end": 120.0
+                  }
+                },
+                "_Inverse": false
+              },
+              {
+                "_Param": {
+                  "_Range": {
+                    "start": 0.0,
+                    "end": 70.0
+                  }
+                },
+                "_Inverse": false
+              },
+              {
+                "_Param": {
+                  "_Range": {
+                    "start": 0.0,
+                    "end": 50.0
+                  }
+                },
+                "_Inverse": true
+              },
+              {
+                "_Param": {
+                  "_CheckStaySec": 50.0
+                },
+                "_Inverse": false
+              },
+              {
+                "_Param": {
+                  "_IsDown": true,
+                  "_IsPinch": false,
+                  "_IsTired": false,
+                  "_IsUniqueDown": false,
+                  "_ActionIDList": []
+                },
+                "_Inverse": true
+              },
+              {
+                "_Param": {
+                  "_Condition": [
+                    "PARALYSE",
+                    "PARALYSE_EM",
+                    "SLEEP",
+                    "SLEEP_EM",
+                    "STUN",
+                    "STUN_EM"
+                  ]
+                },
+                "_Inverse": true
+              },
+              {
+                "_Param": {
+                  "_WallNearRange": 5.0,
+                  "_SetpNearRange": 3.0
+                },
+                "_Inverse": true
+              },
+              {
+                "_Param": {},
+                "_Inverse": true
+              }
+            ],
+            "_EndConditionParams": [
+              {
+                "_Param": {
+                  "_ItemCategory": "SET_TRAP"
+                },
+                "_Inverse": false
+              }
+            ],
+            "_ContinueConditionParams": []
+          },
+          "_KindType": "UTILITY_ITEM",
+          "_KindLv": "LV1"
+        },
+        {
+          "_Param": {
+            "_CoolTime": {
+              "_Complete": {
+                "start": 390.0,
+                "end": 30.0
+              },
+              "_Cancel": {
+                "start": 30.0,
+                "end": 0.0
+              },
+              "_Group": {
+                "start": 240.0,
+                "end": 60.0
+              }
+            },
+            "_StartConditionParams": [
+              {
+                "_Param": {},
+                "_Inverse": true
+              },
+              {
+                "_Param": {},
+                "_Inverse": true
+              },
+              {
+                "_Param": {},
+                "_Inverse": true
+              },
+              {
+                "_Param": {},
+                "_Inverse": true
+              },
+              {
+                "_Param": {
+                  "_Range": {
+                    "start": 3.0,
+                    "end": 27.0
+                  }
+                },
+                "_Inverse": false
+              },
+              {
+                "_Param": {
+                  "_Range": {
+                    "start": 20.0,
+                    "end": 140.0
+                  }
+                },
+                "_Inverse": false
+              },
+              {
+                "_Param": {
+                  "_Range": {
+                    "start": 0.0,
+                    "end": 70.0
+                  }
+                },
+                "_Inverse": false
+              },
+              {
+                "_Param": {
+                  "_Range": {
+                    "start": 0.0,
+                    "end": 50.0
+                  }
+                },
+                "_Inverse": true
+              },
+              {
+                "_Param": {
+                  "_CheckStaySec": 50.0
+                },
+                "_Inverse": false
+              },
+              {
+                "_Param": {},
+                "_Inverse": false
+              },
+              {
+                "_Param": {
+                  "_IsDown": true,
+                  "_IsPinch": false,
+                  "_IsTired": false,
+                  "_IsUniqueDown": false,
+                  "_ActionIDList": []
+                },
+                "_Inverse": true
+              },
+              {
+                "_Param": {
+                  "_Condition": [
+                    "PARALYSE",
+                    "PARALYSE_EM",
+                    "SLEEP",
+                    "SLEEP_EM",
+                    "STUN",
+                    "STUN_EM"
+                  ]
+                },
+                "_Inverse": true
+              },
+              {
+                "_Param": {
+                  "_WallNearRange": 5.0,
+                  "_SetpNearRange": 3.0
+                },
+                "_Inverse": true
+              },
+              {
+                "_Param": {},
+                "_Inverse": true
+              }
+            ],
+            "_EndConditionParams": [
+              {
+                "_Param": {
+                  "_ItemCategory": "SET_TRAP"
+                },
+                "_Inverse": false
+              }
+            ],
+            "_ContinueConditionParams": []
+          },
+          "_KindType": "UTILITY_ITEM",
+          "_KindLv": "LV2"
+        }
+      ]
+    }
+  ]
+}

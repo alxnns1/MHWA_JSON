@@ -1,0 +1,1537 @@
+{
+  "resource_names": [],
+  "children": [],
+  "rsz": [
+    {
+      "_GenusInfo": {},
+      "_SpeciesInfo": {
+        "_MultiPartsDamageRateFly": 0.7,
+        "_ExBossRandomSizeTblId": {
+          "Value": "aa33bbc9-c93d-4eef-8330-a56a769d4ec3"
+        },
+        "_CooperateProhibitTimeSec": 40.0,
+        "_MobAssistAttackEnableRangeXZ": 60.0,
+        "_MobAssistAttackEnableRangeY": 20.0,
+        "_IndependentActionEndTimeSec": 40.0,
+        "_ForceGatherTimeSec_Koyasi": 60.0,
+        "_ForceGatherTimeSec_MobOnlyHp": 1170.0,
+        "_ForceGatherCallInfoArray": [
+          {
+            "_CallDisableTimeSec": 150.0,
+            "_CallEnableNum": 1
+          },
+          {
+            "_CallDisableTimeSec": 300.0,
+            "_CallEnableNum": 2
+          }
+        ],
+        "_BossAreaMoveStartOffsetPos": [
+          0.0,
+          10.0,
+          0.0,
+          0.0
+        ],
+        "_OffsetDataArray": [
+          {
+            "_OffsetType": "ATTACK_STAY",
+            "_IsCheckVoxel": true,
+            "_IsCheckWall": true,
+            "_IsChangeHeightFromGround": true,
+            "_IsCheckRay": false,
+            "_IsCheckCeiling": true,
+            "_IsCheckTornade": true,
+            "_IsUseInsuranceOffsetPos": true,
+            "_OffsetPointDataArray": [
+              {
+                "_PointType": "R_F",
+                "_OffsetPos": [
+                  -5.0,
+                  12.0,
+                  -12.0,
+                  0.0
+                ],
+                "_InsuranceOffsetPos": [
+                  -3.0,
+                  12.0,
+                  3.0,
+                  0.0
+                ]
+              },
+              {
+                "_PointType": "L_F",
+                "_OffsetPos": [
+                  5.0,
+                  12.0,
+                  -12.0,
+                  0.0
+                ],
+                "_InsuranceOffsetPos": [
+                  3.0,
+                  12.0,
+                  3.0,
+                  0.0
+                ]
+              },
+              {
+                "_PointType": "R_B",
+                "_OffsetPos": [
+                  -12.0,
+                  14.0,
+                  -17.0,
+                  0.0
+                ],
+                "_InsuranceOffsetPos": [
+                  -3.0,
+                  14.0,
+                  -3.0,
+                  0.0
+                ]
+              },
+              {
+                "_PointType": "L_B",
+                "_OffsetPos": [
+                  12.0,
+                  14.0,
+                  -17.0,
+                  0.0
+                ],
+                "_InsuranceOffsetPos": [
+                  3.0,
+                  14.0,
+                  -3.0,
+                  0.0
+                ]
+              }
+            ]
+          },
+          {
+            "_OffsetType": "ASSIST_ATTACK",
+            "_IsCheckVoxel": true,
+            "_IsCheckWall": true,
+            "_IsChangeHeightFromGround": true,
+            "_IsCheckRay": false,
+            "_IsCheckCeiling": false,
+            "_IsCheckTornade": false,
+            "_IsUseInsuranceOffsetPos": true,
+            "_OffsetPointDataArray": [
+              {
+                "_PointType": "R_F",
+                "_OffsetPos": [
+                  -5.0,
+                  3.0,
+                  -3.0,
+                  0.0
+                ],
+                "_InsuranceOffsetPos": [
+                  -3.0,
+                  3.0,
+                  3.0,
+                  0.0
+                ]
+              },
+              {
+                "_PointType": "L_F",
+                "_OffsetPos": [
+                  5.0,
+                  3.0,
+                  -3.0,
+                  0.0
+                ],
+                "_InsuranceOffsetPos": [
+                  3.0,
+                  3.0,
+                  -3.0,
+                  0.0
+                ]
+              },
+              {
+                "_PointType": "R_B",
+                "_OffsetPos": [
+                  -8.0,
+                  3.0,
+                  -4.0,
+                  0.0
+                ],
+                "_InsuranceOffsetPos": [
+                  -3.0,
+                  3.0,
+                  -3.0,
+                  0.0
+                ]
+              },
+              {
+                "_PointType": "L_B",
+                "_OffsetPos": [
+                  8.0,
+                  3.0,
+                  -4.0,
+                  0.0
+                ],
+                "_InsuranceOffsetPos": [
+                  3.0,
+                  3.0,
+                  -3.0,
+                  0.0
+                ]
+              }
+            ]
+          },
+          {
+            "_OffsetType": "SPECIAL_ATTACK_CIRCLING_ADJUST",
+            "_IsCheckVoxel": false,
+            "_IsCheckWall": false,
+            "_IsChangeHeightFromGround": false,
+            "_IsCheckRay": false,
+            "_IsCheckCeiling": false,
+            "_IsCheckTornade": false,
+            "_IsUseInsuranceOffsetPos": false,
+            "_OffsetPointDataArray": [
+              {
+                "_PointType": "R_F",
+                "_OffsetPos": [
+                  8.0,
+                  5.0,
+                  2.9,
+                  0.0
+                ],
+                "_InsuranceOffsetPos": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              {
+                "_PointType": "L_F",
+                "_OffsetPos": [
+                  -7.5,
+                  5.65,
+                  3.2,
+                  0.0
+                ],
+                "_InsuranceOffsetPos": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              {
+                "_PointType": "R_B",
+                "_OffsetPos": [
+                  16.05,
+                  9.3,
+                  5.55,
+                  0.0
+                ],
+                "_InsuranceOffsetPos": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              {
+                "_PointType": "L_B",
+                "_OffsetPos": [
+                  -15.2,
+                  9.5,
+                  3.95,
+                  0.0
+                ],
+                "_InsuranceOffsetPos": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            ]
+          },
+          {
+            "_OffsetType": "SPECIAL_ATTACK_CIRCLING_TARGET",
+            "_IsCheckVoxel": false,
+            "_IsCheckWall": false,
+            "_IsChangeHeightFromGround": false,
+            "_IsCheckRay": false,
+            "_IsCheckCeiling": false,
+            "_IsCheckTornade": false,
+            "_IsUseInsuranceOffsetPos": false,
+            "_OffsetPointDataArray": [
+              {
+                "_PointType": "R_F",
+                "_OffsetPos": [
+                  7.0,
+                  0.0,
+                  -3.0,
+                  0.0
+                ],
+                "_InsuranceOffsetPos": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              {
+                "_PointType": "L_F",
+                "_OffsetPos": [
+                  -5.0,
+                  0.0,
+                  5.0,
+                  0.0
+                ],
+                "_InsuranceOffsetPos": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              {
+                "_PointType": "R_B",
+                "_OffsetPos": [
+                  14.0,
+                  0.0,
+                  -4.0,
+                  0.0
+                ],
+                "_InsuranceOffsetPos": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              {
+                "_PointType": "L_B",
+                "_OffsetPos": [
+                  -10.0,
+                  0.0,
+                  10.0,
+                  0.0
+                ],
+                "_InsuranceOffsetPos": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            ]
+          },
+          {
+            "_OffsetType": "SPECIAL_ATTACK_DIVE",
+            "_IsCheckVoxel": true,
+            "_IsCheckWall": true,
+            "_IsChangeHeightFromGround": false,
+            "_IsCheckRay": false,
+            "_IsCheckCeiling": false,
+            "_IsCheckTornade": false,
+            "_IsUseInsuranceOffsetPos": true,
+            "_OffsetPointDataArray": [
+              {
+                "_PointType": "R_F",
+                "_OffsetPos": [
+                  9.0,
+                  13.5,
+                  5.5,
+                  0.0
+                ],
+                "_InsuranceOffsetPos": [
+                  2.0,
+                  13.5,
+                  2.5,
+                  0.0
+                ]
+              },
+              {
+                "_PointType": "L_F",
+                "_OffsetPos": [
+                  -10.5,
+                  12.0,
+                  4.0,
+                  0.0
+                ],
+                "_InsuranceOffsetPos": [
+                  -3.0,
+                  12.0,
+                  1.0,
+                  0.0
+                ]
+              },
+              {
+                "_PointType": "R_B",
+                "_OffsetPos": [
+                  6.5,
+                  9.0,
+                  -7.5,
+                  0.0
+                ],
+                "_InsuranceOffsetPos": [
+                  1.5,
+                  9.0,
+                  -2.5,
+                  0.0
+                ]
+              },
+              {
+                "_PointType": "L_B",
+                "_OffsetPos": [
+                  -5.5,
+                  10.5,
+                  -6.5,
+                  0.0
+                ],
+                "_InsuranceOffsetPos": [
+                  -2.5,
+                  10.5,
+                  -3.5,
+                  0.0
+                ]
+              }
+            ]
+          },
+          {
+            "_OffsetType": "SPECIAL_ATTACK_DIVE_TARGET",
+            "_IsCheckVoxel": false,
+            "_IsCheckWall": false,
+            "_IsChangeHeightFromGround": false,
+            "_IsCheckRay": false,
+            "_IsCheckCeiling": false,
+            "_IsCheckTornade": false,
+            "_IsUseInsuranceOffsetPos": false,
+            "_OffsetPointDataArray": [
+              {
+                "_PointType": "R_F",
+                "_OffsetPos": [
+                  2.5,
+                  0.0,
+                  8.0,
+                  0.0
+                ],
+                "_InsuranceOffsetPos": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              {
+                "_PointType": "L_F",
+                "_OffsetPos": [
+                  -2.5,
+                  0.0,
+                  -8.0,
+                  0.0
+                ],
+                "_InsuranceOffsetPos": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              {
+                "_PointType": "R_B",
+                "_OffsetPos": [
+                  8.0,
+                  0.0,
+                  -2.5,
+                  0.0
+                ],
+                "_InsuranceOffsetPos": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              {
+                "_PointType": "L_B",
+                "_OffsetPos": [
+                  -8.0,
+                  0.0,
+                  2.5,
+                  0.0
+                ],
+                "_InsuranceOffsetPos": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            ]
+          },
+          {
+            "_OffsetType": "AREA_MOVE",
+            "_IsCheckVoxel": true,
+            "_IsCheckWall": false,
+            "_IsChangeHeightFromGround": true,
+            "_IsCheckRay": false,
+            "_IsCheckCeiling": false,
+            "_IsCheckTornade": false,
+            "_IsUseInsuranceOffsetPos": false,
+            "_OffsetPointDataArray": [
+              {
+                "_PointType": "R_F",
+                "_OffsetPos": [
+                  -3.0,
+                  12.0,
+                  -12.0,
+                  0.0
+                ],
+                "_InsuranceOffsetPos": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              {
+                "_PointType": "L_F",
+                "_OffsetPos": [
+                  3.0,
+                  12.0,
+                  -12.0,
+                  0.0
+                ],
+                "_InsuranceOffsetPos": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              {
+                "_PointType": "R_B",
+                "_OffsetPos": [
+                  -6.0,
+                  14.0,
+                  -20.0,
+                  0.0
+                ],
+                "_InsuranceOffsetPos": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              {
+                "_PointType": "L_B",
+                "_OffsetPos": [
+                  6.0,
+                  14.0,
+                  -20.0,
+                  0.0
+                ],
+                "_InsuranceOffsetPos": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            ]
+          },
+          {
+            "_OffsetType": "SPECIAL_ATTACK_CIRCLING_FAIL",
+            "_IsCheckVoxel": true,
+            "_IsCheckWall": false,
+            "_IsChangeHeightFromGround": true,
+            "_IsCheckRay": true,
+            "_IsCheckCeiling": true,
+            "_IsCheckTornade": true,
+            "_IsUseInsuranceOffsetPos": true,
+            "_OffsetPointDataArray": [
+              {
+                "_PointType": "R_F",
+                "_OffsetPos": [
+                  -5.0,
+                  12.0,
+                  -12.0,
+                  0.0
+                ],
+                "_InsuranceOffsetPos": [
+                  -5.0,
+                  12.0,
+                  -5.0,
+                  0.0
+                ]
+              },
+              {
+                "_PointType": "L_F",
+                "_OffsetPos": [
+                  5.0,
+                  12.0,
+                  -12.0,
+                  0.0
+                ],
+                "_InsuranceOffsetPos": [
+                  5.0,
+                  12.0,
+                  -5.0,
+                  0.0
+                ]
+              },
+              {
+                "_PointType": "R_B",
+                "_OffsetPos": [
+                  -12.0,
+                  14.0,
+                  -17.0,
+                  0.0
+                ],
+                "_InsuranceOffsetPos": [
+                  7.0,
+                  14.0,
+                  -7.0,
+                  0.0
+                ]
+              },
+              {
+                "_PointType": "L_B",
+                "_OffsetPos": [
+                  12.0,
+                  14.0,
+                  -17.0,
+                  0.0
+                ],
+                "_InsuranceOffsetPos": [
+                  -7.0,
+                  14.0,
+                  -7.0,
+                  0.0
+                ]
+              }
+            ]
+          },
+          {
+            "_OffsetType": "INDEPENDENT_ACTION",
+            "_IsCheckVoxel": true,
+            "_IsCheckWall": true,
+            "_IsChangeHeightFromGround": true,
+            "_IsCheckRay": false,
+            "_IsCheckCeiling": false,
+            "_IsCheckTornade": false,
+            "_IsUseInsuranceOffsetPos": true,
+            "_OffsetPointDataArray": [
+              {
+                "_PointType": "R_F",
+                "_OffsetPos": [
+                  -5.0,
+                  3.0,
+                  -3.0,
+                  0.0
+                ],
+                "_InsuranceOffsetPos": [
+                  -3.0,
+                  3.0,
+                  3.0,
+                  0.0
+                ]
+              },
+              {
+                "_PointType": "L_F",
+                "_OffsetPos": [
+                  5.0,
+                  3.0,
+                  -3.0,
+                  0.0
+                ],
+                "_InsuranceOffsetPos": [
+                  3.0,
+                  3.0,
+                  -3.0,
+                  0.0
+                ]
+              },
+              {
+                "_PointType": "R_B",
+                "_OffsetPos": [
+                  -8.0,
+                  3.0,
+                  -5.0,
+                  0.0
+                ],
+                "_InsuranceOffsetPos": [
+                  -3.0,
+                  3.0,
+                  -3.0,
+                  0.0
+                ]
+              },
+              {
+                "_PointType": "L_B",
+                "_OffsetPos": [
+                  8.0,
+                  3.0,
+                  -5.0,
+                  0.0
+                ],
+                "_InsuranceOffsetPos": [
+                  3.0,
+                  3.0,
+                  -3.0,
+                  0.0
+                ]
+              }
+            ]
+          }
+        ],
+        "_SpecialAttackEnableRangeXZ": 100.0,
+        "_SpecialAttackEnableRangeY": 20.0,
+        "_SpecialAttackWallCheckRange": 3.0,
+        "_SpecialAttackWallMoveLen": 3.0,
+        "_SpecialAttackCirclingBlendOffset": [
+          10.956942,
+          15.5787945,
+          -16.129786,
+          0.0
+        ],
+        "_SpecialAttackAreaDataArray": [
+          {
+            "_AreaNo": 1,
+            "_EnableAreaDataArray": [
+              {
+                "_Direction": [
+                  -0.9271838,
+                  0.0,
+                  -0.37460673,
+                  0.0
+                ],
+                "_Angle": -112.0,
+                "_Area": {
+                  "center": [
+                    0.93358046,
+                    0.0,
+                    0.35836792,
+                    0.0
+                  ],
+                  "half_extents": [
+                    0.0,
+                    1.0,
+                    0.0,
+                    0.0
+                  ],
+                  "orientation": [
+                    [
+                      -0.35836792,
+                      0.0,
+                      0.93358046,
+                      0.0
+                    ],
+                    [
+                      164.0796,
+                      -131.5957,
+                      -409.92877,
+                      1.0
+                    ],
+                    [
+                      32.667313,
+                      19.251274,
+                      41.073215,
+                      0.0
+                    ]
+                  ]
+                },
+                "_Pos": [
+                  214.2937,
+                  -110.4561,
+                  -393.91864,
+                  0.0
+                ],
+                "_AreaCenterPos": [
+                  175.26884,
+                  -130.45874,
+                  -410.45435,
+                  0.0
+                ],
+                "_InsurancePosArray": []
+              }
+            ]
+          },
+          {
+            "_AreaNo": 2,
+            "_EnableAreaDataArray": []
+          },
+          {
+            "_AreaNo": 3,
+            "_EnableAreaDataArray": [
+              {
+                "_Direction": [
+                  -0.19080903,
+                  0.0,
+                  0.9816273,
+                  0.0
+                ],
+                "_Angle": -11.0,
+                "_Area": {
+                  "center": [
+                    0.9816272,
+                    0.0,
+                    0.19080883,
+                    0.0
+                  ],
+                  "half_extents": [
+                    0.0,
+                    1.0,
+                    0.0,
+                    0.0
+                  ],
+                  "orientation": [
+                    [
+                      -0.19080883,
+                      0.0,
+                      0.9816272,
+                      0.0
+                    ],
+                    [
+                      230.87222,
+                      -113.00092,
+                      -106.926575,
+                      1.0
+                    ],
+                    [
+                      52.82484,
+                      19.0,
+                      34.62694,
+                      0.0
+                    ]
+                  ]
+                },
+                "_Pos": [
+                  248.71664,
+                  -89.820526,
+                  -164.26672,
+                  0.0
+                ],
+                "_AreaCenterPos": [
+                  237.59207,
+                  -109.84357,
+                  -119.43558,
+                  0.0
+                ],
+                "_InsurancePosArray": []
+              },
+              {
+                "_Direction": [
+                  0.121869355,
+                  0.0,
+                  0.99254614,
+                  0.0
+                ],
+                "_Angle": 7.0,
+                "_Area": {
+                  "center": [
+                    0.997564,
+                    0.0,
+                    -0.06975691,
+                    0.0
+                  ],
+                  "half_extents": [
+                    0.0,
+                    1.0,
+                    0.0,
+                    0.0
+                  ],
+                  "orientation": [
+                    [
+                      0.06975691,
+                      0.0,
+                      0.997564,
+                      0.0
+                    ],
+                    [
+                      333.5123,
+                      -118.07239,
+                      -149.3799,
+                      1.0
+                    ],
+                    [
+                      57.82484,
+                      19.0,
+                      34.03558,
+                      0.0
+                    ]
+                  ]
+                },
+                "_Pos": [
+                  323.09683,
+                  -96.38261,
+                  -208.86102,
+                  0.0
+                ],
+                "_AreaCenterPos": [
+                  327.2124,
+                  -116.41648,
+                  -154.82715,
+                  0.0
+                ],
+                "_InsurancePosArray": []
+              }
+            ]
+          },
+          {
+            "_AreaNo": 4,
+            "_EnableAreaDataArray": [
+              {
+                "_Direction": [
+                  0.4694716,
+                  0.0,
+                  0.88294756,
+                  0.0
+                ],
+                "_Angle": 28.0,
+                "_Area": {
+                  "center": [
+                    0.87461966,
+                    0.0,
+                    -0.48480967,
+                    0.0
+                  ],
+                  "half_extents": [
+                    -0.0,
+                    1.0,
+                    0.0,
+                    0.0
+                  ],
+                  "orientation": [
+                    [
+                      0.48480967,
+                      0.0,
+                      0.87461966,
+                      0.0
+                    ],
+                    [
+                      521.1475,
+                      -62.14853,
+                      -217.1127,
+                      1.0
+                    ],
+                    [
+                      39.216606,
+                      17.278776,
+                      27.118187,
+                      0.0
+                    ]
+                  ]
+                },
+                "_Pos": [
+                  498.60333,
+                  -47.52722,
+                  -263.8144,
+                  0.0
+                ],
+                "_AreaCenterPos": [
+                  518.95496,
+                  -69.91123,
+                  -227.38461,
+                  0.0
+                ],
+                "_InsurancePosArray": []
+              }
+            ]
+          },
+          {
+            "_AreaNo": 5,
+            "_EnableAreaDataArray": []
+          },
+          {
+            "_AreaNo": 8,
+            "_EnableAreaDataArray": [
+              {
+                "_Direction": [
+                  -0.8571673,
+                  0.0,
+                  -0.5150382,
+                  0.0
+                ],
+                "_Angle": -121.0,
+                "_Area": {
+                  "center": [
+                    0.819152,
+                    0.0,
+                    0.5735765,
+                    0.0
+                  ],
+                  "half_extents": [
+                    0.0,
+                    1.0,
+                    0.0,
+                    0.0
+                  ],
+                  "orientation": [
+                    [
+                      -0.5735765,
+                      0.0,
+                      0.819152,
+                      0.0
+                    ],
+                    [
+                      23.738827,
+                      -18.949657,
+                      -268.39633,
+                      1.0
+                    ],
+                    [
+                      38.270515,
+                      18.061008,
+                      51.050686,
+                      0.0
+                    ]
+                  ]
+                },
+                "_Pos": [
+                  79.33043,
+                  -5.631749,
+                  -235.15178,
+                  0.0
+                ],
+                "_AreaCenterPos": [
+                  48.556736,
+                  -26.388138,
+                  -258.39044,
+                  0.0
+                ],
+                "_InsurancePosArray": []
+              }
+            ]
+          },
+          {
+            "_AreaNo": 9,
+            "_EnableAreaDataArray": []
+          }
+        ],
+        "_SpecialAttackCirclingCheckDot_Current": 0.2,
+        "_SpecialAttackCirclingCheckDot_Start": 0.2,
+        "_SpecialAttackCirclingCheckDistance": 20.0,
+        "RushRayCheckYStart": 0.5,
+        "RushRayCheckYEnd": -30.0,
+        "RushAdjustHeightScale1": 0.0,
+        "RushMaxChangeHeightSpeed": 100.0,
+        "_DetectRange_Tornado": 20.0,
+        "_DetectRange_LargeTornado": 25.0,
+        "_AreaMoveStartDataArray": [
+          {
+            "_CurrentAreaNo": 1,
+            "_TargetAreaNo": 2,
+            "_AreaMoveStartPointDataArray": [
+              {
+                "_Direction": [
+                  0.8571673,
+                  0.0,
+                  0.5150381,
+                  0.0
+                ],
+                "_Angle": 59.0,
+                "_Pos": [
+                  210.7921,
+                  -136.92554,
+                  -429.21646,
+                  0.0
+                ]
+              },
+              {
+                "_Direction": [
+                  0.69465834,
+                  0.0,
+                  0.71933985,
+                  0.0
+                ],
+                "_Angle": 44.0,
+                "_Pos": [
+                  181.29608,
+                  -131.16898,
+                  -369.62076,
+                  0.0
+                ]
+              }
+            ]
+          },
+          {
+            "_CurrentAreaNo": 1,
+            "_TargetAreaNo": 3,
+            "_AreaMoveStartPointDataArray": [
+              {
+                "_Direction": [
+                  0.6560591,
+                  0.0,
+                  0.7547096,
+                  0.0
+                ],
+                "_Angle": 41.0,
+                "_Pos": [
+                  181.43051,
+                  -131.2696,
+                  -373.40015,
+                  0.0
+                ]
+              }
+            ]
+          },
+          {
+            "_CurrentAreaNo": 2,
+            "_TargetAreaNo": 1,
+            "_AreaMoveStartPointDataArray": [
+              {
+                "_Direction": [
+                  -0.8386706,
+                  0.0,
+                  -0.5446391,
+                  0.0
+                ],
+                "_Angle": -123.0,
+                "_Pos": [
+                  292.22812,
+                  -193.53632,
+                  -305.30716,
+                  0.0
+                ]
+              }
+            ]
+          },
+          {
+            "_CurrentAreaNo": 2,
+            "_TargetAreaNo": 3,
+            "_AreaMoveStartPointDataArray": [
+              {
+                "_Direction": [
+                  0.9612617,
+                  0.0,
+                  0.27563733,
+                  0.0
+                ],
+                "_Angle": 74.0,
+                "_Pos": [
+                  322.59247,
+                  -193.1316,
+                  -308.09128,
+                  0.0
+                ]
+              }
+            ]
+          },
+          {
+            "_CurrentAreaNo": 3,
+            "_TargetAreaNo": 1,
+            "_AreaMoveStartPointDataArray": [
+              {
+                "_Direction": [
+                  -0.46947163,
+                  0.0,
+                  -0.8829477,
+                  0.0
+                ],
+                "_Angle": -152.0,
+                "_Pos": [
+                  288.27646,
+                  -119.915115,
+                  -197.60281,
+                  0.0
+                ]
+              }
+            ]
+          },
+          {
+            "_CurrentAreaNo": 3,
+            "_TargetAreaNo": 2,
+            "_AreaMoveStartPointDataArray": [
+              {
+                "_Direction": [
+                  -0.034899626,
+                  0.0,
+                  -0.99939084,
+                  0.0
+                ],
+                "_Angle": 182.0,
+                "_Pos": [
+                  359.1636,
+                  -118.91056,
+                  -206.62889,
+                  0.0
+                ]
+              },
+              {
+                "_Direction": [
+                  -0.54463935,
+                  0.0,
+                  -0.8386704,
+                  0.0
+                ],
+                "_Angle": 213.0,
+                "_Pos": [
+                  287.53995,
+                  -120.23758,
+                  -198.727,
+                  0.0
+                ]
+              }
+            ]
+          },
+          {
+            "_CurrentAreaNo": 3,
+            "_TargetAreaNo": 4,
+            "_AreaMoveStartPointDataArray": [
+              {
+                "_Direction": [
+                  0.9743701,
+                  0.0,
+                  -0.22495106,
+                  0.0
+                ],
+                "_Angle": 103.0,
+                "_Pos": [
+                  462.93546,
+                  -106.38933,
+                  -160.97456,
+                  0.0
+                ]
+              },
+              {
+                "_Direction": [
+                  0.96592575,
+                  0.0,
+                  -0.25881934,
+                  0.0
+                ],
+                "_Angle": 105.0,
+                "_Pos": [
+                  389.12524,
+                  -113.11537,
+                  -152.34477,
+                  0.0
+                ]
+              }
+            ]
+          },
+          {
+            "_CurrentAreaNo": 3,
+            "_TargetAreaNo": 8,
+            "_AreaMoveStartPointDataArray": [
+              {
+                "_Direction": [
+                  -0.7071068,
+                  0.0,
+                  -0.70710677,
+                  0.0
+                ],
+                "_Angle": -135.0,
+                "_Pos": [
+                  217.27908,
+                  -109.98135,
+                  -155.70401,
+                  0.0
+                ]
+              }
+            ]
+          },
+          {
+            "_CurrentAreaNo": 3,
+            "_TargetAreaNo": 9,
+            "_AreaMoveStartPointDataArray": [
+              {
+                "_Direction": [
+                  -0.9975641,
+                  0.0,
+                  0.06975645,
+                  0.0
+                ],
+                "_Angle": -86.0,
+                "_Pos": [
+                  185.4938,
+                  -106.18316,
+                  -135.5233,
+                  0.0
+                ]
+              }
+            ]
+          },
+          {
+            "_CurrentAreaNo": 4,
+            "_TargetAreaNo": 3,
+            "_AreaMoveStartPointDataArray": [
+              {
+                "_Direction": [
+                  -0.94551873,
+                  0.0,
+                  0.32556805,
+                  0.0
+                ],
+                "_Angle": -71.0,
+                "_Pos": [
+                  495.4883,
+                  -73.17091,
+                  -207.01685,
+                  0.0
+                ]
+              }
+            ]
+          },
+          {
+            "_CurrentAreaNo": 8,
+            "_TargetAreaNo": 1,
+            "_AreaMoveStartPointDataArray": [
+              {
+                "_Direction": [
+                  0.6946586,
+                  0.0,
+                  -0.7193396,
+                  0.0
+                ],
+                "_Angle": -224.0,
+                "_Pos": [
+                  72.22384,
+                  -23.551243,
+                  -293.93527,
+                  0.0
+                ]
+              }
+            ]
+          },
+          {
+            "_CurrentAreaNo": 8,
+            "_TargetAreaNo": 2,
+            "_AreaMoveStartPointDataArray": [
+              {
+                "_Direction": [
+                  0.9902681,
+                  0.0,
+                  0.13917309,
+                  0.0
+                ],
+                "_Angle": 82.0,
+                "_Pos": [
+                  88.14844,
+                  -23.224586,
+                  -260.93738,
+                  0.0
+                ]
+              }
+            ]
+          },
+          {
+            "_CurrentAreaNo": 8,
+            "_TargetAreaNo": 3,
+            "_AreaMoveStartPointDataArray": [
+              {
+                "_Direction": [
+                  0.75470966,
+                  0.0,
+                  0.656059,
+                  0.0
+                ],
+                "_Angle": 49.0,
+                "_Pos": [
+                  40.767384,
+                  -28.934067,
+                  -236.14053,
+                  0.0
+                ]
+              }
+            ]
+          },
+          {
+            "_CurrentAreaNo": 8,
+            "_TargetAreaNo": 9,
+            "_AreaMoveStartPointDataArray": [
+              {
+                "_Direction": [
+                  -0.2419219,
+                  0.0,
+                  0.9702957,
+                  0.0
+                ],
+                "_Angle": -14.0,
+                "_Pos": [
+                  -6.373666,
+                  -30.471024,
+                  -230.00558,
+                  0.0
+                ]
+              }
+            ]
+          },
+          {
+            "_CurrentAreaNo": 9,
+            "_TargetAreaNo": 3,
+            "_AreaMoveStartPointDataArray": [
+              {
+                "_Direction": [
+                  0.9135455,
+                  0.0,
+                  -0.4067366,
+                  0.0
+                ],
+                "_Angle": -246.0,
+                "_Pos": [
+                  49.904007,
+                  -38.000546,
+                  -6.401205,
+                  0.0
+                ]
+              }
+            ]
+          }
+        ],
+        "_MobAreaMoveStartTimeSec": 0.5,
+        "_MobOnlyHpLeaveHomeAreaNo": 3,
+        "_FixedRouteOffsetRateDataArray": [
+          {
+            "_PointType": "R_F",
+            "_RateH": 0.5,
+            "_RateW": 0.5
+          },
+          {
+            "_PointType": "L_F",
+            "_RateH": 0.5,
+            "_RateW": -0.5
+          },
+          {
+            "_PointType": "R_B",
+            "_RateH": 1.0,
+            "_RateW": 1.0
+          },
+          {
+            "_PointType": "L_B",
+            "_RateH": 1.0,
+            "_RateW": -1.0
+          }
+        ],
+        "_StoryTargetIdDataArray": [
+          {
+            "_StoryTargetID": 101,
+            "_AreaMoveOffsetPos": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "_AreaMoveOffsetPosCutScene": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "_StoryTargetID": 0,
+            "_AreaMoveOffsetPos": [
+              -10.0,
+              10.0,
+              -10.0,
+              0.0
+            ],
+            "_AreaMoveOffsetPosCutScene": [
+              -5.0,
+              8.0,
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "_StoryTargetID": 1,
+            "_AreaMoveOffsetPos": [
+              -6.0,
+              8.0,
+              -6.0,
+              0.0
+            ],
+            "_AreaMoveOffsetPosCutScene": [
+              -6.0,
+              2.0,
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "_StoryTargetID": 2,
+            "_AreaMoveOffsetPos": [
+              10.0,
+              10.0,
+              -10.0,
+              0.0
+            ],
+            "_AreaMoveOffsetPosCutScene": [
+              5.0,
+              8.0,
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "_StoryTargetID": 3,
+            "_AreaMoveOffsetPos": [
+              6.0,
+              8.0,
+              -6.0,
+              0.0
+            ],
+            "_AreaMoveOffsetPosCutScene": [
+              6.0,
+              2.0,
+              0.0,
+              0.0
+            ]
+          }
+        ],
+        "_StoryFixedRouteDataArray_First": [
+          {
+            "_StartIndex": -1,
+            "_CatchActionStartIndex": -1,
+            "_CatchPosIndex": -1,
+            "_CatchReleaseActionStartIndex": 2,
+            "_CatchReleasePosIndex": 3,
+            "_CatchReleaseRotY": -107.0,
+            "_TargetAreaNo": 1,
+            "_IsAfterCutScene": true
+          },
+          {
+            "_StartIndex": 0,
+            "_CatchActionStartIndex": 1,
+            "_CatchPosIndex": 2,
+            "_CatchReleaseActionStartIndex": 8,
+            "_CatchReleasePosIndex": 9,
+            "_CatchReleaseRotY": 77.0,
+            "_TargetAreaNo": 3,
+            "_IsAfterCutScene": false
+          },
+          {
+            "_StartIndex": 0,
+            "_CatchActionStartIndex": 1,
+            "_CatchPosIndex": 2,
+            "_CatchReleaseActionStartIndex": 7,
+            "_CatchReleasePosIndex": 8,
+            "_CatchReleaseRotY": -14.0,
+            "_TargetAreaNo": 4,
+            "_IsAfterCutScene": false
+          }
+        ],
+        "_StoryFixedRouteDataArray": [
+          {
+            "_StartIndex": 0,
+            "_CatchActionStartIndex": 1,
+            "_CatchPosIndex": 2,
+            "_CatchReleaseActionStartIndex": 7,
+            "_CatchReleasePosIndex": 8,
+            "_CatchReleaseRotY": -107.0,
+            "_TargetAreaNo": 1,
+            "_IsAfterCutScene": false
+          },
+          {
+            "_StartIndex": 0,
+            "_CatchActionStartIndex": 1,
+            "_CatchPosIndex": 2,
+            "_CatchReleaseActionStartIndex": 8,
+            "_CatchReleasePosIndex": 9,
+            "_CatchReleaseRotY": -14.0,
+            "_TargetAreaNo": 4,
+            "_IsAfterCutScene": false
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "version": 12,
+  "hash1": 17254449763999748812,
+  "hash2": 14829735430164339081,
+  "userdata": [
+    {
+      "hash": 3372011198,
+      "crc": 3452816845,
+      "path": "GameDesign/Mission/Mission001040/_PointGraph/MotionPack/Ms001040_Act_04_MotionPack.user"
+    }
+  ],
+  "points": [
+    {
+      "a": [
+        -749.0947,
+        57.248,
+        756.6964,
+        0.0
+      ],
+      "b": [
+        -749.0947,
+        57.248,
+        756.6964,
+        0.0
+      ],
+      "c": [
+        0,
+        -1,
+        -1,
+        0
+      ]
+    }
+  ],
+  "graph": [],
+  "nodes": [
+    {
+      "v0": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "LocalPosition": [
+        -749.0947,
+        57.248,
+        756.6964,
+        0.0
+      ],
+      "Attributes": 0,
+      "STRUCT__DegY__HasValue": true,
+      "STRUCT__DegY__Value": -170.0,
+      "_MoveType": "WALK",
+      "_MoveBlendRate": 0.5,
+      "_DisableNavigation": false,
+      "_DisableAvoid": false,
+      "STRUCT__Reach__HasValue": false,
+      "STRUCT__Reach__Value": 0.0,
+      "_MaskGestureTagBit": 0,
+      "_ConditionData": {},
+      "_Param": {
+        "_LoopType": "MS_FLAG",
+        "_WaitTime": 2.0,
+        "_MissionID": "MISSION_001040",
+        "_FlagIndex": 31,
+        "_LoopCount": 1,
+        "_HideModel": false,
+        "_ActionSelector": {
+          "_Category": -46611132,
+          "_ActionID": -893812608,
+          "_UseVariation": false,
+          "_Variation": -663541696
+        }
+      }
+    },
+    {
+      "_MotionPack": {
+        "index": 1,
+        "type": "app.user_data.NpcMotionPack_Base",
+        "path": "GameDesign/Mission/Mission001040/_PointGraph/MotionPack/Ms001040_Act_04_MotionPack.user"
+      },
+      "_MotionPack_Sub": {},
+      "_HoldMotionPackSelector": {
+        "_Category": 923327552,
+        "_HoldMotionPackID": -638524608
+      },
+      "_FollowParam": {
+        "_TargetNpc": "INVALID",
+        "_DefaultSpeedLv": "WALK",
+        "_MoveTypeDests": [],
+        "_StopAngle": 0.0
+      },
+      "_MaskGestureTagBit": 0,
+      "_DisableMoveStartAccent": false,
+      "_IsLoop": false,
+      "_IsFinishIdle": true,
+      "_IsFinishAction": true,
+      "_ActionSelector": {
+        "_Category": 0,
+        "_ActionID": 1116084352,
+        "_UseVariation": false,
+        "_Variation": -663541696
+      }
+    }
+  ]
+}

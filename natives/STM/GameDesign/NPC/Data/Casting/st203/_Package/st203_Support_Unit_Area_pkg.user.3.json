@@ -1,0 +1,180 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 3955274629,
+      "name": "GameDesign/NPC/Data/Casting/st203/Support_Unit_Area/JyuAru_st203_Support_Unit_Area_Leader_Daytime.user"
+    },
+    {
+      "hash": 3955274629,
+      "name": "GameDesign/NPC/Data/Casting/st203/Support_Unit_Area/JyuAru_st203_Support_Unit_Area_Rescue_Daytime.user"
+    },
+    {
+      "hash": 3955274629,
+      "name": "GameDesign/NPC/Data/Casting/st203/Support_Unit_Area/JyuAru_st203_Support_Unit_Area_Rescue_Nighttime.user"
+    },
+    {
+      "hash": 3955274629,
+      "name": "GameDesign/NPC/Data/Casting/st203/Support_Unit_Area/JyuAru_st203_Support_Unit_Area_Dragon_Keeper_Daytime.user"
+    },
+    {
+      "hash": 3955274629,
+      "name": "GameDesign/NPC/Data/Casting/st203/Support_Unit_Area/JyuAru_st203_Support_Unit_Area_Dragon_Keeper_Nighttime.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_DataList": [
+        {
+          "_IsTaskAsset": true,
+          "_TaskAsset": {
+            "index": 1,
+            "type": "app.user_data.NpcTaskData",
+            "path": "GameDesign/NPC/Data/Casting/st203/Support_Unit_Area/JyuAru_st203_Support_Unit_Area_Leader_Daytime.user"
+          },
+          "_CombiAsset": {},
+          "_TargetFixed": {
+            "_FixedID": 1156777344
+          },
+          "_EnvironmentBit": {
+            "_Ruin": true,
+            "_BeforeAbnormal": true,
+            "_Abnormal": true,
+            "_AfterAbnormal": true,
+            "_Fertility": true
+          },
+          "_Schedule": "NONE",
+          "_RandomWeight": -1,
+          "_ActionTime": {
+            "start": 0.0,
+            "end": 0.0
+          },
+          "_IsOnceDay": false,
+          "_MediatorKey_Place": "INVALID"
+        },
+        {
+          "_IsTaskAsset": true,
+          "_TaskAsset": {
+            "index": 7,
+            "type": "app.user_data.NpcTaskData",
+            "path": "GameDesign/NPC/Data/Casting/st203/Support_Unit_Area/JyuAru_st203_Support_Unit_Area_Rescue_Daytime.user"
+          },
+          "_CombiAsset": {},
+          "_TargetFixed": {
+            "_FixedID": 119017232
+          },
+          "_EnvironmentBit": {
+            "_Ruin": true,
+            "_BeforeAbnormal": true,
+            "_Abnormal": true,
+            "_AfterAbnormal": true,
+            "_Fertility": true
+          },
+          "_Schedule": "DAYTIME",
+          "_RandomWeight": -1,
+          "_ActionTime": {
+            "start": 0.0,
+            "end": 0.0
+          },
+          "_IsOnceDay": false,
+          "_MediatorKey_Place": "INVALID"
+        },
+        {
+          "_IsTaskAsset": true,
+          "_TaskAsset": {
+            "index": 11,
+            "type": "app.user_data.NpcTaskData",
+            "path": "GameDesign/NPC/Data/Casting/st203/Support_Unit_Area/JyuAru_st203_Support_Unit_Area_Rescue_Nighttime.user"
+          },
+          "_CombiAsset": {},
+          "_TargetFixed": {
+            "_FixedID": 119017232
+          },
+          "_EnvironmentBit": {
+            "_Ruin": true,
+            "_BeforeAbnormal": true,
+            "_Abnormal": true,
+            "_AfterAbnormal": true,
+            "_Fertility": true
+          },
+          "_Schedule": "NIGHT",
+          "_RandomWeight": -1,
+          "_ActionTime": {
+            "start": 0.0,
+            "end": 0.0
+          },
+          "_IsOnceDay": false,
+          "_MediatorKey_Place": "INVALID"
+        },
+        {
+          "_IsTaskAsset": true,
+          "_TaskAsset": {
+            "index": 14,
+            "type": "app.user_data.NpcTaskData",
+            "path": "GameDesign/NPC/Data/Casting/st203/Support_Unit_Area/JyuAru_st203_Support_Unit_Area_Dragon_Keeper_Daytime.user"
+          },
+          "_CombiAsset": {},
+          "_TargetFixed": {
+            "_FixedID": -1149261952
+          },
+          "_EnvironmentBit": {
+            "_Ruin": true,
+            "_BeforeAbnormal": true,
+            "_Abnormal": true,
+            "_AfterAbnormal": true,
+            "_Fertility": true
+          },
+          "_Schedule": "DAYTIME",
+          "_RandomWeight": -1,
+          "_ActionTime": {
+            "start": 0.0,
+            "end": 0.0
+          },
+          "_IsOnceDay": false,
+          "_MediatorKey_Place": "INVALID"
+        },
+        {
+          "_IsTaskAsset": true,
+          "_TaskAsset": {
+            "index": 17,
+            "type": "app.user_data.NpcTaskData",
+            "path": "GameDesign/NPC/Data/Casting/st203/Support_Unit_Area/JyuAru_st203_Support_Unit_Area_Dragon_Keeper_Nighttime.user"
+          },
+          "_CombiAsset": {},
+          "_TargetFixed": {
+            "_FixedID": -1149261952
+          },
+          "_EnvironmentBit": {
+            "_Ruin": true,
+            "_BeforeAbnormal": true,
+            "_Abnormal": true,
+            "_AfterAbnormal": true,
+            "_Fertility": true
+          },
+          "_Schedule": "NIGHT",
+          "_RandomWeight": -1,
+          "_ActionTime": {
+            "start": 0.0,
+            "end": 0.0
+          },
+          "_IsOnceDay": false,
+          "_MediatorKey_Place": "INVALID"
+        }
+      ],
+      "_SettingData": {
+        "_TargetList": [
+          {
+            "_FixedID": 1156777344
+          },
+          {
+            "_FixedID": 119017232
+          },
+          {
+            "_FixedID": -1149261952
+          }
+        ],
+        "_Priority": -1
+      }
+    }
+  ]
+}

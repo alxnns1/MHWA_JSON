@@ -1,0 +1,112 @@
+{
+  "resource_names": [
+    "GameDesign/NPC/_Prefab/Global/NpcCombinationManager.pfb",
+    "GameDesign/NPC/_Prefab/Global/NpcFormationManager.pfb",
+    "GameDesign/NPC/_Prefab/PointGraph/NpcRoutePointData.pfb",
+    "GameDesign/NPC/_Prefab/PointGraph/NpcLinearActData.pfb",
+    "GameDesign/NPC/_Prefab/Global/NpcWorldAnalyzer.pfb",
+    "GameDesign/NPC/CommonData/Collision/NpcTalkCollider.pfb"
+  ],
+  "children": [
+    {
+      "hash": 1206750709,
+      "name": "GameDesign/NPC/Data/GroupAIEvent/_Setting/_NpcGroupAIManagerPackages.user"
+    },
+    {
+      "hash": 3191415268,
+      "name": "GameDesign/NPC/Data/FieldUnit/_Package/_NpcFieldUnitManagerPackages.user"
+    },
+    {
+      "hash": 1345480827,
+      "name": "GameDesign/NPC/Data/AIGoaTree/_Package/AIGoaTreePackages.user"
+    },
+    {
+      "hash": 1345480827,
+      "name": "GameDesign/NPC/Data/AIGoaTree/_Package/AIGoaTreePackages_Alone.user"
+    },
+    {
+      "hash": 887963973,
+      "name": "@GameDesign/NPC/CommonData/Culling/NpcProcessCullingData.user"
+    },
+    {
+      "hash": 3213453475,
+      "name": "GameDesign/NPC/Partner/CommonData/Desire/DesireCategoryPackages.user"
+    },
+    {
+      "hash": 766808711,
+      "name": "GameDesign/NPC/Partner/CommonData/SituationSpeech/NpcSpeechSubCategoryPackages.user"
+    },
+    {
+      "hash": 3249953129,
+      "name": "GameDesign/NPC/Partner/CommonData/SituationSpeech/NpcSpeechExCategoryPackages.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_GroupAIManagerPackages": {
+        "index": 1,
+        "type": "app.user_data.NpcGroupAIManagerPackages",
+        "path": "GameDesign/NPC/Data/GroupAIEvent/_Setting/_NpcGroupAIManagerPackages.user"
+      },
+      "_FieldUnitManagerPackages": {
+        "index": 2,
+        "type": "app.user_data.NpcFieldUnitManagerPackages",
+        "path": "GameDesign/NPC/Data/FieldUnit/_Package/_NpcFieldUnitManagerPackages.user"
+      },
+      "_CombiMgrPrefab": {
+        "Standby": true,
+        "Path": "GameDesign/NPC/_Prefab/Global/NpcCombinationManager.pfb"
+      },
+      "_FormationManagerPrefab": {
+        "Standby": true,
+        "Path": "GameDesign/NPC/_Prefab/Global/NpcFormationManager.pfb"
+      },
+      "_RoutePointDataPrefab": {
+        "Standby": true,
+        "Path": "GameDesign/NPC/_Prefab/PointGraph/NpcRoutePointData.pfb"
+      },
+      "_LinearActPrefab": {
+        "Standby": true,
+        "Path": "GameDesign/NPC/_Prefab/PointGraph/NpcLinearActData.pfb"
+      },
+      "_WorldAnalyzerPrefab": {
+        "Standby": true,
+        "Path": "GameDesign/NPC/_Prefab/Global/NpcWorldAnalyzer.pfb"
+      },
+      "_AIThinkPackages": {
+        "index": 8,
+        "type": "app.user_data.NpcAIThinkPackages",
+        "path": "GameDesign/NPC/Data/AIGoaTree/_Package/AIGoaTreePackages.user"
+      },
+      "_AIThinkPackages_Alone": {
+        "index": 9,
+        "type": "app.user_data.NpcAIThinkPackages",
+        "path": "GameDesign/NPC/Data/AIGoaTree/_Package/AIGoaTreePackages_Alone.user"
+      },
+      "_ProcessCullingData": {
+        "index": 10,
+        "type": "app.user_data.NpcProcessCullingData",
+        "path": "@GameDesign/NPC/CommonData/Culling/NpcProcessCullingData.user"
+      },
+      "_TalkCollsionPrefab": {
+        "Standby": true,
+        "Path": "GameDesign/NPC/CommonData/Collision/NpcTalkCollider.pfb"
+      },
+      "_DesireCategoryPackages": {
+        "index": 12,
+        "type": "app.user_data.NpcDesireCategoryPackages",
+        "path": "GameDesign/NPC/Partner/CommonData/Desire/DesireCategoryPackages.user"
+      },
+      "_SpeechSubCategoryPackages": {
+        "index": 13,
+        "type": "app.user_data.NpcSpeechSubCategoryPackages",
+        "path": "GameDesign/NPC/Partner/CommonData/SituationSpeech/NpcSpeechSubCategoryPackages.user"
+      },
+      "_SpeechExCategoryPackages": {
+        "index": 14,
+        "type": "app.user_data.NpcSpeechExCategoryPackages",
+        "path": "GameDesign/NPC/Partner/CommonData/SituationSpeech/NpcSpeechExCategoryPackages.user"
+      }
+    }
+  ]
+}

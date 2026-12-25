@@ -1,0 +1,200 @@
+{
+  "version": 38,
+  "header": {
+    "magic": [
+      82,
+      67,
+      79,
+      76
+    ],
+    "group_count": 2,
+    "user_data_count": 2,
+    "unknown_count": 1,
+    "request_set_count": 2,
+    "max_request_set_id": 1,
+    "ignore_tag_count": 0,
+    "auto_generate_joint_count": 0,
+    "user_data_size": 264,
+    "status": 0,
+    "resource_info_count": 0,
+    "user_data_info_count": 0,
+    "groups_offset": 112,
+    "data_offset": 592,
+    "request_set_offset": 864,
+    "ignore_tag_offset": 992,
+    "auto_generate_joint_offset": 992,
+    "resource_info_table": 992,
+    "user_data_info_table": 992
+  },
+  "groups": [
+    {
+      "info": {
+        "guid": "878324ee-fe53-4f9e-96fe-a13da406e237",
+        "name": "",
+        "name_hash": 2376776116,
+        "shape_count": 1,
+        "mirror_shape_count": 0,
+        "mask_guid_count": 1,
+        "shapes_offset": 272,
+        "layer_index": 0,
+        "mask_bits": 0,
+        "mask_guid_offset": 960,
+        "layer_guid": "123410c1-64cd-43db-8eb2-805eae619318",
+        "mask_guids": [
+          "db1ae534-4b20-4ebd-aa18-1dabb357ad33"
+        ]
+      },
+      "shapes": [
+        {
+          "info": {
+            "guid": "d8de4298-1eb9-4b1d-8666-fc9ccc6b1448",
+            "name": "",
+            "name_hash": 1518458055,
+            "status": 0,
+            "layer_index": 0,
+            "attribute": -1,
+            "skip_id_bits": 0,
+            "shape_type": 1,
+            "ignore_tag_bits": 0,
+            "primary_joint_name": "",
+            "secondary_joint_name": "",
+            "primary_joint_name_hash": 2180083513,
+            "secondary_joint_name_hash": 2180083513
+          },
+          "data": {
+            "kind": "sphere",
+            "center": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "radius": 1.5
+          }
+        }
+      ],
+      "mirror_shapes": []
+    },
+    {
+      "info": {
+        "guid": "8e854ee8-eb7b-459d-b591-81258d7f6bd0",
+        "name": "",
+        "name_hash": 1122400742,
+        "shape_count": 1,
+        "mirror_shape_count": 0,
+        "mask_guid_count": 1,
+        "shapes_offset": 432,
+        "layer_index": 0,
+        "mask_bits": 0,
+        "mask_guid_offset": 960,
+        "layer_guid": "123410c1-64cd-43db-8eb2-805eae619318",
+        "mask_guids": [
+          "db1ae534-4b20-4ebd-aa18-1dabb357ad33"
+        ]
+      },
+      "shapes": [
+        {
+          "info": {
+            "guid": "3feb5e51-7257-49d8-ba3c-6ad724d5863e",
+            "name": "",
+            "name_hash": 1518458055,
+            "status": 0,
+            "layer_index": 0,
+            "attribute": -1,
+            "skip_id_bits": 0,
+            "shape_type": 1,
+            "ignore_tag_bits": 0,
+            "primary_joint_name": "",
+            "secondary_joint_name": "",
+            "primary_joint_name_hash": 2180083513,
+            "secondary_joint_name_hash": 2180083513
+          },
+          "data": {
+            "kind": "sphere",
+            "center": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "radius": 0.1
+          }
+        }
+      ],
+      "mirror_shapes": []
+    }
+  ],
+  "request_sets": [
+    {
+      "info": {
+        "id": 0,
+        "id_raw": 0,
+        "group_index": 0,
+        "request_set_user_data_index": 0,
+        "group_user_data_index_start": 1,
+        "request_set_index": 0,
+        "status": 0,
+        "name": "",
+        "name_hash": 977748848,
+        "key_name": "",
+        "key_hash": 2376776116
+      },
+      "shape_guids": []
+    },
+    {
+      "info": {
+        "id": 1,
+        "id_raw": 1,
+        "group_index": 1,
+        "request_set_user_data_index": 2,
+        "group_user_data_index_start": 3,
+        "request_set_index": 1,
+        "status": 0,
+        "name": "",
+        "name_hash": 954854356,
+        "key_name": "",
+        "key_hash": 1122400742
+      },
+      "shape_guids": []
+    }
+  ],
+  "ignore_tags": [],
+  "auto_generate_joints": [],
+  "resource_infos": [],
+  "rsz": [
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 0,
+      "_HitType": "POS_ONLY",
+      "_OwnRangeDegree": 0.0,
+      "STRUCT__OwnRangeDegreeRiding__HasValue": false,
+      "STRUCT__OwnRangeDegreeRiding__Value": 0.0,
+      "_TargetRangeDegree": 0.0,
+      "_UniqueIndex": "NONE",
+      "_FreeInt": 0,
+      "_FreeFloat": 0.0
+    },
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 0
+    },
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 1,
+      "_HitType": "POS_ONLY",
+      "_OwnRangeDegree": 0.0,
+      "STRUCT__OwnRangeDegreeRiding__HasValue": false,
+      "STRUCT__OwnRangeDegreeRiding__Value": 0.0,
+      "_TargetRangeDegree": 0.0,
+      "_UniqueIndex": "NONE",
+      "_FreeInt": 0,
+      "_FreeFloat": 0.0
+    },
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 1
+    }
+  ]
+}

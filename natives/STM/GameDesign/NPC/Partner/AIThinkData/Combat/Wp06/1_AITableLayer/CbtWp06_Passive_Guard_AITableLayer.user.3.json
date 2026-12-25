@@ -1,0 +1,72 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 2297270106,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Combat/Wp06/1_AITableLayer/CbtWp06_Passive_Guard_Basic_AITableLayer.user"
+    },
+    {
+      "hash": 2297270106,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Combat/Wp06/1_AITableLayer/CbtWp06_Passive_Guard_Special_AITableLayer.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_ConditionParams": [
+        {
+          "_Param": {},
+          "_Inverse": true,
+          "_IsContinue": false
+        },
+        {
+          "_Param": {},
+          "_Inverse": true,
+          "_IsContinue": false
+        },
+        {
+          "_Param": {
+            "_IsIncludeWp12": false
+          },
+          "_Inverse": false,
+          "_IsContinue": false
+        },
+        {
+          "_Param": {},
+          "_Inverse": false,
+          "_IsContinue": false
+        },
+        {
+          "_Param": {
+            "_DesireFixedID": "HEAL_ITEM_SELF"
+          },
+          "_Inverse": true,
+          "_IsContinue": false
+        }
+      ],
+      "_TableHolder": {
+        "_Setting": {
+          "_LayerType": "FROM_TOP",
+          "_DisableInterrupt": true
+        },
+        "_TableList": [
+          {
+            "_InstanceGuid": "01a68248-f2c6-44e9-b53c-dc9b86bfc299",
+            "_TableData": {
+              "index": 12,
+              "type": "app.user_data.NpcAITableLayerData",
+              "path": "GameDesign/NPC/Partner/AIThinkData/Combat/Wp06/1_AITableLayer/CbtWp06_Passive_Guard_Basic_AITableLayer.user"
+            }
+          },
+          {
+            "_InstanceGuid": "02076448-5d08-0ecb-29fb-4fb4856996e9",
+            "_TableData": {
+              "index": 14,
+              "type": "app.user_data.NpcAITableLayerData",
+              "path": "GameDesign/NPC/Partner/AIThinkData/Combat/Wp06/1_AITableLayer/CbtWp06_Passive_Guard_Special_AITableLayer.user"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

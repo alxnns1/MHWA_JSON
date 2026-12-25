@@ -1,0 +1,74 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 3498178241,
+      "name": "Ace/Data/BTable/DefaultBTableOrderList.user"
+    },
+    {
+      "hash": 3498178241,
+      "name": "Ace/Data/BTable/CommonBTableOrderList_CommonCheck.user"
+    },
+    {
+      "hash": 3498178241,
+      "name": "GameDesign/Porter/BTable/PtCommonBTableOrderList.user"
+    },
+    {
+      "hash": 2804663564,
+      "name": "GameDesign/Porter/Action/PtCommonSub_ActionID.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_OperatorWorkFactory": {
+        "_WorkType": "ace.btable.cOperatorWork"
+      },
+      "_CommandWorkFactory": {
+        "_WorkType": "app.cPorterBTableCommandWork"
+      },
+      "_OrderLists": [
+        {
+          "_OrderList": {
+            "index": 3,
+            "type": "ace.btable.user_data.BTableOrderList",
+            "path": "Ace/Data/BTable/DefaultBTableOrderList.user"
+          }
+        },
+        {
+          "_OrderList": {
+            "index": 5,
+            "type": "ace.btable.user_data.BTableOrderList",
+            "path": "Ace/Data/BTable/CommonBTableOrderList_CommonCheck.user"
+          }
+        },
+        {
+          "_OrderList": {
+            "index": 7,
+            "type": "ace.btable.user_data.BTableOrderList",
+            "path": "GameDesign/Porter/BTable/PtCommonBTableOrderList.user"
+          }
+        }
+      ],
+      "_OperatorArgumentSettingList": [],
+      "_CommandArgumentSettingList": [
+        {
+          "_AssetDataList": [
+            {
+              "_Asset": {
+                "_ActionID": {
+                  "index": 9,
+                  "type": "ace.user_data.ActionID",
+                  "path": "GameDesign/Porter/Action/PtCommonSub_ActionID.user"
+                },
+                "_ExportGuid": "9f2066e4-6bb3-41a8-9faf-c486233734f9"
+              },
+              "_ParamAsset": {}
+            }
+          ]
+        }
+      ],
+      "_VariableAsset": {},
+      "_VariableListAsset": {}
+    }
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "resource_names": [],
+  "children": [],
+  "rsz": [
+    {
+      "_Sdr": {
+        "_OutputLowerLimit": {
+          "_Min": 0,
+          "_Max": 125,
+          "_Center": 0,
+          "_Divisor": 1000,
+          "_EnableCenter": false
+        },
+        "_OutputUpperLimit": {
+          "_Min": 750,
+          "_Max": 1000,
+          "_Center": 0,
+          "_Divisor": 1000,
+          "_EnableCenter": false
+        },
+        "_Gamma": {
+          "_Min": 1500,
+          "_Max": 750,
+          "_Center": 1000,
+          "_Divisor": 1000,
+          "_EnableCenter": true
+        }
+      },
+      "_Hdr": {
+        "_ToeEnd": 25.0,
+        "_ShoulderStartPoint": 0.2,
+        "_DisplayMaxNits": {
+          "_Min": 100,
+          "_Max": 2100,
+          "_Center": 0,
+          "_Divisor": 1,
+          "_EnableCenter": false
+        },
+        "_WhitePaperNits": {
+          "_Min": 50,
+          "_Max": 3000,
+          "_Center": 1000,
+          "_Divisor": 10,
+          "_EnableCenter": true
+        },
+        "_ToeStrength": {
+          "_Min": 270,
+          "_Max": 70,
+          "_Center": 100,
+          "_Divisor": 100,
+          "_EnableCenter": true
+        },
+        "_Highlight": {
+          "_Params": [
+            {
+              "_DisplayMaxNits": 100,
+              "_ShoulderStrength": 50,
+              "_ShoulderAngle": 32
+            },
+            {
+              "_DisplayMaxNits": 200,
+              "_ShoulderStrength": 100,
+              "_ShoulderAngle": 34
+            },
+            {
+              "_DisplayMaxNits": 300,
+              "_ShoulderStrength": 150,
+              "_ShoulderAngle": 36
+            },
+            {
+              "_DisplayMaxNits": 400,
+              "_ShoulderStrength": 200,
+              "_ShoulderAngle": 38
+            },
+            {
+              "_DisplayMaxNits": 500,
+              "_ShoulderStrength": 250,
+              "_ShoulderAngle": 40
+            },
+            {
+              "_DisplayMaxNits": 600,
+              "_ShoulderStrength": 300,
+              "_ShoulderAngle": 42
+            },
+            {
+              "_DisplayMaxNits": 700,
+              "_ShoulderStrength": 350,
+              "_ShoulderAngle": 44
+            },
+            {
+              "_DisplayMaxNits": 800,
+              "_ShoulderStrength": 400,
+              "_ShoulderAngle": 46
+            },
+            {
+              "_DisplayMaxNits": 900,
+              "_ShoulderStrength": 450,
+              "_ShoulderAngle": 48
+            },
+            {
+              "_DisplayMaxNits": 1000,
+              "_ShoulderStrength": 500,
+              "_ShoulderAngle": 50
+            }
+          ],
+          "_Divisor": 100
+        },
+        "_Saturation": {
+          "_Min": 100,
+          "_Max": 1000,
+          "_Center": 0,
+          "_Divisor": 1000,
+          "_EnableCenter": false
+        },
+        "_WhitePaperNitsForOverlay": {
+          "_Min": 100,
+          "_Max": 1000,
+          "_Center": 300,
+          "_Divisor": 1,
+          "_EnableCenter": true
+        },
+        "_DisplayMaxNitsVer1000": {
+          "_Min": 100,
+          "_Max": 10000,
+          "_Center": 0,
+          "_Divisor": 1,
+          "_EnableCenter": false
+        }
+      }
+    }
+  ]
+}

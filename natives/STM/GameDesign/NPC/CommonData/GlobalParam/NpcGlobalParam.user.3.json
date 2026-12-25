@@ -1,0 +1,1677 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 2697177817,
+      "name": "GameDesign/NPC/CommonData/Animation/NpcJointCtrlSetup.user"
+    },
+    {
+      "hash": 3083631360,
+      "name": "GameDesign/NPC/CommonData/Animation/NpcIkCtrlSetup.user"
+    },
+    {
+      "hash": 2621200264,
+      "name": "GameDesign/NPC/CommonData/GlobalParam/NpcGuiIconParam.user"
+    },
+    {
+      "hash": 2578820324,
+      "name": "GameDesign/NPC/CommonData/GlobalParam/NpcMotionEffectData_StanceAdd.user"
+    },
+    {
+      "hash": 3932457356,
+      "name": "GameDesign/NPC/CommonData/GlobalParam/NpcGestureReactionPackage.user"
+    },
+    {
+      "hash": 2995805667,
+      "name": "GameDesign/NPC/Data/FieldUnit/_CommonData/IDLotteryTable/NpcIDLotteryTable_JyuMrv.user"
+    },
+    {
+      "hash": 2698848706,
+      "name": "GameDesign/NPC/CommonData/EyeBlink/EyeBlinkMotionPackSelector.user"
+    },
+    {
+      "hash": 4081064743,
+      "name": "GameDesign/NPC/CommonData/GlobalParam/NpcAssistDialogue_Bomb.user"
+    },
+    {
+      "hash": 4081064743,
+      "name": "GameDesign/NPC/CommonData/GlobalParam/NpcAssistDialogue_Trap.user"
+    },
+    {
+      "hash": 4128386570,
+      "name": "GameDesign/NPC/CommonData/GlobalParam/NpcAssistExData.user"
+    },
+    {
+      "hash": 482728449,
+      "name": "GameDesign/NPC/CommonData/GlobalParam/NpcCustomDialogue_U00001.user"
+    },
+    {
+      "hash": 482728449,
+      "name": "GameDesign/NPC/CommonData/GlobalParam/NpcCustomDialogue_U00002.user"
+    },
+    {
+      "hash": 482728449,
+      "name": "GameDesign/NPC/CommonData/GlobalParam/NpcCustomDialogue_U00010.user"
+    },
+    {
+      "hash": 482728449,
+      "name": "GameDesign/NPC/CommonData/GlobalParam/NpcCustomDialogue_U03003.user"
+    },
+    {
+      "hash": 482728449,
+      "name": "GameDesign/NPC/CommonData/GlobalParam/NpcCustomDialogue_U03004.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_SizeSettingList": {
+        "_ParamList": [
+          {
+            "EnumValue": "HUMAN_ADL",
+            "_CharaCtrlRadius": 0.4,
+            "_AgentDetectRad": 1.0,
+            "_BodySize": 175.0,
+            "_BodySize_Scale": {
+              "start": 0.92,
+              "end": 0.16000003
+            }
+          },
+          {
+            "EnumValue": "HUMAN_CLD",
+            "_CharaCtrlRadius": 0.4,
+            "_AgentDetectRad": 1.0,
+            "_BodySize": 117.0,
+            "_BodySize_Scale": {
+              "start": 0.92,
+              "end": 0.16000003
+            }
+          },
+          {
+            "EnumValue": "HUMAN_OLD",
+            "_CharaCtrlRadius": 0.4,
+            "_AgentDetectRad": 1.0,
+            "_BodySize": 148.0,
+            "_BodySize_Scale": {
+              "start": 0.92,
+              "end": 0.16000003
+            }
+          },
+          {
+            "EnumValue": "JYUJIN_ARU",
+            "_CharaCtrlRadius": 0.3,
+            "_AgentDetectRad": 1.0,
+            "_BodySize": 70.0,
+            "_BodySize_Scale": {
+              "start": 0.93,
+              "end": 0.14000005
+            }
+          },
+          {
+            "EnumValue": "JYUJIN_MRV",
+            "_CharaCtrlRadius": 0.3,
+            "_AgentDetectRad": 1.0,
+            "_BodySize": 80.0,
+            "_BodySize_Scale": {
+              "start": 0.8,
+              "end": 0.40000004
+            }
+          },
+          {
+            "EnumValue": "RYUJIN_NML",
+            "_CharaCtrlRadius": 0.4,
+            "_AgentDetectRad": 1.0,
+            "_BodySize": 175.0,
+            "_BodySize_Scale": {
+              "start": 0.93,
+              "end": 0.14000005
+            }
+          },
+          {
+            "EnumValue": "RYUJIN_SML",
+            "_CharaCtrlRadius": 0.4,
+            "_AgentDetectRad": 1.0,
+            "_BodySize": 105.0,
+            "_BodySize_Scale": {
+              "start": 0.93,
+              "end": 0.14000005
+            }
+          },
+          {
+            "EnumValue": "ANIMAL_CHK",
+            "_CharaCtrlRadius": 0.1,
+            "_AgentDetectRad": 1.0,
+            "_BodySize": 50.0,
+            "_BodySize_Scale": {
+              "start": 0.93,
+              "end": 0.14000005
+            }
+          },
+          {
+            "EnumValue": "ANIMAL_PUG",
+            "_CharaCtrlRadius": 0.1,
+            "_AgentDetectRad": 1.0,
+            "_BodySize": 30.0,
+            "_BodySize_Scale": {
+              "start": 0.93,
+              "end": 0.14000005
+            }
+          },
+          {
+            "EnumValue": "ANIMAL_PTR",
+            "_CharaCtrlRadius": 0.4,
+            "_AgentDetectRad": 1.0,
+            "_BodySize": 100.0,
+            "_BodySize_Scale": {
+              "start": 0.93,
+              "end": 0.14000005
+            }
+          },
+          {
+            "EnumValue": "ANIMAL_CRK",
+            "_CharaCtrlRadius": 0.4,
+            "_AgentDetectRad": 1.0,
+            "_BodySize": 100.0,
+            "_BodySize_Scale": {
+              "start": 0.8,
+              "end": 0.27000004
+            }
+          },
+          {
+            "EnumValue": "ANIMAL_LVS",
+            "_CharaCtrlRadius": 0.4,
+            "_AgentDetectRad": 1.0,
+            "_BodySize": 100.0,
+            "_BodySize_Scale": {
+              "start": 1.0,
+              "end": 0.0
+            }
+          },
+          {
+            "EnumValue": "EXTRA_01",
+            "_CharaCtrlRadius": 0.4,
+            "_AgentDetectRad": 1.0,
+            "_BodySize": 100.0,
+            "_BodySize_Scale": {
+              "start": 0.5,
+              "end": 1.0
+            }
+          },
+          {
+            "EnumValue": "EXTRA_02",
+            "_CharaCtrlRadius": 0.4,
+            "_AgentDetectRad": 1.0,
+            "_BodySize": 100.0,
+            "_BodySize_Scale": {
+              "start": 0.93,
+              "end": 0.14000005
+            }
+          },
+          {
+            "EnumValue": "EXTRA_03",
+            "_CharaCtrlRadius": 0.4,
+            "_AgentDetectRad": 1.0,
+            "_BodySize": 100.0,
+            "_BodySize_Scale": {
+              "start": 0.93,
+              "end": 0.14000005
+            }
+          },
+          {
+            "EnumValue": "JACK_ENEMY",
+            "_CharaCtrlRadius": 0.4,
+            "_AgentDetectRad": 1.0,
+            "_BodySize": 100.0,
+            "_BodySize_Scale": {
+              "start": 0.93,
+              "end": 0.14000005
+            }
+          },
+          {
+            "EnumValue": "JACK_PORTER",
+            "_CharaCtrlRadius": 0.4,
+            "_AgentDetectRad": 1.0,
+            "_BodySize": 100.0,
+            "_BodySize_Scale": {
+              "start": 0.93,
+              "end": 0.14000005
+            }
+          },
+          {
+            "EnumValue": "JACK_PLAYER",
+            "_CharaCtrlRadius": 0.4,
+            "_AgentDetectRad": 1.0,
+            "_BodySize": 100.0,
+            "_BodySize_Scale": {
+              "start": 0.93,
+              "end": 0.14000005
+            }
+          }
+        ]
+      },
+      "_Bumped": {
+        "_Elements": [
+          {
+            "_SpeedPerSecond": 1.2,
+            "_Range": 0.8,
+            "_RangeRide": 2.5,
+            "_BumpLimit": [
+              5,
+              8,
+              3
+            ],
+            "_ResetTimer": 1.5
+          }
+        ]
+      },
+      "_CollideForcastNotice": [
+        {
+          "_SelfRange": [
+            7.5,
+            1.8,
+            2.5,
+            4.0
+          ],
+          "_TargetRange": 4.0,
+          "_DurationTime": 0.45,
+          "_Level": "NOTICE_HUNTER_WALK",
+          "_SpeedPerSecondMin": 0.75
+        },
+        {
+          "_SelfRange": [
+            8.0,
+            5.0,
+            6.0
+          ],
+          "_TargetRange": 10.0,
+          "_DurationTime": 0.2,
+          "_Level": "NOTICE_HUNTER_RUN",
+          "_SpeedPerSecondMin": 5.0
+        },
+        {
+          "_SelfRange": [
+            10.0,
+            4.0,
+            6.0,
+            0.0
+          ],
+          "_TargetRange": 8.0,
+          "_DurationTime": 0.25,
+          "_Level": "NOTICE_PORTER",
+          "_SpeedPerSecondMin": 1.2
+        }
+      ],
+      "_CollideForcastAvoid": [
+        {
+          "_SelfRange": [
+            6.0,
+            0.8,
+            1.25
+          ],
+          "_TargetRange": 4.2,
+          "_DurationTime": 0.6,
+          "_ActionType": "WALK",
+          "_TimeSpeedRate": 0.1,
+          "_MotionType": "LV1"
+        },
+        {
+          "_SelfRange": [
+            5.0,
+            2.0,
+            2.0
+          ],
+          "_TargetRange": 8.0,
+          "_DurationTime": 0.002,
+          "_ActionType": "RUN",
+          "_TimeSpeedRate": 3.0,
+          "_MotionType": "LV1_LV2"
+        },
+        {
+          "_SelfRange": [
+            3.0,
+            1.4,
+            1.2
+          ],
+          "_TargetRange": 8.0,
+          "_DurationTime": 0.005,
+          "_ActionType": "DASH",
+          "_TimeSpeedRate": 3.0,
+          "_MotionType": "LV2"
+        },
+        {
+          "_SelfRange": [
+            2.5,
+            2.0,
+            2.0
+          ],
+          "_TargetRange": 7.0,
+          "_DurationTime": 0.5,
+          "_ActionType": "PORTER_WALK",
+          "_TimeSpeedRate": 0.1,
+          "_MotionType": "LV1_LV2"
+        },
+        {
+          "_SelfRange": [
+            2.0,
+            1.8,
+            1.8
+          ],
+          "_TargetRange": 7.0,
+          "_DurationTime": 0.005,
+          "_ActionType": "PORTER_RUN",
+          "_TimeSpeedRate": 2.0,
+          "_MotionType": "LV2_LV3"
+        },
+        {
+          "_SelfRange": [
+            2.0,
+            1.8,
+            1.5
+          ],
+          "_TargetRange": 7.0,
+          "_DurationTime": 0.001,
+          "_ActionType": "PORTER_DASH",
+          "_TimeSpeedRate": 3.0,
+          "_MotionType": "LV3"
+        }
+      ],
+      "_CollideForcastNotice_Old": [
+        {
+          "_SelfRange": [
+            5.0,
+            2.0,
+            3.0
+          ],
+          "_TargetRange": 4.0,
+          "_DurationTime": 0.75,
+          "_Level": "NOTICE_HUNTER_WALK",
+          "_SpeedPerSecondMin": 1.0
+        },
+        {
+          "_SelfRange": [
+            8.0,
+            2.5,
+            4.0
+          ],
+          "_TargetRange": 10.0,
+          "_DurationTime": 0.25,
+          "_Level": "NOTICE_HUNTER_RUN",
+          "_SpeedPerSecondMin": 5.5
+        },
+        {
+          "_SelfRange": [
+            8.0,
+            2.5,
+            4.0
+          ],
+          "_TargetRange": 8.0,
+          "_DurationTime": 0.25,
+          "_Level": "NOTICE_PORTER",
+          "_SpeedPerSecondMin": 1.2
+        }
+      ],
+      "_CollideForcastAvoid_Old": [
+        {
+          "_SelfRange": [
+            4.0,
+            2.5,
+            3.0
+          ],
+          "_TargetRange": 5.0,
+          "_DurationTime": 0.25,
+          "_ActionType": "WALK",
+          "_TimeSpeedRate": 0.1,
+          "_MotionType": "LV1"
+        },
+        {
+          "_SelfRange": [
+            5.0,
+            3.5,
+            4.0
+          ],
+          "_TargetRange": 8.0,
+          "_DurationTime": 0.1,
+          "_ActionType": "RUN",
+          "_TimeSpeedRate": 1.5,
+          "_MotionType": "LV2"
+        },
+        {
+          "_SelfRange": [
+            6.0,
+            4.0,
+            4.5
+          ],
+          "_TargetRange": 8.5,
+          "_DurationTime": 0.0001,
+          "_ActionType": "DASH",
+          "_TimeSpeedRate": 1.5,
+          "_MotionType": "LV2"
+        },
+        {
+          "_SelfRange": [
+            8.0,
+            5.0,
+            6.0
+          ],
+          "_TargetRange": 10.0,
+          "_DurationTime": 0.1,
+          "_ActionType": "PORTER_WALK",
+          "_TimeSpeedRate": 1.5,
+          "_MotionType": "LV1"
+        },
+        {
+          "_SelfRange": [
+            2.0,
+            1.8,
+            1.8
+          ],
+          "_TargetRange": 14.0,
+          "_DurationTime": 0.005,
+          "_ActionType": "PORTER_RUN",
+          "_TimeSpeedRate": 2.0,
+          "_MotionType": "LV2"
+        },
+        {
+          "_SelfRange": [
+            2.0,
+            1.8,
+            1.5
+          ],
+          "_TargetRange": 14.0,
+          "_DurationTime": 0.001,
+          "_ActionType": "PORTER_DASH",
+          "_TimeSpeedRate": 3.0,
+          "_MotionType": "LV3"
+        }
+      ],
+      "_CollideForcastNotice_Child": [
+        {
+          "_SelfRange": [
+            7.5,
+            1.8,
+            3.0,
+            4.0
+          ],
+          "_TargetRange": 4.0,
+          "_DurationTime": 0.4,
+          "_Level": "NOTICE_HUNTER_WALK",
+          "_SpeedPerSecondMin": 0.75
+        },
+        {
+          "_SelfRange": [
+            8.0,
+            5.0,
+            6.0
+          ],
+          "_TargetRange": 8.0,
+          "_DurationTime": 0.25,
+          "_Level": "NOTICE_HUNTER_RUN",
+          "_SpeedPerSecondMin": 5.0
+        },
+        {
+          "_SelfRange": [
+            8.0,
+            2.5,
+            4.0,
+            0.0
+          ],
+          "_TargetRange": 8.0,
+          "_DurationTime": 0.25,
+          "_Level": "NOTICE_PORTER",
+          "_SpeedPerSecondMin": 1.2
+        }
+      ],
+      "_CollideForcastAvoid_Child": [
+        {
+          "_SelfRange": [
+            6.0,
+            0.8,
+            0.8
+          ],
+          "_TargetRange": 4.2,
+          "_DurationTime": 0.6,
+          "_ActionType": "WALK",
+          "_TimeSpeedRate": 0.1,
+          "_MotionType": "LV1"
+        },
+        {
+          "_SelfRange": [
+            5.0,
+            2.0,
+            2.0
+          ],
+          "_TargetRange": 6.0,
+          "_DurationTime": 0.002,
+          "_ActionType": "RUN",
+          "_TimeSpeedRate": 3.0,
+          "_MotionType": "LV1_LV2"
+        },
+        {
+          "_SelfRange": [
+            2.0,
+            1.2,
+            1.0
+          ],
+          "_TargetRange": 5.0,
+          "_DurationTime": 0.001,
+          "_ActionType": "DASH",
+          "_TimeSpeedRate": 3.0,
+          "_MotionType": "LV2"
+        },
+        {
+          "_SelfRange": [
+            2.5,
+            2.0,
+            2.0
+          ],
+          "_TargetRange": 7.0,
+          "_DurationTime": 0.5,
+          "_ActionType": "PORTER_WALK",
+          "_TimeSpeedRate": 0.1,
+          "_MotionType": "LV1_LV2"
+        },
+        {
+          "_SelfRange": [
+            2.0,
+            1.8,
+            1.8
+          ],
+          "_TargetRange": 7.0,
+          "_DurationTime": 0.005,
+          "_ActionType": "PORTER_RUN",
+          "_TimeSpeedRate": 2.0,
+          "_MotionType": "LV2_LV3"
+        },
+        {
+          "_SelfRange": [
+            2.0,
+            1.8,
+            1.5
+          ],
+          "_TargetRange": 7.0,
+          "_DurationTime": 0.001,
+          "_ActionType": "PORTER_DASH",
+          "_TimeSpeedRate": 3.0,
+          "_MotionType": "LV3"
+        }
+      ],
+      "_CollideForcastNotice_Aml": [
+        {
+          "_SelfRange": [
+            0.0,
+            0.0,
+            3.0,
+            4.0
+          ],
+          "_TargetRange": 4.0,
+          "_DurationTime": 0.4,
+          "_Level": "NOTICE_HUNTER_WALK",
+          "_SpeedPerSecondMin": 0.75
+        },
+        {
+          "_SelfRange": [
+            0.0,
+            0.0,
+            6.0
+          ],
+          "_TargetRange": 8.0,
+          "_DurationTime": 0.25,
+          "_Level": "NOTICE_HUNTER_WALK",
+          "_SpeedPerSecondMin": 5.0
+        },
+        {
+          "_SelfRange": [
+            0.0,
+            0.0,
+            4.0,
+            0.0
+          ],
+          "_TargetRange": 8.0,
+          "_DurationTime": 0.25,
+          "_Level": "NOTICE_HUNTER_WALK",
+          "_SpeedPerSecondMin": 1.2
+        }
+      ],
+      "_CollideForcastAvoid_Aml": [
+        {
+          "_SelfRange": [
+            0.0,
+            0.0,
+            0.8
+          ],
+          "_TargetRange": 4.2,
+          "_DurationTime": 0.6,
+          "_ActionType": "WALK",
+          "_TimeSpeedRate": 0.1,
+          "_MotionType": "LV1"
+        },
+        {
+          "_SelfRange": [
+            0.0,
+            0.0,
+            2.0
+          ],
+          "_TargetRange": 6.0,
+          "_DurationTime": 0.002,
+          "_ActionType": "RUN",
+          "_TimeSpeedRate": 3.0,
+          "_MotionType": "LV1_LV2"
+        },
+        {
+          "_SelfRange": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "_TargetRange": 5.0,
+          "_DurationTime": 0.001,
+          "_ActionType": "DASH",
+          "_TimeSpeedRate": 3.0,
+          "_MotionType": "LV2"
+        },
+        {
+          "_SelfRange": [
+            0.0,
+            0.0,
+            2.0
+          ],
+          "_TargetRange": 7.0,
+          "_DurationTime": 0.5,
+          "_ActionType": "PORTER_WALK",
+          "_TimeSpeedRate": 0.1,
+          "_MotionType": "LV1_LV2"
+        },
+        {
+          "_SelfRange": [
+            0.0,
+            0.0,
+            1.8
+          ],
+          "_TargetRange": 7.0,
+          "_DurationTime": 0.005,
+          "_ActionType": "PORTER_RUN",
+          "_TimeSpeedRate": 2.0,
+          "_MotionType": "LV2_LV3"
+        },
+        {
+          "_SelfRange": [
+            0.0,
+            0.0,
+            1.5
+          ],
+          "_TargetRange": 7.0,
+          "_DurationTime": 0.001,
+          "_ActionType": "PORTER_DASH",
+          "_TimeSpeedRate": 3.0,
+          "_MotionType": "LV3"
+        }
+      ],
+      "_CollideForcast_Additional": {
+        "_TimerSpeed_DistBias": 0.1,
+        "_BorderDist_AvoidHunter": 4.0,
+        "_BorderDist_AvoidPorter": 5.0,
+        "_BlindSpotAngle": 40.0,
+        "_EnableNoticeTime": 0.5,
+        "_EnableAvoidTime": 0.5,
+        "_EnableNoticeAngle": 140.0,
+        "_SealArmAvoidRate": 0.5
+      },
+      "_JointControllerSetupParam": {
+        "index": 56,
+        "type": "ace.user_data.JointCtrlSetupParam",
+        "path": "GameDesign/NPC/CommonData/Animation/NpcJointCtrlSetup.user"
+      },
+      "_IkControllerSetupParam": {
+        "index": 57,
+        "type": "ace.user_data.IkCtrlSetupParam",
+        "path": "GameDesign/NPC/CommonData/Animation/NpcIkCtrlSetup.user"
+      },
+      "_LookAtBeginDeg": 320,
+      "_LookAtValidDeg": 340,
+      "_LookAtTimer_OutOfRange": 1.0,
+      "_FadeSetting": {
+        "_FadeInTime": 1.25,
+        "_FadeOutTime": 1.25,
+        "_FadeInCurve": [
+          {
+            "time": 0.0,
+            "val": [
+              1e-45,
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "time": 0.6701899,
+            "val": [
+              0.0000031143434,
+              2.1228e-41,
+              2.1228e-41
+            ]
+          },
+          {
+            "time": 1.0,
+            "val": [
+              0.007812501,
+              0.0,
+              0.0
+            ]
+          }
+        ],
+        "_FadeOutCurve": [
+          {
+            "time": 0.0,
+            "val": [
+              1e-45,
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "time": 0.6427057,
+            "val": [
+              0.0000014230612,
+              2.1489e-41,
+              2.1489e-41
+            ]
+          },
+          {
+            "time": 1.0,
+            "val": [
+              0.007812501,
+              0.0,
+              0.0
+            ]
+          }
+        ]
+      },
+      "_LookAtXRate_CombiTalkSubMotion_Up": 0.5,
+      "_LookAtXRate_CombiTalkSubMotion_Down": 1.0,
+      "_LookAtXRateReduceSpeed_CombiTalkSubMotion": 1.5,
+      "_LookAtXRateReturnSpeed_CombiTalkSubMotion": 0.5,
+      "_MoveAdjust": {
+        "MaxMotionSpeed": 1.2,
+        "MinMotionSpeed": 0.8,
+        "MaxTurnRadAbs": 0.7853982,
+        "TurnRadThreshold": 0.1,
+        "AvoidRequeryWaitTime": 1.0
+      },
+      "_Separation": {
+        "DetectedDist": 4.0,
+        "DistRate": 0.5,
+        "RateType": "InOutSine"
+      },
+      "_ObstacleAvoid": {
+        "SwitchThreshold": 15.0,
+        "DistRate": 1.15,
+        "RateType": "InQuad",
+        "MaxAvoidRad": 30.0
+      },
+      "_MoveJamParam": {
+        "_CheckJamDist": 0.2,
+        "_CheckJamTime": 8.0,
+        "_DeactivatePressTime": 3.5,
+        "_WarpTryTime": 2.0,
+        "_CheckWarpDist": 0.1,
+        "_WarpDistLimit": 2.0
+      },
+      "_MoveJamParam_Old": {
+        "_CheckJamDist": 0.12,
+        "_CheckJamTime": 8.0,
+        "_DeactivatePressTime": 5.0,
+        "_WarpTryTime": 4.0,
+        "_CheckWarpDist": 0.1,
+        "_WarpDistLimit": 2.0
+      },
+      "_MoveSpeed_Guide": {
+        "_Elements": [
+          {
+            "_AccelRange": 2.0,
+            "_AdjustRange": 6.0,
+            "_StopRange": 12.0,
+            "_Range": "SHORT"
+          },
+          {
+            "_AccelRange": 5.0,
+            "_AdjustRange": 10.0,
+            "_StopRange": 15.0,
+            "_Range": "NORMAL"
+          },
+          {
+            "_AccelRange": 13.0,
+            "_AdjustRange": 19.0,
+            "_StopRange": 25.0,
+            "_Range": "LONG"
+          }
+        ]
+      },
+      "_MoveSpeed_Follow": {
+        "_Elements": [
+          {
+            "_AccelRange": 12.0,
+            "_AdjustRange": 6.0,
+            "_StopRange": 2.0,
+            "_Range": "SHORT"
+          },
+          {
+            "_AccelRange": 15.0,
+            "_AdjustRange": 10.0,
+            "_StopRange": 5.0,
+            "_Range": "NORMAL"
+          },
+          {
+            "_AccelRange": 25.0,
+            "_AdjustRange": 17.0,
+            "_StopRange": 13.0,
+            "_Range": "LONG"
+          }
+        ]
+      },
+      "_MoveSpeed_Basic": {
+        "_JudgeDist_Stop": 0.5,
+        "_JudgeDist_WalkFast": 2.5,
+        "_JudgeDist_WalkSlow": 1.5,
+        "_JudgeDist_Run": 5.0,
+        "_JudgeDeg_Stop": 120
+      },
+      "_MoveSpeed_Field": {
+        "_JudgeDist_Stop": 0.5,
+        "_JudgeDist_WalkFast": 4.0,
+        "_JudgeDist_WalkSlow": 2.5,
+        "_JudgeDist_Run": 8.0,
+        "_JudgeDeg_Stop": 120
+      },
+      "_MoveMotionBlendParam": {
+        "_DefaultRange": {
+          "start": 0.2,
+          "end": 0.6
+        },
+        "_LimitRange": {
+          "start": 0.05,
+          "end": 0.9
+        },
+        "_InterpolationSpeed": 0.12,
+        "_ReachDistance": 5.0,
+        "_SlopeBias": 0.2,
+        "_NaviObstacleBias": -0.2,
+        "_EnvBias_Ruin": -0.1,
+        "_EnvBias_Impending": 0.2
+      },
+      "_MoveMotionBlendHoldParam": {
+        "_ParamList": [
+          {
+            "EnumValue": "NORMAL",
+            "_Bias": 0.2
+          },
+          {
+            "EnumValue": "HEAVY",
+            "_Bias": 0.2
+          }
+        ]
+      },
+      "_MoveMotionSyncAddParam_Slope": {
+        "_Deg_Up": {
+          "start": 6.0,
+          "end": 14.0
+        },
+        "_Deg_Down": {
+          "start": 6.0,
+          "end": 14.0
+        },
+        "_BlendRate_Up": {
+          "start": 0.6,
+          "end": 0.4
+        },
+        "_BlendRate_Down": {
+          "start": 0.6,
+          "end": 0.4
+        },
+        "_Deg_Margin": 2.0,
+        "_BlendRateSpeed": 0.25
+      },
+      "_MoveMotionSyncAddParam": {
+        "_Probability": 80,
+        "_MinimumDuration": 2.5,
+        "_ChangeTimeMin": 0.5,
+        "_ChangeTimeMax": 0.8,
+        "_BlendRateMin": 0.6,
+        "_BlendRateMax": 0.9,
+        "_BlendRateSpeed": 0.2,
+        "_FadeOutSpeed": 3.0
+      },
+      "_SyncAddBlendRate": 1.0,
+      "_UnuniformAddBlendRate": 1.0,
+      "_GuideFollowParam": [
+        {
+          "SpeedLv": "WALK",
+          "Guide_NpcDist": 8.0,
+          "Guide_PlDist": 10.0,
+          "Follow_WalkDist": 3.0,
+          "Follow_WaitDist": 1.0,
+          "Threshold": 0.5
+        },
+        {
+          "SpeedLv": "RUN",
+          "Guide_NpcDist": 10.0,
+          "Guide_PlDist": 12.0,
+          "Follow_WalkDist": 3.0,
+          "Follow_WaitDist": 1.0,
+          "Threshold": 0.5
+        },
+        {
+          "SpeedLv": "DASH",
+          "Guide_NpcDist": 12.0,
+          "Guide_PlDist": 14.0,
+          "Follow_WalkDist": 3.0,
+          "Follow_WaitDist": 1.0,
+          "Threshold": 0.5
+        }
+      ],
+      "_AccessoryInterpolationTime": 0.5,
+      "_GuiIcomParam": {
+        "index": 85,
+        "type": "app.user_data.NpcGuiIconParam",
+        "path": "GameDesign/NPC/CommonData/GlobalParam/NpcGuiIconParam.user"
+      },
+      "_Acquaintance_Greeting": {
+        "_Range": {
+          "start": 1.0,
+          "end": 5.0
+        },
+        "_DegY": 90
+      },
+      "_Acquaintance_Communication": {
+        "_Range": {
+          "start": 1.0,
+          "end": 2.0
+        },
+        "_DegY": 135
+      },
+      "_IgnoreCategory": [
+        {
+          "_Category": "GREETING",
+          "_TimeLimit": 30.0
+        },
+        {
+          "_Category": "BUMPED",
+          "_TimeLimit": 10.0
+        },
+        {
+          "_Category": "AVOID",
+          "_TimeLimit": 10.0
+        }
+      ],
+      "_GestureAccent_ProbabilityOfUsingHold": 70,
+      "_GestureMoveStartAccent_ProbabilityOfExecute": 55,
+      "_GestureLookAtDistOfAheadNavigation": 8.0,
+      "_StopGestureJudgeReachDist_AmlChk": 1.5,
+      "_StopGestureJudgeReachDist": 0.5,
+      "_NpcReactionEvent_PlayerExEmote01_CoolTime": 1.0,
+      "_GestureTarget_FacilityNpcList": [
+        "NPC101_21_001",
+        "NPC111_22_001",
+        "NPC111_23_001",
+        "NPC111_24_001",
+        "NPC111_25_001",
+        "NPC111_21_058",
+        "NPC310_21_002",
+        "NPC310_21_004",
+        "NPC310_21_056",
+        "NPC310_22_002",
+        "NPC310_23_002",
+        "NPC310_24_002",
+        "NPC310_25_002",
+        "NPC310_21_026",
+        "NPC310_21_003",
+        "NPC112_01_004",
+        "NPC310_01_007"
+      ],
+      "_DetectPlRange": 15.0,
+      "_DetectNpcRange": 12.0,
+      "_DetectEmRange": 50.0,
+      "_DetectPtAndOtRange": 10.0,
+      "_DetectGmRange": 10.0,
+      "_GridPartition_Character": {
+        "_GridSize": 25,
+        "_GridCapacity": 32
+      },
+      "_GridPartition_ObstaclePoint": {
+        "_GridSize": 20,
+        "_GridCapacity": 12
+      },
+      "_CombiPlWatch": {
+        "_CombiObstaclePlayerDist": 1.5,
+        "_CombiObstaclePlayerTime": 3.0,
+        "_CombiObstaclePlayerTime_Dissolve": 8.0
+      },
+      "_CombiDiaCtrl": {
+        "_StartDist": 6.0,
+        "_AfterTime": 20.0,
+        "_RayCastType": "EFFECT_CHARACTER_WATER_THROUGH",
+        "_RayCastIntervalTime": 1.0
+      },
+      "_CombiTargetMoveReachDist": 7.5,
+      "_Ut101_01_Gm401": {
+        "_CristalAmount_Visible": 3,
+        "_CristalAmount_DrawOff": 3,
+        "_CristalAmountLimit_Empty": 3
+      },
+      "_Unit_DissolveStartTime": 10.0,
+      "_Unit_DissolveTime": 3.5,
+      "_Unit_ElevatorTime": 20.0,
+      "_UnitDiaCtrl": {
+        "_StartDist": 6.0,
+        "_AfterTime": 90.0,
+        "_RayCastType": "TERRAIN_CHARACTER",
+        "_RayCastIntervalTime": 1.0
+      },
+      "_Unit_Threat": {
+        "_PredictionDist": 40.0,
+        "_RouteInflateWidth": 4.0,
+        "_EmInflateWidth": 1.0,
+        "_IntervalTime": 2.0
+      },
+      "_FieldThreat": {
+        "_DetectDangerEmRange_CautionMove": 50.0,
+        "_DetectDangerEmRange_Caution": 40.0,
+        "_DetectDangerEmBossRange_Danger": 20.0
+      },
+      "_FieldThreat_Ut101": {
+        "_DetectDangerEmRange_CautionMove": 40.0,
+        "_DetectDangerEmRange_Caution": 30.0,
+        "_DetectDangerEmBossRange_Danger": 8.0
+      },
+      "_Ut102": {
+        "_FacilityTargetUnit": "UT102_03"
+      },
+      "_FieldJudgeLength": [
+        2.0,
+        6.0
+      ],
+      "_LadderHeight_Low": 0.35,
+      "_LadderHeight_Middle": 0.6,
+      "_LadderOffset": 0.45,
+      "_ConstParam_TentIn": {
+        "_JointName": {
+          "_Hash": 2879905340
+        },
+        "_OffsetPosition": [
+          0.05,
+          0.55,
+          1.2345,
+          0.0
+        ],
+        "_IgnoreJointRotation": false,
+        "_OffsetRotationDegree": [
+          0.0,
+          180.0,
+          0.0,
+          0.0
+        ]
+      },
+      "_ConstParam_TentOut": {
+        "_JointName": {
+          "_Hash": 2879905340
+        },
+        "_OffsetPosition": [
+          -0.09,
+          0.55,
+          1.05,
+          0.0
+        ],
+        "_IgnoreJointRotation": false,
+        "_OffsetRotationDegree": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "_ConstParam_TentSit": {
+        "_JointName": {
+          "_Hash": 2879905340
+        },
+        "_OffsetPosition": [
+          -0.9145,
+          0.55,
+          -0.121,
+          0.0
+        ],
+        "_IgnoreJointRotation": false,
+        "_OffsetRotationDegree": [
+          0.0,
+          45.427,
+          0.0,
+          0.0
+        ]
+      },
+      "_ConstParam_TentStand": {
+        "_JointName": {
+          "_Hash": 0
+        },
+        "_OffsetPosition": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "_IgnoreJointRotation": false,
+        "_OffsetRotationDegree": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "_ConstParam_TentBackPack": {
+        "_JointName": {
+          "_Hash": 2879905340
+        },
+        "_OffsetPosition": [
+          -1.228,
+          0.945,
+          -0.09,
+          0.0
+        ],
+        "_IgnoreJointRotation": false,
+        "_OffsetRotationDegree": [
+          15.43,
+          120.157,
+          3.24,
+          0.0
+        ]
+      },
+      "_ConstParam_PutDownBackPack": {
+        "_JointName": {
+          "_Hash": 2879905340
+        },
+        "_OffsetPosition": [
+          0.0,
+          0.35,
+          0.3,
+          0.0
+        ],
+        "_IgnoreJointRotation": false,
+        "_OffsetRotationDegree": [
+          0.0,
+          180.0,
+          0.0,
+          0.0
+        ]
+      },
+      "_ChairOffset": 0.5,
+      "_DoguOffset": [
+        0.70707,
+        0.0,
+        0.8427,
+        0.0
+      ],
+      "_DoguDegY": -140.0,
+      "_Option02_CameraApplyRange": 2.5,
+      "_Option02_CameraParam": {
+        "_PostGuid": "0dbfc124-f426-4c7e-8d0e-0ba328e27643",
+        "_TalkerCenterWeight": 3.0,
+        "_StartTime": 1.2,
+        "_StartEase": "OutQuad",
+        "_FinishTime": 1.0,
+        "_FinishEase": "OutQuad",
+        "_CamDistanceMin": 2.0
+      },
+      "_Option03OffsetList": {
+        "_ParamList": [
+          {
+            "EnumValue": "EM5101_00",
+            "_Dist": [
+              0.767,
+              0.0,
+              1.254,
+              0.0
+            ],
+            "_DegY": 206.74
+          },
+          {
+            "EnumValue": "EM5101_10",
+            "_Dist": [
+              0.767,
+              0.0,
+              1.254,
+              0.0
+            ],
+            "_DegY": 206.74
+          },
+          {
+            "EnumValue": "EM5101_20",
+            "_Dist": [
+              0.767,
+              0.0,
+              1.254,
+              0.0
+            ],
+            "_DegY": 206.74
+          },
+          {
+            "EnumValue": "EM5203_00",
+            "_Dist": [
+              -0.03,
+              0.0,
+              1.445,
+              0.0
+            ],
+            "_DegY": 180.0
+          },
+          {
+            "EnumValue": "EM5204_10",
+            "_Dist": [
+              -0.035,
+              0.0,
+              1.579,
+              0.0
+            ],
+            "_DegY": 180.0
+          },
+          {
+            "EnumValue": "EM5214_10",
+            "_Dist": [
+              -1.042,
+              0.0,
+              1.197,
+              0.0
+            ],
+            "_DegY": 146.54
+          },
+          {
+            "EnumValue": "EM5218_00",
+            "_Dist": [
+              -0.03,
+              0.0,
+              1.445,
+              0.0
+            ],
+            "_DegY": 180.0
+          },
+          {
+            "EnumValue": "EM5226_00",
+            "_Dist": [
+              -0.03,
+              0.0,
+              1.445,
+              0.0
+            ],
+            "_DegY": 180.0
+          },
+          {
+            "EnumValue": "EM5229_00",
+            "_Dist": [
+              0.619,
+              0.0,
+              1.676,
+              0.0
+            ],
+            "_DegY": -155.98
+          }
+        ]
+      },
+      "_Option03_Offset": [
+        0.0,
+        0.0,
+        1.44,
+        0.0
+      ],
+      "_Option03_DegY": 180.0,
+      "_StanceAddMovingBlendRateSpeed": 1.0,
+      "_StanceAddEffectData": {
+        "index": 137,
+        "type": "app.user_data.NpcMotionEffectData",
+        "path": "GameDesign/NPC/CommonData/GlobalParam/NpcMotionEffectData_StanceAdd.user"
+      },
+      "_GestureReactionPackage": {
+        "index": 138,
+        "type": "app.user_data.NpcGestureReactionPackage",
+        "path": "GameDesign/NPC/CommonData/GlobalParam/NpcGestureReactionPackage.user"
+      },
+      "_TaskDiaCtrl": {},
+      "_IkCaneParam": {
+        "_Retarget": {
+          "_FeatureID": "NONE",
+          "_Enable": true,
+          "_DampConst": 1.0,
+          "_SpringConst": 4.0,
+          "_ErrorMax": 0.5
+        }
+      },
+      "_WindRetargetThreshold_None_Low": 2.5,
+      "_WindRetargetThreshold_Low_Middle": 6.0,
+      "_WindRetargetThreshold_Middle_High": 9.5,
+      "_WindRetargetMargin": 1.5,
+      "_DynamicFuaturePackages_Human": {},
+      "_DynamicFuaturePackages_Jyujin": {},
+      "_DynamicFuaturePackages_Ryujin": {},
+      "_ClimbWalParam": {
+        "_FallActionHeight": 0.9,
+        "_Land_RayCastLength": 5.0,
+        "_FrontCheck_RayDist": 0.5,
+        "_StepUp_RayHeight": 0.45,
+        "_StepUp_UpRayDist": 4.0,
+        "_StepUp_UpRayOfsZ": 0.2,
+        "STRUCT__StepUp1_Height__Min": 0.1,
+        "STRUCT__StepUp1_Height__Max": 1.2,
+        "STRUCT__StepUp3_Height__Min": 1.2,
+        "STRUCT__StepUp3_Height__Max": 3.0,
+        "_StepUp1_RayDist": 1.0,
+        "_StepUp3_RayDist": 1.2,
+        "_CheckClimbWallArriveDistData": 1.5,
+        "_CheckClimbWallStartMoveDistData": 2.0,
+        "_CheckClimbWall_ArriveDiffGroundY": 1.0,
+        "_WallDistOffset": 0.25
+      },
+      "_Gm402CommonParam": {
+        "_NpcIDLotteryTable": {
+          "index": 144,
+          "type": "app.user_data.NpcIDLotteryTable",
+          "path": "GameDesign/NPC/Data/FieldUnit/_CommonData/IDLotteryTable/NpcIDLotteryTable_JyuMrv.user"
+        }
+      },
+      "_Gm403Param": {
+        "_IvyMaterialHashList": [],
+        "_RayLength": 5.0,
+        "_CollisionFilter": "EFFECT_CHARACTER",
+        "_ImpluseDir": [
+          0.0,
+          0.0,
+          2.0,
+          0.0
+        ],
+        "_GroupIdx": 0,
+        "_NodeIdx": 4,
+        "_ImpulsePower": 1.0
+      },
+      "_Gm407_LiftStandPosOffsetZ": 1.8,
+      "_GmTerrainPoint_RepopTime": 180.0,
+      "_JackMoveSpeed": {
+        "_DefaultDashBlendRate": 0.46
+      },
+      "_JackAccessory": {
+        "_MaterialHashList": [
+          {
+            "_Hash": 848819547
+          },
+          {
+            "_Hash": 2218252252
+          },
+          {
+            "_Hash": 1146685254
+          },
+          {
+            "_Hash": 1169512980
+          },
+          {
+            "_Hash": 2086244539
+          },
+          {
+            "_Hash": 2423136448
+          },
+          {
+            "_Hash": 2532967706
+          },
+          {
+            "_Hash": 3306058581
+          },
+          {
+            "_Hash": 1017435690
+          },
+          {
+            "_Hash": 2797945956
+          },
+          {
+            "_Hash": 2119064300
+          },
+          {
+            "_Hash": 4079810266
+          },
+          {
+            "_Hash": 3523102841
+          },
+          {
+            "_Hash": 3731492295
+          },
+          {
+            "_Hash": 1097855175
+          },
+          {
+            "_Hash": 1928116328
+          },
+          {
+            "_Hash": 3367292698
+          },
+          {
+            "_Hash": 3200209829
+          }
+        ],
+        "_FadeTime": 2.0
+      },
+      "_EyeBlinkCycle": {
+        "_SpanMin": 2.0,
+        "_SpanMax": 4.0,
+        "_FastBlinkRate": 2
+      },
+      "_EyeBlinkMotionPack_AmlChk": {
+        "index": 168,
+        "type": "app.user_data.NpcMotionPack",
+        "path": "GameDesign/NPC/CommonData/EyeBlink/EyeBlinkMotionPackSelector.user"
+      },
+      "_AssistDialogue_Bomb": {
+        "index": 169,
+        "type": "app.user_data.NpcAssistDialogueData",
+        "path": "GameDesign/NPC/CommonData/GlobalParam/NpcAssistDialogue_Bomb.user"
+      },
+      "_AssistDialogue_Trap": {
+        "index": 170,
+        "type": "app.user_data.NpcAssistDialogueData",
+        "path": "GameDesign/NPC/CommonData/GlobalParam/NpcAssistDialogue_Trap.user"
+      },
+      "_AssistEx": {
+        "index": 171,
+        "type": "app.user_data.NpcAssistExData",
+        "path": "GameDesign/NPC/CommonData/GlobalParam/NpcAssistExData.user"
+      },
+      "_GmAssistActTime_IdleCall": {
+        "_WaitTime": 0.0,
+        "_IntervalTime": 200.0
+      },
+      "_GmAssistActTime_IdleNotice": {
+        "_WaitTime": 30.0,
+        "_IntervalTime": 600.0
+      },
+      "_GmAssistActTime_DangerIdle": {
+        "_WaitTime": 0.0,
+        "_IntervalTime": 0.0
+      },
+      "_GmAssistActTime_DangerCall": {
+        "_WaitTime": 10.0,
+        "_IntervalTime": 20.0
+      },
+      "_GmAssistActTime_PreSuccess": {
+        "_WaitTime": 0.0,
+        "_IntervalTime": 0.0
+      },
+      "_GmAssistDangerStanceRange": 5.0,
+      "_GmAssistEmLookAtRange": 20.0,
+      "_GmAssistPLLookAtRange": 20.0,
+      "_EggDeliveryPos": [
+        -123.8615,
+        44.790207,
+        472.27563,
+        0.0
+      ],
+      "_DeliverInfoList": [
+        {
+          "_NpcID": "NPC310_01_019",
+          "_CreatePos": {
+            "_Pos": [
+              56.166,
+              0.0000012179371,
+              -147.202,
+              0.0
+            ],
+            "_DegY": -90
+          },
+          "_FormationParam": {
+            "_FrontOffset": 0.0,
+            "_SideOffset": 0.0,
+            "_ValidFinalDestination": true,
+            "_FinalDestinationData": {
+              "_Pos": [
+                -34.14755,
+                18.297028,
+                -227.5433,
+                0.0
+              ],
+              "_DegY": -130
+            }
+          }
+        },
+        {
+          "_NpcID": "NPC310_01_020",
+          "_CreatePos": {
+            "_Pos": [
+              57.491,
+              0.0000012179371,
+              -146.564,
+              0.0
+            ],
+            "_DegY": -90
+          },
+          "_FormationParam": {
+            "_FrontOffset": -1.5,
+            "_SideOffset": 1.0,
+            "_ValidFinalDestination": true,
+            "_FinalDestinationData": {
+              "_Pos": [
+                -34.009823,
+                18.294363,
+                -226.88794,
+                0.0
+              ],
+              "_DegY": -130
+            }
+          }
+        },
+        {
+          "_NpcID": "NPC310_01_021",
+          "_CreatePos": {
+            "_Pos": [
+              58.08,
+              0.0000012179371,
+              -147.303,
+              0.0
+            ],
+            "_DegY": -90
+          },
+          "_FormationParam": {
+            "_FrontOffset": -2.5,
+            "_SideOffset": -0.5,
+            "_ValidFinalDestination": true,
+            "_FinalDestinationData": {
+              "_Pos": [
+                -33.21893,
+                18.291285,
+                -226.87553,
+                0.0
+              ],
+              "_DegY": -130
+            }
+          }
+        }
+      ],
+      "_LobbyPorterPos": [
+        78.92102,
+        1.2189274,
+        -195.2857,
+        0.0
+      ],
+      "_LobbyPorterRange": 20.0,
+      "_LobbyPorterCheckInterval": 30.0,
+      "_LobbyDrawThreshold": 30,
+      "_LobbyDrawDirBias": 1.0,
+      "_CustomDialogue_U00001": {
+        "index": 191,
+        "type": "app.user_data.NpcCustomDialogueData",
+        "path": "GameDesign/NPC/CommonData/GlobalParam/NpcCustomDialogue_U00001.user"
+      },
+      "_CustomDialogue_U00002": {
+        "index": 192,
+        "type": "app.user_data.NpcCustomDialogueData",
+        "path": "GameDesign/NPC/CommonData/GlobalParam/NpcCustomDialogue_U00002.user"
+      },
+      "_CustomDialogue_U00010": {
+        "index": 193,
+        "type": "app.user_data.NpcCustomDialogueData",
+        "path": "GameDesign/NPC/CommonData/GlobalParam/NpcCustomDialogue_U00010.user"
+      },
+      "_CustomDialogue_U03003": {
+        "index": 194,
+        "type": "app.user_data.NpcCustomDialogueData",
+        "path": "GameDesign/NPC/CommonData/GlobalParam/NpcCustomDialogue_U03003.user"
+      },
+      "_CustomDialogue_U03004": {
+        "index": 195,
+        "type": "app.user_data.NpcCustomDialogueData",
+        "path": "GameDesign/NPC/CommonData/GlobalParam/NpcCustomDialogue_U03004.user"
+      },
+      "_MoveTalkTurnFrame": [
+        {
+          "_Frame0": 100.0,
+          "_Frame180": 50.0
+        },
+        {
+          "_Frame0": 70.0,
+          "_Frame180": 50.0
+        },
+        {
+          "_Frame0": 180.0,
+          "_Frame180": 100.0
+        },
+        {
+          "_Frame0": 38.0,
+          "_Frame180": 10.0
+        },
+        {
+          "_Frame0": 38.0,
+          "_Frame180": 10.0
+        },
+        {
+          "_Frame0": 100.0,
+          "_Frame180": 50.0
+        },
+        {
+          "_Frame0": 125.0,
+          "_Frame180": 80.0
+        },
+        {
+          "_Frame0": 100.0,
+          "_Frame180": 50.0
+        },
+        {
+          "_Frame0": 100.0,
+          "_Frame180": 50.0
+        },
+        {
+          "_Frame0": 130.0,
+          "_Frame180": 50.0
+        },
+        {
+          "_Frame0": 180.0,
+          "_Frame180": 100.0
+        }
+      ],
+      "_MoveTalkTurnAngle": 45.0,
+      "_InViewCameraDist": 50.0,
+      "_InCameraCheck_PlayerDist": 3.0,
+      "_NPC101_00_006_VisualRandomProbability": 50,
+      "_PartnerSideVisualRandomProbability": 5,
+      "_MotSealHeavy_BlendRate": 0.0,
+      "_PlFishingCheckRange_Start": 8.0,
+      "_PlFishingCheckRange_End": 10.0,
+      "_PlFishingCheckTime_CoolTime": 60.0
+    }
+  ]
+}

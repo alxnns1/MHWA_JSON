@@ -1,0 +1,241 @@
+{
+  "resource_names": [],
+  "children": [],
+  "rsz": [
+    {
+      "_DefaultParam": {
+        "_CoolTime": {
+          "_Complete": {
+            "start": 0.0,
+            "end": 0.0
+          },
+          "_Cancel": {
+            "start": 0.0,
+            "end": 0.0
+          },
+          "_Group": {
+            "start": 0.0,
+            "end": 0.0
+          }
+        },
+        "_StartConditionParams": [
+          {
+            "_Param": {},
+            "_Inverse": false
+          }
+        ],
+        "_EndConditionParams": [],
+        "_ContinueConditionParams": []
+      },
+      "_OverwriteKindParams": [
+        {
+          "_Param": {
+            "_CoolTime": {
+              "_Complete": {
+                "start": 200.0,
+                "end": 160.0
+              },
+              "_Cancel": {
+                "start": 15.0,
+                "end": 5.0
+              },
+              "_Group": {
+                "start": 1560.0,
+                "end": 180.0
+              }
+            },
+            "_StartConditionParams": [
+              {
+                "_Param": {},
+                "_Inverse": false
+              },
+              {
+                "_Param": {
+                  "_HealthThreshold": 75
+                },
+                "_Inverse": false
+              },
+              {
+                "_Param": {
+                  "_HealthThreshold": 65,
+                  "_IsIgnoreDead": true
+                },
+                "_Inverse": false
+              },
+              {
+                "_Param": {
+                  "_Range": {
+                    "start": 0.0,
+                    "end": 50.0
+                  }
+                },
+                "_Inverse": false
+              },
+              {
+                "_Param": {
+                  "_CheckHate": true
+                },
+                "_Inverse": true
+              }
+            ],
+            "_EndConditionParams": [
+              {
+                "_Param": {
+                  "_ItemCategory": "AREA_HEAL"
+                },
+                "_Inverse": false
+              },
+              {
+                "_Param": {
+                  "_HealthThreshold": 80
+                },
+                "_Inverse": false
+              }
+            ],
+            "_ContinueConditionParams": []
+          },
+          "_KindType": "HEAL_ITEM",
+          "_KindLv": "LV0"
+        },
+        {
+          "_Param": {
+            "_CoolTime": {
+              "_Complete": {
+                "start": 150.0,
+                "end": 170.0
+              },
+              "_Cancel": {
+                "start": 15.0,
+                "end": 5.0
+              },
+              "_Group": {
+                "start": 1320.0,
+                "end": 180.0
+              }
+            },
+            "_StartConditionParams": [
+              {
+                "_Param": {},
+                "_Inverse": false
+              },
+              {
+                "_Param": {
+                  "_HealthThreshold": 75
+                },
+                "_Inverse": false
+              },
+              {
+                "_Param": {
+                  "_HealthThreshold": 65,
+                  "_IsIgnoreDead": true
+                },
+                "_Inverse": false
+              },
+              {
+                "_Param": {
+                  "_Range": {
+                    "start": 0.0,
+                    "end": 50.0
+                  }
+                },
+                "_Inverse": false
+              },
+              {
+                "_Param": {
+                  "_CheckHate": true
+                },
+                "_Inverse": true
+              }
+            ],
+            "_EndConditionParams": [
+              {
+                "_Param": {
+                  "_ItemCategory": "AREA_HEAL"
+                },
+                "_Inverse": false
+              },
+              {
+                "_Param": {
+                  "_HealthThreshold": 80
+                },
+                "_Inverse": false
+              }
+            ],
+            "_ContinueConditionParams": []
+          },
+          "_KindType": "HEAL_ITEM",
+          "_KindLv": "LV1"
+        },
+        {
+          "_Param": {
+            "_CoolTime": {
+              "_Complete": {
+                "start": 120.0,
+                "end": 160.0
+              },
+              "_Cancel": {
+                "start": 5.0,
+                "end": 5.0
+              },
+              "_Group": {
+                "start": 1080.0,
+                "end": 180.0
+              }
+            },
+            "_StartConditionParams": [
+              {
+                "_Param": {},
+                "_Inverse": false
+              },
+              {
+                "_Param": {
+                  "_HealthThreshold": 75
+                },
+                "_Inverse": false
+              },
+              {
+                "_Param": {
+                  "_HealthThreshold": 65,
+                  "_IsIgnoreDead": true
+                },
+                "_Inverse": false
+              },
+              {
+                "_Param": {
+                  "_Range": {
+                    "start": 0.0,
+                    "end": 50.0
+                  }
+                },
+                "_Inverse": false
+              },
+              {
+                "_Param": {
+                  "_CheckHate": true
+                },
+                "_Inverse": true
+              }
+            ],
+            "_EndConditionParams": [
+              {
+                "_Param": {
+                  "_ItemCategory": "AREA_HEAL"
+                },
+                "_Inverse": false
+              },
+              {
+                "_Param": {
+                  "_HealthThreshold": 80
+                },
+                "_Inverse": false
+              }
+            ],
+            "_ContinueConditionParams": []
+          },
+          "_KindType": "HEAL_ITEM",
+          "_KindLv": "LV2"
+        }
+      ]
+    }
+  ]
+}

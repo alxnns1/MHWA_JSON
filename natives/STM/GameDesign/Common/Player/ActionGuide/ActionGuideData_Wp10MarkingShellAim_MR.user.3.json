@@ -1,0 +1,154 @@
+{
+  "resource_names": [],
+  "children": [],
+  "rsz": [
+    {
+      "_Values": [
+        {
+          "_Index": 0,
+          "_TransitionAction": "WP10_EXP_BOOST_INSECT_ATTACK",
+          "_IsMR": true,
+          "_SimpleControlIndex": "NONE",
+          "_OrderIndex": 10,
+          "_IsProgramCall": false,
+          "_BoostDispType": "BOOST",
+          "_IsAimHide": false,
+          "_IsNoInsectShow": false,
+          "_CircleChargeType": "NONE",
+          "_IsStrengthenChange": false,
+          "_StrengthenAction": "INVALID",
+          "_ViewType": "ALL",
+          "_Input": [
+            "ATTACK_00",
+            "INVALID",
+            "INVALID"
+          ],
+          "_InputType": [
+            "LAGGED",
+            "LAGGED",
+            "LAGGED"
+          ],
+          "_LStickInput": "INVALID",
+          "_RStickInput": "INVALID",
+          "_MkbInput": [
+            "INVALID",
+            "INVALID",
+            "INVALID"
+          ],
+          "_MkbInputType": [
+            "LAGGED",
+            "LAGGED",
+            "LAGGED"
+          ],
+          "_UIInputType": [
+            "DECIDE",
+            "DECIDE",
+            "DECIDE"
+          ],
+          "_UIMkbInputType": [
+            "DECIDE",
+            "DECIDE",
+            "DECIDE"
+          ],
+          "_MultiInputType": "AND"
+        },
+        {
+          "_Index": 1,
+          "_TransitionAction": "WP10_INSECT_BACK",
+          "_IsMR": true,
+          "_SimpleControlIndex": "NONE",
+          "_OrderIndex": 20,
+          "_IsProgramCall": false,
+          "_BoostDispType": "BOOST",
+          "_IsAimHide": false,
+          "_IsNoInsectShow": true,
+          "_CircleChargeType": "GROUND_BOOST",
+          "_IsStrengthenChange": false,
+          "_StrengthenAction": "INVALID",
+          "_ViewType": "ALL",
+          "_Input": [
+            "ATTACK_01",
+            "INVALID",
+            "INVALID"
+          ],
+          "_InputType": [
+            "LAGGED",
+            "LAGGED",
+            "LAGGED"
+          ],
+          "_LStickInput": "INVALID",
+          "_RStickInput": "INVALID",
+          "_MkbInput": [
+            "INVALID",
+            "INVALID",
+            "INVALID"
+          ],
+          "_MkbInputType": [
+            "LAGGED",
+            "LAGGED",
+            "LAGGED"
+          ],
+          "_UIInputType": [
+            "DECIDE",
+            "DECIDE",
+            "DECIDE"
+          ],
+          "_UIMkbInputType": [
+            "DECIDE",
+            "DECIDE",
+            "DECIDE"
+          ],
+          "_MultiInputType": "AND"
+        },
+        {
+          "_Index": 2,
+          "_TransitionAction": "WP10_SELF_JUMP",
+          "_IsMR": true,
+          "_SimpleControlIndex": "NONE",
+          "_OrderIndex": 30,
+          "_IsProgramCall": false,
+          "_BoostDispType": "BOOST",
+          "_IsAimHide": false,
+          "_IsNoInsectShow": false,
+          "_CircleChargeType": "NONE",
+          "_IsStrengthenChange": true,
+          "_StrengthenAction": "WP10_EXP_BOOST_SELF_JUMP",
+          "_ViewType": "ALL",
+          "_Input": [
+            "DODGE",
+            "INVALID",
+            "INVALID"
+          ],
+          "_InputType": [
+            "LAGGED",
+            "LAGGED",
+            "LAGGED"
+          ],
+          "_LStickInput": "INVALID",
+          "_RStickInput": "INVALID",
+          "_MkbInput": [
+            "INVALID",
+            "INVALID",
+            "INVALID"
+          ],
+          "_MkbInputType": [
+            "LAGGED",
+            "LAGGED",
+            "LAGGED"
+          ],
+          "_UIInputType": [
+            "DECIDE",
+            "DECIDE",
+            "DECIDE"
+          ],
+          "_UIMkbInputType": [
+            "DECIDE",
+            "DECIDE",
+            "DECIDE"
+          ],
+          "_MultiInputType": "AND"
+        }
+      ]
+    }
+  ]
+}

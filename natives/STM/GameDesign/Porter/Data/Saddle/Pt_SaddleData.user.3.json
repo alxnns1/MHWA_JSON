@@ -1,0 +1,104 @@
+{
+  "resource_names": [
+    "@Art/Model/Character/ch07/901/0000/ch07_901_0000.jcns",
+    "@Art/Model/Character/ch07/901/0000/ch07_901_0000_Walk.jcns",
+    "@Art/Model/Character/ch07/901/0000/ch07_901_0000_Bank.jcns",
+    "@Art/Model/Character/ch07/901/0000/ch07_901_0000_DashBank.jcns",
+    "@Art/Model/Character/ch07/901/0000/ch07_901_0000_TopBank.jcns",
+    "@Art/Model/Character/ch07/901/0000/ch07_901_0000_Avoid.jcns",
+    "@Art/Model/Character/ch07/901/0000/ch07_901_0000_Climb.jcns",
+    "@Art/Model/Character/ch07/901/0000/ch07_901_0000_SJump.jcns",
+    "@Art/Model/Character/ch07/901/0000/ch07_901_0000_SideBag.jcns"
+  ],
+  "children": [
+    {
+      "hash": 3607999196,
+      "name": "Motion/Gimmick/ItemModel/ch07_901_0000/ch07_901_0000_mcb.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_MCB": {
+        "index": 1,
+        "type": "ace.user_data.MotionConnectBank",
+        "path": "Motion/Gimmick/ItemModel/ch07_901_0000/ch07_901_0000_mcb.user"
+      },
+      "_SaddleConst": {
+        "_FromName": {
+          "_Hash": 2595307619
+        },
+        "_ToName": {
+          "_Hash": 869982855
+        }
+      },
+      "_LandReference": {
+        "_LandReferenceBlendRate": 1.0,
+        "_LandReferenceBeginRate": 0.4,
+        "_MaxLandPitch": 50.0,
+        "_MaxPitch": 50.0,
+        "_DampingConst": 1.0,
+        "_SpringConst": 7.0
+      },
+      "_ChainSwitchDuration": 1.0,
+      "_ChainSwitchEaseType": "Linear",
+      "_JointConstraintsLayerInterpolationSec": 1.0,
+      "_TypedPorterSaddleJCData": [
+        {
+          "_Asset": "@Art/Model/Character/ch07/901/0000/ch07_901_0000.jcns",
+          "_BlendRate": 1.0,
+          "_OverwriteLayerInterpolationSec": -1.0,
+          "_JCType": "DEFAULT"
+        },
+        {
+          "_Asset": "@Art/Model/Character/ch07/901/0000/ch07_901_0000_Walk.jcns",
+          "_BlendRate": 1.0,
+          "_OverwriteLayerInterpolationSec": -1.0,
+          "_JCType": "WALK"
+        },
+        {
+          "_Asset": "@Art/Model/Character/ch07/901/0000/ch07_901_0000_Bank.jcns",
+          "_BlendRate": 1.0,
+          "_OverwriteLayerInterpolationSec": -1.0,
+          "_JCType": "MOVE_BANK_RUN"
+        },
+        {
+          "_Asset": "@Art/Model/Character/ch07/901/0000/ch07_901_0000_DashBank.jcns",
+          "_BlendRate": 1.0,
+          "_OverwriteLayerInterpolationSec": -1.0,
+          "_JCType": "MOVE_BANK_DASH"
+        },
+        {
+          "_Asset": "@Art/Model/Character/ch07/901/0000/ch07_901_0000_TopBank.jcns",
+          "_BlendRate": 1.0,
+          "_OverwriteLayerInterpolationSec": -1.0,
+          "_JCType": "MOVE_BANK_SPLINT"
+        },
+        {
+          "_Asset": "@Art/Model/Character/ch07/901/0000/ch07_901_0000_Avoid.jcns",
+          "_BlendRate": 1.0,
+          "_OverwriteLayerInterpolationSec": -1.0,
+          "_JCType": "AVOID"
+        },
+        {
+          "_Asset": "@Art/Model/Character/ch07/901/0000/ch07_901_0000_Climb.jcns",
+          "_BlendRate": 1.0,
+          "_OverwriteLayerInterpolationSec": 0.2,
+          "_JCType": "CLIMB"
+        },
+        {
+          "_Asset": "@Art/Model/Character/ch07/901/0000/ch07_901_0000_SJump.jcns",
+          "_BlendRate": 1.0,
+          "_OverwriteLayerInterpolationSec": 0.2,
+          "_JCType": "SJUMP"
+        }
+      ],
+      "_NonTypedPorterSaddleJCAsset": [
+        {
+          "_Asset": "@Art/Model/Character/ch07/901/0000/ch07_901_0000_SideBag.jcns",
+          "_BlendRate": 1.0,
+          "_OverwriteLayerInterpolationSec": -1.0
+        }
+      ]
+    }
+  ]
+}

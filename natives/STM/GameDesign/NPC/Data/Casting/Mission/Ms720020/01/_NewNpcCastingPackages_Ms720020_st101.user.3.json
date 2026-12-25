@@ -1,0 +1,81 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 3955274629,
+      "name": "GameDesign/NPC/Data/Casting/Mission/Ms720020/01/HumCdl_st101_Ms720020_01_evacuation.user"
+    },
+    {
+      "hash": 3955274629,
+      "name": "GameDesign/NPC/Data/Casting/Mission/Ms720020/01/HumCdl_st101_Ms720020_01_Stand.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_DataList": [
+        {
+          "_IsTaskAsset": true,
+          "_TaskAsset": {
+            "index": 1,
+            "type": "app.user_data.NpcTaskData",
+            "path": "GameDesign/NPC/Data/Casting/Mission/Ms720020/01/HumCdl_st101_Ms720020_01_evacuation.user"
+          },
+          "_CombiAsset": {},
+          "_TargetFixed": {
+            "_FixedID": -1920087296
+          },
+          "_EnvironmentBit": {
+            "_Ruin": false,
+            "_BeforeAbnormal": false,
+            "_Abnormal": true,
+            "_AfterAbnormal": false,
+            "_Fertility": false
+          },
+          "_Schedule": "NONE",
+          "_RandomWeight": -1,
+          "_ActionTime": {
+            "start": 0.0,
+            "end": 0.0
+          },
+          "_IsOnceDay": false,
+          "_MediatorKey_Place": "INVALID"
+        },
+        {
+          "_IsTaskAsset": true,
+          "_TaskAsset": {
+            "index": 7,
+            "type": "app.user_data.NpcTaskData",
+            "path": "GameDesign/NPC/Data/Casting/Mission/Ms720020/01/HumCdl_st101_Ms720020_01_Stand.user"
+          },
+          "_CombiAsset": {},
+          "_TargetFixed": {
+            "_FixedID": -1920087296
+          },
+          "_EnvironmentBit": {
+            "_Ruin": true,
+            "_BeforeAbnormal": true,
+            "_Abnormal": false,
+            "_AfterAbnormal": true,
+            "_Fertility": true
+          },
+          "_Schedule": "NONE",
+          "_RandomWeight": -1,
+          "_ActionTime": {
+            "start": 0.0,
+            "end": 0.0
+          },
+          "_IsOnceDay": false,
+          "_MediatorKey_Place": "INVALID"
+        }
+      ],
+      "_SettingData": {
+        "_TargetList": [
+          {
+            "_FixedID": -1920087296
+          }
+        ],
+        "_Priority": 10
+      }
+    }
+  ]
+}

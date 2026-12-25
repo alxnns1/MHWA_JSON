@@ -1,0 +1,50 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 1778747021,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Combat/Wp05/2_AITableAction/CbtWp05_ComboOutRange_AITableAction.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_ConditionParams": [
+        {
+          "_Param": {
+            "_WeaponTypeArray": [
+              "WHISTLE"
+            ]
+          },
+          "_Inverse": false,
+          "_IsContinue": false
+        },
+        {
+          "_Param": {
+            "_Range": {
+              "start": 0.0,
+              "end": 9.0
+            }
+          },
+          "_Inverse": false,
+          "_IsContinue": false
+        }
+      ],
+      "_TableHolder": {
+        "_Setting": {
+          "_LayerType": "FROM_TOP",
+          "_DisableInterrupt": false
+        },
+        "_TableList": [
+          {
+            "_InstanceGuid": "f427a679-3d93-40e5-9e0d-bf5d96765128",
+            "_TableData": {
+              "index": 7,
+              "type": "app.user_data.NpcAITableActionData",
+              "path": "GameDesign/NPC/Partner/AIThinkData/Combat/Wp05/2_AITableAction/CbtWp05_ComboOutRange_AITableAction.user"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,1176 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 1959574914,
+      "name": "GameDesign/NPC/EnumMaker/NpcAssistExDialogue.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_DataList": [
+        {
+          "_ConditionParams": [],
+          "_Probability": 100,
+          "_CoolTime": {
+            "start": 0.0,
+            "end": 0.0
+          },
+          "_Category": "NONE",
+          "_ActType": "INVALID",
+          "_EnumFixedID": 1,
+          "_DialogueParams": []
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Value": {
+                "_JudgeParam": {
+                  "_Value": {
+                    "_Target": "QUEST_TARGET",
+                    "_Early": true,
+                    "_Midfield": false,
+                    "_Final": false
+                  }
+                }
+              },
+              "_Inverse": false
+            },
+            {
+              "_Value": {
+                "_JudgeParam": {
+                  "_Value": {}
+                }
+              },
+              "_Inverse": false
+            }
+          ],
+          "_Probability": 100,
+          "_CoolTime": {
+            "start": 0.0,
+            "end": 0.0
+          },
+          "_Category": "NONE",
+          "_ActType": "INVALID",
+          "_EnumFixedID": 2,
+          "_DialogueParams": [
+            {
+              "_DialogueID": "Dia_NPC111_50_029_Gimmick_0040",
+              "_RandomWeight": 100,
+              "_ConditionParams": []
+            },
+            {
+              "_DialogueID": "Dia_NPC111_50_029_Gimmick_0041",
+              "_RandomWeight": 100,
+              "_ConditionParams": []
+            }
+          ]
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Value": {
+                "_JudgeParam": {
+                  "_Value": {
+                    "_Target": "QUEST_TARGET",
+                    "_Early": false,
+                    "_Midfield": true,
+                    "_Final": false
+                  }
+                }
+              },
+              "_Inverse": false
+            },
+            {
+              "_Value": {
+                "_JudgeParam": {
+                  "_Value": {
+                    "_Time": 0.0
+                  }
+                }
+              },
+              "_Inverse": false
+            }
+          ],
+          "_Probability": 100,
+          "_CoolTime": {
+            "start": 0.0,
+            "end": 0.0
+          },
+          "_Category": "NONE",
+          "_ActType": "TYPE_01",
+          "_EnumFixedID": 3,
+          "_DialogueParams": [
+            {
+              "_DialogueID": "Dia_NPC111_50_029_Gimmick_0005",
+              "_RandomWeight": 0,
+              "_ConditionParams": []
+            },
+            {
+              "_DialogueID": "Dia_NPC111_50_029_Gimmick_0006",
+              "_RandomWeight": 100,
+              "_ConditionParams": []
+            }
+          ]
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Value": {
+                "_JudgeParam": {
+                  "_Value": {
+                    "_Target": "QUEST_TARGET",
+                    "_Early": false,
+                    "_Midfield": true,
+                    "_Final": false
+                  }
+                }
+              },
+              "_Inverse": false
+            },
+            {
+              "_Value": {
+                "_JudgeParam": {
+                  "_Value": {
+                    "_InCamera": true
+                  }
+                }
+              },
+              "_Inverse": false
+            },
+            {
+              "_Value": {
+                "_JudgeParam": {
+                  "_Value": {
+                    "_Target": "MASTER"
+                  }
+                }
+              },
+              "_Inverse": true
+            },
+            {
+              "_Value": {
+                "_JudgeParam": {
+                  "_Value": {
+                    "_Time": 5.0
+                  }
+                }
+              },
+              "_Inverse": false
+            }
+          ],
+          "_Probability": 80,
+          "_CoolTime": {
+            "start": 0.0,
+            "end": 0.0
+          },
+          "_Category": "NONE",
+          "_ActType": "INVALID",
+          "_EnumFixedID": 4,
+          "_DialogueParams": [
+            {
+              "_DialogueID": "Dia_NPC111_50_029_Gimmick_0043",
+              "_RandomWeight": 100,
+              "_ConditionParams": []
+            },
+            {
+              "_DialogueID": "Dia_NPC111_50_029_Gimmick_0044",
+              "_RandomWeight": 100,
+              "_ConditionParams": []
+            }
+          ]
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Value": {
+                "_JudgeParam": {
+                  "_Value": {
+                    "_Target": "QUEST_TARGET",
+                    "_Early": false,
+                    "_Midfield": true,
+                    "_Final": false
+                  }
+                }
+              },
+              "_Inverse": false
+            },
+            {
+              "_Value": {
+                "_JudgeParam": {
+                  "_Value": {
+                    "_Target": "MASTER"
+                  }
+                }
+              },
+              "_Inverse": false
+            }
+          ],
+          "_Probability": 100,
+          "_CoolTime": {
+            "start": 0.0,
+            "end": 0.0
+          },
+          "_Category": "NONE",
+          "_ActType": "TYPE_00",
+          "_EnumFixedID": 5,
+          "_DialogueParams": [
+            {
+              "_DialogueID": "Dia_NPC111_50_029_Gimmick_0045",
+              "_RandomWeight": 100,
+              "_ConditionParams": []
+            },
+            {
+              "_DialogueID": "Dia_NPC111_50_029_Gimmick_0046",
+              "_RandomWeight": 100,
+              "_ConditionParams": []
+            }
+          ]
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Value": {
+                "_JudgeParam": {
+                  "_Value": {
+                    "_Target": "QUEST_TARGET",
+                    "_Early": false,
+                    "_Midfield": true,
+                    "_Final": false
+                  }
+                }
+              },
+              "_Inverse": false
+            },
+            {
+              "_Value": {
+                "_JudgeParam": {
+                  "_Value": {
+                    "_Time": 30.0
+                  }
+                }
+              },
+              "_Inverse": false
+            },
+            {
+              "_Value": {
+                "_JudgeParam": {
+                  "_Value": {}
+                }
+              },
+              "_Inverse": false
+            },
+            {
+              "_Value": {
+                "_JudgeParam": {
+                  "_Value": {
+                    "_Target": "QUEST_TARGET"
+                  }
+                }
+              },
+              "_Inverse": false
+            }
+          ],
+          "_Probability": 100,
+          "_CoolTime": {
+            "start": 0.0,
+            "end": 0.0
+          },
+          "_Category": "NONE",
+          "_ActType": "TYPE_00",
+          "_EnumFixedID": 6,
+          "_DialogueParams": [
+            {
+              "_DialogueID": "Dia_NPC111_50_029_Gimmick_0048",
+              "_RandomWeight": 100,
+              "_ConditionParams": [
+                {
+                  "_Value": {},
+                  "_Inverse": true
+                }
+              ]
+            },
+            {
+              "_DialogueID": "Dia_NPC111_50_029_Gimmick_0049",
+              "_RandomWeight": 100,
+              "_ConditionParams": [
+                {
+                  "_Value": {},
+                  "_Inverse": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Value": {
+                "_JudgeParam": {
+                  "_Value": {
+                    "_Target": "QUEST_TARGET",
+                    "_Early": false,
+                    "_Midfield": true,
+                    "_Final": false
+                  }
+                }
+              },
+              "_Inverse": false
+            },
+            {
+              "_Value": {
+                "_JudgeParam": {
+                  "_Value": {
+                    "_Result": "FAILURE"
+                  }
+                }
+              },
+              "_Inverse": false
+            }
+          ],
+          "_Probability": 100,
+          "_CoolTime": {
+            "start": 0.0,
+            "end": 0.0
+          },
+          "_Category": "NONE",
+          "_ActType": "INVALID",
+          "_EnumFixedID": 7,
+          "_DialogueParams": [
+            {
+              "_DialogueID": "Dia_NPC111_50_029_Gimmick_0056",
+              "_RandomWeight": 100,
+              "_ConditionParams": []
+            },
+            {
+              "_DialogueID": "Dia_NPC111_50_029_Gimmick_0057",
+              "_RandomWeight": 100,
+              "_ConditionParams": []
+            }
+          ]
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Value": {
+                "_JudgeParam": {
+                  "_Value": {
+                    "_Target": "QUEST_TARGET",
+                    "_Early": false,
+                    "_Midfield": true,
+                    "_Final": false
+                  }
+                }
+              },
+              "_Inverse": false
+            },
+            {
+              "_Value": {
+                "_JudgeParam": {
+                  "_Value": {
+                    "_Result": "SUCCESS"
+                  }
+                }
+              },
+              "_Inverse": false
+            }
+          ],
+          "_Probability": 100,
+          "_CoolTime": {
+            "start": 0.0,
+            "end": 0.0
+          },
+          "_Category": "NONE",
+          "_ActType": "INVALID",
+          "_EnumFixedID": 8,
+          "_DialogueParams": [
+            {
+              "_DialogueID": "Dia_NPC111_50_029_Gimmick_0052",
+              "_RandomWeight": 100,
+              "_ConditionParams": []
+            },
+            {
+              "_DialogueID": "Dia_NPC111_50_029_Gimmick_0053",
+              "_RandomWeight": 100,
+              "_ConditionParams": []
+            },
+            {
+              "_DialogueID": "Dia_NPC111_50_029_Gimmick_0054",
+              "_RandomWeight": 100,
+              "_ConditionParams": []
+            },
+            {
+              "_DialogueID": "Dia_NPC111_50_029_Gimmick_0055",
+              "_RandomWeight": 100,
+              "_ConditionParams": []
+            }
+          ]
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Value": {
+                "_JudgeParam": {
+                  "_Value": {
+                    "_Target": "QUEST_TARGET",
+                    "_Early": false,
+                    "_Midfield": true,
+                    "_Final": false
+                  }
+                }
+              },
+              "_Inverse": false
+            },
+            {
+              "_Value": {
+                "_JudgeParam": {
+                  "_Value": {}
+                }
+              },
+              "_Inverse": false
+            }
+          ],
+          "_Probability": 100,
+          "_CoolTime": {
+            "start": 0.0,
+            "end": 0.0
+          },
+          "_Category": "NONE",
+          "_ActType": "TYPE_02",
+          "_EnumFixedID": 9,
+          "_DialogueParams": [
+            {
+              "_DialogueID": "Dia_NPC111_50_029_Gimmick_0001",
+              "_RandomWeight": 100,
+              "_ConditionParams": [
+                {
+                  "_Value": {},
+                  "_Inverse": true
+                }
+              ]
+            },
+            {
+              "_DialogueID": "Dia_NPC111_50_029_Gimmick_0002",
+              "_RandomWeight": 100,
+              "_ConditionParams": [
+                {
+                  "_Value": {},
+                  "_Inverse": true
+                }
+              ]
+            },
+            {
+              "_DialogueID": "Dia_stCh7401_Ms740020_0270",
+              "_RandomWeight": 100,
+              "_ConditionParams": [
+                {
+                  "_Value": {},
+                  "_Inverse": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Value": {
+                "_JudgeParam": {
+                  "_Value": {
+                    "_Target": "QUEST_TARGET",
+                    "_Early": false,
+                    "_Midfield": true,
+                    "_Final": false
+                  }
+                }
+              },
+              "_Inverse": false
+            },
+            {
+              "_Value": {
+                "_JudgeParam": {
+                  "_Value": {
+                    "_Target": "MASTER"
+                  }
+                }
+              },
+              "_Inverse": false
+            }
+          ],
+          "_Probability": 100,
+          "_CoolTime": {
+            "start": 0.0,
+            "end": 0.0
+          },
+          "_Category": "NONE",
+          "_ActType": "TYPE_02",
+          "_EnumFixedID": 10,
+          "_DialogueParams": [
+            {
+              "_DialogueID": "Dia_stCh7401_Ms740020_0272",
+              "_RandomWeight": 100,
+              "_ConditionParams": [
+                {
+                  "_Value": {},
+                  "_Inverse": false
+                }
+              ]
+            },
+            {
+              "_DialogueID": "Dia_NPC111_50_029_Gimmick_0003",
+              "_RandomWeight": 100,
+              "_ConditionParams": [
+                {
+                  "_Value": {},
+                  "_Inverse": true
+                }
+              ]
+            },
+            {
+              "_DialogueID": "Dia_NPC111_50_029_Gimmick_0004",
+              "_RandomWeight": 100,
+              "_ConditionParams": [
+                {
+                  "_Value": {},
+                  "_Inverse": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Value": {
+                "_JudgeParam": {
+                  "_Value": {
+                    "_Target": "QUEST_TARGET",
+                    "_Early": false,
+                    "_Midfield": true,
+                    "_Final": false
+                  }
+                }
+              },
+              "_Inverse": false
+            },
+            {
+              "_Value": {
+                "_JudgeParam": {
+                  "_Value": {}
+                }
+              },
+              "_Inverse": false
+            }
+          ],
+          "_Probability": 100,
+          "_CoolTime": {
+            "start": 60.0,
+            "end": 0.0
+          },
+          "_Category": "NONE",
+          "_ActType": "INVALID",
+          "_EnumFixedID": 11,
+          "_DialogueParams": [
+            {
+              "_DialogueID": "Dia_NPC111_50_029_Gimmick_0010",
+              "_RandomWeight": 100,
+              "_ConditionParams": [
+                {
+                  "_Value": {
+                    "_JudgeParam": {
+                      "_Value": {}
+                    }
+                  },
+                  "_Inverse": true
+                }
+              ]
+            },
+            {
+              "_DialogueID": "Dia_NPC111_50_029_Gimmick_0011",
+              "_RandomWeight": 100,
+              "_ConditionParams": [
+                {
+                  "_Value": {
+                    "_JudgeParam": {
+                      "_Value": {}
+                    }
+                  },
+                  "_Inverse": false
+                }
+              ]
+            },
+            {
+              "_DialogueID": "Dia_NPC111_50_029_Gimmick_0012",
+              "_RandomWeight": 100,
+              "_ConditionParams": [
+                {
+                  "_Value": {
+                    "_JudgeParam": {
+                      "_Value": {}
+                    }
+                  },
+                  "_Inverse": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Value": {
+                "_JudgeParam": {
+                  "_Value": {
+                    "_Target": "QUEST_TARGET",
+                    "_Early": false,
+                    "_Midfield": true,
+                    "_Final": false
+                  }
+                }
+              },
+              "_Inverse": false
+            },
+            {
+              "_Value": {
+                "_JudgeParam": {
+                  "_Value": {}
+                }
+              },
+              "_Inverse": false
+            },
+            {
+              "_Value": {
+                "_JudgeParam": {
+                  "_Value": {
+                    "_Rate": 1.0,
+                    "_CompareType": "EQUAL"
+                  }
+                }
+              },
+              "_Inverse": false
+            }
+          ],
+          "_Probability": 100,
+          "_CoolTime": {
+            "start": 0.0,
+            "end": 0.0
+          },
+          "_Category": "NONE",
+          "_ActType": "TYPE_00",
+          "_EnumFixedID": 12,
+          "_DialogueParams": [
+            {
+              "_DialogueID": "Dia_NPC111_50_029_Gimmick_0013",
+              "_RandomWeight": 100,
+              "_ConditionParams": []
+            },
+            {
+              "_DialogueID": "Dia_NPC111_50_029_Gimmick_0014",
+              "_RandomWeight": 100,
+              "_ConditionParams": []
+            }
+          ]
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Value": {
+                "_JudgeParam": {
+                  "_Value": {
+                    "_Target": "QUEST_TARGET",
+                    "_Early": false,
+                    "_Midfield": true,
+                    "_Final": false
+                  }
+                }
+              },
+              "_Inverse": false
+            },
+            {
+              "_Value": {
+                "_JudgeParam": {
+                  "_Value": {
+                    "_Time": 300.0
+                  }
+                }
+              },
+              "_Inverse": false
+            },
+            {
+              "_Value": {
+                "_JudgeParam": {
+                  "_Value": {
+                    "_Num": 0,
+                    "_CompareType": "EQUAL"
+                  }
+                }
+              },
+              "_Inverse": false
+            },
+            {
+              "_Value": {
+                "_JudgeParam": {
+                  "_Value": {
+                    "_Rate": 0.0,
+                    "_CompareType": "EQUAL"
+                  }
+                }
+              },
+              "_Inverse": false
+            }
+          ],
+          "_Probability": 100,
+          "_CoolTime": {
+            "start": 300.0,
+            "end": 0.0
+          },
+          "_Category": "NONE",
+          "_ActType": "TYPE_02",
+          "_EnumFixedID": 13,
+          "_DialogueParams": [
+            {
+              "_DialogueID": "Dia_NPC111_50_029_Gimmick_0015",
+              "_RandomWeight": 100,
+              "_ConditionParams": []
+            },
+            {
+              "_DialogueID": "Dia_NPC111_50_029_Gimmick_0016",
+              "_RandomWeight": 100,
+              "_ConditionParams": []
+            },
+            {
+              "_DialogueID": "Dia_NPC111_50_029_Gimmick_0017",
+              "_RandomWeight": 25,
+              "_ConditionParams": []
+            }
+          ]
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Value": {
+                "_JudgeParam": {
+                  "_Value": {
+                    "_Target": "QUEST_TARGET",
+                    "_Early": false,
+                    "_Midfield": true,
+                    "_Final": false
+                  }
+                }
+              },
+              "_Inverse": false
+            },
+            {
+              "_Value": {
+                "_JudgeParam": {
+                  "_Value": {
+                    "_Time": 300.0
+                  }
+                }
+              },
+              "_Inverse": false
+            },
+            {
+              "_Value": {
+                "_JudgeParam": {
+                  "_Value": {
+                    "_Num": 0,
+                    "_CompareType": "GREATER"
+                  }
+                }
+              },
+              "_Inverse": false
+            },
+            {
+              "_Value": {
+                "_JudgeParam": {
+                  "_Value": {
+                    "_Num": 3,
+                    "_CompareType": "LESS"
+                  }
+                }
+              },
+              "_Inverse": false
+            },
+            {
+              "_Value": {
+                "_JudgeParam": {
+                  "_Value": {
+                    "_Rate": 1.0,
+                    "_CompareType": "LESS"
+                  }
+                }
+              },
+              "_Inverse": false
+            }
+          ],
+          "_Probability": 100,
+          "_CoolTime": {
+            "start": 300.0,
+            "end": 0.0
+          },
+          "_Category": "NONE",
+          "_ActType": "TYPE_00",
+          "_EnumFixedID": 14,
+          "_DialogueParams": [
+            {
+              "_DialogueID": "Dia_NPC111_50_029_Gimmick_0018",
+              "_RandomWeight": 100,
+              "_ConditionParams": []
+            },
+            {
+              "_DialogueID": "Dia_NPC111_50_029_Gimmick_0019",
+              "_RandomWeight": 100,
+              "_ConditionParams": []
+            },
+            {
+              "_DialogueID": "Dia_NPC111_50_029_Gimmick_0020",
+              "_RandomWeight": 100,
+              "_ConditionParams": []
+            }
+          ]
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Value": {
+                "_JudgeParam": {
+                  "_Value": {
+                    "_Target": "QUEST_TARGET",
+                    "_Early": false,
+                    "_Midfield": true,
+                    "_Final": false
+                  }
+                }
+              },
+              "_Inverse": false
+            },
+            {
+              "_Value": {
+                "_JudgeParam": {
+                  "_Value": {
+                    "_Time": 300.0
+                  }
+                }
+              },
+              "_Inverse": false
+            },
+            {
+              "_Value": {
+                "_JudgeParam": {
+                  "_Value": {
+                    "_Rate": 1.0,
+                    "_CompareType": "EQUAL"
+                  }
+                }
+              },
+              "_Inverse": false
+            }
+          ],
+          "_Probability": 100,
+          "_CoolTime": {
+            "start": 300.0,
+            "end": 0.0
+          },
+          "_Category": "NONE",
+          "_ActType": "TYPE_00",
+          "_EnumFixedID": 15,
+          "_DialogueParams": [
+            {
+              "_DialogueID": "Dia_NPC111_50_029_Gimmick_0022",
+              "_RandomWeight": 100,
+              "_ConditionParams": []
+            },
+            {
+              "_DialogueID": "Dia_NPC111_50_029_Gimmick_0023",
+              "_RandomWeight": 100,
+              "_ConditionParams": []
+            },
+            {
+              "_DialogueID": "Dia_NPC111_50_029_Gimmick_0021",
+              "_RandomWeight": 100,
+              "_ConditionParams": []
+            }
+          ]
+        },
+        {
+          "_ConditionParams": [],
+          "_Probability": 100,
+          "_CoolTime": {
+            "start": 0.0,
+            "end": 0.0
+          },
+          "_Category": "NONE",
+          "_ActType": "INVALID",
+          "_EnumFixedID": 16,
+          "_DialogueParams": []
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Value": {
+                "_JudgeParam": {
+                  "_Value": {
+                    "_Target": "QUEST_TARGET",
+                    "_Early": false,
+                    "_Midfield": true,
+                    "_Final": false
+                  }
+                }
+              },
+              "_Inverse": false
+            },
+            {
+              "_Value": {
+                "_JudgeParam": {
+                  "_Value": {
+                    "_Result": "SUCCESS",
+                    "_Time": 4.0
+                  }
+                }
+              },
+              "_Inverse": false
+            }
+          ],
+          "_Probability": 100,
+          "_CoolTime": {
+            "start": 0.0,
+            "end": 0.0
+          },
+          "_Category": "NONE",
+          "_ActType": "TYPE_04",
+          "_EnumFixedID": 17,
+          "_DialogueParams": [
+            {
+              "_DialogueID": "Dia_stCh7401_Ms740020_0280",
+              "_RandomWeight": 100,
+              "_ConditionParams": [
+                {
+                  "_Value": {},
+                  "_Inverse": false
+                }
+              ]
+            },
+            {
+              "_DialogueID": "Dia_NPC111_50_029_Gimmick_0029",
+              "_RandomWeight": 100,
+              "_ConditionParams": [
+                {
+                  "_Value": {},
+                  "_Inverse": true
+                }
+              ]
+            },
+            {
+              "_DialogueID": "Dia_NPC111_50_029_Gimmick_0030",
+              "_RandomWeight": 100,
+              "_ConditionParams": [
+                {
+                  "_Value": {},
+                  "_Inverse": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Value": {
+                "_JudgeParam": {
+                  "_Value": {
+                    "_Target": "QUEST_TARGET",
+                    "_Early": false,
+                    "_Midfield": true,
+                    "_Final": false
+                  }
+                }
+              },
+              "_Inverse": false
+            },
+            {
+              "_Value": {
+                "_JudgeParam": {
+                  "_Value": {
+                    "_Result": "PERFECT",
+                    "_Time": 4.0
+                  }
+                }
+              },
+              "_Inverse": false
+            }
+          ],
+          "_Probability": 100,
+          "_CoolTime": {
+            "start": 0.0,
+            "end": 0.0
+          },
+          "_Category": "NONE",
+          "_ActType": "TYPE_04",
+          "_EnumFixedID": 18,
+          "_DialogueParams": [
+            {
+              "_DialogueID": "Dia_stCh7401_Ms740020_0280",
+              "_RandomWeight": 100,
+              "_ConditionParams": [
+                {
+                  "_Value": {},
+                  "_Inverse": false
+                }
+              ]
+            },
+            {
+              "_DialogueID": "Dia_NPC111_50_029_Gimmick_0027",
+              "_RandomWeight": 100,
+              "_ConditionParams": [
+                {
+                  "_Value": {},
+                  "_Inverse": true
+                }
+              ]
+            },
+            {
+              "_DialogueID": "Dia_NPC111_50_029_Gimmick_0028",
+              "_RandomWeight": 100,
+              "_ConditionParams": [
+                {
+                  "_Value": {},
+                  "_Inverse": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Value": {
+                "_JudgeParam": {
+                  "_Value": {
+                    "_Target": "QUEST_TARGET",
+                    "_Early": false,
+                    "_Midfield": true,
+                    "_Final": false
+                  }
+                }
+              },
+              "_Inverse": false
+            },
+            {
+              "_Value": {
+                "_JudgeParam": {
+                  "_Value": {
+                    "_Result": "FAILURE",
+                    "_Time": 3.0
+                  }
+                }
+              },
+              "_Inverse": false
+            }
+          ],
+          "_Probability": 100,
+          "_CoolTime": {
+            "start": 0.0,
+            "end": 0.0
+          },
+          "_Category": "NONE",
+          "_ActType": "TYPE_05",
+          "_EnumFixedID": 19,
+          "_DialogueParams": [
+            {
+              "_DialogueID": "Dia_NPC111_50_029_Gimmick_0031",
+              "_RandomWeight": 100,
+              "_ConditionParams": []
+            },
+            {
+              "_DialogueID": "Dia_NPC111_50_029_Gimmick_0032",
+              "_RandomWeight": 100,
+              "_ConditionParams": []
+            }
+          ]
+        },
+        {
+          "_ConditionParams": [],
+          "_Probability": 100,
+          "_CoolTime": {
+            "start": 0.0,
+            "end": 0.0
+          },
+          "_Category": "NONE",
+          "_ActType": "TYPE_07",
+          "_EnumFixedID": 20,
+          "_DialogueParams": [
+            {
+              "_DialogueID": "Dia_NPC111_50_029_Gimmick_0033",
+              "_RandomWeight": 100,
+              "_ConditionParams": [
+                {
+                  "_Value": {},
+                  "_Inverse": true
+                }
+              ]
+            },
+            {
+              "_DialogueID": "Dia_NPC111_50_029_Gimmick_0034",
+              "_RandomWeight": 100,
+              "_ConditionParams": [
+                {
+                  "_Value": {},
+                  "_Inverse": true
+                }
+              ]
+            },
+            {
+              "_DialogueID": "Dia_NPC111_50_029_Gimmick_0035",
+              "_RandomWeight": 100,
+              "_ConditionParams": [
+                {
+                  "_Value": {},
+                  "_Inverse": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "_ConditionParams": [],
+          "_Probability": 100,
+          "_CoolTime": {
+            "start": 0.0,
+            "end": 0.0
+          },
+          "_Category": "NONE",
+          "_ActType": "TYPE_07",
+          "_EnumFixedID": 21,
+          "_DialogueParams": [
+            {
+              "_DialogueID": "Dia_NPC111_50_029_Gimmick_0036",
+              "_RandomWeight": 100,
+              "_ConditionParams": [
+                {
+                  "_Value": {},
+                  "_Inverse": true
+                }
+              ]
+            },
+            {
+              "_DialogueID": "Dia_NPC111_50_029_Gimmick_0037",
+              "_RandomWeight": 100,
+              "_ConditionParams": [
+                {
+                  "_Value": {},
+                  "_Inverse": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "_EnumMaker": {
+        "index": 179,
+        "type": "ace.user_data.EnumMaker",
+        "path": "GameDesign/NPC/EnumMaker/NpcAssistExDialogue.user"
+      }
+    }
+  ]
+}

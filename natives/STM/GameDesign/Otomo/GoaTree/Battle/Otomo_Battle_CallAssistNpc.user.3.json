@@ -1,0 +1,82 @@
+{
+  "resource_names": [],
+  "children": [],
+  "rsz": [
+    {
+      "_SelfGuid": "03bbb4c4-d8ea-40d4-ac18-33fbfcc5f441",
+      "_RootGoalNameHash": {
+        "_Hash": 4175418299
+      },
+      "_ParentAssetList": [],
+      "_CustomGoalList": [],
+      "_GoalList": [
+        {
+          "_GoalNameHash": {
+            "_Hash": 1008500182
+          },
+          "_BuildType": "SET",
+          "_SubGoalSelectType": "SEQUENTIAL",
+          "_EndlessLoop": false,
+          "_ParallelWhenInterrupted": false,
+          "_UseableToReferent": true,
+          "_OverridableToReferent": false,
+          "_GoalParam": {
+            "_SubGoalWrapper": {
+              "_SubGoalList": [
+                {
+                  "_AssetGuid": "03bbb4c4-d8ea-40d4-ac18-33fbfcc5f441",
+                  "_GoalNameHash": {
+                    "_Hash": 2814818116
+                  },
+                  "_JustOnce": false,
+                  "_Inverse": false,
+                  "_IgnoreInterrupt": false,
+                  "_EvaluatorParam": {}
+                }
+              ],
+              "_InterruptGoalList": []
+            }
+          },
+          "_GoalEffectParams": []
+        },
+        {
+          "_GoalNameHash": {
+            "_Hash": 2814818116
+          },
+          "_BuildType": "SET",
+          "_SubGoalSelectType": "MOST_DESIRABILITY",
+          "_EndlessLoop": false,
+          "_ParallelWhenInterrupted": false,
+          "_UseableToReferent": false,
+          "_OverridableToReferent": false,
+          "_GoalParam": {
+            "_SubGoalWrapper": {
+              "_SubGoalList": [],
+              "_InterruptGoalList": []
+            },
+            "_IsWaitActionEnd": false,
+            "_IgnoreSuspensionGoal": false,
+            "_IsIgnoreForceInterruptActionGoalEnd": false,
+            "_IsEnableActionEnd": false,
+            "_IsEnableInterruptGoalEnd": false,
+            "_IsReserveAIState": false,
+            "_IsEnableCancel": false,
+            "_IsIgnoreInterruptGoalEnd": false,
+            "_IsPressByTargetEm": false
+          },
+          "_GoalEffectParams": [
+            {
+              "_Param": {}
+            },
+            {
+              "_Param": {
+                "_ActionID": "b54b512b-962e-422c-8e0c-d79cd636e913",
+                "_AppendDataType": "CALL_ASSIST_NPC_TYPE"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

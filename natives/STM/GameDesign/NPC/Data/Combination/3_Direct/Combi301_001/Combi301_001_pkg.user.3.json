@@ -1,0 +1,108 @@
+{
+  "resource_names": [
+    "GameDesign/NPC/Data/Combination/3_Direct/Combi301_001/Combi301_001_fsm.fsmv2"
+  ],
+  "children": [],
+  "rsz": [
+    {
+      "_ParamHolder": {
+        "_Value": {
+          "_Fsm": "GameDesign/NPC/Data/Combination/3_Direct/Combi301_001/Combi301_001_fsm.fsmv2",
+          "_DisableTalk": false,
+          "_CanInterrupt": true,
+          "_IsInterruptEnd": true,
+          "_InterruptEndTime": {
+            "start": 2.0,
+            "end": 3.0
+          },
+          "_DisableUpstreamSkip": false,
+          "_CenterData": {
+            "_Pos": [
+              69.75656,
+              0.2397294,
+              -163.35933,
+              0.0
+            ],
+            "_DegY": -150
+          },
+          "_Range": 1.0,
+          "_DestType": "WORLD",
+          "_CombiType": "INVALID",
+          "_ForceBind": false,
+          "_Situations": [
+            {
+              "_Character": {
+                "_DestData": {
+                  "_Pos": [
+                    70.26405,
+                    0.39096737,
+                    -163.67442,
+                    0.0
+                  ],
+                  "_DegY": -130
+                },
+                "_VisualChecker": {
+                  "_SkeletonType": "HUMAN_ADL",
+                  "_Gender": "NOTHING",
+                  "_ParamPackOwCategory": "INVALID",
+                  "_VisualType": {
+                    "_Species": 3,
+                    "_ModelKindFixedID": 855934400
+                  },
+                  "_ID": "INVALID"
+                },
+                "_IsTerminateAction": false,
+                "_MotionPack_Base": {},
+                "_MotionPack_Sub": {},
+                "_IsMotionPackFullLoad": false,
+                "_Accessories": {
+                  "_AccessoryTypes": [
+                    65535,
+                    65535,
+                    65535
+                  ]
+                }
+              }
+            },
+            {
+              "_Character": {
+                "_DestData": {
+                  "_Pos": [
+                    69.158585,
+                    0.20833063,
+                    -163.02234,
+                    0.0
+                  ],
+                  "_DegY": -180
+                },
+                "_VisualChecker": {
+                  "_SkeletonType": "RYUJIN_NML",
+                  "_Gender": "NOTHING",
+                  "_ParamPackOwCategory": "INVALID",
+                  "_VisualType": {
+                    "_Species": 3,
+                    "_ModelKindFixedID": 1897164032
+                  },
+                  "_ID": "INVALID"
+                },
+                "_IsTerminateAction": false,
+                "_MotionPack_Base": {},
+                "_MotionPack_Sub": {},
+                "_IsMotionPackFullLoad": false,
+                "_Accessories": {
+                  "_AccessoryTypes": [
+                    65535,
+                    65535,
+                    65535
+                  ]
+                }
+              }
+            }
+          ],
+          "_LookAtDestinations": [],
+          "_IsBind": true
+        }
+      }
+    }
+  ]
+}

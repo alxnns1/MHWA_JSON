@@ -1,0 +1,64 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 4621999,
+      "name": "GameDesign/NPC/Data/Gesture/_BTable/SubAction/NpcBTable_Adl_Sub_Environment.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_Type": {
+        "_Param": {
+          "_UseMultiAction": true,
+          "_UseReactionPackagesAction": false,
+          "_IsTerminateByUpdateEnd": false,
+          "_SubActionSelector": {
+            "_Category": 0,
+            "_ActionID": -600777472,
+            "_UseVariation": false,
+            "_Variation": "VARI_0"
+          },
+          "_SubActionSelector_Multi": [
+            {
+              "_Category": 0,
+              "_ActionID": 1143022848,
+              "_UseVariation": false,
+              "_Variation": "VARI_0"
+            },
+            {
+              "_Category": 0,
+              "_ActionID": 2127045760,
+              "_UseVariation": false,
+              "_Variation": "VARI_0"
+            }
+          ]
+        }
+      },
+      "_Common": {
+        "_BTable": {
+          "index": 6,
+          "type": "ace.btable.user_data.BTable",
+          "path": "GameDesign/NPC/Data/Gesture/_BTable/SubAction/NpcBTable_Adl_Sub_Environment.user"
+        },
+        "_CoolTime": {
+          "start": 10.0,
+          "end": 5.0
+        },
+        "_Probability": 100,
+        "_Category": "KILL_TIME_MOTION",
+        "_TagBit": "RELAX"
+      },
+      "_Meta": {
+        "STRUCT__MaxNum__HasValue": true,
+        "STRUCT__MaxNum__Value": 0,
+        "_ValidRange": 2.0,
+        "_ValidTime": {
+          "start": 3.0,
+          "end": 0.0
+        }
+      },
+      "_Hash": -985089444
+    }
+  ]
+}

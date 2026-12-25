@@ -1,0 +1,1866 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 3338310676,
+      "name": "GameDesign/Enemy/Em0167/00/BTable/Em0167_00_BTableOrderBank.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_Tables": {
+        "_DataArray": []
+      },
+      "_ImportBTableList": [],
+      "_OrderBank": {
+        "index": 2,
+        "type": "ace.btable.user_data.BTableOrderBank",
+        "path": "GameDesign/Enemy/Em0167/00/BTable/Em0167_00_BTableOrderBank.user"
+      },
+      "_ThisGuid": "4ff640c6-e272-0295-3b53-09e7269db6b4",
+      "_ExportBTableType": "app.Em0167_00_BTable_AreaMove_Export",
+      "_ExportTableName": "app.Em0167_00_BTable_AreaMove_Export",
+      "_CommandArgArray": [
+        {
+          "_EditCategory": {
+            "_Value": 17
+          },
+          "Escape": {
+            "_EditSelectType": {
+              "_Value": 0
+            },
+            "_MinDistance": {
+              "_Value": 0.0
+            },
+            "_MaxDistance": {
+              "_Value": 0.0
+            },
+            "_MaxAngle": {
+              "_Value": 0.0
+            },
+            "_RandomProbability": {
+              "_Value": 0.0
+            },
+            "_IsOnFailSelfPos": {
+              "_Value": false
+            }
+          },
+          "EscapeBackVec": {
+            "_MaxDistance": {
+              "_Value": 0.0
+            },
+            "_IsOnFailSelfPos": {
+              "_Value": false
+            }
+          },
+          "EscapeStroll": {
+            "_MinDistance": {
+              "_Value": 0.0
+            },
+            "_MaxDistance": {
+              "_Value": 0.0
+            },
+            "_LotteryType": {
+              "_Value": 0
+            }
+          },
+          "Desire": {
+            "_UsePointOptionType": {
+              "_Value": 0
+            },
+            "_Option": {
+              "_Value": 0
+            },
+            "_MemberPointType": {
+              "_Value": 0
+            }
+          },
+          "Offset": {
+            "_EditTarget": {
+              "_Value": 0
+            },
+            "_EditAngle": {
+              "_Value": 0.0
+            },
+            "_EditDistance": {
+              "_Value": 0.0
+            },
+            "_EditAdjust": {
+              "_Value": 0
+            }
+          },
+          "TargetNearAngleOffset": {
+            "_EditAngle1": {
+              "_Value": 0.0
+            },
+            "_EditAngle2": {
+              "_Value": 0.0
+            },
+            "_EditDistance": {
+              "_Value": 0.0
+            }
+          },
+          "HeightOffset": {
+            "_EditTarget": {
+              "_Value": 0
+            },
+            "_EditHeight": {
+              "_Value": 0.0
+            }
+          },
+          "CeilingHeightOffset": {
+            "_EditTarget": {
+              "_Value": 0
+            },
+            "_EditCheckOffsetDist": {
+              "_Value": 0.0
+            },
+            "_EditTargetMaxHeight": {
+              "_Value": 50.0
+            }
+          },
+          "RandomRangeOffset": {
+            "_EditRange": {
+              "_Value": 0.0
+            }
+          },
+          "TargetHeight": {
+            "_EditHeight": {
+              "_Value": 0.0
+            }
+          },
+          "CombatArea": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          },
+          "Hate": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          },
+          "NearestWall": {
+            "_EditCheckDist": {
+              "_Value": 30.0
+            },
+            "_EditFrontOffsetDist": {
+              "_Value": 0.0
+            }
+          },
+          "Stroll": {
+            "_EditOptionType": {
+              "_Value": 0
+            },
+            "_MemberPointType": {
+              "_Value": 0
+            },
+            "_EditOptionTag": {
+              "_Value": 0
+            },
+            "_MaxDistance": {
+              "_Value": 0.0
+            },
+            "_MinDistance": {
+              "_Value": 0.0
+            },
+            "_StrollRadiusSubDistance": {
+              "_Value": 0.0
+            }
+          },
+          "CadaverSearch": {
+            "_EditSeartchRange": {
+              "_Value": 0.0
+            },
+            "_EditSeraceElipse": {
+              "_Value": 0
+            },
+            "_EditCorpseOffsetRate": {
+              "_Value": 0.0
+            }
+          },
+          "EmFromStoryArg": {
+            "_EnemyID": {
+              "_Value": 0
+            },
+            "_TargetStoryID": {
+              "_Value": 0
+            }
+          },
+          "NpcFromStoryArg": {
+            "_NpcID": {
+              "_Value": 0
+            }
+          },
+          "LivesEmFromStoryArg": {
+            "_EnemyID": {
+              "_Value": 0
+            },
+            "_Radius": {
+              "_Value": 0.0
+            }
+          },
+          "LimeStonePoolArg": {
+            "_MemberPointType": {
+              "_Value": 0
+            }
+          }
+        },
+        {
+          "_EditCategory": {
+            "_Value": 5
+          },
+          "StandState": {
+            "_EditState": {
+              "STRUCT__Value_Type": "COMMON",
+              "STRUCT__Value_Value": 0
+            }
+          },
+          "BadConditions": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          },
+          "Status": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          },
+          "Health": {
+            "_EditHealthRate": {
+              "_Value": 100
+            }
+          },
+          "AIState": {
+            "_EditArg": {
+              "_Value": 9
+            }
+          },
+          "HolderType": {
+            "_EditHolderType": {
+              "_Value": 0
+            }
+          },
+          "DangerLevel": {
+            "_EditCheckType": {
+              "_Value": 0
+            }
+          },
+          "NPCJackSituation": {
+            "_EditSituation": {
+              "_Value": 0
+            }
+          },
+          "DownDir": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          },
+          "GroundMaterial": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          },
+          "Stage": {
+            "_CheckStage": {
+              "_Value": 0
+            },
+            "_IsCheckAreaNo": {
+              "_Value": true
+            },
+            "_CheckAreaNo": {
+              "_Value": 0
+            },
+            "_IsExcludeHalfCombatArea": {
+              "_Value": false
+            }
+          },
+          "AIStatePrev": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          }
+        },
+        {
+          "_EditCategory": {
+            "_Value": 5
+          },
+          "StandState": {
+            "_EditState": {
+              "STRUCT__Value_Type": "COMMON",
+              "STRUCT__Value_Value": 0
+            }
+          },
+          "BadConditions": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          },
+          "Status": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          },
+          "Health": {
+            "_EditHealthRate": {
+              "_Value": 100
+            }
+          },
+          "AIState": {
+            "_EditArg": {
+              "_Value": 10
+            }
+          },
+          "HolderType": {
+            "_EditHolderType": {
+              "_Value": 0
+            }
+          },
+          "DangerLevel": {
+            "_EditCheckType": {
+              "_Value": 0
+            }
+          },
+          "NPCJackSituation": {
+            "_EditSituation": {
+              "_Value": 0
+            }
+          },
+          "DownDir": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          },
+          "GroundMaterial": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          },
+          "Stage": {
+            "_CheckStage": {
+              "_Value": 0
+            },
+            "_IsCheckAreaNo": {
+              "_Value": true
+            },
+            "_CheckAreaNo": {
+              "_Value": 0
+            },
+            "_IsExcludeHalfCombatArea": {
+              "_Value": false
+            }
+          },
+          "AIStatePrev": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          }
+        },
+        {
+          "_RouteType": {
+            "_Value": 1
+          },
+          "_Condition": {
+            "_Value": 1
+          },
+          "_RouteActNumber": {
+            "_Value": 0
+          }
+        },
+        {
+          "_Distance": {
+            "_Value": 0.0
+          },
+          "_CheckType": {
+            "_Value": 0
+          },
+          "_CheckHeightType": {
+            "_Value": 0
+          },
+          "_AxisType": {
+            "_Value": 2
+          },
+          "_BaseType": {
+            "_Value": 0
+          }
+        },
+        {
+          "_EditCategory": {
+            "_Value": 1
+          },
+          "StandState": {
+            "_EditState": {
+              "STRUCT__Value_Type": "COMMON",
+              "STRUCT__Value_Value": 1
+            }
+          },
+          "BadConditions": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          },
+          "Status": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          },
+          "Health": {
+            "_EditHealthRate": {
+              "_Value": 100
+            }
+          },
+          "AIState": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          },
+          "HolderType": {
+            "_EditHolderType": {
+              "_Value": 0
+            }
+          },
+          "DangerLevel": {
+            "_EditCheckType": {
+              "_Value": 0
+            }
+          },
+          "NPCJackSituation": {
+            "_EditSituation": {
+              "_Value": 0
+            }
+          },
+          "DownDir": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          },
+          "GroundMaterial": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          },
+          "Stage": {
+            "_CheckStage": {
+              "_Value": 0
+            },
+            "_IsCheckAreaNo": {
+              "_Value": true
+            },
+            "_CheckAreaNo": {
+              "_Value": 0
+            },
+            "_IsExcludeHalfCombatArea": {
+              "_Value": false
+            }
+          },
+          "AIStatePrev": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          }
+        },
+        {
+          "_EditCategory": {
+            "_Value": 16
+          },
+          "StandState": {
+            "_EditState": {
+              "STRUCT__Value_Type": "COMMON",
+              "STRUCT__Value_Value": 0
+            }
+          },
+          "BadConditions": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          },
+          "Status": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          },
+          "Health": {
+            "_EditHealthRate": {
+              "_Value": 100
+            }
+          },
+          "AIState": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          },
+          "HolderType": {
+            "_EditHolderType": {
+              "_Value": 0
+            }
+          },
+          "DangerLevel": {
+            "_EditCheckType": {
+              "_Value": 0
+            }
+          },
+          "NPCJackSituation": {
+            "_EditSituation": {
+              "_Value": 0
+            }
+          },
+          "DownDir": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          },
+          "GroundMaterial": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          },
+          "Stage": {
+            "_CheckStage": {
+              "_Value": 0
+            },
+            "_IsCheckAreaNo": {
+              "_Value": true
+            },
+            "_CheckAreaNo": {
+              "_Value": 0
+            },
+            "_IsExcludeHalfCombatArea": {
+              "_Value": false
+            }
+          },
+          "AIStatePrev": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          }
+        },
+        {
+          "_EditCategory": {
+            "_Value": 16
+          },
+          "StandState": {
+            "_EditState": {
+              "STRUCT__Value_Type": "COMMON",
+              "STRUCT__Value_Value": 0
+            }
+          },
+          "BadConditions": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          },
+          "Status": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          },
+          "Health": {
+            "_EditHealthRate": {
+              "_Value": 100
+            }
+          },
+          "AIState": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          },
+          "HolderType": {
+            "_EditHolderType": {
+              "_Value": 0
+            }
+          },
+          "DangerLevel": {
+            "_EditCheckType": {
+              "_Value": 0
+            }
+          },
+          "NPCJackSituation": {
+            "_EditSituation": {
+              "_Value": 0
+            }
+          },
+          "DownDir": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          },
+          "GroundMaterial": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          },
+          "Stage": {
+            "_CheckStage": {
+              "_Value": 0
+            },
+            "_IsCheckAreaNo": {
+              "_Value": true
+            },
+            "_CheckAreaNo": {
+              "_Value": 0
+            },
+            "_IsExcludeHalfCombatArea": {
+              "_Value": false
+            }
+          },
+          "AIStatePrev": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          }
+        },
+        {
+          "_EditCategory": {
+            "_Value": 1
+          },
+          "StandState": {
+            "_EditState": {
+              "STRUCT__Value_Type": "COMMON",
+              "STRUCT__Value_Value": 0
+            }
+          },
+          "BadConditions": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          },
+          "Status": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          },
+          "Health": {
+            "_EditHealthRate": {
+              "_Value": 100
+            }
+          },
+          "AIState": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          },
+          "HolderType": {
+            "_EditHolderType": {
+              "_Value": 0
+            }
+          },
+          "DangerLevel": {
+            "_EditCheckType": {
+              "_Value": 0
+            }
+          },
+          "NPCJackSituation": {
+            "_EditSituation": {
+              "_Value": 0
+            }
+          },
+          "DownDir": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          },
+          "GroundMaterial": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          },
+          "Stage": {
+            "_CheckStage": {
+              "_Value": 0
+            },
+            "_IsCheckAreaNo": {
+              "_Value": true
+            },
+            "_CheckAreaNo": {
+              "_Value": 0
+            },
+            "_IsExcludeHalfCombatArea": {
+              "_Value": false
+            }
+          },
+          "AIStatePrev": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          }
+        },
+        {
+          "_EditCategory": {
+            "_Value": 1
+          },
+          "StandState": {
+            "_EditState": {
+              "STRUCT__Value_Type": "COMMON",
+              "STRUCT__Value_Value": 1
+            }
+          },
+          "BadConditions": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          },
+          "Status": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          },
+          "Health": {
+            "_EditHealthRate": {
+              "_Value": 100
+            }
+          },
+          "AIState": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          },
+          "HolderType": {
+            "_EditHolderType": {
+              "_Value": 0
+            }
+          },
+          "DangerLevel": {
+            "_EditCheckType": {
+              "_Value": 0
+            }
+          },
+          "NPCJackSituation": {
+            "_EditSituation": {
+              "_Value": 0
+            }
+          },
+          "DownDir": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          },
+          "GroundMaterial": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          },
+          "Stage": {
+            "_CheckStage": {
+              "_Value": 0
+            },
+            "_IsCheckAreaNo": {
+              "_Value": true
+            },
+            "_CheckAreaNo": {
+              "_Value": 0
+            },
+            "_IsExcludeHalfCombatArea": {
+              "_Value": false
+            }
+          },
+          "AIStatePrev": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          }
+        },
+        {
+          "_Distance": {
+            "_Value": 0.0
+          },
+          "_CheckType": {
+            "_Value": 0
+          },
+          "_CheckHeightType": {
+            "_Value": 0
+          },
+          "_AxisType": {
+            "_Value": 2
+          },
+          "_BaseType": {
+            "_Value": 0
+          }
+        },
+        {
+          "_EditCategory": {
+            "_Value": 5
+          },
+          "StandState": {
+            "_EditState": {
+              "STRUCT__Value_Type": "COMMON",
+              "STRUCT__Value_Value": 0
+            }
+          },
+          "BadConditions": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          },
+          "Status": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          },
+          "Health": {
+            "_EditHealthRate": {
+              "_Value": 100
+            }
+          },
+          "AIState": {
+            "_EditArg": {
+              "_Value": 9
+            }
+          },
+          "HolderType": {
+            "_EditHolderType": {
+              "_Value": 0
+            }
+          },
+          "DangerLevel": {
+            "_EditCheckType": {
+              "_Value": 0
+            }
+          },
+          "NPCJackSituation": {
+            "_EditSituation": {
+              "_Value": 0
+            }
+          },
+          "DownDir": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          },
+          "GroundMaterial": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          },
+          "Stage": {
+            "_CheckStage": {
+              "_Value": 0
+            },
+            "_IsCheckAreaNo": {
+              "_Value": true
+            },
+            "_CheckAreaNo": {
+              "_Value": 0
+            },
+            "_IsExcludeHalfCombatArea": {
+              "_Value": false
+            }
+          },
+          "AIStatePrev": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          }
+        },
+        {
+          "_EditCategory": {
+            "_Value": 5
+          },
+          "StandState": {
+            "_EditState": {
+              "STRUCT__Value_Type": "COMMON",
+              "STRUCT__Value_Value": 0
+            }
+          },
+          "BadConditions": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          },
+          "Status": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          },
+          "Health": {
+            "_EditHealthRate": {
+              "_Value": 100
+            }
+          },
+          "AIState": {
+            "_EditArg": {
+              "_Value": 10
+            }
+          },
+          "HolderType": {
+            "_EditHolderType": {
+              "_Value": 0
+            }
+          },
+          "DangerLevel": {
+            "_EditCheckType": {
+              "_Value": 0
+            }
+          },
+          "NPCJackSituation": {
+            "_EditSituation": {
+              "_Value": 0
+            }
+          },
+          "DownDir": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          },
+          "GroundMaterial": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          },
+          "Stage": {
+            "_CheckStage": {
+              "_Value": 0
+            },
+            "_IsCheckAreaNo": {
+              "_Value": true
+            },
+            "_CheckAreaNo": {
+              "_Value": 0
+            },
+            "_IsExcludeHalfCombatArea": {
+              "_Value": false
+            }
+          },
+          "AIStatePrev": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          }
+        },
+        {
+          "_Distance": {
+            "_Value": 15.0
+          },
+          "_CheckType": {
+            "_Value": 1
+          },
+          "_CheckHeightType": {
+            "_Value": 0
+          },
+          "_AxisType": {
+            "_Value": 0
+          },
+          "_BaseType": {
+            "_Value": 0
+          }
+        },
+        {
+          "_Distance": {
+            "_Value": 10.0
+          },
+          "_CheckType": {
+            "_Value": 1
+          },
+          "_CheckHeightType": {
+            "_Value": 0
+          },
+          "_AxisType": {
+            "_Value": 0
+          },
+          "_BaseType": {
+            "_Value": 0
+          }
+        },
+        {
+          "_Distance": {
+            "_Value": 15.0
+          },
+          "_CheckType": {
+            "_Value": 1
+          },
+          "_CheckHeightType": {
+            "_Value": 0
+          },
+          "_AxisType": {
+            "_Value": 0
+          },
+          "_BaseType": {
+            "_Value": 0
+          }
+        },
+        {
+          "_Distance": {
+            "_Value": 10.0
+          },
+          "_CheckType": {
+            "_Value": 1
+          },
+          "_CheckHeightType": {
+            "_Value": 0
+          },
+          "_AxisType": {
+            "_Value": 0
+          },
+          "_BaseType": {
+            "_Value": 0
+          }
+        },
+        {
+          "_Distance": {
+            "_Value": 17.0
+          },
+          "_CheckType": {
+            "_Value": 1
+          },
+          "_CheckHeightType": {
+            "_Value": 0
+          },
+          "_AxisType": {
+            "_Value": 0
+          },
+          "_BaseType": {
+            "_Value": 0
+          }
+        },
+        {
+          "_EditCategory": {
+            "_Value": 1
+          },
+          "StandState": {
+            "_EditState": {
+              "STRUCT__Value_Type": "COMMON",
+              "STRUCT__Value_Value": 0
+            }
+          },
+          "BadConditions": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          },
+          "Status": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          },
+          "Health": {
+            "_EditHealthRate": {
+              "_Value": 100
+            }
+          },
+          "AIState": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          },
+          "HolderType": {
+            "_EditHolderType": {
+              "_Value": 0
+            }
+          },
+          "DangerLevel": {
+            "_EditCheckType": {
+              "_Value": 0
+            }
+          },
+          "NPCJackSituation": {
+            "_EditSituation": {
+              "_Value": 0
+            }
+          },
+          "DownDir": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          },
+          "GroundMaterial": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          },
+          "Stage": {
+            "_CheckStage": {
+              "_Value": 0
+            },
+            "_IsCheckAreaNo": {
+              "_Value": true
+            },
+            "_CheckAreaNo": {
+              "_Value": 0
+            },
+            "_IsExcludeHalfCombatArea": {
+              "_Value": false
+            }
+          },
+          "AIStatePrev": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          }
+        },
+        {
+          "_CheckHeight": {
+            "_Value": 25.0
+          }
+        },
+        {
+          "_Distance": {
+            "_Value": 10.0
+          },
+          "_CheckType": {
+            "_Value": 0
+          },
+          "_CheckHeightType": {
+            "_Value": 1
+          },
+          "_AxisType": {
+            "_Value": 2
+          },
+          "_BaseType": {
+            "_Value": 0
+          }
+        },
+        {
+          "_EditCategory": {
+            "_Value": 1
+          },
+          "StandState": {
+            "_EditState": {
+              "STRUCT__Value_Type": "COMMON",
+              "STRUCT__Value_Value": 0
+            }
+          },
+          "BadConditions": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          },
+          "Status": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          },
+          "Health": {
+            "_EditHealthRate": {
+              "_Value": 100
+            }
+          },
+          "AIState": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          },
+          "HolderType": {
+            "_EditHolderType": {
+              "_Value": 0
+            }
+          },
+          "DangerLevel": {
+            "_EditCheckType": {
+              "_Value": 0
+            }
+          },
+          "NPCJackSituation": {
+            "_EditSituation": {
+              "_Value": 0
+            }
+          },
+          "DownDir": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          },
+          "GroundMaterial": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          },
+          "Stage": {
+            "_CheckStage": {
+              "_Value": 0
+            },
+            "_IsCheckAreaNo": {
+              "_Value": true
+            },
+            "_CheckAreaNo": {
+              "_Value": 0
+            },
+            "_IsExcludeHalfCombatArea": {
+              "_Value": false
+            }
+          },
+          "AIStatePrev": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          }
+        },
+        {
+          "_EditCategory": {
+            "_Value": 1
+          },
+          "StandState": {
+            "_EditState": {
+              "STRUCT__Value_Type": "COMMON",
+              "STRUCT__Value_Value": 1
+            }
+          },
+          "BadConditions": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          },
+          "Status": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          },
+          "Health": {
+            "_EditHealthRate": {
+              "_Value": 100
+            }
+          },
+          "AIState": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          },
+          "HolderType": {
+            "_EditHolderType": {
+              "_Value": 0
+            }
+          },
+          "DangerLevel": {
+            "_EditCheckType": {
+              "_Value": 0
+            }
+          },
+          "NPCJackSituation": {
+            "_EditSituation": {
+              "_Value": 0
+            }
+          },
+          "DownDir": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          },
+          "GroundMaterial": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          },
+          "Stage": {
+            "_CheckStage": {
+              "_Value": 0
+            },
+            "_IsCheckAreaNo": {
+              "_Value": true
+            },
+            "_CheckAreaNo": {
+              "_Value": 0
+            },
+            "_IsExcludeHalfCombatArea": {
+              "_Value": false
+            }
+          },
+          "AIStatePrev": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          }
+        },
+        {
+          "_EditCategory": {
+            "_Value": 1
+          },
+          "StandState": {
+            "_EditState": {
+              "STRUCT__Value_Type": "COMMON",
+              "STRUCT__Value_Value": 1
+            }
+          },
+          "BadConditions": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          },
+          "Status": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          },
+          "Health": {
+            "_EditHealthRate": {
+              "_Value": 100
+            }
+          },
+          "AIState": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          },
+          "HolderType": {
+            "_EditHolderType": {
+              "_Value": 0
+            }
+          },
+          "DangerLevel": {
+            "_EditCheckType": {
+              "_Value": 0
+            }
+          },
+          "NPCJackSituation": {
+            "_EditSituation": {
+              "_Value": 0
+            }
+          },
+          "DownDir": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          },
+          "GroundMaterial": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          },
+          "Stage": {
+            "_CheckStage": {
+              "_Value": 0
+            },
+            "_IsCheckAreaNo": {
+              "_Value": true
+            },
+            "_CheckAreaNo": {
+              "_Value": 0
+            },
+            "_IsExcludeHalfCombatArea": {
+              "_Value": false
+            }
+          },
+          "AIStatePrev": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          }
+        },
+        {
+          "_EditAssetIndex": {
+            "_Value": 0
+          },
+          "_EditActionGuid": {
+            "_Value": "80ad038b-6425-4262-a2ad-8625d5ede4c9"
+          },
+          "_EditBranchedParamGuid": {
+            "_Value": "00000000-0000-0000-0000-000000000000"
+          }
+        },
+        {
+          "_EditAssetIndex": {
+            "_Value": 0
+          },
+          "_EditActionGuid": {
+            "_Value": "27124ce3-9825-07e2-2eb0-d4de76b6b67a"
+          },
+          "_EditBranchedParamGuid": {
+            "_Value": "00000000-0000-0000-0000-000000000000"
+          }
+        },
+        {
+          "_EditAssetIndex": {
+            "_Value": 0
+          },
+          "_EditActionGuid": {
+            "_Value": "ad762a4b-6544-486d-972b-eca43e3f2a2c"
+          },
+          "_EditBranchedParamGuid": {
+            "_Value": "00000000-0000-0000-0000-000000000000"
+          }
+        },
+        {
+          "_EditAssetIndex": {
+            "_Value": 0
+          },
+          "_EditActionGuid": {
+            "_Value": "742097fd-69a6-4460-96ad-51973643e6c1"
+          },
+          "_EditBranchedParamGuid": {
+            "_Value": "00000000-0000-0000-0000-000000000000"
+          }
+        },
+        {
+          "_EditAssetIndex": {
+            "_Value": 0
+          },
+          "_EditActionGuid": {
+            "_Value": "699def03-89bf-430d-a9ed-9cfbf867710b"
+          },
+          "_EditBranchedParamGuid": {
+            "_Value": "00000000-0000-0000-0000-000000000000"
+          }
+        },
+        {
+          "_EditAssetIndex": {
+            "_Value": 0
+          },
+          "_EditActionGuid": {
+            "_Value": "d48f7f43-cf33-4aa9-90cc-1baefb2d6694"
+          },
+          "_EditBranchedParamGuid": {
+            "_Value": "00000000-0000-0000-0000-000000000000"
+          }
+        },
+        {
+          "_EditAssetIndex": {
+            "_Value": 0
+          },
+          "_EditActionGuid": {
+            "_Value": "597bc5de-310a-4261-9518-f7a7abd6c50d"
+          },
+          "_EditBranchedParamGuid": {
+            "_Value": "00000000-0000-0000-0000-000000000000"
+          }
+        },
+        {
+          "_EditAssetIndex": {
+            "_Value": 0
+          },
+          "_EditActionGuid": {
+            "_Value": "19b90b4f-1384-4135-a34c-8b5607a7edf6"
+          },
+          "_EditBranchedParamGuid": {
+            "_Value": "00000000-0000-0000-0000-000000000000"
+          }
+        },
+        {
+          "_EditAssetIndex": {
+            "_Value": 0
+          },
+          "_EditActionGuid": {
+            "_Value": "699def03-89bf-430d-a9ed-9cfbf867710b"
+          },
+          "_EditBranchedParamGuid": {
+            "_Value": "00000000-0000-0000-0000-000000000000"
+          }
+        },
+        {
+          "_EditAssetIndex": {
+            "_Value": 0
+          },
+          "_EditActionGuid": {
+            "_Value": "99109bd9-58f4-4989-8d08-8f6f5db54f23"
+          },
+          "_EditBranchedParamGuid": {
+            "_Value": "00000000-0000-0000-0000-000000000000"
+          }
+        },
+        {
+          "_EditAssetIndex": {
+            "_Value": 0
+          },
+          "_EditActionGuid": {
+            "_Value": "5de2637a-6ca1-46f1-9592-30c84118b544"
+          },
+          "_EditBranchedParamGuid": {
+            "_Value": "00000000-0000-0000-0000-000000000000"
+          }
+        },
+        {
+          "_EditAssetIndex": {
+            "_Value": 0
+          },
+          "_EditActionGuid": {
+            "_Value": "626fbd75-649e-45d3-94be-f9050d4ee2ed"
+          },
+          "_EditBranchedParamGuid": {
+            "_Value": "00000000-0000-0000-0000-000000000000"
+          }
+        },
+        {
+          "_EditAssetIndex": {
+            "_Value": 0
+          },
+          "_EditActionGuid": {
+            "_Value": "c02b1969-2861-4dbd-9a15-f75c0f463ed7"
+          },
+          "_EditBranchedParamGuid": {
+            "_Value": "00000000-0000-0000-0000-000000000000"
+          }
+        },
+        {
+          "_EditAssetIndex": {
+            "_Value": 0
+          },
+          "_EditActionGuid": {
+            "_Value": "af7cc902-960b-495f-a7b9-d3a1ddd1733d"
+          },
+          "_EditBranchedParamGuid": {
+            "_Value": "00000000-0000-0000-0000-000000000000"
+          }
+        },
+        {
+          "_EditAssetIndex": {
+            "_Value": 0
+          },
+          "_EditActionGuid": {
+            "_Value": "64e42621-88ae-463b-afda-47d2948e2c68"
+          },
+          "_EditBranchedParamGuid": {
+            "_Value": "00000000-0000-0000-0000-000000000000"
+          }
+        },
+        {
+          "_EditAssetIndex": {
+            "_Value": 0
+          },
+          "_EditActionGuid": {
+            "_Value": "89756a7a-99c7-45a1-b761-5221517bfaf0"
+          },
+          "_EditBranchedParamGuid": {
+            "_Value": "00000000-0000-0000-0000-000000000000"
+          }
+        },
+        {
+          "_EditAssetIndex": {
+            "_Value": 0
+          },
+          "_EditActionGuid": {
+            "_Value": "c53fcefb-363f-4e1c-8d24-1e78e6016718"
+          },
+          "_EditBranchedParamGuid": {
+            "_Value": "00000000-0000-0000-0000-000000000000"
+          }
+        },
+        {
+          "_EditAssetIndex": {
+            "_Value": 0
+          },
+          "_EditActionGuid": {
+            "_Value": "0b3b5adf-ef76-40c7-8c2e-bfa608d17847"
+          },
+          "_EditBranchedParamGuid": {
+            "_Value": "00000000-0000-0000-0000-000000000000"
+          }
+        },
+        {
+          "_EditAssetIndex": {
+            "_Value": 0
+          },
+          "_EditActionGuid": {
+            "_Value": "13026942-7e0b-4fc7-aa59-21a0e26573f4"
+          },
+          "_EditBranchedParamGuid": {
+            "_Value": "00000000-0000-0000-0000-000000000000"
+          }
+        },
+        {
+          "_EditAssetIndex": {
+            "_Value": 0
+          },
+          "_EditActionGuid": {
+            "_Value": "589ca26d-129b-4422-bc99-5f33e545153f"
+          },
+          "_EditBranchedParamGuid": {
+            "_Value": "00000000-0000-0000-0000-000000000000"
+          }
+        },
+        {
+          "_EditAssetIndex": {
+            "_Value": 0
+          },
+          "_EditActionGuid": {
+            "_Value": "6d3aaf10-3910-4716-b982-0af358922e91"
+          },
+          "_EditBranchedParamGuid": {
+            "_Value": "00000000-0000-0000-0000-000000000000"
+          }
+        },
+        {
+          "_EditAssetIndex": {
+            "_Value": 0
+          },
+          "_EditActionGuid": {
+            "_Value": "8a76acd6-1ce6-4cf4-910e-4c857c67c5c4"
+          },
+          "_EditBranchedParamGuid": {
+            "_Value": "00000000-0000-0000-0000-000000000000"
+          }
+        },
+        {
+          "_EditAssetIndex": {
+            "_Value": 0
+          },
+          "_EditActionGuid": {
+            "_Value": "4a733e87-4ddf-420a-bf63-7e7ff6d8d704"
+          },
+          "_EditBranchedParamGuid": {
+            "_Value": "00000000-0000-0000-0000-000000000000"
+          }
+        },
+        {
+          "_EditCategory": {
+            "_Value": 5
+          },
+          "Enemy": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          },
+          "RoleID": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          },
+          "QuestRank": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          },
+          "LegendaryID": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          },
+          "RewardRank": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          }
+        },
+        {
+          "_EditCategory": {
+            "_Value": 6
+          },
+          "Offset": {
+            "_IsChangeHeightFromGround": {
+              "_Value": true
+            }
+          }
+        },
+        {
+          "_EditCategory": {
+            "_Value": 1
+          },
+          "StandState": {
+            "_EditState": {
+              "STRUCT__Value_Type": "COMMON",
+              "STRUCT__Value_Value": 0
+            }
+          },
+          "BadConditions": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          },
+          "Status": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          },
+          "Health": {
+            "_EditHealthRate": {
+              "_Value": 100
+            }
+          },
+          "AIState": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          },
+          "HolderType": {
+            "_EditHolderType": {
+              "_Value": 0
+            }
+          },
+          "DangerLevel": {
+            "_EditCheckType": {
+              "_Value": 0
+            }
+          },
+          "NPCJackSituation": {
+            "_EditSituation": {
+              "_Value": 0
+            }
+          },
+          "DownDir": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          },
+          "GroundMaterial": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          },
+          "Stage": {
+            "_CheckStage": {
+              "_Value": 0
+            },
+            "_IsCheckAreaNo": {
+              "_Value": true
+            },
+            "_CheckAreaNo": {
+              "_Value": 0
+            },
+            "_IsExcludeHalfCombatArea": {
+              "_Value": false
+            }
+          },
+          "AIStatePrev": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          }
+        },
+        {
+          "_EditAssetIndex": {
+            "_Value": 0
+          },
+          "_EditActionGuid": {
+            "_Value": "ad762a4b-6544-486d-972b-eca43e3f2a2c"
+          },
+          "_EditBranchedParamGuid": {
+            "_Value": "00000000-0000-0000-0000-000000000000"
+          }
+        },
+        {
+          "_EditAssetIndex": {
+            "_Value": 0
+          },
+          "_EditActionGuid": {
+            "_Value": "b7b2a062-3200-4866-96ba-5e5596a588a3"
+          },
+          "_EditBranchedParamGuid": {
+            "_Value": "00000000-0000-0000-0000-000000000000"
+          }
+        },
+        {
+          "_EditCategory": {
+            "_Value": 5
+          },
+          "Enemy": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          },
+          "RoleID": {
+            "_EditArg": {
+              "_Value": 1
+            }
+          },
+          "QuestRank": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          },
+          "LegendaryID": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          },
+          "RewardRank": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          }
+        },
+        {
+          "_EditCategory": {
+            "_Value": 6
+          },
+          "Offset": {
+            "_IsChangeHeightFromGround": {
+              "_Value": true
+            }
+          }
+        },
+        {
+          "_EditCategory": {
+            "_Value": 1
+          },
+          "StandState": {
+            "_EditState": {
+              "STRUCT__Value_Type": "COMMON",
+              "STRUCT__Value_Value": 0
+            }
+          },
+          "BadConditions": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          },
+          "Status": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          },
+          "Health": {
+            "_EditHealthRate": {
+              "_Value": 100
+            }
+          },
+          "AIState": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          },
+          "HolderType": {
+            "_EditHolderType": {
+              "_Value": 0
+            }
+          },
+          "DangerLevel": {
+            "_EditCheckType": {
+              "_Value": 0
+            }
+          },
+          "NPCJackSituation": {
+            "_EditSituation": {
+              "_Value": 0
+            }
+          },
+          "DownDir": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          },
+          "GroundMaterial": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          },
+          "Stage": {
+            "_CheckStage": {
+              "_Value": 0
+            },
+            "_IsCheckAreaNo": {
+              "_Value": true
+            },
+            "_CheckAreaNo": {
+              "_Value": 0
+            },
+            "_IsExcludeHalfCombatArea": {
+              "_Value": false
+            }
+          },
+          "AIStatePrev": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          }
+        },
+        {
+          "_EditAssetIndex": {
+            "_Value": 0
+          },
+          "_EditActionGuid": {
+            "_Value": "ad762a4b-6544-486d-972b-eca43e3f2a2c"
+          },
+          "_EditBranchedParamGuid": {
+            "_Value": "00000000-0000-0000-0000-000000000000"
+          }
+        },
+        {
+          "_EditAssetIndex": {
+            "_Value": 0
+          },
+          "_EditActionGuid": {
+            "_Value": "b7b2a062-3200-4866-96ba-5e5596a588a3"
+          },
+          "_EditBranchedParamGuid": {
+            "_Value": "00000000-0000-0000-0000-000000000000"
+          }
+        }
+      ],
+      "_UseExportArgData": true
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 1504959136,
+      "name": "GameDesign/NPC/Character/Main/NPC310_00_028/Data/NPC310_00_028_CharaEdit.user"
+    },
+    {
+      "hash": 1504959136,
+      "name": "GameDesign/NPC/Character/Main/NPC300_00_033/Data/NPC300_00_033_CharaEdit.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_CreateDataPackList": [
+        {
+          "_PartnerOtomoType": "PERTNER_OT_0100",
+          "_BasePrefab": {
+            "Standby": false,
+            "Path": "GameDesign/Otomo/_Prefab/Runtime/Otomo.pfb"
+          },
+          "_CharacterEditAppearance": {
+            "index": 3,
+            "type": "app.user_data.CharacterEditAppearance",
+            "path": "GameDesign/NPC/Character/Main/NPC310_00_028/Data/NPC310_00_028_CharaEdit.user"
+          },
+          "_DataList": [
+            {
+              "_WeaponDataId": "ID_001",
+              "_HelmDataId": "NONE",
+              "_ArmorDataId": "ID_001",
+              "_EquipChangeTimingType": "SHOW_TUTORIAL"
+            },
+            {
+              "_WeaponDataId": "ID_005",
+              "_HelmDataId": "ID_005",
+              "_ArmorDataId": "ID_005",
+              "_EquipChangeTimingType": "FIRST"
+            }
+          ]
+        },
+        {
+          "_PartnerOtomoType": "PERTNER_OT_0600",
+          "_BasePrefab": {
+            "Standby": false,
+            "Path": "GameDesign/Otomo/_Prefab/Runtime/PartnerOtomoBase/ch05_506_Base.pfb"
+          },
+          "_CharacterEditAppearance": {},
+          "_DataList": [
+            {
+              "_WeaponDataId": "ID_021",
+              "_HelmDataId": "ID_021",
+              "_ArmorDataId": "ID_021",
+              "_EquipChangeTimingType": "SHOW_TUTORIAL"
+            },
+            {
+              "_WeaponDataId": "ID_269",
+              "_HelmDataId": "ID_269",
+              "_ArmorDataId": "ID_269",
+              "_EquipChangeTimingType": "FIRST"
+            }
+          ]
+        },
+        {
+          "_PartnerOtomoType": "PERTNER_OT_0700",
+          "_BasePrefab": {
+            "Standby": false,
+            "Path": "GameDesign/Otomo/_Prefab/Runtime/Otomo.pfb"
+          },
+          "_CharacterEditAppearance": {
+            "index": 20,
+            "type": "app.user_data.CharacterEditAppearance",
+            "path": "GameDesign/NPC/Character/Main/NPC300_00_033/Data/NPC300_00_033_CharaEdit.user"
+          },
+          "_DataList": [
+            {
+              "_WeaponDataId": "ID_004",
+              "_HelmDataId": "NONE",
+              "_ArmorDataId": "ID_004",
+              "_EquipChangeTimingType": "SHOW_TUTORIAL"
+            },
+            {
+              "_WeaponDataId": "ID_003",
+              "_HelmDataId": "ID_003",
+              "_ArmorDataId": "ID_003",
+              "_EquipChangeTimingType": "FIRST"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

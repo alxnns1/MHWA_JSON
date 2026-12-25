@@ -1,0 +1,89 @@
+{
+  "resource_names": [],
+  "children": [],
+  "rsz": [
+    {
+      "_DefaultParam": {
+        "_CoolTime": {
+          "_Complete": {
+            "start": 80.0,
+            "end": 80.0
+          },
+          "_Cancel": {
+            "start": 5.0,
+            "end": 5.0
+          },
+          "_Group": {
+            "start": 0.0,
+            "end": 0.0
+          }
+        },
+        "_StartConditionParams": [
+          {
+            "_Param": {},
+            "_Inverse": true
+          },
+          {
+            "_Param": {},
+            "_Inverse": false
+          },
+          {
+            "_Param": {},
+            "_Inverse": false
+          },
+          {
+            "_Param": {
+              "_Range": {
+                "start": 0.0,
+                "end": 30.0
+              }
+            },
+            "_Inverse": true
+          },
+          {
+            "_Param": {
+              "_Range": {
+                "start": 0.0,
+                "end": 35.0
+              }
+            },
+            "_Inverse": true
+          },
+          {
+            "_Param": {
+              "AI_STATE": "EXPLORE"
+            },
+            "_Inverse": false
+          },
+          {
+            "_Param": {
+              "AttackCount": 3,
+              "CheckType": "OVER"
+            },
+            "_Inverse": false
+          },
+          {
+            "_Param": {
+              "_Range": {
+                "start": 0.0,
+                "end": 30.0
+              }
+            },
+            "_Inverse": false
+          }
+        ],
+        "_EndConditionParams": [
+          {
+            "_Param": {
+              "AttackCount": 0,
+              "CheckType": "EQUAL"
+            },
+            "_Inverse": false
+          }
+        ],
+        "_ContinueConditionParams": []
+      },
+      "_OverwriteKindParams": []
+    }
+  ]
+}

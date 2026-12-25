@@ -1,0 +1,89 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 3498178241,
+      "name": "Ace/Data/BTable/DefaultBTableOrderList.user"
+    },
+    {
+      "hash": 3498178241,
+      "name": "GameDesign/Enemy/CommonData/Data/EmCommonBTableOrderList.user"
+    },
+    {
+      "hash": 3498178241,
+      "name": "GameDesign/Enemy/Em5224/09/BTable/Em5224_09_BTableOrderList.user"
+    },
+    {
+      "hash": 2804663564,
+      "name": "GameDesign/Enemy/Em5224/09/Action/Em5224_09_ActionID.user"
+    },
+    {
+      "hash": 171102536,
+      "name": "GameDesign/Enemy/Em5224/09/Action/Em5224_09_ActionParam.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_OperatorWorkFactory": {
+        "_WorkType": "app.btable.cEnemyBTableOperatorWork"
+      },
+      "_CommandWorkFactory": {
+        "_WorkType": "app.cEnemyBTableCommandWork"
+      },
+      "_OrderLists": [
+        {
+          "_OrderList": {
+            "index": 3,
+            "type": "ace.btable.user_data.BTableOrderList",
+            "path": "Ace/Data/BTable/DefaultBTableOrderList.user"
+          }
+        },
+        {
+          "_OrderList": {
+            "index": 5,
+            "type": "ace.btable.user_data.BTableOrderList",
+            "path": "GameDesign/Enemy/CommonData/Data/EmCommonBTableOrderList.user"
+          }
+        },
+        {
+          "_OrderList": {
+            "index": 7,
+            "type": "ace.btable.user_data.BTableOrderList",
+            "path": "GameDesign/Enemy/Em5224/09/BTable/Em5224_09_BTableOrderList.user"
+          }
+        }
+      ],
+      "_OperatorArgumentSettingList": [],
+      "_CommandArgumentSettingList": [
+        {
+          "_AssetDataList": [
+            {
+              "_Asset": {
+                "_ActionID": {
+                  "index": 9,
+                  "type": "ace.user_data.ActionID",
+                  "path": "GameDesign/Enemy/Em5224/09/Action/Em5224_09_ActionID.user"
+                },
+                "_ExportGuid": "d1f2b8b4-5a52-02dd-0245-d9e4408b0c19"
+              },
+              "_ParamAsset": {
+                "index": 11,
+                "type": "ace.user_data.ActionParam",
+                "path": "GameDesign/Enemy/Em5224/09/Action/Em5224_09_ActionParam.user"
+              }
+            }
+          ]
+        },
+        {},
+        {},
+        {},
+        {},
+        {
+          "_ParamParts": {}
+        }
+      ],
+      "_VariableAsset": {},
+      "_VariableListAsset": {}
+    }
+  ]
+}

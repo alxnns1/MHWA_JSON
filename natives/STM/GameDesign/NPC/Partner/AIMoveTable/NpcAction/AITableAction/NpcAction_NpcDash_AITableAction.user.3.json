@@ -1,0 +1,33 @@
+{
+  "resource_names": [],
+  "children": [],
+  "rsz": [
+    {
+      "_ConditionParams": [
+        {
+          "_Param": {
+            "_IsCompare": true,
+            "_SpeedLv": "DASH"
+          },
+          "_Inverse": false,
+          "_IsContinue": false
+        }
+      ],
+      "_ActionSetting": {
+        "_ForceInterrupt": false,
+        "_TableEnd": false
+      },
+      "_Param": {
+        "_Param": {
+          "_EffectHolder": {
+            "_Param": {
+              "_SpeedLv": "DASH",
+              "_ClearDestination": false,
+              "_IsGuideIdle": false
+            }
+          }
+        }
+      }
+    }
+  ]
+}

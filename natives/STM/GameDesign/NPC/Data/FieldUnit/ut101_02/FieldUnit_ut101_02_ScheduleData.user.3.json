@@ -1,0 +1,78 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 1959574914,
+      "name": "GameDesign/NPC/EnumMaker/NpcFieldUnitPhase_ut101_02.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_PhaseEnum": {
+        "index": 1,
+        "type": "ace.user_data.EnumMaker",
+        "path": "GameDesign/NPC/EnumMaker/NpcFieldUnitPhase_ut101_02.user"
+      },
+      "_BasicParam": {
+        "_EnvParamList": {
+          "_ParamList": [
+            {
+              "EnumValue": "RUIN",
+              "_ElapsedRateRange": {
+                "start": 0.0,
+                "end": 0.0
+              },
+              "_DisableRemainMinute": 0.0
+            },
+            {
+              "EnumValue": "ABNORMAL",
+              "_ElapsedRateRange": {
+                "start": 0.0,
+                "end": 0.0
+              },
+              "_DisableRemainMinute": 0.0
+            },
+            {
+              "EnumValue": "FERTILITY",
+              "_ElapsedRateRange": {
+                "start": 7.0,
+                "end": 93.0
+              },
+              "_DisableRemainMinute": 0.0
+            }
+          ]
+        }
+      },
+      "_PhaseList": [
+        {
+          "_TimeRange": {
+            "start": 700.0,
+            "end": 10.0
+          },
+          "_PhaseFixedID": 1691129344
+        },
+        {
+          "_TimeRange": {
+            "start": 710.0,
+            "end": 390.0
+          },
+          "_PhaseFixedID": -1427032448
+        },
+        {
+          "_TimeRange": {
+            "start": 1100.0,
+            "end": 100.0
+          },
+          "_PhaseFixedID": 1035503360
+        },
+        {
+          "_TimeRange": {
+            "start": 1200.0,
+            "end": 400.0
+          },
+          "_PhaseFixedID": 1337577600
+        }
+      ]
+    }
+  ]
+}

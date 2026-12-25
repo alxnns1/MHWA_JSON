@@ -1,0 +1,170 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 318229359,
+      "name": "GameDesign/Otomo/GoaTree/Story/Otomo_Story_001.user"
+    },
+    {
+      "hash": 318229359,
+      "name": "GameDesign/Otomo/GoaTree/Story/Otomo_Story_002.user"
+    },
+    {
+      "hash": 318229359,
+      "name": "GameDesign/Otomo/GoaTree/Story/Otomo_Story_003.user"
+    },
+    {
+      "hash": 318229359,
+      "name": "GameDesign/Otomo/GoaTree/Story/Otomo_Story_101.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_SelfGuid": "e155f20b-3b3e-41af-9ab6-4fad86e79f53",
+      "_RootGoalNameHash": {
+        "_Hash": 4175418299
+      },
+      "_ParentAssetList": [
+        {
+          "_Asset": {
+            "index": 2,
+            "type": "goatree.user_data.GoalDefinition",
+            "path": "GameDesign/Otomo/GoaTree/Story/Otomo_Story_001.user"
+          }
+        },
+        {
+          "_Asset": {
+            "index": 4,
+            "type": "goatree.user_data.GoalDefinition",
+            "path": "GameDesign/Otomo/GoaTree/Story/Otomo_Story_002.user"
+          }
+        },
+        {
+          "_Asset": {
+            "index": 6,
+            "type": "goatree.user_data.GoalDefinition",
+            "path": "GameDesign/Otomo/GoaTree/Story/Otomo_Story_003.user"
+          }
+        },
+        {
+          "_Asset": {
+            "index": 8,
+            "type": "goatree.user_data.GoalDefinition",
+            "path": "GameDesign/Otomo/GoaTree/Story/Otomo_Story_101.user"
+          }
+        }
+      ],
+      "_CustomGoalList": [],
+      "_GoalList": [
+        {
+          "_GoalNameHash": {
+            "_Hash": 4175418299
+          },
+          "_BuildType": "SET",
+          "_SubGoalSelectType": "MOST_DESIRABILITY",
+          "_EndlessLoop": false,
+          "_ParallelWhenInterrupted": false,
+          "_UseableToReferent": false,
+          "_OverridableToReferent": false,
+          "_GoalParam": {
+            "_SubGoalWrapper": {
+              "_SubGoalList": [
+                {
+                  "_AssetGuid": "e155f20b-3b3e-41af-9ab6-4fad86e79f53",
+                  "_GoalNameHash": {
+                    "_Hash": 715968407
+                  },
+                  "_JustOnce": false,
+                  "_Inverse": false,
+                  "_IgnoreInterrupt": false,
+                  "_EvaluatorParam": {}
+                }
+              ],
+              "_InterruptGoalList": []
+            }
+          },
+          "_GoalEffectParams": []
+        },
+        {
+          "_GoalNameHash": {
+            "_Hash": 715968407
+          },
+          "_BuildType": "SET",
+          "_SubGoalSelectType": "MOST_DESIRABILITY",
+          "_EndlessLoop": false,
+          "_ParallelWhenInterrupted": false,
+          "_UseableToReferent": false,
+          "_OverridableToReferent": false,
+          "_GoalParam": {
+            "_SubGoalWrapper": {
+              "_SubGoalList": [
+                {
+                  "_AssetGuid": "d4e83dd3-0280-42e3-88b8-fbd98b4bbc07",
+                  "_GoalNameHash": {
+                    "_Hash": 600724110
+                  },
+                  "_JustOnce": false,
+                  "_Inverse": false,
+                  "_IgnoreInterrupt": false,
+                  "_EvaluatorParam": {
+                    "_IsWaitActionEnd": false,
+                    "_IsCheckStench": false,
+                    "_IsCheckReserveAIState": false,
+                    "_StoryType": "THROW_BOMB"
+                  }
+                },
+                {
+                  "_AssetGuid": "be41d76e-df06-4c20-91ef-ddc34471028e",
+                  "_GoalNameHash": {
+                    "_Hash": 288327621
+                  },
+                  "_JustOnce": false,
+                  "_Inverse": false,
+                  "_IgnoreInterrupt": false,
+                  "_EvaluatorParam": {
+                    "_IsWaitActionEnd": false,
+                    "_IsCheckStench": false,
+                    "_IsCheckReserveAIState": false,
+                    "_StoryType": "SHIELD_PROVOKE"
+                  }
+                },
+                {
+                  "_AssetGuid": "9a7908d0-7249-4e1d-b0f7-f60f7d1d4709",
+                  "_GoalNameHash": {
+                    "_Hash": 2222799455
+                  },
+                  "_JustOnce": false,
+                  "_Inverse": false,
+                  "_IgnoreInterrupt": false,
+                  "_EvaluatorParam": {
+                    "_IsWaitActionEnd": false,
+                    "_IsCheckStench": false,
+                    "_IsCheckReserveAIState": false,
+                    "_StoryType": "BATTLE_AROUND_TARGETPOINT"
+                  }
+                },
+                {
+                  "_AssetGuid": "57e12bbb-92a3-42e6-ae0d-507f33d4d408",
+                  "_GoalNameHash": {
+                    "_Hash": 2560501680
+                  },
+                  "_JustOnce": false,
+                  "_Inverse": false,
+                  "_IgnoreInterrupt": false,
+                  "_EvaluatorParam": {
+                    "_IsWaitActionEnd": false,
+                    "_IsCheckStench": false,
+                    "_IsCheckReserveAIState": false,
+                    "_StoryType": "THROW_BOMB"
+                  }
+                }
+              ],
+              "_InterruptGoalList": []
+            }
+          },
+          "_GoalEffectParams": []
+        }
+      ]
+    }
+  ]
+}

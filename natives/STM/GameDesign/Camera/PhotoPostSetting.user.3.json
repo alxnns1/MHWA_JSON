@@ -1,0 +1,169 @@
+{
+  "resource_names": [
+    "Art/Light/LUT/PhotoModeFilter/PhotoFilter_00.tex",
+    "Art/Light/LUT/PhotoModeFilter/PhotoFilter_01.tex",
+    "Art/Light/LUT/PhotoModeFilter/PhotoFilter_02.tex",
+    "Art/Light/LUT/PhotoModeFilter/PhotoFilter_03.tex",
+    "Art/Light/LUT/PhotoModeFilter/PhotoFilter_04.tex",
+    "Art/Light/LUT/PhotoModeFilter/PhotoFilter_05.tex",
+    "Art/Light/LUT/PhotoModeFilter/PhotoFilter_06.tex"
+  ],
+  "children": [],
+  "rsz": [
+    {
+      "_Filter": [
+        {
+          "_FilterType": "FILTER_03",
+          "_ColorCube": "Art/Light/LUT/PhotoModeFilter/PhotoFilter_00.tex"
+        },
+        {
+          "_FilterType": "FILTER_02",
+          "_ColorCube": "Art/Light/LUT/PhotoModeFilter/PhotoFilter_01.tex"
+        },
+        {
+          "_FilterType": "FILTER_01",
+          "_ColorCube": "Art/Light/LUT/PhotoModeFilter/PhotoFilter_02.tex"
+        },
+        {
+          "_FilterType": "FILTER_00",
+          "_ColorCube": "Art/Light/LUT/PhotoModeFilter/PhotoFilter_03.tex"
+        },
+        {
+          "_FilterType": "FILTER_04",
+          "_ColorCube": "Art/Light/LUT/PhotoModeFilter/PhotoFilter_04.tex"
+        },
+        {
+          "_FilterType": "FILTER_05",
+          "_ColorCube": "Art/Light/LUT/PhotoModeFilter/PhotoFilter_05.tex"
+        },
+        {
+          "_FilterType": "FILTER_06",
+          "_ColorCube": "Art/Light/LUT/PhotoModeFilter/PhotoFilter_06.tex"
+        }
+      ],
+      "_Brightness": {
+        "_Slot": 5,
+        "_CorrectType": "Scale",
+        "_LinearFactorPlus": [
+          0,
+          0,
+          128,
+          64,
+          0,
+          0,
+          128,
+          64,
+          0,
+          0,
+          128,
+          64,
+          0,
+          0,
+          128,
+          63
+        ],
+        "_CorrectTypeMinus": "Scale",
+        "_LinearFactorMinus": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          128,
+          63
+        ]
+      },
+      "_Contrast": {
+        "_Slot": 6,
+        "_CorrectType": "Sub",
+        "_LinearFactorPlus": [
+          154,
+          153,
+          153,
+          62,
+          154,
+          153,
+          153,
+          62,
+          154,
+          153,
+          153,
+          62,
+          0,
+          0,
+          128,
+          63
+        ],
+        "_CorrectTypeMinus": "Add",
+        "_LinearFactorMinus": [
+          154,
+          153,
+          153,
+          62,
+          154,
+          153,
+          153,
+          62,
+          154,
+          153,
+          153,
+          62,
+          0,
+          0,
+          128,
+          63
+        ]
+      },
+      "_Saturate": {
+        "_Slot": 7,
+        "_CorrectType": "Chroma",
+        "_LinearFactorPlus": [
+          0,
+          0,
+          128,
+          63,
+          0,
+          0,
+          128,
+          63,
+          0,
+          0,
+          128,
+          63,
+          0,
+          0,
+          128,
+          63
+        ],
+        "_CorrectTypeMinus": "Chroma",
+        "_LinearFactorMinus": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          128,
+          63
+        ]
+      }
+    }
+  ]
+}

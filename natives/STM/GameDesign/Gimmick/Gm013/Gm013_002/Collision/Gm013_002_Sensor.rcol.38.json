@@ -1,0 +1,244 @@
+{
+  "version": 38,
+  "header": {
+    "magic": [
+      82,
+      67,
+      79,
+      76
+    ],
+    "group_count": 2,
+    "user_data_count": 2,
+    "unknown_count": 2,
+    "request_set_count": 2,
+    "max_request_set_id": 1,
+    "ignore_tag_count": 0,
+    "auto_generate_joint_count": 0,
+    "user_data_size": 268,
+    "status": 0,
+    "resource_info_count": 0,
+    "user_data_info_count": 0,
+    "groups_offset": 112,
+    "data_offset": 592,
+    "request_set_offset": 864,
+    "ignore_tag_offset": 1024,
+    "auto_generate_joint_offset": 1024,
+    "resource_info_table": 1024,
+    "user_data_info_table": 1024
+  },
+  "groups": [
+    {
+      "info": {
+        "guid": "326f0099-a4aa-4abd-b16e-30bafaad315e",
+        "name": "",
+        "name_hash": 3745118819,
+        "shape_count": 1,
+        "mirror_shape_count": 0,
+        "mask_guid_count": 2,
+        "shapes_offset": 272,
+        "layer_index": 0,
+        "mask_bits": 0,
+        "mask_guid_offset": 960,
+        "layer_guid": "123410c1-64cd-43db-8eb2-805eae619318",
+        "mask_guids": [
+          "8626915e-aee1-42d0-a562-7bd612b97bdd",
+          "5d637fff-4c9b-4bfd-aa9b-96c8bca7c6fb"
+        ]
+      },
+      "shapes": [
+        {
+          "info": {
+            "guid": "6ba65954-fb11-459f-918e-d064b71a2f65",
+            "name": "",
+            "name_hash": 2180083513,
+            "status": 0,
+            "layer_index": 0,
+            "attribute": -1,
+            "skip_id_bits": 0,
+            "shape_type": 5,
+            "ignore_tag_bits": 0,
+            "primary_joint_name": "",
+            "secondary_joint_name": "",
+            "primary_joint_name_hash": 2180083513,
+            "secondary_joint_name_hash": 2180083513
+          },
+          "data": {
+            "kind": "box",
+            "matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                5.0,
+                2.0,
+                -2.0,
+                1.0
+              ]
+            ],
+            "extent": [
+              5.0,
+              1.0,
+              10.0
+            ]
+          }
+        }
+      ],
+      "mirror_shapes": []
+    },
+    {
+      "info": {
+        "guid": "0aa36744-ef33-4953-8eaa-b3708e52fa08",
+        "name": "",
+        "name_hash": 8519685,
+        "shape_count": 1,
+        "mirror_shape_count": 0,
+        "mask_guid_count": 2,
+        "shapes_offset": 432,
+        "layer_index": 0,
+        "mask_bits": 0,
+        "mask_guid_offset": 960,
+        "layer_guid": "123410c1-64cd-43db-8eb2-805eae619318",
+        "mask_guids": [
+          "8626915e-aee1-42d0-a562-7bd612b97bdd",
+          "5d637fff-4c9b-4bfd-aa9b-96c8bca7c6fb"
+        ]
+      },
+      "shapes": [
+        {
+          "info": {
+            "guid": "e59aafbf-6053-4978-bbd6-327a88e86951",
+            "name": "",
+            "name_hash": 2180083513,
+            "status": 0,
+            "layer_index": 0,
+            "attribute": -1,
+            "skip_id_bits": 0,
+            "shape_type": 3,
+            "ignore_tag_bits": 0,
+            "primary_joint_name": "",
+            "secondary_joint_name": "",
+            "primary_joint_name_hash": 2180083513,
+            "secondary_joint_name_hash": 2180083513
+          },
+          "data": {
+            "kind": "capsule",
+            "start": [
+              6.0,
+              -5.0,
+              -8.0
+            ],
+            "end": [
+              6.0,
+              -5.0,
+              2.0
+            ],
+            "radius": 5.0
+          }
+        }
+      ],
+      "mirror_shapes": []
+    }
+  ],
+  "request_sets": [
+    {
+      "info": {
+        "id": 0,
+        "id_raw": 0,
+        "group_index": 1,
+        "request_set_user_data_index": 0,
+        "group_user_data_index_start": 1,
+        "request_set_index": 0,
+        "status": 1,
+        "name": "",
+        "name_hash": 30920340,
+        "key_name": "",
+        "key_hash": 8519685
+      },
+      "shape_guids": []
+    },
+    {
+      "info": {
+        "id": 1,
+        "id_raw": 1,
+        "group_index": 0,
+        "request_set_user_data_index": 2,
+        "group_user_data_index_start": 3,
+        "request_set_index": 1,
+        "status": 1,
+        "name": "",
+        "name_hash": 865070135,
+        "key_name": "",
+        "key_hash": 3745118819
+      },
+      "shape_guids": []
+    }
+  ],
+  "ignore_tags": [],
+  "auto_generate_joints": [],
+  "resource_infos": [],
+  "rsz": [
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 0,
+      "_Type": "TYPE_01",
+      "_LookAtType": "NONE",
+      "_LookAtOffset": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "_LookAtSecond": 0.5,
+      "_IsCharacterAvoid": false,
+      "_IsDisableBomb": false,
+      "_IsDisableTrap": false,
+      "_IsDisableTrapMeat": false,
+      "_IsDisableBonfire": false
+    },
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 0
+    },
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 1,
+      "_Type": "TYPE_02",
+      "_LookAtType": "NONE",
+      "_LookAtOffset": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "_LookAtSecond": 0.5,
+      "_IsCharacterAvoid": false,
+      "_IsDisableBomb": false,
+      "_IsDisableTrap": false,
+      "_IsDisableTrapMeat": false,
+      "_IsDisableBonfire": false
+    },
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 1
+    }
+  ]
+}

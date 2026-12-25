@@ -1,0 +1,124 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 4191357875,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Support/BadConditionRelease/4_StreakAction/SptBcr_UseItemImmediately_StreakAction.user"
+    },
+    {
+      "hash": 4191357875,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Support/BadConditionRelease/4_StreakAction/SptBcr_Action_StreakAction.user"
+    },
+    {
+      "hash": 4191357875,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Support/BadConditionRelease/4_StreakAction/SptBcr_ItemUseAfter_StreakAction.user"
+    },
+    {
+      "hash": 4191357875,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Support/_Common/4_StreakAction/SptCmn_Termination_StreakAction.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_ActionDataList": {
+        "_DataArray": [
+          {
+            "_InstanceGuid": "922a8269-9945-4445-a186-d5c51fec0c58",
+            "_ActionData": {
+              "index": 1,
+              "type": "app.user_data.NpcStreakActionData",
+              "path": "GameDesign/NPC/Partner/AIThinkData/Support/BadConditionRelease/4_StreakAction/SptBcr_UseItemImmediately_StreakAction.user"
+            },
+            "_DerivedAction_Combo": {
+              "_DerivedActionParams": [
+                {
+                  "_ActionGuid": "b9ad7da4-a771-4ff0-bd6c-483dc2361084",
+                  "_RandomWeight": 50
+                }
+              ]
+            },
+            "_DerivedAction_Interrupt": {
+              "_DerivedActionParams": [
+                {
+                  "_ActionGuid": "91c9f3b8-8ddc-43fc-8407-e4e5a0c9dcb7",
+                  "_RandomWeight": 50
+                }
+              ]
+            }
+          },
+          {
+            "_InstanceGuid": "b9ad7da4-a771-4ff0-bd6c-483dc2361084",
+            "_ActionData": {
+              "index": 7,
+              "type": "app.user_data.NpcStreakActionData",
+              "path": "GameDesign/NPC/Partner/AIThinkData/Support/BadConditionRelease/4_StreakAction/SptBcr_Action_StreakAction.user"
+            },
+            "_DerivedAction_Combo": {
+              "_DerivedActionParams": [
+                {
+                  "_ActionGuid": "9105f308-ab47-45b6-a35f-a450692d36b8",
+                  "_RandomWeight": 50
+                }
+              ]
+            },
+            "_DerivedAction_Interrupt": {
+              "_DerivedActionParams": []
+            }
+          },
+          {
+            "_InstanceGuid": "9105f308-ab47-45b6-a35f-a450692d36b8",
+            "_ActionData": {
+              "index": 12,
+              "type": "app.user_data.NpcStreakActionData",
+              "path": "GameDesign/NPC/Partner/AIThinkData/Support/BadConditionRelease/4_StreakAction/SptBcr_ItemUseAfter_StreakAction.user"
+            },
+            "_DerivedAction_Combo": {
+              "_DerivedActionParams": []
+            },
+            "_DerivedAction_Interrupt": {
+              "_DerivedActionParams": []
+            }
+          },
+          {
+            "_InstanceGuid": "91c9f3b8-8ddc-43fc-8407-e4e5a0c9dcb7",
+            "_ActionData": {
+              "index": 14,
+              "type": "app.user_data.NpcStreakActionData",
+              "path": "GameDesign/NPC/Partner/AIThinkData/Support/_Common/4_StreakAction/SptCmn_Termination_StreakAction.user"
+            },
+            "_DerivedAction_Combo": {
+              "_DerivedActionParams": []
+            },
+            "_DerivedAction_Interrupt": {
+              "_DerivedActionParams": []
+            }
+          }
+        ]
+      },
+      "_DerivedAction_Activate": {
+        "_DerivedActionParams": [
+          {
+            "_ActionGuid": "922a8269-9945-4445-a186-d5c51fec0c58",
+            "_RandomWeight": 50
+          }
+        ]
+      },
+      "_DerivedAction_Activate_WpOn": {
+        "_DerivedActionParams": [
+          {
+            "_ActionGuid": "922a8269-9945-4445-a186-d5c51fec0c58",
+            "_RandomWeight": 50
+          }
+        ]
+      },
+      "_DerivedAction_Activate_Breaked": {
+        "_DerivedActionParams": []
+      },
+      "_DerivedAction_Always": {
+        "_DerivedActionParams": []
+      },
+      "_TargetType": "COMBAT_ENEMY",
+      "_TargetPartsType": "ROOT"
+    }
+  ]
+}

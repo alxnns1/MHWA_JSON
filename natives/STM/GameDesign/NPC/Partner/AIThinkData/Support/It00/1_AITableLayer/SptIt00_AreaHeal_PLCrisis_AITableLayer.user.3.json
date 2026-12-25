@@ -1,0 +1,65 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 1102635287,
+      "name": "GameDesign/NPC/Partner/CommonData/Desire/LotteryTable/AreaHeal_DesireLotteryTable_Health.user"
+    },
+    {
+      "hash": 1778747021,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Support/It00/2_AITableAction/SptIt00_AreaHeal_It0010_AITableAction.user"
+    },
+    {
+      "hash": 1778747021,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Support/It00/2_AITableAction/SptIt00_AreaHeal_It0204_AITableAction.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_ConditionParams": [
+        {
+          "_Param": {
+            "_DesireFixedID": "HEAL_ITEM_AREA_PLCRISIS"
+          },
+          "_Inverse": false,
+          "_IsContinue": false
+        },
+        {
+          "_Param": {
+            "_LotteryTable": {
+              "index": 3,
+              "type": "app.user_data.NpcDesireLotteryTable_Health",
+              "path": "GameDesign/NPC/Partner/CommonData/Desire/LotteryTable/AreaHeal_DesireLotteryTable_Health.user"
+            }
+          },
+          "_Inverse": false,
+          "_IsContinue": false
+        }
+      ],
+      "_TableHolder": {
+        "_Setting": {
+          "_LayerType": "FROM_TOP",
+          "_DisableInterrupt": true
+        },
+        "_TableList": [
+          {
+            "_InstanceGuid": "cc9d04ac-6d4f-0205-3716-e0c757382617",
+            "_TableData": {
+              "index": 7,
+              "type": "app.user_data.NpcAITableActionData",
+              "path": "GameDesign/NPC/Partner/AIThinkData/Support/It00/2_AITableAction/SptIt00_AreaHeal_It0010_AITableAction.user"
+            }
+          },
+          {
+            "_InstanceGuid": "4ca7b3fe-337a-09b0-3b9c-bb5198291e44",
+            "_TableData": {
+              "index": 9,
+              "type": "app.user_data.NpcAITableActionData",
+              "path": "GameDesign/NPC/Partner/AIThinkData/Support/It00/2_AITableAction/SptIt00_AreaHeal_It0204_AITableAction.user"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

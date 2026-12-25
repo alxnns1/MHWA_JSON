@@ -1,0 +1,50 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 1778747021,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Support/It00/2_AITableAction/SptIt00_AreaBuffDefence_It0203_AITableAction.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_ConditionParams": [
+        {
+          "_Param": {
+            "_DesireFixedID": "BUFF_DEFENCE_AREA"
+          },
+          "_Inverse": false,
+          "_IsContinue": false
+        },
+        {
+          "_Param": {
+            "_ItemID": "ITEM_0203"
+          },
+          "_Inverse": false,
+          "_IsContinue": false
+        },
+        {
+          "_Param": {},
+          "_Inverse": true,
+          "_IsContinue": false
+        }
+      ],
+      "_TableHolder": {
+        "_Setting": {
+          "_LayerType": "FROM_TOP",
+          "_DisableInterrupt": true
+        },
+        "_TableList": [
+          {
+            "_InstanceGuid": "4e21053b-65ef-41e0-81b6-2ac244c0f54b",
+            "_TableData": {
+              "index": 9,
+              "type": "app.user_data.NpcAITableActionData",
+              "path": "GameDesign/NPC/Partner/AIThinkData/Support/It00/2_AITableAction/SptIt00_AreaBuffDefence_It0203_AITableAction.user"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

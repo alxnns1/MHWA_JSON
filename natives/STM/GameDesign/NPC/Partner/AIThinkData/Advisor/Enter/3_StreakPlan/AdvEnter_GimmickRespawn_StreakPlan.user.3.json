@@ -1,0 +1,118 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 4191357875,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Advisor/Enter/4_StreakAction/AdvEnter_WaitFadeDelay_StreakAction.user"
+    },
+    {
+      "hash": 4191357875,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Advisor/Enter/4_StreakAction/AdvEnter_WaitRespawn_StreakAction.user"
+    },
+    {
+      "hash": 4191357875,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Advisor/Enter/4_StreakAction/AdvEnter_FTPorterAction_StreakAction.user"
+    },
+    {
+      "hash": 4191357875,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Advisor/Enter/4_StreakAction/AdvEnter_FTYokuryuuAction_StreakAction.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_ActionDataList": {
+        "_DataArray": [
+          {
+            "_InstanceGuid": "d34aa6b5-48b8-420e-ad30-f3a1fd298ac3",
+            "_ActionData": {
+              "index": 1,
+              "type": "app.user_data.NpcStreakActionData",
+              "path": "GameDesign/NPC/Partner/AIThinkData/Advisor/Enter/4_StreakAction/AdvEnter_WaitFadeDelay_StreakAction.user"
+            },
+            "_DerivedAction_Combo": {
+              "_DerivedActionParams": [
+                {
+                  "_ActionGuid": "5a953d2c-7dba-48b2-81cc-0e6c47f44fd0",
+                  "_RandomWeight": 50
+                }
+              ]
+            },
+            "_DerivedAction_Interrupt": {
+              "_DerivedActionParams": []
+            }
+          },
+          {
+            "_InstanceGuid": "5a953d2c-7dba-48b2-81cc-0e6c47f44fd0",
+            "_ActionData": {
+              "index": 6,
+              "type": "app.user_data.NpcStreakActionData",
+              "path": "GameDesign/NPC/Partner/AIThinkData/Advisor/Enter/4_StreakAction/AdvEnter_WaitRespawn_StreakAction.user"
+            },
+            "_DerivedAction_Combo": {
+              "_DerivedActionParams": [
+                {
+                  "_ActionGuid": "5b702dad-98d9-4fdd-a722-c370330064e5",
+                  "_RandomWeight": -1
+                },
+                {
+                  "_ActionGuid": "3c4394d8-a822-4ec3-9608-ccbcdfee10ac",
+                  "_RandomWeight": 50
+                }
+              ]
+            },
+            "_DerivedAction_Interrupt": {
+              "_DerivedActionParams": []
+            }
+          },
+          {
+            "_InstanceGuid": "5b702dad-98d9-4fdd-a722-c370330064e5",
+            "_ActionData": {
+              "index": 11,
+              "type": "app.user_data.NpcStreakActionData",
+              "path": "GameDesign/NPC/Partner/AIThinkData/Advisor/Enter/4_StreakAction/AdvEnter_FTPorterAction_StreakAction.user"
+            },
+            "_DerivedAction_Combo": {
+              "_DerivedActionParams": []
+            },
+            "_DerivedAction_Interrupt": {
+              "_DerivedActionParams": []
+            }
+          },
+          {
+            "_InstanceGuid": "3c4394d8-a822-4ec3-9608-ccbcdfee10ac",
+            "_ActionData": {
+              "index": 13,
+              "type": "app.user_data.NpcStreakActionData",
+              "path": "GameDesign/NPC/Partner/AIThinkData/Advisor/Enter/4_StreakAction/AdvEnter_FTYokuryuuAction_StreakAction.user"
+            },
+            "_DerivedAction_Combo": {
+              "_DerivedActionParams": []
+            },
+            "_DerivedAction_Interrupt": {
+              "_DerivedActionParams": []
+            }
+          }
+        ]
+      },
+      "_DerivedAction_Activate": {
+        "_DerivedActionParams": [
+          {
+            "_ActionGuid": "d34aa6b5-48b8-420e-ad30-f3a1fd298ac3",
+            "_RandomWeight": 50
+          }
+        ]
+      },
+      "_DerivedAction_Activate_WpOn": {
+        "_DerivedActionParams": []
+      },
+      "_DerivedAction_Activate_Breaked": {
+        "_DerivedActionParams": []
+      },
+      "_DerivedAction_Always": {
+        "_DerivedActionParams": []
+      },
+      "_TargetType": "INVALID",
+      "_TargetPartsType": "NEAR_PARTS"
+    }
+  ]
+}

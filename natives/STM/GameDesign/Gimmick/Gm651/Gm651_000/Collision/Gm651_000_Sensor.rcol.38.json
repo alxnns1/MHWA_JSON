@@ -1,0 +1,125 @@
+{
+  "version": 38,
+  "header": {
+    "magic": [
+      82,
+      67,
+      79,
+      76
+    ],
+    "group_count": 1,
+    "user_data_count": 1,
+    "unknown_count": 1,
+    "request_set_count": 1,
+    "max_request_set_id": 0,
+    "ignore_tag_count": 0,
+    "auto_generate_joint_count": 0,
+    "user_data_size": 156,
+    "status": 0,
+    "resource_info_count": 0,
+    "user_data_info_count": 0,
+    "groups_offset": 112,
+    "data_offset": 352,
+    "request_set_offset": 512,
+    "ignore_tag_offset": 576,
+    "auto_generate_joint_offset": 576,
+    "resource_info_table": 576,
+    "user_data_info_table": 576
+  },
+  "groups": [
+    {
+      "info": {
+        "guid": "b621ff17-4cdd-4e69-b4bd-56902c547a2c",
+        "name": "",
+        "name_hash": 57363640,
+        "shape_count": 1,
+        "mirror_shape_count": 0,
+        "mask_guid_count": 1,
+        "shapes_offset": 192,
+        "layer_index": 0,
+        "mask_bits": 0,
+        "mask_guid_offset": 560,
+        "layer_guid": "123410c1-64cd-43db-8eb2-805eae619318",
+        "mask_guids": [
+          "5d637fff-4c9b-4bfd-aa9b-96c8bca7c6fb"
+        ]
+      },
+      "shapes": [
+        {
+          "info": {
+            "guid": "fec63297-ab21-4ddc-b0f2-0690c4dc0957",
+            "name": "",
+            "name_hash": 1518458055,
+            "status": 0,
+            "layer_index": 0,
+            "attribute": -1,
+            "skip_id_bits": 0,
+            "shape_type": 1,
+            "ignore_tag_bits": 0,
+            "primary_joint_name": "",
+            "secondary_joint_name": "",
+            "primary_joint_name_hash": 2180083513,
+            "secondary_joint_name_hash": 2180083513
+          },
+          "data": {
+            "kind": "sphere",
+            "center": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "radius": 4.0
+          }
+        }
+      ],
+      "mirror_shapes": []
+    }
+  ],
+  "request_sets": [
+    {
+      "info": {
+        "id": 0,
+        "id_raw": 0,
+        "group_index": 0,
+        "request_set_user_data_index": 0,
+        "group_user_data_index_start": 1,
+        "request_set_index": 0,
+        "status": 1,
+        "name": "",
+        "name_hash": 1768365110,
+        "key_name": "",
+        "key_hash": 57363640
+      },
+      "shape_guids": []
+    }
+  ],
+  "ignore_tags": [],
+  "auto_generate_joints": [],
+  "resource_infos": [],
+  "rsz": [
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 0,
+      "_Type": "NONE",
+      "_LookAtType": "NONE",
+      "_LookAtOffset": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "_LookAtSecond": 0.5,
+      "_IsCharacterAvoid": true,
+      "_IsDisableBomb": false,
+      "_IsDisableTrap": false,
+      "_IsDisableTrapMeat": false,
+      "_IsDisableBonfire": false
+    },
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 0
+    }
+  ]
+}

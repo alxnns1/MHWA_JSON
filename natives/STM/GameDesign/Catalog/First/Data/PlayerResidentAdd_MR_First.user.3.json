@@ -1,0 +1,38 @@
+{
+  "resource_names": [
+    "Art/VFX/EffectProvider/Player/pl_cm/epvr_hm_gauntlet.pfb",
+    "GameDesign/Equip/_Prefab/Armor/Gauntlet.pfb"
+  ],
+  "children": [
+    {
+      "hash": 741076887,
+      "name": "GameDesign/Player/ActionData/Common/GlobalParam/PlayerGlobalParam02.user"
+    },
+    {
+      "hash": 1114823954,
+      "name": "GameDesign/Player/ActionData/Common/GlobalParam/PlayerItemParam02.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_BoostGauntletEpvr": {
+        "Standby": true,
+        "Path": "Art/VFX/EffectProvider/Player/pl_cm/epvr_hm_gauntlet.pfb"
+      },
+      "_BoostGauntletPrefab": {
+        "Standby": true,
+        "Path": "GameDesign/Equip/_Prefab/Armor/Gauntlet.pfb"
+      },
+      "_GlobalParam02": {
+        "index": 3,
+        "type": "app.user_data.PlayerGlobalParam02",
+        "path": "GameDesign/Player/ActionData/Common/GlobalParam/PlayerGlobalParam02.user"
+      },
+      "_PlayerItemParam02": {
+        "index": 4,
+        "type": "app.user_data.PlayerItemParam02",
+        "path": "GameDesign/Player/ActionData/Common/GlobalParam/PlayerItemParam02.user"
+      }
+    }
+  ]
+}

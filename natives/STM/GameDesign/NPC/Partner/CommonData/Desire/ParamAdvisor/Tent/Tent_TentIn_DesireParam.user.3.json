@@ -1,0 +1,52 @@
+{
+  "resource_names": [],
+  "children": [],
+  "rsz": [
+    {
+      "_DefaultParam": {
+        "_CoolTime": {
+          "_Complete": {
+            "start": 40.0,
+            "end": 30.0
+          },
+          "_Cancel": {
+            "start": 100.0,
+            "end": 80.0
+          },
+          "_Group": {
+            "start": 100.0,
+            "end": 50.0
+          }
+        },
+        "_StartConditionParams": [
+          {
+            "_Param": {
+              "STRUCT__IsBrokenTent__HasValue": true,
+              "STRUCT__IsBrokenTent__Value": false,
+              "STRUCT__IsFindEnemy__HasValue": true,
+              "STRUCT__IsFindEnemy__Value": false,
+              "STRUCT__IsNearEnemy__HasValue": true,
+              "STRUCT__IsNearEnemy__Value": false
+            },
+            "_Inverse": false
+          }
+        ],
+        "_EndConditionParams": [],
+        "_ContinueConditionParams": [
+          {
+            "_Param": {
+              "STRUCT__IsBrokenTent__HasValue": true,
+              "STRUCT__IsBrokenTent__Value": false,
+              "STRUCT__IsFindEnemy__HasValue": false,
+              "STRUCT__IsFindEnemy__Value": false,
+              "STRUCT__IsNearEnemy__HasValue": false,
+              "STRUCT__IsNearEnemy__Value": false
+            },
+            "_Inverse": false
+          }
+        ]
+      },
+      "_OverwriteKindParams": []
+    }
+  ]
+}

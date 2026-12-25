@@ -1,0 +1,51 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 1778747021,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Hunting/Explore/2_AITableAction/HntExplore_Hagitori_AITableAction.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_ConditionParams": [
+        {
+          "_Param": {
+            "_DesireFixedID": "HAGITORI"
+          },
+          "_Inverse": false,
+          "_IsContinue": false
+        },
+        {
+          "_Param": {
+            "_IsEnableBoss": true,
+            "_IsEnableLostParts": true,
+            "_IsEnableCaptureBoss": false,
+            "_IsEnableZako": false,
+            "_IsEnablePopComplete": false,
+            "_IsOnlyQuestTarget": true,
+            "_IsSafetyActPoint": false
+          },
+          "_Inverse": false,
+          "_IsContinue": false
+        }
+      ],
+      "_TableHolder": {
+        "_Setting": {
+          "_LayerType": "FROM_TOP",
+          "_DisableInterrupt": false
+        },
+        "_TableList": [
+          {
+            "_InstanceGuid": "8bd89f76-a710-4cb4-9870-5d67ab0d1276",
+            "_TableData": {
+              "index": 6,
+              "type": "app.user_data.NpcAITableActionData",
+              "path": "GameDesign/NPC/Partner/AIThinkData/Hunting/Explore/2_AITableAction/HntExplore_Hagitori_AITableAction.user"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "resource_names": [],
+  "children": [],
+  "rsz": [
+    {
+      "_DefaultParam": {
+        "_CoolTime": {
+          "_Complete": {
+            "start": 300.0,
+            "end": 180.0
+          },
+          "_Cancel": {
+            "start": 15.0,
+            "end": 15.0
+          },
+          "_Group": {
+            "start": 120.0,
+            "end": 0.0
+          }
+        },
+        "_StartConditionParams": [
+          {
+            "_Param": {
+              "_Range": {
+                "start": 0.0,
+                "end": 45.0
+              }
+            },
+            "_Inverse": false
+          },
+          {
+            "_Param": {
+              "_CheckKijinBuff": true
+            },
+            "_Inverse": false
+          }
+        ],
+        "_EndConditionParams": [
+          {
+            "_Param": {
+              "_ShellType": "KIJIN"
+            },
+            "_Inverse": false
+          }
+        ],
+        "_ContinueConditionParams": []
+      },
+      "_OverwriteKindParams": []
+    }
+  ]
+}

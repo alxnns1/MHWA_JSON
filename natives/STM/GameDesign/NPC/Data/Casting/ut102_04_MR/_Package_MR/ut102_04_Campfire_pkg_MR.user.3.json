@@ -1,0 +1,174 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 3955274629,
+      "name": "GameDesign/NPC/Data/Casting/ut102_04/Campfire/JyuMrv_ut102_04_Campfire_Sit_01.user"
+    },
+    {
+      "hash": 3955274629,
+      "name": "GameDesign/NPC/Data/Casting/ut102_04/Campfire/JyuMrv_ut102_04_Campfire_Frisk_01.user"
+    },
+    {
+      "hash": 3955274629,
+      "name": "GameDesign/NPC/Data/Casting/ut102_04/Campfire/JyuMrv_ut102_04_Campfire_Dance_Master.user"
+    },
+    {
+      "hash": 3955274629,
+      "name": "GameDesign/NPC/Data/Casting/ut102_04/Campfire/JyuMrv_ut102_04_Campfire_Honey_02.user"
+    },
+    {
+      "hash": 2982144844,
+      "name": "GameDesign/NPC/Data/Combination/3_Direct/Combi312_001/Combi312_001_pkg_Agit_Campfire.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_DataList": [
+        {
+          "_IsTaskAsset": true,
+          "_TaskAsset": {
+            "index": 1,
+            "type": "app.user_data.NpcTaskData",
+            "path": "GameDesign/NPC/Data/Casting/ut102_04/Campfire/JyuMrv_ut102_04_Campfire_Sit_01.user"
+          },
+          "_CombiAsset": {},
+          "_TargetFixed": {
+            "_FixedID": -1
+          },
+          "_EnvironmentBit": {
+            "_Ruin": false,
+            "_BeforeAbnormal": false,
+            "_Abnormal": false,
+            "_AfterAbnormal": true,
+            "_Fertility": true
+          },
+          "_Schedule": "NONE",
+          "_RandomWeight": 50,
+          "_ActionTime": {
+            "start": 100.0,
+            "end": 100.0
+          },
+          "_IsOnceDay": false,
+          "_MediatorKey_Place": "INVALID"
+        },
+        {
+          "_IsTaskAsset": true,
+          "_TaskAsset": {
+            "index": 7,
+            "type": "app.user_data.NpcTaskData",
+            "path": "GameDesign/NPC/Data/Casting/ut102_04/Campfire/JyuMrv_ut102_04_Campfire_Frisk_01.user"
+          },
+          "_CombiAsset": {},
+          "_TargetFixed": {
+            "_FixedID": -1
+          },
+          "_EnvironmentBit": {
+            "_Ruin": false,
+            "_BeforeAbnormal": false,
+            "_Abnormal": false,
+            "_AfterAbnormal": true,
+            "_Fertility": true
+          },
+          "_Schedule": "NONE",
+          "_RandomWeight": 50,
+          "_ActionTime": {
+            "start": 50.0,
+            "end": 100.0
+          },
+          "_IsOnceDay": false,
+          "_MediatorKey_Place": "INVALID"
+        },
+        {
+          "_IsTaskAsset": true,
+          "_TaskAsset": {
+            "index": 9,
+            "type": "app.user_data.NpcTaskData",
+            "path": "GameDesign/NPC/Data/Casting/ut102_04/Campfire/JyuMrv_ut102_04_Campfire_Dance_Master.user"
+          },
+          "_CombiAsset": {},
+          "_TargetFixed": {
+            "_FixedID": -243954976
+          },
+          "_EnvironmentBit": {
+            "_Ruin": false,
+            "_BeforeAbnormal": false,
+            "_Abnormal": false,
+            "_AfterAbnormal": true,
+            "_Fertility": true
+          },
+          "_Schedule": "NONE",
+          "_RandomWeight": -1,
+          "_ActionTime": {
+            "start": 0.0,
+            "end": 0.0
+          },
+          "_IsOnceDay": false,
+          "_MediatorKey_Place": "INVALID"
+        },
+        {
+          "_IsTaskAsset": true,
+          "_TaskAsset": {
+            "index": 12,
+            "type": "app.user_data.NpcTaskData",
+            "path": "GameDesign/NPC/Data/Casting/ut102_04/Campfire/JyuMrv_ut102_04_Campfire_Honey_02.user"
+          },
+          "_CombiAsset": {},
+          "_TargetFixed": {
+            "_FixedID": -1
+          },
+          "_EnvironmentBit": {
+            "_Ruin": false,
+            "_BeforeAbnormal": false,
+            "_Abnormal": false,
+            "_AfterAbnormal": true,
+            "_Fertility": true
+          },
+          "_Schedule": "NONE",
+          "_RandomWeight": 50,
+          "_ActionTime": {
+            "start": 50.0,
+            "end": 100.0
+          },
+          "_IsOnceDay": false,
+          "_MediatorKey_Place": "INVALID"
+        },
+        {
+          "_IsTaskAsset": false,
+          "_TaskAsset": {},
+          "_CombiAsset": {
+            "index": 14,
+            "type": "app.user_data.NpcCombinationPackage",
+            "path": "GameDesign/NPC/Data/Combination/3_Direct/Combi312_001/Combi312_001_pkg_Agit_Campfire.user"
+          },
+          "_TargetFixed": {
+            "_FixedID": -1
+          },
+          "_EnvironmentBit": {
+            "_Ruin": false,
+            "_BeforeAbnormal": false,
+            "_Abnormal": false,
+            "_AfterAbnormal": true,
+            "_Fertility": true
+          },
+          "_Schedule": "NONE",
+          "_RandomWeight": 25,
+          "_ActionTime": {
+            "start": 100.0,
+            "end": 50.0
+          },
+          "_IsOnceDay": false,
+          "_MediatorKey_Place": "TYPE_94"
+        }
+      ],
+      "_SettingData": {
+        "_TargetList": [
+          {
+            "_FixedID": -243954976
+          }
+        ],
+        "_Priority": 5
+      }
+    }
+  ]
+}

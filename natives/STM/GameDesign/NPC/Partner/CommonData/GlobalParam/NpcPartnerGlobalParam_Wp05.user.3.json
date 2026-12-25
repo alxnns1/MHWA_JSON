@@ -1,0 +1,733 @@
+{
+  "resource_names": [],
+  "children": [],
+  "rsz": [
+    {
+      "_ScarData": {
+        "_AtkRange": {
+          "start": 0.0,
+          "end": 5.0
+        },
+        "_IncludeHeight": false
+      },
+      "_KindList": [
+        {
+          "Kind": "ACTION",
+          "Stock": 0,
+          "Active": 0
+        },
+        {
+          "Kind": "HEAL",
+          "Stock": 20,
+          "Active": 99
+        },
+        {
+          "Kind": "BUFF_SELF",
+          "Stock": 30,
+          "Active": 30
+        },
+        {
+          "Kind": "BUFF_PARTY",
+          "Stock": 50,
+          "Active": 50
+        },
+        {
+          "Kind": "BUFF_RESIST",
+          "Stock": 40,
+          "Active": 40
+        },
+        {
+          "Kind": "SPECIAL",
+          "Stock": 10,
+          "Active": 10
+        }
+      ],
+      "_DataList": [
+        {
+          "Type": "INVALID",
+          "Kind": "ACTION",
+          "StockCondition": "DISABLE",
+          "ActiveCondition": "DISABLE",
+          "ConditionValue": 0,
+          "Repetition": false,
+          "StockPriorityRate": 0,
+          "ActivateCoolDownSec": 0,
+          "NoStockDuringCT": false
+        },
+        {
+          "Type": "SELF_BUFF",
+          "Kind": "BUFF_SELF",
+          "StockCondition": "SELF_BUFF_TIMER",
+          "ActiveCondition": "ENABLE",
+          "ConditionValue": 0,
+          "Repetition": false,
+          "StockPriorityRate": 100,
+          "ActivateCoolDownSec": 0,
+          "NoStockDuringCT": false
+        },
+        {
+          "Type": "HEAL_S",
+          "Kind": "HEAL",
+          "StockCondition": "PL_DEACTIVATE_SKILL_100",
+          "ActiveCondition": "HEAL_VALUE",
+          "ConditionValue": 10,
+          "Repetition": false,
+          "StockPriorityRate": 50,
+          "ActivateCoolDownSec": 60,
+          "NoStockDuringCT": false
+        },
+        {
+          "Type": "HEAL_M",
+          "Kind": "HEAL",
+          "StockCondition": "PL_DEACTIVATE_SKILL_100",
+          "ActiveCondition": "HEAL_VALUE",
+          "ConditionValue": 15,
+          "Repetition": false,
+          "StockPriorityRate": 50,
+          "ActivateCoolDownSec": 60,
+          "NoStockDuringCT": false
+        },
+        {
+          "Type": "HEAL_L",
+          "Kind": "HEAL",
+          "StockCondition": "PL_DEACTIVATE_SKILL_100",
+          "ActiveCondition": "HEAL_VALUE",
+          "ConditionValue": 20,
+          "Repetition": false,
+          "StockPriorityRate": 50,
+          "ActivateCoolDownSec": 60,
+          "NoStockDuringCT": false
+        },
+        {
+          "Type": "HEAL_S_POISON_HEAL",
+          "Kind": "HEAL",
+          "StockCondition": "PL_DEACTIVATE_SKILL_100",
+          "ActiveCondition": "HEAL_VALUE",
+          "ConditionValue": 10,
+          "Repetition": false,
+          "StockPriorityRate": 50,
+          "ActivateCoolDownSec": 60,
+          "NoStockDuringCT": false
+        },
+        {
+          "Type": "HEAL_M_POISON_HEAL",
+          "Kind": "HEAL",
+          "StockCondition": "PL_DEACTIVATE_SKILL_100",
+          "ActiveCondition": "HEAL_VALUE",
+          "ConditionValue": 15,
+          "Repetition": false,
+          "StockPriorityRate": 50,
+          "ActivateCoolDownSec": 60,
+          "NoStockDuringCT": false
+        },
+        {
+          "Type": "HEAL_SPD_S",
+          "Kind": "BUFF_PARTY",
+          "StockCondition": "BUFF_TIMER",
+          "ActiveCondition": "ENABLE",
+          "ConditionValue": 0,
+          "Repetition": false,
+          "StockPriorityRate": 100,
+          "ActivateCoolDownSec": 0,
+          "NoStockDuringCT": false
+        },
+        {
+          "Type": "HEAL_SPD_L",
+          "Kind": "BUFF_PARTY",
+          "StockCondition": "BUFF_TIMER",
+          "ActiveCondition": "ENABLE",
+          "ConditionValue": 0,
+          "Repetition": false,
+          "StockPriorityRate": 100,
+          "ActivateCoolDownSec": 0,
+          "NoStockDuringCT": false
+        },
+        {
+          "Type": "STAMINA_S",
+          "Kind": "BUFF_PARTY",
+          "StockCondition": "BUFF_TIMER",
+          "ActiveCondition": "ENABLE",
+          "ConditionValue": 0,
+          "Repetition": false,
+          "StockPriorityRate": 100,
+          "ActivateCoolDownSec": 0,
+          "NoStockDuringCT": false
+        },
+        {
+          "Type": "STAMINA_L",
+          "Kind": "BUFF_PARTY",
+          "StockCondition": "BUFF_TIMER",
+          "ActiveCondition": "ENABLE",
+          "ConditionValue": 0,
+          "Repetition": false,
+          "StockPriorityRate": 100,
+          "ActivateCoolDownSec": 0,
+          "NoStockDuringCT": false
+        },
+        {
+          "Type": "ATK_UP_S",
+          "Kind": "BUFF_PARTY",
+          "StockCondition": "BUFF_TIMER",
+          "ActiveCondition": "ENABLE",
+          "ConditionValue": 0,
+          "Repetition": false,
+          "StockPriorityRate": 100,
+          "ActivateCoolDownSec": 0,
+          "NoStockDuringCT": false
+        },
+        {
+          "Type": "ATK_UP_L",
+          "Kind": "BUFF_PARTY",
+          "StockCondition": "BUFF_TIMER",
+          "ActiveCondition": "ENABLE",
+          "ConditionValue": 0,
+          "Repetition": false,
+          "StockPriorityRate": 100,
+          "ActivateCoolDownSec": 0,
+          "NoStockDuringCT": false
+        },
+        {
+          "Type": "ELEM_ATK_UP",
+          "Kind": "BUFF_PARTY",
+          "StockCondition": "BUFF_TIMER",
+          "ActiveCondition": "ENABLE",
+          "ConditionValue": 0,
+          "Repetition": false,
+          "StockPriorityRate": 100,
+          "ActivateCoolDownSec": 0,
+          "NoStockDuringCT": false
+        },
+        {
+          "Type": "BAD_COND_ATK_UP",
+          "Kind": "BUFF_PARTY",
+          "StockCondition": "BUFF_TIMER",
+          "ActiveCondition": "ENABLE",
+          "ConditionValue": 0,
+          "Repetition": false,
+          "StockPriorityRate": 100,
+          "ActivateCoolDownSec": 0,
+          "NoStockDuringCT": false
+        },
+        {
+          "Type": "DEF_UP_S",
+          "Kind": "BUFF_PARTY",
+          "StockCondition": "BUFF_TIMER",
+          "ActiveCondition": "ENABLE",
+          "ConditionValue": 0,
+          "Repetition": false,
+          "StockPriorityRate": 100,
+          "ActivateCoolDownSec": 0,
+          "NoStockDuringCT": false
+        },
+        {
+          "Type": "DEF_UP_L",
+          "Kind": "BUFF_PARTY",
+          "StockCondition": "BUFF_TIMER",
+          "ActiveCondition": "ENABLE",
+          "ConditionValue": 0,
+          "Repetition": false,
+          "StockPriorityRate": 100,
+          "ActivateCoolDownSec": 0,
+          "NoStockDuringCT": false
+        },
+        {
+          "Type": "BLESS",
+          "Kind": "BUFF_PARTY",
+          "StockCondition": "BUFF_TIMER",
+          "ActiveCondition": "ENABLE",
+          "ConditionValue": 0,
+          "Repetition": false,
+          "StockPriorityRate": 100,
+          "ActivateCoolDownSec": 0,
+          "NoStockDuringCT": false
+        },
+        {
+          "Type": "ELEM_FIRE_DEF_S",
+          "Kind": "BUFF_RESIST",
+          "StockCondition": "TARGET_USE_ELEMENT",
+          "ActiveCondition": "ENABLE",
+          "ConditionValue": 0,
+          "Repetition": false,
+          "StockPriorityRate": 50,
+          "ActivateCoolDownSec": 0,
+          "NoStockDuringCT": false
+        },
+        {
+          "Type": "ELEM_FIRE_DEF_L",
+          "Kind": "BUFF_RESIST",
+          "StockCondition": "TARGET_USE_ELEMENT",
+          "ActiveCondition": "ENABLE",
+          "ConditionValue": 0,
+          "Repetition": false,
+          "StockPriorityRate": 50,
+          "ActivateCoolDownSec": 0,
+          "NoStockDuringCT": false
+        },
+        {
+          "Type": "ELEM_WATER_DEF_S",
+          "Kind": "BUFF_RESIST",
+          "StockCondition": "TARGET_USE_ELEMENT",
+          "ActiveCondition": "ENABLE",
+          "ConditionValue": 0,
+          "Repetition": false,
+          "StockPriorityRate": 50,
+          "ActivateCoolDownSec": 0,
+          "NoStockDuringCT": false
+        },
+        {
+          "Type": "ELEM_WATER_DEF_L",
+          "Kind": "BUFF_RESIST",
+          "StockCondition": "TARGET_USE_ELEMENT",
+          "ActiveCondition": "ENABLE",
+          "ConditionValue": 0,
+          "Repetition": false,
+          "StockPriorityRate": 50,
+          "ActivateCoolDownSec": 0,
+          "NoStockDuringCT": false
+        },
+        {
+          "Type": "ELEM_ELEC_DEF_S",
+          "Kind": "BUFF_RESIST",
+          "StockCondition": "TARGET_USE_ELEMENT",
+          "ActiveCondition": "ENABLE",
+          "ConditionValue": 0,
+          "Repetition": false,
+          "StockPriorityRate": 50,
+          "ActivateCoolDownSec": 0,
+          "NoStockDuringCT": false
+        },
+        {
+          "Type": "ELEM_ELEC_DEF_L",
+          "Kind": "BUFF_RESIST",
+          "StockCondition": "TARGET_USE_ELEMENT",
+          "ActiveCondition": "ENABLE",
+          "ConditionValue": 0,
+          "Repetition": false,
+          "StockPriorityRate": 50,
+          "ActivateCoolDownSec": 0,
+          "NoStockDuringCT": false
+        },
+        {
+          "Type": "ELEM_ICE_DEF_S",
+          "Kind": "BUFF_RESIST",
+          "StockCondition": "TARGET_USE_ELEMENT",
+          "ActiveCondition": "ENABLE",
+          "ConditionValue": 0,
+          "Repetition": false,
+          "StockPriorityRate": 50,
+          "ActivateCoolDownSec": 0,
+          "NoStockDuringCT": false
+        },
+        {
+          "Type": "ELEM_ICE_DEF_L",
+          "Kind": "BUFF_RESIST",
+          "StockCondition": "TARGET_USE_ELEMENT",
+          "ActiveCondition": "ENABLE",
+          "ConditionValue": 0,
+          "Repetition": false,
+          "StockPriorityRate": 50,
+          "ActivateCoolDownSec": 0,
+          "NoStockDuringCT": false
+        },
+        {
+          "Type": "ELEM_DRAGON_DEF_S",
+          "Kind": "BUFF_RESIST",
+          "StockCondition": "TARGET_USE_ELEMENT",
+          "ActiveCondition": "ENABLE",
+          "ConditionValue": 0,
+          "Repetition": false,
+          "StockPriorityRate": 50,
+          "ActivateCoolDownSec": 0,
+          "NoStockDuringCT": false
+        },
+        {
+          "Type": "ELEM_DRAGON_DEF_L",
+          "Kind": "BUFF_RESIST",
+          "StockCondition": "TARGET_USE_ELEMENT",
+          "ActiveCondition": "ENABLE",
+          "ConditionValue": 0,
+          "Repetition": false,
+          "StockPriorityRate": 50,
+          "ActivateCoolDownSec": 0,
+          "NoStockDuringCT": false
+        },
+        {
+          "Type": "EAR_PLUG_S",
+          "Kind": "BUFF_RESIST",
+          "StockCondition": "TARGET_USE_DEBUFF",
+          "ActiveCondition": "ENABLE",
+          "ConditionValue": 0,
+          "Repetition": false,
+          "StockPriorityRate": 50,
+          "ActivateCoolDownSec": 0,
+          "NoStockDuringCT": false
+        },
+        {
+          "Type": "EAR_PLUG_L",
+          "Kind": "BUFF_RESIST",
+          "StockCondition": "TARGET_USE_DEBUFF",
+          "ActiveCondition": "ENABLE",
+          "ConditionValue": 0,
+          "Repetition": false,
+          "StockPriorityRate": 50,
+          "ActivateCoolDownSec": 0,
+          "NoStockDuringCT": false
+        },
+        {
+          "Type": "DISABLE_QUAKE",
+          "Kind": "BUFF_RESIST",
+          "StockCondition": "TARGET_USE_DEBUFF",
+          "ActiveCondition": "ENABLE",
+          "ConditionValue": 0,
+          "Repetition": false,
+          "StockPriorityRate": 50,
+          "ActivateCoolDownSec": 0,
+          "NoStockDuringCT": false
+        },
+        {
+          "Type": "DISABLE_PARALYSE",
+          "Kind": "BUFF_RESIST",
+          "StockCondition": "TARGET_USE_DEBUFF",
+          "ActiveCondition": "ENABLE",
+          "ConditionValue": 0,
+          "Repetition": false,
+          "StockPriorityRate": 50,
+          "ActivateCoolDownSec": 0,
+          "NoStockDuringCT": false
+        },
+        {
+          "Type": "DISABLE_STUN",
+          "Kind": "BUFF_RESIST",
+          "StockCondition": "TARGET_USE_DEBUFF",
+          "ActiveCondition": "ENABLE",
+          "ConditionValue": 0,
+          "Repetition": false,
+          "StockPriorityRate": 50,
+          "ActivateCoolDownSec": 0,
+          "NoStockDuringCT": false
+        },
+        {
+          "Type": "DISABLE_WIND_S",
+          "Kind": "BUFF_RESIST",
+          "StockCondition": "TARGET_USE_DEBUFF",
+          "ActiveCondition": "ENABLE",
+          "ConditionValue": 0,
+          "Repetition": false,
+          "StockPriorityRate": 50,
+          "ActivateCoolDownSec": 0,
+          "NoStockDuringCT": false
+        },
+        {
+          "Type": "DISABLE_WIND_L",
+          "Kind": "BUFF_RESIST",
+          "StockCondition": "TARGET_USE_DEBUFF",
+          "ActiveCondition": "ENABLE",
+          "ConditionValue": 0,
+          "Repetition": false,
+          "StockPriorityRate": 50,
+          "ActivateCoolDownSec": 0,
+          "NoStockDuringCT": false
+        },
+        {
+          "Type": "DISABLE_FOOTING",
+          "Kind": "BUFF_RESIST",
+          "StockCondition": "TARGET_USE_DEBUFF",
+          "ActiveCondition": "ENABLE",
+          "ConditionValue": 0,
+          "Repetition": false,
+          "StockPriorityRate": 50,
+          "ActivateCoolDownSec": 0,
+          "NoStockDuringCT": false
+        },
+        {
+          "Type": "DISABLE_TERRAIN_DMG",
+          "Kind": "BUFF_RESIST",
+          "StockCondition": "TARGET_USE_DEBUFF",
+          "ActiveCondition": "ENABLE",
+          "ConditionValue": 0,
+          "Repetition": false,
+          "StockPriorityRate": 50,
+          "ActivateCoolDownSec": 0,
+          "NoStockDuringCT": false
+        },
+        {
+          "Type": "SUPER_ARMOR",
+          "Kind": "BUFF_RESIST",
+          "StockCondition": "TARGET_USE_DEBUFF",
+          "ActiveCondition": "ENABLE",
+          "ConditionValue": 0,
+          "Repetition": false,
+          "StockPriorityRate": 50,
+          "ActivateCoolDownSec": 0,
+          "NoStockDuringCT": false
+        },
+        {
+          "Type": "DISABLE_ALL_BAD_COND",
+          "Kind": "BUFF_RESIST",
+          "StockCondition": "TARGET_USE_DEBUFF",
+          "ActiveCondition": "ENABLE",
+          "ConditionValue": 0,
+          "Repetition": false,
+          "StockPriorityRate": 50,
+          "ActivateCoolDownSec": 0,
+          "NoStockDuringCT": false
+        },
+        {
+          "Type": "DISABLE_ALL_ATTR_DMG",
+          "Kind": "BUFF_RESIST",
+          "StockCondition": "TARGET_USE_DEBUFF",
+          "ActiveCondition": "ENABLE",
+          "ConditionValue": 0,
+          "Repetition": false,
+          "StockPriorityRate": 50,
+          "ActivateCoolDownSec": 0,
+          "NoStockDuringCT": false
+        },
+        {
+          "Type": "SONIC",
+          "Kind": "ACTION",
+          "StockCondition": "DISABLE",
+          "ActiveCondition": "DISABLE",
+          "ConditionValue": 0,
+          "Repetition": false,
+          "StockPriorityRate": 25,
+          "ActivateCoolDownSec": 0,
+          "NoStockDuringCT": false
+        },
+        {
+          "Type": "ALL_MUSIC_SKILL_EXTENSION",
+          "Kind": "ACTION",
+          "StockCondition": "ALL_BUFF_PREPARED",
+          "ActiveCondition": "ENABLE",
+          "ConditionValue": 0,
+          "Repetition": false,
+          "StockPriorityRate": 25,
+          "ActivateCoolDownSec": 60,
+          "NoStockDuringCT": false
+        },
+        {
+          "Type": "ATK_UP_S_DEF_UP_S",
+          "Kind": "BUFF_PARTY",
+          "StockCondition": "BUFF_TIMER",
+          "ActiveCondition": "ENABLE",
+          "ConditionValue": 0,
+          "Repetition": false,
+          "StockPriorityRate": 100,
+          "ActivateCoolDownSec": 0,
+          "NoStockDuringCT": false
+        },
+        {
+          "Type": "CRT_UP_S_HEAL_S",
+          "Kind": "BUFF_PARTY",
+          "StockCondition": "BUFF_TIMER",
+          "ActiveCondition": "ENABLE",
+          "ConditionValue": 0,
+          "Repetition": false,
+          "StockPriorityRate": 100,
+          "ActivateCoolDownSec": 0,
+          "NoStockDuringCT": false
+        },
+        {
+          "Type": "MANTLE_ACTIVE_S",
+          "Kind": "BUFF_PARTY",
+          "StockCondition": "BUFF_TIMER",
+          "ActiveCondition": "ENABLE",
+          "ConditionValue": 0,
+          "Repetition": false,
+          "StockPriorityRate": 100,
+          "ActivateCoolDownSec": 0,
+          "NoStockDuringCT": false
+        },
+        {
+          "Type": "MANTLE_ACTIVE_L",
+          "Kind": "BUFF_PARTY",
+          "StockCondition": "BUFF_TIMER",
+          "ActiveCondition": "ENABLE",
+          "ConditionValue": 0,
+          "Repetition": false,
+          "StockPriorityRate": 100,
+          "ActivateCoolDownSec": 0,
+          "NoStockDuringCT": false
+        },
+        {
+          "Type": "SOUND_BARRIER",
+          "Kind": "BUFF_PARTY",
+          "StockCondition": "BUFF_TIMER",
+          "ActiveCondition": "ENABLE",
+          "ConditionValue": 0,
+          "Repetition": false,
+          "StockPriorityRate": 100,
+          "ActivateCoolDownSec": 60,
+          "NoStockDuringCT": true
+        },
+        {
+          "Type": "HEAL_SHARP",
+          "Kind": "ACTION",
+          "StockCondition": "ENABLE",
+          "ActiveCondition": "SLASH_GAUGE",
+          "ConditionValue": 50,
+          "Repetition": false,
+          "StockPriorityRate": 50,
+          "ActivateCoolDownSec": 0,
+          "NoStockDuringCT": false
+        },
+        {
+          "Type": "HIGH_FREQ",
+          "Kind": "ACTION",
+          "StockCondition": "ENABLE",
+          "ActiveCondition": "ENABLE",
+          "ConditionValue": 0,
+          "Repetition": true,
+          "StockPriorityRate": 25,
+          "ActivateCoolDownSec": 0,
+          "NoStockDuringCT": false
+        },
+        {
+          "Type": "SP_PARRY_SOUND_ATTACK",
+          "Kind": "SPECIAL",
+          "StockCondition": "ENABLE",
+          "ActiveCondition": "ENABLE",
+          "ConditionValue": 0,
+          "Repetition": false,
+          "StockPriorityRate": 30,
+          "ActivateCoolDownSec": 60,
+          "NoStockDuringCT": false
+        },
+        {
+          "Type": "SP_PENETRATE_SOUND_ATTACK",
+          "Kind": "SPECIAL",
+          "StockCondition": "ENABLE",
+          "ActiveCondition": "ENABLE",
+          "ConditionValue": 0,
+          "Repetition": false,
+          "StockPriorityRate": 30,
+          "ActivateCoolDownSec": 60,
+          "NoStockDuringCT": false
+        },
+        {
+          "Type": "SP_HEAL",
+          "Kind": "SPECIAL",
+          "StockCondition": "ENABLE",
+          "ActiveCondition": "HEAL_VALUE",
+          "ConditionValue": 50,
+          "Repetition": false,
+          "StockPriorityRate": 30,
+          "ActivateCoolDownSec": 60,
+          "NoStockDuringCT": false
+        }
+      ],
+      "_StockPriorityRateCurve": [
+        {
+          "time": 1.0,
+          "val": [
+            3e-45,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "time": 1.0,
+          "val": [
+            1e-45,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "time": 0.0,
+          "val": [
+            3848291000000.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "time": 0.0,
+          "val": [
+            5.2776562e+13,
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "_DerivableDodgeFrameList": [
+        {
+          "Action": "LEFT_ATTACK",
+          "Frame": 105
+        },
+        {
+          "Action": "RIGHT_ATTACK",
+          "Frame": 70
+        },
+        {
+          "Action": "STRONG_ATTACK",
+          "Frame": 105
+        },
+        {
+          "Action": "SMASH",
+          "Frame": 54
+        },
+        {
+          "Action": "COMBO_STRONG_ATTACK",
+          "Frame": 70
+        },
+        {
+          "Action": "FRONT_ATTACK",
+          "Frame": 84
+        },
+        {
+          "Action": "BACK_ATTACK",
+          "Frame": 105
+        },
+        {
+          "Action": "SHORT_ATTACK_00",
+          "Frame": 40
+        },
+        {
+          "Action": "SHORT_ATTACK_01",
+          "Frame": 40
+        },
+        {
+          "Action": "SHORT_ATTACK_00_01",
+          "Frame": 40
+        },
+        {
+          "Action": "M_START_1",
+          "Frame": 96
+        },
+        {
+          "Action": "M_START_2",
+          "Frame": 76
+        },
+        {
+          "Action": "M_START_3",
+          "Frame": 76
+        },
+        {
+          "Action": "NEW_ADD_M_START",
+          "Frame": 99
+        },
+        {
+          "Action": "FAST_PLAYING",
+          "Frame": 126
+        },
+        {
+          "Action": "SP_HEAL",
+          "Frame": 209
+        },
+        {
+          "Action": "SP_PENETRATE_SOUND_ATTACK",
+          "Frame": 200
+        },
+        {
+          "Action": "SP_PARRY_SOUND_ATTACK",
+          "Frame": 200
+        },
+        {
+          "Action": "AIM_STUB",
+          "Frame": 123
+        }
+      ]
+    }
+  ]
+}

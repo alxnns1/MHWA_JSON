@@ -1,0 +1,959 @@
+{
+  "resource_names": [],
+  "children": [],
+  "rsz": [
+    {
+      "_DataList": [
+        {
+          "_EnumName": "DISAPPEAR_IN_MULTIPLAY",
+          "_EnumValue": 0,
+          "_FixedID": 0
+        },
+        {
+          "_EnumName": "APPEAR_IN_MULTIPLAY",
+          "_EnumValue": 1,
+          "_FixedID": 1
+        },
+        {
+          "_EnumName": "AISTATE_HIDE",
+          "_EnumValue": 2,
+          "_FixedID": 2
+        },
+        {
+          "_EnumName": "AISTATE_CAUTION_FIRST_TIMING",
+          "_EnumValue": 3,
+          "_FixedID": 3
+        },
+        {
+          "_EnumName": "AISTATE_CAUTION",
+          "_EnumValue": 4,
+          "_FixedID": 4
+        },
+        {
+          "_EnumName": "AISTATE_BATTLE_QUEST_TARGET",
+          "_EnumValue": 5,
+          "_FixedID": 5
+        },
+        {
+          "_EnumName": "AISTATE_BATTLE_NON_GUEST_TARGET",
+          "_EnumValue": 6,
+          "_FixedID": 6
+        },
+        {
+          "_EnumName": "SELF_HEAL",
+          "_EnumValue": 7,
+          "_FixedID": 7
+        },
+        {
+          "_EnumName": "ZERO_HEALTH",
+          "_EnumValue": 8,
+          "_FixedID": 8
+        },
+        {
+          "_EnumName": "USE_INSECT_HEAL",
+          "_EnumValue": 9,
+          "_FixedID": 9
+        },
+        {
+          "_EnumName": "USE_INSECT_HEAL_QUEST",
+          "_EnumValue": 10,
+          "_FixedID": 135
+        },
+        {
+          "_EnumName": "USE_SHIELD_PROVOKE",
+          "_EnumValue": 11,
+          "_FixedID": 10
+        },
+        {
+          "_EnumName": "GUIDE_NEAR_FIELD_GIMMICK",
+          "_EnumValue": 12,
+          "_FixedID": 11
+        },
+        {
+          "_EnumName": "USE_TRAP",
+          "_EnumValue": 13,
+          "_FixedID": 12
+        },
+        {
+          "_EnumName": "COLLECT_TRAP",
+          "_EnumValue": 14,
+          "_FixedID": 13
+        },
+        {
+          "_EnumName": "USE_SLINGER",
+          "_EnumValue": 15,
+          "_FixedID": 14
+        },
+        {
+          "_EnumName": "USE_ATKUP",
+          "_EnumValue": 16,
+          "_FixedID": 15
+        },
+        {
+          "_EnumName": "USE_DEFUP",
+          "_EnumValue": 17,
+          "_FixedID": 16
+        },
+        {
+          "_EnumName": "USE_BAD_CONDITIONS_HEAL",
+          "_EnumValue": 18,
+          "_FixedID": 17
+        },
+        {
+          "_EnumName": "USE_SET_INSECT_HEAL",
+          "_EnumValue": 19,
+          "_FixedID": 18
+        },
+        {
+          "_EnumName": "USE_TRAP_FLASH",
+          "_EnumValue": 20,
+          "_FixedID": 19
+        },
+        {
+          "_EnumName": "USE_TRAP_FLASH_FLY",
+          "_EnumValue": 21,
+          "_FixedID": 20
+        },
+        {
+          "_EnumName": "USE_INSECT_HEAL_REVIVE",
+          "_EnumValue": 22,
+          "_FixedID": 21
+        },
+        {
+          "_EnumName": "PL_RAISE",
+          "_EnumValue": 23,
+          "_FixedID": 22
+        },
+        {
+          "_EnumName": "USE_SET_BOMB_AFTER_SET_PL",
+          "_EnumValue": 24,
+          "_FixedID": 23
+        },
+        {
+          "_EnumName": "USE_SET_BOMB",
+          "_EnumValue": 25,
+          "_FixedID": 24
+        },
+        {
+          "_EnumName": "QUEST_START_BOSSHUNT",
+          "_EnumValue": 26,
+          "_FixedID": 25
+        },
+        {
+          "_EnumName": "QUEST_ACCEPT_SIDEQUEST",
+          "_EnumValue": 27,
+          "_FixedID": 26
+        },
+        {
+          "_EnumName": "QUEST_START_ZAKOHUNT",
+          "_EnumValue": 28,
+          "_FixedID": 27
+        },
+        {
+          "_EnumName": "QUEST_START_CAPTURE",
+          "_EnumValue": 29,
+          "_FixedID": 28
+        },
+        {
+          "_EnumName": "QUEST_START_OTHER",
+          "_EnumValue": 30,
+          "_FixedID": 29
+        },
+        {
+          "_EnumName": "QUEST_ACCEPT_TASK",
+          "_EnumValue": 31,
+          "_FixedID": 30
+        },
+        {
+          "_EnumName": "JOIN_OTHER_ENEMY",
+          "_EnumValue": 32,
+          "_FixedID": 31
+        },
+        {
+          "_EnumName": "FIRSTCONTACT_QUEST_TARGET",
+          "_EnumValue": 33,
+          "_FixedID": 32
+        },
+        {
+          "_EnumName": "FIND_FIELD_GIMMICK",
+          "_EnumValue": 34,
+          "_FixedID": 33
+        },
+        {
+          "_EnumName": "DAMAGE_STUN",
+          "_EnumValue": 35,
+          "_FixedID": 34
+        },
+        {
+          "_EnumName": "DAMAGE_FLASH",
+          "_EnumValue": 36,
+          "_FixedID": 35
+        },
+        {
+          "_EnumName": "DAMAGE_PARALYZE",
+          "_EnumValue": 37,
+          "_FixedID": 36
+        },
+        {
+          "_EnumName": "BAD_CONDITION",
+          "_EnumValue": 38,
+          "_FixedID": 37
+        },
+        {
+          "_EnumName": "PL_RIDE_EM",
+          "_EnumValue": 39,
+          "_FixedID": 38
+        },
+        {
+          "_EnumName": "PL_WIN_CLOSE_FIGHT",
+          "_EnumValue": 40,
+          "_FixedID": 39
+        },
+        {
+          "_EnumName": "PL_PINCH",
+          "_EnumValue": 41,
+          "_FixedID": 40
+        },
+        {
+          "_EnumName": "EM_DAMAGE_STUN",
+          "_EnumValue": 42,
+          "_FixedID": 41
+        },
+        {
+          "_EnumName": "EM_DAMAGE_FLASH",
+          "_EnumValue": 43,
+          "_FixedID": 42
+        },
+        {
+          "_EnumName": "EM_DAMAGE_PARALYZE",
+          "_EnumValue": 44,
+          "_FixedID": 43
+        },
+        {
+          "_EnumName": "ENEMY_SLEEP",
+          "_EnumValue": 45,
+          "_FixedID": 44
+        },
+        {
+          "_EnumName": "EM_BAD_CONDITION",
+          "_EnumValue": 46,
+          "_FixedID": 45
+        },
+        {
+          "_EnumName": "EM_IS_CAPTURE",
+          "_EnumValue": 47,
+          "_FixedID": 46
+        },
+        {
+          "_EnumName": "EM_TIRED",
+          "_EnumValue": 48,
+          "_FixedID": 47
+        },
+        {
+          "_EnumName": "EM_ANGRY",
+          "_EnumValue": 49,
+          "_FixedID": 48
+        },
+        {
+          "_EnumName": "EM_DOWN",
+          "_EnumValue": 50,
+          "_FixedID": 49
+        },
+        {
+          "_EnumName": "EM_AREA_CHANGE",
+          "_EnumValue": 51,
+          "_FixedID": 50
+        },
+        {
+          "_EnumName": "EM_TAIL_CUTTING",
+          "_EnumValue": 52,
+          "_FixedID": 51
+        },
+        {
+          "_EnumName": "EM_GRAPPLING",
+          "_EnumValue": 53,
+          "_FixedID": 52
+        },
+        {
+          "_EnumName": "QUEST_SUCCESS",
+          "_EnumValue": 54,
+          "_FixedID": 134
+        },
+        {
+          "_EnumName": "KEEP_QUEST_SUCCESS",
+          "_EnumValue": 55,
+          "_FixedID": 53
+        },
+        {
+          "_EnumName": "STREAM_TASK_CLEAR",
+          "_EnumValue": 56,
+          "_FixedID": 54
+        },
+        {
+          "_EnumName": "CIRCLE_TASK_CLEAR",
+          "_EnumValue": 57,
+          "_FixedID": 55
+        },
+        {
+          "_EnumName": "SEAMLESS_QUEST_CLEAR",
+          "_EnumValue": 58,
+          "_FixedID": 56
+        },
+        {
+          "_EnumName": "SUCCESS_FIELD_TRAP",
+          "_EnumValue": 59,
+          "_FixedID": 57
+        },
+        {
+          "_EnumName": "SUCCESS_TRAP_PURPOSELY",
+          "_EnumValue": 60,
+          "_FixedID": 136
+        },
+        {
+          "_EnumName": "PL_HEAL_OTOMO",
+          "_EnumValue": 61,
+          "_FixedID": 58
+        },
+        {
+          "_EnumName": "PL_BUFF_OTOMO",
+          "_EnumValue": 62,
+          "_FixedID": 59
+        },
+        {
+          "_EnumName": "PL_DEAD",
+          "_EnumValue": 63,
+          "_FixedID": 60
+        },
+        {
+          "_EnumName": "USE_DRAGAIRSHIP",
+          "_EnumValue": 64,
+          "_FixedID": 61
+        },
+        {
+          "_EnumName": "USE_STEAL_BOOMERANG",
+          "_EnumValue": 65,
+          "_FixedID": 62
+        },
+        {
+          "_EnumName": "USE_NOTSTEAL_BOOMERANG",
+          "_EnumValue": 66,
+          "_FixedID": 63
+        },
+        {
+          "_EnumName": "USE_HEAL_AFTER_REVIVE",
+          "_EnumValue": 67,
+          "_FixedID": 64
+        },
+        {
+          "_EnumName": "SET_GIMMICK_BATTLE_START",
+          "_EnumValue": 68,
+          "_FixedID": 65
+        },
+        {
+          "_EnumName": "INSECT_HEAL_CANCEL",
+          "_EnumValue": 69,
+          "_FixedID": 66
+        },
+        {
+          "_EnumName": "COLLECT_TOOL",
+          "_EnumValue": 70,
+          "_FixedID": 67
+        },
+        {
+          "_EnumName": "PL_SNEAK_ATTACK_SUCCESS",
+          "_EnumValue": 71,
+          "_FixedID": 122
+        },
+        {
+          "_EnumName": "SUCCESS_STEAL",
+          "_EnumValue": 72,
+          "_FixedID": 124
+        },
+        {
+          "_EnumName": "DAMAGE_EX00",
+          "_EnumValue": 73,
+          "_FixedID": 138
+        },
+        {
+          "_EnumName": "FOLLOW_TO_PL_FARAWAY",
+          "_EnumValue": 74,
+          "_FixedID": 68
+        },
+        {
+          "_EnumName": "CHANGE_FIELD_TARGET_QUEST_TARGET_OFF",
+          "_EnumValue": 75,
+          "_FixedID": 69
+        },
+        {
+          "_EnumName": "CHANGE_FIELD_TARGET_QUEST_TARGET",
+          "_EnumValue": 76,
+          "_FixedID": 70
+        },
+        {
+          "_EnumName": "CHANGE_FIELD_TARGET_OTHER",
+          "_EnumValue": 77,
+          "_FixedID": 71
+        },
+        {
+          "_EnumName": "CHANGE_FIELD_TARGET_EVENT_NPC",
+          "_EnumValue": 78,
+          "_FixedID": 72
+        },
+        {
+          "_EnumName": "GO_AHEAD",
+          "_EnumValue": 79,
+          "_FixedID": 73
+        },
+        {
+          "_EnumName": "MOVE_TO_DESTINATION_WAIT",
+          "_EnumValue": 80,
+          "_FixedID": 74
+        },
+        {
+          "_EnumName": "ARRIVE_NEAR_EM",
+          "_EnumValue": 81,
+          "_FixedID": 75
+        },
+        {
+          "_EnumName": "ARRIVE",
+          "_EnumValue": 82,
+          "_FixedID": 76
+        },
+        {
+          "_EnumName": "MOVE_TO_DESTINATION_JOIN_PL",
+          "_EnumValue": 83,
+          "_FixedID": 77
+        },
+        {
+          "_EnumName": "RIDE_PORTER",
+          "_EnumValue": 84,
+          "_FixedID": 78
+        },
+        {
+          "_EnumName": "RIDE_PORTER_WARP_TO_ADVISOR",
+          "_EnumValue": 85,
+          "_FixedID": 79
+        },
+        {
+          "_EnumName": "NO_ACCOMPANY_TENT_ASK_TOGETHER",
+          "_EnumValue": 86,
+          "_FixedID": 80
+        },
+        {
+          "_EnumName": "RIDE_OFF_PORTER_NEAREST_TARGET_EXCEPT_EM",
+          "_EnumValue": 87,
+          "_FixedID": 81
+        },
+        {
+          "_EnumName": "RIDE_PORTER_OFF",
+          "_EnumValue": 88,
+          "_FixedID": 82
+        },
+        {
+          "_EnumName": "RIDING_PORTER",
+          "_EnumValue": 89,
+          "_FixedID": 83
+        },
+        {
+          "_EnumName": "WAIT_MOVE_TO_TARGET_EM",
+          "_EnumValue": 90,
+          "_FixedID": 84
+        },
+        {
+          "_EnumName": "WAIT_MOVE_TO_TARGET_IGNORE_EM",
+          "_EnumValue": 91,
+          "_FixedID": 85
+        },
+        {
+          "_EnumName": "GATHERING_GRASS",
+          "_EnumValue": 92,
+          "_FixedID": 86
+        },
+        {
+          "_EnumName": "GATHERING_GRASS_RARE",
+          "_EnumValue": 93,
+          "_FixedID": 87
+        },
+        {
+          "_EnumName": "MINING",
+          "_EnumValue": 94,
+          "_FixedID": 88
+        },
+        {
+          "_EnumName": "MINING_ENABLE_SLINGER_CATCH",
+          "_EnumValue": 95,
+          "_FixedID": 89
+        },
+        {
+          "_EnumName": "FISHING",
+          "_EnumValue": 96,
+          "_FixedID": 90
+        },
+        {
+          "_EnumName": "WEATHER_GOING_TO_CHANGE",
+          "_EnumValue": 97,
+          "_FixedID": 91
+        },
+        {
+          "_EnumName": "ABNORMAL_DESERT",
+          "_EnumValue": 98,
+          "_FixedID": 92
+        },
+        {
+          "_EnumName": "ABNORMAL_FOREST",
+          "_EnumValue": 99,
+          "_FixedID": 93
+        },
+        {
+          "_EnumName": "ABNORMAL_OIL",
+          "_EnumValue": 100,
+          "_FixedID": 94
+        },
+        {
+          "_EnumName": "ABNORMAL_WALL",
+          "_EnumValue": 101,
+          "_FixedID": 95
+        },
+        {
+          "_EnumName": "ABNORMAL_CORE",
+          "_EnumValue": 102,
+          "_FixedID": 96
+        },
+        {
+          "_EnumName": "HEAT_GRASS",
+          "_EnumValue": 103,
+          "_FixedID": 97
+        },
+        {
+          "_EnumName": "APPEAR_SAND_PIT",
+          "_EnumValue": 104,
+          "_FixedID": 98
+        },
+        {
+          "_EnumName": "SAND_PIT_WARP",
+          "_EnumValue": 105,
+          "_FixedID": 99
+        },
+        {
+          "_EnumName": "MUDDY_STREAM",
+          "_EnumValue": 106,
+          "_FixedID": 100
+        },
+        {
+          "_EnumName": "FIND_FIELD_GIMMICK_NORMAL",
+          "_EnumValue": 107,
+          "_FixedID": 101
+        },
+        {
+          "_EnumName": "GRILL_PARFECT",
+          "_EnumValue": 108,
+          "_FixedID": 102
+        },
+        {
+          "_EnumName": "GRILL_SUCCESS",
+          "_EnumValue": 109,
+          "_FixedID": 103
+        },
+        {
+          "_EnumName": "GRILL_FAILED",
+          "_EnumValue": 110,
+          "_FixedID": 104
+        },
+        {
+          "_EnumName": "FISHING_SUCCESS",
+          "_EnumValue": 111,
+          "_FixedID": 105
+        },
+        {
+          "_EnumName": "FISHING_FAILED",
+          "_EnumValue": 112,
+          "_FixedID": 106
+        },
+        {
+          "_EnumName": "FIND_TRACE",
+          "_EnumValue": 113,
+          "_FixedID": 107
+        },
+        {
+          "_EnumName": "FREE_WALK_GATHERING",
+          "_EnumValue": 114,
+          "_FixedID": 108
+        },
+        {
+          "_EnumName": "FIND_ANCIENT_COIN",
+          "_EnumValue": 115,
+          "_FixedID": 109
+        },
+        {
+          "_EnumName": "BEAUTIFUL_AREA",
+          "_EnumValue": 116,
+          "_FixedID": 110
+        },
+        {
+          "_EnumName": "FERTILITY",
+          "_EnumValue": 117,
+          "_FixedID": 111
+        },
+        {
+          "_EnumName": "FIND_ZAKO_GROUP",
+          "_EnumValue": 118,
+          "_FixedID": 112
+        },
+        {
+          "_EnumName": "AFTER_FAST_TRAVEL",
+          "_EnumValue": 119,
+          "_FixedID": 113
+        },
+        {
+          "_EnumName": "AFTER_FAST_TRAVEL_NEAREST_TARGET",
+          "_EnumValue": 120,
+          "_FixedID": 114
+        },
+        {
+          "_EnumName": "DEACTIVATE_MEAL_EFFECT",
+          "_EnumValue": 121,
+          "_FixedID": 131
+        },
+        {
+          "_EnumName": "STAMINA_VERY_LOW",
+          "_EnumValue": 122,
+          "_FixedID": 130
+        },
+        {
+          "_EnumName": "SUCCESS_CAPTURE_ANIMAL",
+          "_EnumValue": 123,
+          "_FixedID": 129
+        },
+        {
+          "_EnumName": "FIND_INSECT_HEAL",
+          "_EnumValue": 124,
+          "_FixedID": 128
+        },
+        {
+          "_EnumName": "FIND_FISH",
+          "_EnumValue": 125,
+          "_FixedID": 127
+        },
+        {
+          "_EnumName": "FIND_ELECBUG",
+          "_EnumValue": 126,
+          "_FixedID": 126
+        },
+        {
+          "_EnumName": "FIND_FLOTING_ROCK",
+          "_EnumValue": 127,
+          "_FixedID": 125
+        },
+        {
+          "_EnumName": "FIND_ICE_NEEDLE",
+          "_EnumValue": 128,
+          "_FixedID": 132
+        },
+        {
+          "_EnumName": "GET_RECITAL_BUFF",
+          "_EnumValue": 129,
+          "_FixedID": 139
+        },
+        {
+          "_EnumName": "IS_SEASONAL_EVENT",
+          "_EnumValue": 130,
+          "_FixedID": 140
+        },
+        {
+          "_EnumName": "IN_SEASONAL_VISUAL_LOBBY",
+          "_EnumValue": 131,
+          "_FixedID": 141
+        },
+        {
+          "_EnumName": "LOOK_FIRE_FLOWER_IN_SEASONAL_EVENT",
+          "_EnumValue": 132,
+          "_FixedID": 142
+        },
+        {
+          "_EnumName": "NOTIFY_SIGH",
+          "_EnumValue": 133,
+          "_FixedID": 143
+        },
+        {
+          "_EnumName": "IN_VISUAL_LOBBY_MANY_PLAYER",
+          "_EnumValue": 134,
+          "_FixedID": 144
+        },
+        {
+          "_EnumName": "SELECT_WAIT_CAMP",
+          "_EnumValue": 135,
+          "_FixedID": 115
+        },
+        {
+          "_EnumName": "RETURN_TO_BASE",
+          "_EnumValue": 136,
+          "_FixedID": 116
+        },
+        {
+          "_EnumName": "TRANING",
+          "_EnumValue": 137,
+          "_FixedID": 117
+        },
+        {
+          "_EnumName": "FREE_WALK_VILLAGE",
+          "_EnumValue": 138,
+          "_FixedID": 118
+        },
+        {
+          "_EnumName": "SIDE_QUEST_ORDER",
+          "_EnumValue": 139,
+          "_FixedID": 133
+        },
+        {
+          "_EnumName": "WANT_NEW_EQUIP",
+          "_EnumValue": 140,
+          "_FixedID": 119
+        },
+        {
+          "_EnumName": "THANKS_NEW_EQUIP_HIGH_RARELITY",
+          "_EnumValue": 141,
+          "_FixedID": 137
+        },
+        {
+          "_EnumName": "THANKS_NEW_EQUIP",
+          "_EnumValue": 142,
+          "_FixedID": 120
+        },
+        {
+          "_EnumName": "OPTION_BED_CREATED",
+          "_EnumValue": 143,
+          "_FixedID": 145
+        },
+        {
+          "_EnumName": "OPTION_BED_SLEEPING",
+          "_EnumValue": 144,
+          "_FixedID": 146
+        },
+        {
+          "_EnumName": "ARM_WRESTLING_PLAYING",
+          "_EnumValue": 145,
+          "_FixedID": 147
+        },
+        {
+          "_EnumName": "ARM_WRESTLING_WIN",
+          "_EnumValue": 146,
+          "_FixedID": 148
+        },
+        {
+          "_EnumName": "ARM_WRESTLING_LOSE",
+          "_EnumValue": 147,
+          "_FixedID": 149
+        },
+        {
+          "_EnumName": "BOMB_BOWLING_PLAYING",
+          "_EnumValue": 148,
+          "_FixedID": 150
+        },
+        {
+          "_EnumName": "BOMB_BOWLING_HIGH_SCORE",
+          "_EnumValue": 149,
+          "_FixedID": 151
+        },
+        {
+          "_EnumName": "SEE_RANKING",
+          "_EnumValue": 150,
+          "_FixedID": 153
+        },
+        {
+          "_EnumName": "SEE_FIRST_RANKING",
+          "_EnumValue": 151,
+          "_FixedID": 154
+        },
+        {
+          "_EnumName": "UPDATE_TOURNAMENT_SCORE",
+          "_EnumValue": 152,
+          "_FixedID": 155
+        },
+        {
+          "_EnumName": "TOURNAMENT_REWARD_SPECIAL",
+          "_EnumValue": 153,
+          "_FixedID": 156
+        },
+        {
+          "_EnumName": "TOURNAMENT_REWARD_NORMAL",
+          "_EnumValue": 154,
+          "_FixedID": 157
+        },
+        {
+          "_EnumName": "TOURNAMENT_REWARD_PARTICIPATIOPN",
+          "_EnumValue": 155,
+          "_FixedID": 158
+        },
+        {
+          "_EnumName": "CHANGE_NPC_CLOTHING",
+          "_EnumValue": 156,
+          "_FixedID": 159
+        },
+        {
+          "_EnumName": "SUCCEED_BIG_FISH_JUMP_CONTROL",
+          "_EnumValue": 157,
+          "_FixedID": 160
+        },
+        {
+          "_EnumName": "FAIL_BIG_FISH_JUMP_CONTROL",
+          "_EnumValue": 158,
+          "_FixedID": 161
+        },
+        {
+          "_EnumName": "BIG_FISH_TIRED",
+          "_EnumValue": 159,
+          "_FixedID": 162
+        },
+        {
+          "_EnumName": "EX_FIELD_BATTLE_START",
+          "_EnumValue": 160,
+          "_FixedID": 163
+        },
+        {
+          "_EnumName": "EX_GRILL_SUCCESS",
+          "_EnumValue": 161,
+          "_FixedID": 164
+        },
+        {
+          "_EnumName": "EX_GRILL_FAILURE",
+          "_EnumValue": 162,
+          "_FixedID": 165
+        },
+        {
+          "_EnumName": "CULTIVATION_OPTION_NEAR",
+          "_EnumValue": 163,
+          "_FixedID": 166
+        },
+        {
+          "_EnumName": "CULTIVATION_OPTION_NEAR_RARE",
+          "_EnumValue": 164,
+          "_FixedID": 167
+        },
+        {
+          "_EnumName": "CATCHED",
+          "_EnumValue": 165,
+          "_FixedID": 168
+        },
+        {
+          "_EnumName": "DAMAGED_FROM_EX_ANIMAL",
+          "_EnumValue": 166,
+          "_FixedID": 169
+        },
+        {
+          "_EnumName": "NEAR_EX_ANIMAL",
+          "_EnumValue": 167,
+          "_FixedID": 170
+        },
+        {
+          "_EnumName": "EM166_SPECIAL_ATTACK_CLEARED",
+          "_EnumValue": 168,
+          "_FixedID": 172
+        },
+        {
+          "_EnumName": "EM166_RAMPAGE_FINISHED",
+          "_EnumValue": 169,
+          "_FixedID": 171
+        },
+        {
+          "_EnumName": "EXEM_RAIL_GUN_KNOCK_OUT",
+          "_EnumValue": 170,
+          "_FixedID": 177
+        },
+        {
+          "_EnumName": "EXEM_RAIL_GUN_AVAILABLE",
+          "_EnumValue": 171,
+          "_FixedID": 175
+        },
+        {
+          "_EnumName": "EXEM_SPECIAL_ATTACK_FINISHED",
+          "_EnumValue": 172,
+          "_FixedID": 176
+        },
+        {
+          "_EnumName": "EXEM_SURFACE_ITEM_BROKEN",
+          "_EnumValue": 173,
+          "_FixedID": 174
+        },
+        {
+          "_EnumName": "EXEM_SURFACE_SOFTEN",
+          "_EnumValue": 174,
+          "_FixedID": 173
+        },
+        {
+          "_EnumName": "SUPER_LARGE_EM_QUEST_START",
+          "_EnumValue": 175,
+          "_FixedID": 178
+        },
+        {
+          "_EnumName": "FLASH_TRAP_NO_EFFECT",
+          "_EnumValue": 176,
+          "_FixedID": 179
+        },
+        {
+          "_EnumName": "ATTACK_CONTINUE_CAPTURE_ENABLED",
+          "_EnumValue": 177,
+          "_FixedID": 180
+        },
+        {
+          "_EnumName": "IN_SEASONAL_VISUAL_LOBBY_WINTER",
+          "_EnumValue": 178,
+          "_FixedID": 181
+        },
+        {
+          "_EnumName": "QUEST_MENU_IN",
+          "_EnumValue": 179,
+          "_FixedID": 183
+        },
+        {
+          "_EnumName": "QUEST_MENU_IN_EVENT",
+          "_EnumValue": 180,
+          "_FixedID": 182
+        },
+        {
+          "_EnumName": "KIREAJI_DOWN",
+          "_EnumValue": 181,
+          "_FixedID": 185
+        },
+        {
+          "_EnumName": "MAX_HEALTH_DOWN",
+          "_EnumValue": 182,
+          "_FixedID": 184
+        },
+        {
+          "_EnumName": "OUTER_CHANGED",
+          "_EnumValue": 183,
+          "_FixedID": 186
+        },
+        {
+          "_EnumName": "OUTER_MENU_IN",
+          "_EnumValue": 184,
+          "_FixedID": 187
+        },
+        {
+          "_EnumName": "SUPPORT_RELEASE",
+          "_EnumValue": 185,
+          "_FixedID": 188
+        },
+        {
+          "_EnumName": "FALL_INTO_ABYSS",
+          "_EnumValue": 186,
+          "_FixedID": 190
+        },
+        {
+          "_EnumName": "RETURN_FROM_ABYSS",
+          "_EnumValue": 187,
+          "_FixedID": 189
+        },
+        {
+          "_EnumName": "MAX",
+          "_EnumValue": 188,
+          "_FixedID": 121
+        }
+      ],
+      "_ExportNamespaceName": "app",
+      "_ExportClassName": "OtomoDef",
+      "_ExportEnumName": "SPEECH_SITUATION",
+      "_EnumNameOfMaxElementCount": "MAX"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 108273580,
+      "name": "GameDesign/Facility/SurveyBountyData.user"
+    },
+    {
+      "hash": 1964986047,
+      "name": "GameDesign/Facility/SurveyBountyRewardData.user"
+    },
+    {
+      "hash": 3466562190,
+      "name": "GameDesign/Facility/EnemyRequestData.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_SurveyBountyData": {
+        "index": 1,
+        "type": "app.user_data.SurveyBountyData",
+        "path": "GameDesign/Facility/SurveyBountyData.user"
+      },
+      "_SurveyBountyRewardData": {
+        "index": 2,
+        "type": "app.user_data.SurveyBountyRewardData",
+        "path": "GameDesign/Facility/SurveyBountyRewardData.user"
+      },
+      "_HelpRewardFieldSurveyExp_Normal": 3,
+      "_HelpRewardFieldSurveyExp_Special": 5,
+      "_EnemyInteractRange": 100.0,
+      "_FieldSettingDataList": [
+        {
+          "_TargetFieldLevelMin": 1,
+          "_TargetFieldLevelMax": 10,
+          "_Point": 100
+        },
+        {
+          "_TargetFieldLevelMin": 11,
+          "_TargetFieldLevelMax": 100,
+          "_Point": 200
+        }
+      ],
+      "_EnemyRequestData": {
+        "index": 5,
+        "type": "app.user_data.EnemyRequestData",
+        "path": "GameDesign/Facility/EnemyRequestData.user"
+      }
+    }
+  ]
+}

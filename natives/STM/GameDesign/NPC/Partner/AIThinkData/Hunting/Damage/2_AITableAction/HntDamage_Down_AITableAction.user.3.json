@@ -1,0 +1,40 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 77626988,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Hunting/Damage/3_StreakPlan/HntDamage_Down_StreakPlan.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_ConditionParams": [
+        {
+          "_Param": {
+            "_DamageActionType": "DOWN"
+          },
+          "_Inverse": false,
+          "_IsContinue": false
+        },
+        {
+          "_Param": {},
+          "_Inverse": false,
+          "_IsContinue": false
+        }
+      ],
+      "_ActionSetting": {
+        "_ForceInterrupt": true,
+        "_TableEnd": true
+      },
+      "_Param": {
+        "_Param": {
+          "_StreakPlanData": {
+            "index": 6,
+            "type": "app.user_data.NpcStreakPlanData",
+            "path": "GameDesign/NPC/Partner/AIThinkData/Hunting/Damage/3_StreakPlan/HntDamage_Down_StreakPlan.user"
+          }
+        }
+      }
+    }
+  ]
+}

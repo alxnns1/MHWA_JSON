@@ -1,0 +1,218 @@
+{
+  "version": 38,
+  "header": {
+    "magic": [
+      82,
+      67,
+      79,
+      76
+    ],
+    "group_count": 2,
+    "user_data_count": 2,
+    "unknown_count": 2,
+    "request_set_count": 2,
+    "max_request_set_id": 1,
+    "ignore_tag_count": 0,
+    "auto_generate_joint_count": 0,
+    "user_data_size": 256,
+    "status": 0,
+    "resource_info_count": 0,
+    "user_data_info_count": 0,
+    "groups_offset": 112,
+    "data_offset": 592,
+    "request_set_offset": 848,
+    "ignore_tag_offset": 992,
+    "auto_generate_joint_offset": 992,
+    "resource_info_table": 992,
+    "user_data_info_table": 992
+  },
+  "groups": [
+    {
+      "info": {
+        "guid": "7f4752ef-b966-4d73-a54d-ddcb2fa227cb",
+        "name": "",
+        "name_hash": 2376776116,
+        "shape_count": 1,
+        "mirror_shape_count": 0,
+        "mask_guid_count": 2,
+        "shapes_offset": 272,
+        "layer_index": 0,
+        "mask_bits": 0,
+        "mask_guid_offset": 944,
+        "layer_guid": "123410c1-64cd-43db-8eb2-805eae619318",
+        "mask_guids": [
+          "8626915e-aee1-42d0-a562-7bd612b97bdd",
+          "5d637fff-4c9b-4bfd-aa9b-96c8bca7c6fb"
+        ]
+      },
+      "shapes": [
+        {
+          "info": {
+            "guid": "f4e81894-35b0-4166-8c6f-f03350d011af",
+            "name": "",
+            "name_hash": 2180083513,
+            "status": 0,
+            "layer_index": 0,
+            "attribute": -1,
+            "skip_id_bits": 0,
+            "shape_type": 3,
+            "ignore_tag_bits": 0,
+            "primary_joint_name": "",
+            "secondary_joint_name": "",
+            "primary_joint_name_hash": 2180083513,
+            "secondary_joint_name_hash": 2180083513
+          },
+          "data": {
+            "kind": "capsule",
+            "start": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "end": [
+              -1.3218886e-7,
+              5.8997307,
+              0.0
+            ],
+            "radius": 1.9078
+          }
+        }
+      ],
+      "mirror_shapes": []
+    },
+    {
+      "info": {
+        "guid": "d2346137-8963-46fb-945b-06fd32144a09",
+        "name": "",
+        "name_hash": 3400917793,
+        "shape_count": 1,
+        "mirror_shape_count": 0,
+        "mask_guid_count": 1,
+        "shapes_offset": 432,
+        "layer_index": 0,
+        "mask_bits": 0,
+        "mask_guid_offset": 976,
+        "layer_guid": "123410c1-64cd-43db-8eb2-805eae619318",
+        "mask_guids": [
+          "5d637fff-4c9b-4bfd-aa9b-96c8bca7c6fb"
+        ]
+      },
+      "shapes": [
+        {
+          "info": {
+            "guid": "478583cf-10ee-4316-a86c-a94d21dcdd75",
+            "name": "",
+            "name_hash": 2180083513,
+            "status": 0,
+            "layer_index": 0,
+            "attribute": -1,
+            "skip_id_bits": 0,
+            "shape_type": 3,
+            "ignore_tag_bits": 0,
+            "primary_joint_name": "",
+            "secondary_joint_name": "",
+            "primary_joint_name_hash": 2180083513,
+            "secondary_joint_name_hash": 2180083513
+          },
+          "data": {
+            "kind": "capsule",
+            "start": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "end": [
+              -1.3218886e-7,
+              5.8997307,
+              0.0
+            ],
+            "radius": 1.9078
+          }
+        }
+      ],
+      "mirror_shapes": []
+    }
+  ],
+  "request_sets": [
+    {
+      "info": {
+        "id": 0,
+        "id_raw": 0,
+        "group_index": 0,
+        "request_set_user_data_index": 0,
+        "group_user_data_index_start": 1,
+        "request_set_index": 0,
+        "status": 1,
+        "name": "",
+        "name_hash": 4052470597,
+        "key_name": "",
+        "key_hash": 2376776116
+      },
+      "shape_guids": []
+    },
+    {
+      "info": {
+        "id": 1,
+        "id_raw": 1,
+        "group_index": 1,
+        "request_set_user_data_index": 2,
+        "group_user_data_index_start": 3,
+        "request_set_index": 1,
+        "status": 1,
+        "name": "",
+        "name_hash": 3834585465,
+        "key_name": "",
+        "key_hash": 3400917793
+      },
+      "shape_guids": []
+    }
+  ],
+  "ignore_tags": [],
+  "auto_generate_joints": [],
+  "resource_infos": [],
+  "rsz": [
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 0,
+      "_Type": "TYPE_01",
+      "_LookAtType": "NONE",
+      "_LookAtOffset": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "_LookAtSecond": 0.5,
+      "_IsCharacterAvoid": false,
+      "_IsDisableBomb": false,
+      "_IsDisableTrap": false,
+      "_IsDisableTrapMeat": false,
+      "_IsDisableBonfire": false
+    },
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 0
+    },
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 1,
+      "_Type": "GM_THORN",
+      "_DamageValue": 1.0,
+      "_DamageInterval": 1.0,
+      "_ElementDamageValue": 0.0,
+      "_ConditionValue": 0.0,
+      "_DamageExRate": 1.0,
+      "_ElementDamageExRate": 1.0,
+      "_DamageMasterRate": 1.0,
+      "_ElementDamageMasterRate": 1.0
+    },
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 1
+    }
+  ]
+}

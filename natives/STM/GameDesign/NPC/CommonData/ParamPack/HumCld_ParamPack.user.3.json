@@ -1,0 +1,257 @@
+{
+  "resource_names": [
+    "GameDesign/Player/_Prefab/Runtime/PlayerActionAgent.pfb",
+    "GameDesign/NPC/CommonData/Collision/Npc_ColliderBank_HumCld.ccbk"
+  ],
+  "children": [
+    {
+      "hash": 1579081934,
+      "name": "Motion/Player/Decorate/JointGroup/PlJointGroup.user"
+    },
+    {
+      "hash": 1793435899,
+      "name": "GameDesign/Player/SolverParam/PlayerSolverParam_Climb.user"
+    },
+    {
+      "hash": 1011062611,
+      "name": "GameDesign/Player/SolverParam/PlayerSolverParam_ClimbLandMove.user"
+    },
+    {
+      "hash": 2697177817,
+      "name": "GameDesign/NPC/CommonData/Animation/NpcJointCtrlSetup.user"
+    },
+    {
+      "hash": 3083631360,
+      "name": "GameDesign/NPC/CommonData/Animation/NpcIkCtrlSetup.user"
+    },
+    {
+      "hash": 1409813978,
+      "name": "Motion/NPC/Decorate/AnimationLOD/NpcAnimationLod.user"
+    },
+    {
+      "hash": 4259951099,
+      "name": "Motion/NPC/Decorate/RetargetRig/_RetargetParameter/NpcRetargetControlParameter_HumCld.user"
+    },
+    {
+      "hash": 4168540834,
+      "name": "GameDesign/NPC/CommonData/Navi/NpcDefault_NaviParam.user"
+    },
+    {
+      "hash": 4149541840,
+      "name": "Motion/NPC/Decorate/IkLimbContactAdjust/NPCIkLimbContactAdjustParam.user"
+    },
+    {
+      "hash": 1474705854,
+      "name": "Motion/NPC/Decorate/IkSeatingCorrection/NPCSeatingCorrectionParam.user"
+    },
+    {
+      "hash": 3048319408,
+      "name": "Motion/NPC/Decorate/IkLeg/NpcIkLeg_DefaultParam.user"
+    },
+    {
+      "hash": 917203102,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/_Package/NpcFsmActionPackages_Acting.user"
+    },
+    {
+      "hash": 2424503311,
+      "name": "GameDesign/NPC/Data/Gesture/_Packages/GestureReactionPackages_Human.user"
+    },
+    {
+      "hash": 3194074340,
+      "name": "Motion/NPC/Decorate/RetargetRig/ApplyParameter/_Package/NpcDynamicFeaturePackages_Human.user"
+    },
+    {
+      "hash": 3616168387,
+      "name": "Motion/NPC/Decorate/AnimationLOD/NpcCullingAnimLodParam.user"
+    },
+    {
+      "hash": 63661650,
+      "name": "GameDesign/Camera/OverlapTransparency/CameraOverlapTransparencyCondition_NPC_HumCld.user"
+    },
+    {
+      "hash": 11629932,
+      "name": "GameDesign/Camera/OverlapTransparency/CameraOverlapTransparencyParam.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_ActionDataSetHolder": [
+        {
+          "_DataSet": [
+            {
+              "_Param": {},
+              "_ID": {
+                "_ActionID": {},
+                "_ExportGuid": "35694ec8-ed88-43d7-88ce-d76512cbf358"
+              }
+            },
+            {
+              "_Param": {},
+              "_ID": {
+                "_ActionID": {},
+                "_ExportGuid": "f8da183a-e9ae-09ee-1671-233806fb3932"
+              }
+            },
+            {
+              "_Param": {},
+              "_ID": {
+                "_ActionID": {},
+                "_ExportGuid": "23de72ac-bd10-4c05-9879-de14b2bd8e14"
+              }
+            },
+            {
+              "_Param": {},
+              "_ID": {
+                "_ActionID": {},
+                "_ExportGuid": "4df23acd-8822-4793-8f24-aca4e5780d5d"
+              }
+            }
+          ]
+        },
+        {
+          "_DataSet": [
+            {
+              "_Param": {},
+              "_ID": {
+                "_ActionID": {},
+                "_ExportGuid": "0ce16214-0076-40b6-9014-ac6eb2c1ae79"
+              }
+            },
+            {
+              "_Param": {},
+              "_ID": {
+                "_ActionID": {},
+                "_ExportGuid": "d3ab102e-f7d8-47f2-8844-7f7db97b7aa2"
+              }
+            },
+            {
+              "_Param": {},
+              "_ID": {
+                "_ActionID": {},
+                "_ExportGuid": "00000000-0000-0000-0000-000000000000"
+              }
+            },
+            {
+              "_Param": {},
+              "_ID": {
+                "_ActionID": {},
+                "_ExportGuid": "00000000-0000-0000-0000-000000000000"
+              }
+            }
+          ]
+        }
+      ],
+      "_MotionBankAssetsList": [],
+      "_JointGroup": {
+        "index": 17,
+        "type": "ace.user_data.JointGroup",
+        "path": "Motion/Player/Decorate/JointGroup/PlJointGroup.user"
+      },
+      "_CharacterClimbParam": [
+        {
+          "_IsAutoControl": false,
+          "_ClimbParamUserData": {
+            "index": 18,
+            "type": "app.user_data.SolverParamClimb",
+            "path": "GameDesign/Player/SolverParam/PlayerSolverParam_Climb.user"
+          }
+        }
+      ],
+      "_CharacterClimbLandMoveParam": [
+        {
+          "_IsAutoControl": false,
+          "_ClimbParamUserData": {
+            "index": 20,
+            "type": "app.user_data.SolverParamClimbLandMove",
+            "path": "GameDesign/Player/SolverParam/PlayerSolverParam_ClimbLandMove.user"
+          }
+        }
+      ],
+      "_JointControllerSetupParam": {
+        "index": 22,
+        "type": "ace.user_data.JointCtrlSetupParam",
+        "path": "GameDesign/NPC/CommonData/Animation/NpcJointCtrlSetup.user"
+      },
+      "_IkControllerSetupParam": {
+        "index": 23,
+        "type": "ace.user_data.IkCtrlSetupParam",
+        "path": "GameDesign/NPC/CommonData/Animation/NpcIkCtrlSetup.user"
+      },
+      "_AnimationLodParam": {
+        "index": 24,
+        "type": "app.user_data.CharacterAnimationLodParameter",
+        "path": "Motion/NPC/Decorate/AnimationLOD/NpcAnimationLod.user"
+      },
+      "_KeepOffsetFilter": {},
+      "_CommonShellList": {},
+      "_LobbyReplicaCommonShellList": {},
+      "_AccessoryList": {},
+      "_ActionAgentPrefab": {
+        "Standby": true,
+        "Path": "GameDesign/Player/_Prefab/Runtime/PlayerActionAgent.pfb"
+      },
+      "_ReplicaAnimationLodParam": {},
+      "_Retarget": {
+        "index": 26,
+        "type": "ace.retarget.user_data.RetargetControlParameter",
+        "path": "Motion/NPC/Decorate/RetargetRig/_RetargetParameter/NpcRetargetControlParameter_HumCld.user"
+      },
+      "_PartsReduction": {},
+      "_InertiaFbik": {},
+      "_LyingBodyCorrection": {},
+      "_Hanging": {},
+      "_NpcColliderBank": "GameDesign/NPC/CommonData/Collision/Npc_ColliderBank_HumCld.ccbk",
+      "_AINavigationParam": {
+        "index": 27,
+        "type": "app.user_data.NpcAINavigationParam",
+        "path": "GameDesign/NPC/CommonData/Navi/NpcDefault_NaviParam.user"
+      },
+      "_IkLimbContactAdjustParam": {
+        "index": 28,
+        "type": "app.user_data.IkLimbContactAdjustParam",
+        "path": "Motion/NPC/Decorate/IkLimbContactAdjust/NPCIkLimbContactAdjustParam.user"
+      },
+      "_SeatingCorrectionParameter": {
+        "index": 29,
+        "type": "app.user_data.SeatingCorrectionParameter",
+        "path": "Motion/NPC/Decorate/IkSeatingCorrection/NPCSeatingCorrectionParam.user"
+      },
+      "_IkCaneData": {},
+      "_IkLegCtrlDefaultParam": {
+        "index": 30,
+        "type": "ace.user_data.IkLegCtrlDefaultParam",
+        "path": "Motion/NPC/Decorate/IkLeg/NpcIkLeg_DefaultParam.user"
+      },
+      "_FsmActionPackages_Acting": {
+        "index": 31,
+        "type": "app.user_data.NpcFsmLikeActionPackages_Acting",
+        "path": "GameDesign/NPC/Data/FsmLikeAction/_Package/NpcFsmActionPackages_Acting.user"
+      },
+      "_GeneralGestureReactionPackages": {
+        "index": 32,
+        "type": "app.user_data.NpcGeneralGestureReactionPackages",
+        "path": "GameDesign/NPC/Data/Gesture/_Packages/GestureReactionPackages_Human.user"
+      },
+      "_DynamicFeaturePackages": {
+        "index": 33,
+        "type": "app.user_data.NpcDynamicFeaturePackages",
+        "path": "Motion/NPC/Decorate/RetargetRig/ApplyParameter/_Package/NpcDynamicFeaturePackages_Human.user"
+      },
+      "_CullingAnimationLodParam": {
+        "index": 34,
+        "type": "app.user_data.NpcCullingAnimLodParam",
+        "path": "Motion/NPC/Decorate/AnimationLOD/NpcCullingAnimLodParam.user"
+      },
+      "_CameraOverlapTransparencyCondition": {
+        "index": 35,
+        "type": "app.user_data.CameraOverlapTransparencyCondition",
+        "path": "GameDesign/Camera/OverlapTransparency/CameraOverlapTransparencyCondition_NPC_HumCld.user"
+      },
+      "_CameraOverlapTransparencyParam": {
+        "index": 36,
+        "type": "app.user_data.CameraOverlapTransparencyParam",
+        "path": "GameDesign/Camera/OverlapTransparency/CameraOverlapTransparencyParam.user"
+      }
+    }
+  ]
+}

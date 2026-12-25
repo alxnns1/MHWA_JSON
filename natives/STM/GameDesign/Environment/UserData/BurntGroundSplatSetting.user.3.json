@@ -1,0 +1,38 @@
+{
+  "resource_names": [
+    "MasterMaterial/Textures/NullBlack_Alpha_MSK4.tex",
+    "@System/Ground/BurntMap.rtex"
+  ],
+  "children": [],
+  "rsz": [
+    {
+      "_WeightRate": 0.4,
+      "_SplatRandomOffsetScale": 0.0,
+      "_UpdateTimeSpan": 0.4,
+      "_ClearTexture": "MasterMaterial/Textures/NullBlack_Alpha_MSK4.tex",
+      "_GroundSplatBaseSetting": {
+        "_SplatTexture": "@System/Ground/BurntMap.rtex",
+        "_GradiateCurve": [
+          {
+            "time": 0.0,
+            "val": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "time": 1.0,
+            "val": [
+              0.007812503,
+              2.3788e-41,
+              2.3788e-41
+            ]
+          }
+        ],
+        "_SplatAreaSetting": {},
+        "_DefaultWeight": 1.0
+      }
+    }
+  ]
+}

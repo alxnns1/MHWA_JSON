@@ -1,0 +1,230 @@
+{
+  "resource_names": [],
+  "children": [],
+  "rsz": [
+    {
+      "_GenusInfo": {},
+      "_SpeciesInfo": {
+        "_TrapModeParam": {
+          "_WaitParam": {
+            "_TrapModeAreaNoDataArray": [
+              {
+                "_RouteID": "GROUP_A",
+                "_AreaNoBit": 229376
+              },
+              {
+                "_RouteID": "GROUP_B",
+                "_AreaNoBit": 3584
+              },
+              {
+                "_RouteID": "GROUP_C",
+                "_AreaNoBit": 8
+              },
+              {
+                "_RouteID": "GROUP_D",
+                "_AreaNoBit": 98
+              }
+            ],
+            "_WaitTime": 30.0,
+            "_WaitEndTime": 3.0,
+            "_TrapModeCoolTime": 10.0,
+            "_TrapDamageMinCoolTime": 2.0,
+            "_PlaceTime": 0.8,
+            "_SearchBossEnemyRangeToTrap": 40.0,
+            "_SearchBossEnemyRangeToFourLegs": 30.0,
+            "_SearchBossEnemyTime": 1.0,
+            "_SearchGm901Range": 40.0,
+            "_SearchGm902Range": 40.0,
+            "_SearchTornadoGimmickTime": 5.0,
+            "_ForceCombatPlayerRange": 15.0,
+            "_DamageRate_Player": 0.4,
+            "_DamageRate_Enemy": 0.2,
+            "_DamageRate_Other": 0.2
+          },
+          "_HoldParam": {
+            "_HoldTime": 10.0,
+            "_HoldEscapeSignTime": 5.0,
+            "_GimmickConstOffset": [
+              0.12,
+              0.16,
+              0.75,
+              0.0
+            ],
+            "_HoldCountLimit": 3
+          },
+          "_RollingParam": {
+            "_RayParamFrontArray": [
+              {
+                "_RayStartPos": [
+                  0.0,
+                  30.0,
+                  11.0,
+                  0.0
+                ],
+                "_RayLength": 65.0
+              },
+              {
+                "_RayStartPos": [
+                  0.0,
+                  30.0,
+                  16.0,
+                  0.0
+                ],
+                "_RayLength": 65.0
+              }
+            ],
+            "_RayParamSideArray": [
+              {
+                "_RayStartPosLeft": [
+                  5.0,
+                  30.0,
+                  10.0,
+                  0.0
+                ],
+                "_RayStartPosRight": [
+                  -5.0,
+                  30.0,
+                  10.0,
+                  0.0
+                ],
+                "_RayLength": 65.0
+              },
+              {
+                "_RayStartPosLeft": [
+                  5.0,
+                  30.0,
+                  14.0,
+                  0.0
+                ],
+                "_RayStartPosRight": [
+                  -5.0,
+                  30.0,
+                  14.0,
+                  0.0
+                ],
+                "_RayLength": 65.0
+              },
+              {
+                "_RayStartPosLeft": [
+                  5.0,
+                  30.0,
+                  18.0,
+                  0.0
+                ],
+                "_RayStartPosRight": [
+                  -5.0,
+                  30.0,
+                  18.0,
+                  0.0
+                ],
+                "_RayLength": 65.0
+              }
+            ],
+            "_RollingDistance": 10.0,
+            "_RollingSpeedChangeNormal": 20.0,
+            "_RollingSpeedRateChangeDiffHeight": 1.8,
+            "_RollingSpeedCurveNormal": [
+              {
+                "time": 0.65,
+                "val": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              {
+                "time": 0.65,
+                "val": [
+                  1099511600000.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            ],
+            "_RollingSpeedCurveFast": [
+              {
+                "time": 0.65,
+                "val": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              {
+                "time": 1.0,
+                "val": [
+                  34359740000.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            ],
+            "_RollingSpeedCurveSlow": [
+              {
+                "time": 0.65,
+                "val": [
+                  4e-45,
+                  6.713e-41,
+                  6.713e-41
+                ]
+              },
+              {
+                "time": 0.15,
+                "val": [
+                  134217730.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            ],
+            "_RollingRotCurve": [
+              {
+                "time": 0.0,
+                "val": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              {
+                "time": 20.0,
+                "val": [
+                  206158430000.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            ],
+            "_RollingGravity": -0.1,
+            "_DownLoopSec": 5.0,
+            "_RollingLoopSec": 3.0
+          },
+          "_PlaceParam": {
+            "_RayOffset": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "_RayLength": 10.0
+          }
+        },
+        "_EffectParam": {
+          "_RollingHitEffectOffset": [
+            0.0,
+            1.0,
+            1.0,
+            0.0
+          ]
+        },
+        "_CautionTimer": 20.0,
+        "_PreyPallbugCreatePos": [
+          0.0,
+          0.0,
+          0.741,
+          0.0
+        ]
+      }
+    }
+  ]
+}

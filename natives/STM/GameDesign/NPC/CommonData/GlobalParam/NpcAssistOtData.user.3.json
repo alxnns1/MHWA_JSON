@@ -1,0 +1,69 @@
+{
+  "resource_names": [],
+  "children": [],
+  "rsz": [
+    {
+      "_Health": {
+        "_NpcID": "NPC310_51_009",
+        "_NpcID_Replica": "NPC310_51_010",
+        "_ActiveTime": 120.0,
+        "_DangerEmRange": 10.0,
+        "_CreateOffsetY": 5.0,
+        "_AngleRotation": {
+          "_SpringConst": 0.4,
+          "_DampConst": 0.6,
+          "_MaxDegPerSecond": 50.0,
+          "_IgnoreDistXZ": 1.0
+        }
+      },
+      "_Down": {
+        "_NpcID": "NPC310_51_011",
+        "_NpcID_Replica": "NPC310_51_012",
+        "_ActiveTime": 120.0,
+        "_DangerEmRange": 10.0,
+        "_CreateOffsetY": 10.0,
+        "_AngleRotation": {
+          "_SpringConst": 0.2,
+          "_DampConst": 0.8,
+          "_MaxDegPerSecond": 25.0,
+          "_IgnoreDistXZ": 5.0
+        }
+      },
+      "_Durian": {
+        "_NpcID": "NPC310_51_019",
+        "_NpcID_Replica": "NPC310_51_020",
+        "_ActiveTime": 240.0,
+        "_DangerEmRange": 7.5,
+        "_EntryOffsetPosZ": 2.0,
+        "_TurnDeg": 60.0,
+        "_ShootCount": 3,
+        "_FirstShootIntervalTime": 3.0,
+        "_ShootIntervalTime": 45.0
+      },
+      "_Boost": {
+        "_NpcID": "NPC310_51_021",
+        "_NpcID_Replica": "NPC310_51_022",
+        "_ActiveTime": 300.0,
+        "_DangerEmRange": 10.0,
+        "_SetPoint": {
+          "_DistRange": {
+            "start": 20,
+            "end": 10
+          },
+          "_DistInterval": 2,
+          "_DegRange": {
+            "start": 25,
+            "end": 15
+          },
+          "_DegInterval": 5
+        },
+        "_AngleRotation": {
+          "_SpringConst": 2.5,
+          "_DampConst": 0.1,
+          "_MaxDegPerSecond": 180.0,
+          "_IgnoreDistXZ": -1.0
+        }
+      }
+    }
+  ]
+}

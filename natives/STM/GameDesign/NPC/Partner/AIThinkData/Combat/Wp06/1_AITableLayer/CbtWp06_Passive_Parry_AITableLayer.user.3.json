@@ -1,0 +1,89 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 2297270106,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Combat/Wp06/1_AITableLayer/CbtWp06_Passive_Parry_Normal_AITableLayer.user"
+    },
+    {
+      "hash": 2297270106,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Combat/Wp06/1_AITableLayer/CbtWp06_Passive_Parry_Special_AITableLayer.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_ConditionParams": [
+        {
+          "_Param": {},
+          "_Inverse": false,
+          "_IsContinue": false
+        },
+        {
+          "_Param": {
+            "_Timer": 0.25
+          },
+          "_Inverse": true,
+          "_IsContinue": false
+        },
+        {
+          "_Param": {},
+          "_Inverse": false,
+          "_IsContinue": false
+        },
+        {
+          "_Param": {},
+          "_Inverse": true,
+          "_IsContinue": false
+        },
+        {
+          "_Param": {
+            "_IsReaction": false
+          },
+          "_Inverse": true,
+          "_IsContinue": false
+        },
+        {
+          "_Param": {},
+          "_Inverse": true,
+          "_IsContinue": false
+        },
+        {
+          "_Param": {},
+          "_Inverse": true,
+          "_IsContinue": false
+        },
+        {
+          "_Param": {
+            "_OptionType": "PARRY"
+          },
+          "_Inverse": false,
+          "_IsContinue": false
+        }
+      ],
+      "_TableHolder": {
+        "_Setting": {
+          "_LayerType": "FROM_TOP",
+          "_DisableInterrupt": true
+        },
+        "_TableList": [
+          {
+            "_InstanceGuid": "c521a47e-bb64-4f8c-814f-e77ba88a2db9",
+            "_TableData": {
+              "index": 18,
+              "type": "app.user_data.NpcAITableLayerData",
+              "path": "GameDesign/NPC/Partner/AIThinkData/Combat/Wp06/1_AITableLayer/CbtWp06_Passive_Parry_Normal_AITableLayer.user"
+            }
+          },
+          {
+            "_InstanceGuid": "1846d82c-6cb7-453f-a4c0-ba0c22341621",
+            "_TableData": {
+              "index": 20,
+              "type": "app.user_data.NpcAITableLayerData",
+              "path": "GameDesign/NPC/Partner/AIThinkData/Combat/Wp06/1_AITableLayer/CbtWp06_Passive_Parry_Special_AITableLayer.user"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

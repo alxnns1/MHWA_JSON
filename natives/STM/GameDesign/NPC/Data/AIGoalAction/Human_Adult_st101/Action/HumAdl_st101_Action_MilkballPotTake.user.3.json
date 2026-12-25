@@ -1,0 +1,86 @@
+{
+  "resource_names": [],
+  "children": [],
+  "rsz": [
+    {
+      "_SelfGuid": "1bd0d927-9a64-4364-bf6e-7fc14e72b46d",
+      "_RootGoalNameHash": {
+        "_Hash": 4175418299
+      },
+      "_ParentAssetList": [],
+      "_CustomGoalList": [],
+      "_GoalList": [
+        {
+          "_GoalNameHash": {
+            "_Hash": 4175418299
+          },
+          "_BuildType": "SET",
+          "_SubGoalSelectType": "MOST_DESIRABILITY",
+          "_EndlessLoop": false,
+          "_ParallelWhenInterrupted": false,
+          "_UseableToReferent": false,
+          "_OverridableToReferent": false,
+          "_GoalParam": {
+            "_SubGoalWrapper": {
+              "_SubGoalList": [
+                {
+                  "_AssetGuid": "1bd0d927-9a64-4364-bf6e-7fc14e72b46d",
+                  "_GoalNameHash": {
+                    "_Hash": 2763829319
+                  },
+                  "_JustOnce": false,
+                  "_Inverse": false,
+                  "_IgnoreInterrupt": false,
+                  "_EvaluatorParam": {}
+                }
+              ],
+              "_InterruptGoalList": []
+            }
+          },
+          "_GoalEffectParams": [
+            {
+              "_Param": {
+                "_IsEmpty": false,
+                "_HoldMotionPackSelector": {
+                  "_Category": 923327552,
+                  "_HoldMotionPackID": 726412096
+                }
+              }
+            }
+          ]
+        },
+        {
+          "_GoalNameHash": {
+            "_Hash": 2763829319
+          },
+          "_BuildType": "SET",
+          "_SubGoalSelectType": "MOST_DESIRABILITY",
+          "_EndlessLoop": false,
+          "_ParallelWhenInterrupted": false,
+          "_UseableToReferent": false,
+          "_OverridableToReferent": false,
+          "_GoalParam": {
+            "_SubGoalWrapper": {
+              "_SubGoalList": [],
+              "_InterruptGoalList": []
+            }
+          },
+          "_GoalEffectParams": [
+            {
+              "_Param": {
+                "_TargetDestination": "GOAL_ACITON",
+                "_ImmediateActionSet": false,
+                "_ActionSelector": {
+                  "_Category": 0,
+                  "_ActionID": -1614745856,
+                  "_UseVariation": false,
+                  "_Variation": -663541696
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

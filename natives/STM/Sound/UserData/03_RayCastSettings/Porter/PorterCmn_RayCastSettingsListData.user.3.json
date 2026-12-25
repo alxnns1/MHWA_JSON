@@ -1,0 +1,29 @@
+{
+  "resource_names": [
+    "System/Collision/Filter/EffectCharacter/EffectCharacter_Default.cfil",
+    "System/Collision/Filter/EffectCharacter/EffectCharacter_Sound_NoWater.cfil"
+  ],
+  "children": [],
+  "rsz": [
+    {
+      "_RayCastSettingsList": [
+        {
+          "_RayCastId": 2028798843,
+          "_Filter": "System/Collision/Filter/EffectCharacter/EffectCharacter_Default.cfil",
+          "_CastShape": "Ray",
+          "_Length": 2.0,
+          "_CastDirection": "Forward",
+          "_OffsetValue": 0.5
+        },
+        {
+          "_RayCastId": 3424491218,
+          "_Filter": "System/Collision/Filter/EffectCharacter/EffectCharacter_Sound_NoWater.cfil",
+          "_CastShape": "Ray",
+          "_Length": 1.3,
+          "_CastDirection": "Down",
+          "_OffsetValue": 0.5
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 1546392070,
+      "name": "GameDesign/NPC/Partner/CommonData/StageData/NpcPartnerAdvisorAreaDataList.user"
+    },
+    {
+      "hash": 696597441,
+      "name": "GameDesign/NPC/Partner/CommonData/SituationSpeech/NpcFishingPointData.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_PorterGlide": {
+        "_PlSearchDistance": 20.0,
+        "_PlRecalcDistance": 5.0,
+        "_ExtraLinkExtendSearchWidth": 7
+      },
+      "_PorterGlideManual": {
+        "_DisableNavigateDistXZ": 9.0,
+        "_StartPointReachDistXZ": 4.5,
+        "_StartPointReachDegree": 25.0,
+        "_MiddlePointReachDistXZ": 6.0,
+        "_MiddlePointInverseDegree": 60.0,
+        "_EndPointReachDistXZ": 4.5,
+        "_TraceableRouteDist": 100.0,
+        "_LeverPID_KP": 1.0,
+        "_LeverPID_KI": 0.0,
+        "_LeverPID_KD": 1.0
+      },
+      "_TornadoAvoidance": {
+        "_DetectionRange": 90.0,
+        "_EvacuationDistance": 45.0,
+        "_EvacuationBorder": 25.0,
+        "_UseAsideNearbyEnemy": true,
+        "_AsideOffsetZ": 10.0,
+        "_NotifyMasterRange": 60.0,
+        "_NotifyMasterHitRange": 30.0
+      },
+      "_InfiniteGlideParam": {
+        "_SafeGlideTime": 60.0
+      },
+      "_AimRate": {
+        "_AimRateDefault": {
+          "_Damping": 0.9,
+          "_TimeScale": 2.0,
+          "_AimInRange": 2.0
+        },
+        "_AimRateBallista": {
+          "_Damping": 0.9,
+          "_TimeScale": 2.0,
+          "_AimInRange": 1.5
+        },
+        "_AimRateWp12BoostAction": {
+          "_Damping": 0.9,
+          "_TimeScale": 0.2,
+          "_AimInRange": 2.0
+        }
+      },
+      "_GM963WaitPos": {
+        "_SuccessWaitPos": [
+          660.5584,
+          218.52237,
+          -186.7968,
+          0.0
+        ],
+        "_FailWaitPos": [
+          660.5584,
+          218.52237,
+          -186.7968,
+          0.0
+        ]
+      },
+      "_SecretAreaParam": {
+        "_SecretAreaList": [
+          {
+            "_StageId": "ST101",
+            "_SecretAreaList": "st101_18"
+          },
+          {
+            "_StageId": "ST102",
+            "_SecretAreaList": "st102_20"
+          },
+          {
+            "_StageId": "ST104",
+            "_SecretAreaList": "st104_21"
+          },
+          {
+            "_StageId": "ST105",
+            "_SecretAreaList": "st105_16"
+          },
+          {
+            "_StageId": "ST106",
+            "_SecretAreaList": "st106_22"
+          }
+        ]
+      },
+      "_AdvisorAreaDataList": {
+        "index": 16,
+        "type": "app.user_data.NpcPartnerAdvisorAreaDataList",
+        "path": "GameDesign/NPC/Partner/CommonData/StageData/NpcPartnerAdvisorAreaDataList.user"
+      },
+      "_FishingPointData": {
+        "index": 17,
+        "type": "app.user_data.NpcFishingPointData",
+        "path": "GameDesign/NPC/Partner/CommonData/SituationSpeech/NpcFishingPointData.user"
+      }
+    }
+  ]
+}

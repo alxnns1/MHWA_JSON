@@ -1,0 +1,1761 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 4621999,
+      "name": "GameDesign/Enemy/Em0151/00/BTable/Em0151_00_BTable_CommonAttack.user"
+    },
+    {
+      "hash": 4621999,
+      "name": "GameDesign/Enemy/Em0151/00/BTable/Em0151_00_BTable_Flash_EXP.user"
+    },
+    {
+      "hash": 3338310676,
+      "name": "GameDesign/Enemy/Em0151/00/BTable/Em0151_00_BTableOrderBank.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_Tables": {
+        "_DataArray": []
+      },
+      "_ImportBTableList": [
+        {
+          "index": 2,
+          "type": "ace.btable.user_data.BTable",
+          "path": "GameDesign/Enemy/Em0151/00/BTable/Em0151_00_BTable_CommonAttack.user"
+        },
+        {
+          "index": 3,
+          "type": "ace.btable.user_data.BTable",
+          "path": "GameDesign/Enemy/Em0151/00/BTable/Em0151_00_BTable_Flash_EXP.user"
+        }
+      ],
+      "_OrderBank": {
+        "index": 4,
+        "type": "ace.btable.user_data.BTableOrderBank",
+        "path": "GameDesign/Enemy/Em0151/00/BTable/Em0151_00_BTableOrderBank.user"
+      },
+      "_ThisGuid": "b78b628a-4570-4e58-830b-5740c7ddca17",
+      "_ExportBTableType": "app.Em0151_00_BTable_Flash_Export",
+      "_ExportTableName": "app.Em0151_00_BTable_Flash_Export",
+      "_CommandArgArray": [
+        {
+          "_EditCategory": {
+            "_Value": 2
+          },
+          "Enemy": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          },
+          "RoleID": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          },
+          "QuestRank": {
+            "_EditArg": {
+              "_Value": 3
+            }
+          },
+          "LegendaryID": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          },
+          "RewardRank": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          }
+        },
+        {
+          "_EditCategory": {
+            "_Value": 16
+          },
+          "Escape": {
+            "_EditSelectType": {
+              "_Value": 0
+            },
+            "_MinDistance": {
+              "_Value": 0.0
+            },
+            "_MaxDistance": {
+              "_Value": 0.0
+            },
+            "_MaxAngle": {
+              "_Value": 0.0
+            },
+            "_RandomProbability": {
+              "_Value": 0.0
+            },
+            "_IsOnFailSelfPos": {
+              "_Value": false
+            }
+          },
+          "EscapeBackVec": {
+            "_MaxDistance": {
+              "_Value": 0.0
+            },
+            "_IsOnFailSelfPos": {
+              "_Value": false
+            }
+          },
+          "EscapeStroll": {
+            "_MinDistance": {
+              "_Value": 0.0
+            },
+            "_MaxDistance": {
+              "_Value": 0.0
+            },
+            "_LotteryType": {
+              "_Value": 0
+            }
+          },
+          "Desire": {
+            "_UsePointOptionType": {
+              "_Value": 0
+            },
+            "_Option": {
+              "_Value": 0
+            },
+            "_MemberPointType": {
+              "_Value": 0
+            }
+          },
+          "Offset": {
+            "_EditTarget": {
+              "_Value": 0
+            },
+            "_EditAngle": {
+              "_Value": 0.0
+            },
+            "_EditDistance": {
+              "_Value": 0.0
+            },
+            "_EditAdjust": {
+              "_Value": 0
+            }
+          },
+          "TargetNearAngleOffset": {
+            "_EditAngle1": {
+              "_Value": 0.0
+            },
+            "_EditAngle2": {
+              "_Value": 0.0
+            },
+            "_EditDistance": {
+              "_Value": 0.0
+            }
+          },
+          "HeightOffset": {
+            "_EditTarget": {
+              "_Value": 0
+            },
+            "_EditHeight": {
+              "_Value": 0.0
+            }
+          },
+          "CeilingHeightOffset": {
+            "_EditTarget": {
+              "_Value": 0
+            },
+            "_EditCheckOffsetDist": {
+              "_Value": 0.0
+            },
+            "_EditTargetMaxHeight": {
+              "_Value": 50.0
+            }
+          },
+          "RandomRangeOffset": {
+            "_EditRange": {
+              "_Value": 0.0
+            }
+          },
+          "TargetHeight": {
+            "_EditHeight": {
+              "_Value": 0.0
+            }
+          },
+          "CombatArea": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          },
+          "Hate": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          },
+          "NearestWall": {
+            "_EditCheckDist": {
+              "_Value": 30.0
+            },
+            "_EditFrontOffsetDist": {
+              "_Value": 0.0
+            }
+          },
+          "Stroll": {
+            "_EditOptionType": {
+              "_Value": 0
+            },
+            "_MemberPointType": {
+              "_Value": 0
+            },
+            "_EditOptionTag": {
+              "_Value": 0
+            },
+            "_MaxDistance": {
+              "_Value": 0.0
+            },
+            "_MinDistance": {
+              "_Value": 0.0
+            },
+            "_StrollRadiusSubDistance": {
+              "_Value": 0.0
+            }
+          },
+          "CadaverSearch": {
+            "_EditSeartchRange": {
+              "_Value": 0.0
+            },
+            "_EditSeraceElipse": {
+              "_Value": 0
+            },
+            "_EditCorpseOffsetRate": {
+              "_Value": 0.0
+            }
+          },
+          "EmFromStoryArg": {
+            "_EnemyID": {
+              "_Value": 0
+            },
+            "_TargetStoryID": {
+              "_Value": 0
+            }
+          },
+          "NpcFromStoryArg": {
+            "_NpcID": {
+              "_Value": 0
+            }
+          },
+          "LivesEmFromStoryArg": {
+            "_EnemyID": {
+              "_Value": 0
+            },
+            "_Radius": {
+              "_Value": 0.0
+            }
+          },
+          "LimeStonePoolArg": {
+            "_MemberPointType": {
+              "_Value": 0
+            }
+          }
+        },
+        {
+          "_Distance": {
+            "_Value": 5.0
+          },
+          "_CheckType": {
+            "_Value": 0
+          },
+          "_CheckHeightType": {
+            "_Value": 0
+          },
+          "_AxisType": {
+            "_Value": 0
+          },
+          "_BaseType": {
+            "_Value": 0
+          }
+        },
+        {
+          "_Distance": {
+            "_Value": 9.0
+          },
+          "_CheckType": {
+            "_Value": 0
+          },
+          "_CheckHeightType": {
+            "_Value": 0
+          },
+          "_AxisType": {
+            "_Value": 0
+          },
+          "_BaseType": {
+            "_Value": 0
+          }
+        },
+        {
+          "_Distance": {
+            "_Value": 13.0
+          },
+          "_CheckType": {
+            "_Value": 0
+          },
+          "_CheckHeightType": {
+            "_Value": 0
+          },
+          "_AxisType": {
+            "_Value": 0
+          },
+          "_BaseType": {
+            "_Value": 0
+          }
+        },
+        {
+          "_Distance": {
+            "_Value": 20.0
+          },
+          "_CheckType": {
+            "_Value": 0
+          },
+          "_CheckHeightType": {
+            "_Value": 0
+          },
+          "_AxisType": {
+            "_Value": 0
+          },
+          "_BaseType": {
+            "_Value": 0
+          }
+        },
+        {
+          "_EditCategory": {
+            "_Value": 3
+          },
+          "StandState": {
+            "_EditState": {
+              "STRUCT__Value_Type": "COMMON",
+              "STRUCT__Value_Value": 0
+            }
+          },
+          "BadConditions": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          },
+          "Status": {
+            "_EditArg": {
+              "_Value": 1
+            }
+          },
+          "Health": {
+            "_EditHealthRate": {
+              "_Value": 0
+            }
+          },
+          "AIState": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          },
+          "HolderType": {
+            "_EditHolderType": {
+              "_Value": 0
+            }
+          },
+          "DangerLevel": {
+            "_EditCheckType": {
+              "_Value": 0
+            }
+          },
+          "NPCJackSituation": {
+            "_EditSituation": {
+              "_Value": 0
+            }
+          },
+          "DownDir": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          },
+          "GroundMaterial": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          },
+          "Stage": {
+            "_CheckStage": {
+              "_Value": 0
+            },
+            "_IsCheckAreaNo": {
+              "_Value": true
+            },
+            "_CheckAreaNo": {
+              "_Value": 0
+            },
+            "_IsExcludeHalfCombatArea": {
+              "_Value": false
+            }
+          },
+          "AIStatePrev": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          }
+        },
+        {
+          "_SkipActionTblList": {
+            "_Value": {
+              "_ImportTableIndexList": [
+                {
+                  "_EditImportBTableGuid": "7f31c315-3809-04dd-37dd-309fa9401679|4b4d90f5-86fb-4781-9fd0-7150ba9ea076"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "_SkipActionTblList": {
+            "_Value": {
+              "_ImportTableIndexList": [
+                {
+                  "_EditImportBTableGuid": "7f31c315-3809-04dd-37dd-309fa9401679|9dc3fea1-e665-4473-8abe-7c9a380a9826"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "_SkipActionTblList": {
+            "_Value": {
+              "_ImportTableIndexList": [
+                {
+                  "_EditImportBTableGuid": "7f31c315-3809-04dd-37dd-309fa9401679|408d0132-2c37-4a7b-a705-7ccda4578dc1"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "_SkipActionTblList": {
+            "_Value": {
+              "_ImportTableIndexList": [
+                {
+                  "_EditImportBTableGuid": "7f31c315-3809-04dd-37dd-309fa9401679|01560ec8-db4b-4032-a1cd-615553ee687f"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "_SkipActionTblList": {
+            "_Value": {
+              "_ImportTableIndexList": [
+                {
+                  "_EditImportBTableGuid": "7f31c315-3809-04dd-37dd-309fa9401679|e43aa8cc-dec0-4b99-9773-07aaa02d707b"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "_SkipActionTblList": {
+            "_Value": {
+              "_ImportTableIndexList": [
+                {
+                  "_EditImportBTableGuid": "7f31c315-3809-04dd-37dd-309fa9401679|13a520d7-d79e-4a2e-a7c3-2d15c3b8f236"
+                },
+                {
+                  "_EditImportBTableGuid": "7f31c315-3809-04dd-37dd-309fa9401679|52a42b1a-101f-4588-97d2-6628a0330a01"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "_SkipActionTblList": {
+            "_Value": {
+              "_ImportTableIndexList": [
+                {
+                  "_EditImportBTableGuid": "7f31c315-3809-04dd-37dd-309fa9401679|5ea19377-1247-497c-bbe6-1e711bafe42f"
+                },
+                {
+                  "_EditImportBTableGuid": "7f31c315-3809-04dd-37dd-309fa9401679|45823b30-462e-4d1f-9d13-1bbdcbfa40bd"
+                },
+                {
+                  "_EditImportBTableGuid": "7f31c315-3809-04dd-37dd-309fa9401679|9dc3fea1-e665-4473-8abe-7c9a380a9826"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "_EditCategory": {
+            "_Value": 3
+          },
+          "StandState": {
+            "_EditState": {
+              "STRUCT__Value_Type": "COMMON",
+              "STRUCT__Value_Value": 0
+            }
+          },
+          "BadConditions": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          },
+          "Status": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          },
+          "Health": {
+            "_EditHealthRate": {
+              "_Value": 0
+            }
+          },
+          "AIState": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          },
+          "HolderType": {
+            "_EditHolderType": {
+              "_Value": 0
+            }
+          },
+          "DangerLevel": {
+            "_EditCheckType": {
+              "_Value": 0
+            }
+          },
+          "NPCJackSituation": {
+            "_EditSituation": {
+              "_Value": 0
+            }
+          },
+          "DownDir": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          },
+          "GroundMaterial": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          },
+          "Stage": {
+            "_CheckStage": {
+              "_Value": 0
+            },
+            "_IsCheckAreaNo": {
+              "_Value": true
+            },
+            "_CheckAreaNo": {
+              "_Value": 0
+            },
+            "_IsExcludeHalfCombatArea": {
+              "_Value": false
+            }
+          },
+          "AIStatePrev": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          }
+        },
+        {
+          "_SkipActionTblList": {
+            "_Value": {
+              "_ImportTableIndexList": [
+                {
+                  "_EditImportBTableGuid": "7f31c315-3809-04dd-37dd-309fa9401679|408d0132-2c37-4a7b-a705-7ccda4578dc1"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "_SkipActionTblList": {
+            "_Value": {
+              "_ImportTableIndexList": [
+                {
+                  "_EditImportBTableGuid": "7f31c315-3809-04dd-37dd-309fa9401679|01560ec8-db4b-4032-a1cd-615553ee687f"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "_SkipActionTblList": {
+            "_Value": {
+              "_ImportTableIndexList": [
+                {
+                  "_EditImportBTableGuid": "7f31c315-3809-04dd-37dd-309fa9401679|e43aa8cc-dec0-4b99-9773-07aaa02d707b"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "_SkipActionTblList": {
+            "_Value": {
+              "_ImportTableIndexList": [
+                {
+                  "_EditImportBTableGuid": "7f31c315-3809-04dd-37dd-309fa9401679|13a520d7-d79e-4a2e-a7c3-2d15c3b8f236"
+                },
+                {
+                  "_EditImportBTableGuid": "7f31c315-3809-04dd-37dd-309fa9401679|52a42b1a-101f-4588-97d2-6628a0330a01"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "_SkipActionTblList": {
+            "_Value": {
+              "_ImportTableIndexList": [
+                {
+                  "_EditImportBTableGuid": "7f31c315-3809-04dd-37dd-309fa9401679|5ea19377-1247-497c-bbe6-1e711bafe42f"
+                },
+                {
+                  "_EditImportBTableGuid": "7f31c315-3809-04dd-37dd-309fa9401679|45823b30-462e-4d1f-9d13-1bbdcbfa40bd"
+                },
+                {
+                  "_EditImportBTableGuid": "7f31c315-3809-04dd-37dd-309fa9401679|9dc3fea1-e665-4473-8abe-7c9a380a9826"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "_SkipActionTblList": {
+            "_Value": {
+              "_ImportTableIndexList": [
+                {
+                  "_EditImportBTableGuid": "7f31c315-3809-04dd-37dd-309fa9401679|408d0132-2c37-4a7b-a705-7ccda4578dc1"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "_SkipActionTblList": {
+            "_Value": {
+              "_ImportTableIndexList": [
+                {
+                  "_EditImportBTableGuid": "7f31c315-3809-04dd-37dd-309fa9401679|01560ec8-db4b-4032-a1cd-615553ee687f"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "_SkipActionTblList": {
+            "_Value": {
+              "_ImportTableIndexList": [
+                {
+                  "_EditImportBTableGuid": "7f31c315-3809-04dd-37dd-309fa9401679|e43aa8cc-dec0-4b99-9773-07aaa02d707b"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "_SkipActionTblList": {
+            "_Value": {
+              "_ImportTableIndexList": [
+                {
+                  "_EditImportBTableGuid": "7f31c315-3809-04dd-37dd-309fa9401679|13a520d7-d79e-4a2e-a7c3-2d15c3b8f236"
+                },
+                {
+                  "_EditImportBTableGuid": "7f31c315-3809-04dd-37dd-309fa9401679|52a42b1a-101f-4588-97d2-6628a0330a01"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "_SkipActionTblList": {
+            "_Value": {
+              "_ImportTableIndexList": [
+                {
+                  "_EditImportBTableGuid": "7f31c315-3809-04dd-37dd-309fa9401679|5ea19377-1247-497c-bbe6-1e711bafe42f"
+                },
+                {
+                  "_EditImportBTableGuid": "7f31c315-3809-04dd-37dd-309fa9401679|45823b30-462e-4d1f-9d13-1bbdcbfa40bd"
+                },
+                {
+                  "_EditImportBTableGuid": "7f31c315-3809-04dd-37dd-309fa9401679|9dc3fea1-e665-4473-8abe-7c9a380a9826"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "_EditCategory": {
+            "_Value": 3
+          },
+          "StandState": {
+            "_EditState": {
+              "STRUCT__Value_Type": "COMMON",
+              "STRUCT__Value_Value": 0
+            }
+          },
+          "BadConditions": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          },
+          "Status": {
+            "_EditArg": {
+              "_Value": 1
+            }
+          },
+          "Health": {
+            "_EditHealthRate": {
+              "_Value": 0
+            }
+          },
+          "AIState": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          },
+          "HolderType": {
+            "_EditHolderType": {
+              "_Value": 0
+            }
+          },
+          "DangerLevel": {
+            "_EditCheckType": {
+              "_Value": 0
+            }
+          },
+          "NPCJackSituation": {
+            "_EditSituation": {
+              "_Value": 0
+            }
+          },
+          "DownDir": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          },
+          "GroundMaterial": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          },
+          "Stage": {
+            "_CheckStage": {
+              "_Value": 0
+            },
+            "_IsCheckAreaNo": {
+              "_Value": true
+            },
+            "_CheckAreaNo": {
+              "_Value": 0
+            },
+            "_IsExcludeHalfCombatArea": {
+              "_Value": false
+            }
+          },
+          "AIStatePrev": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          }
+        },
+        {
+          "_SkipActionTblList": {
+            "_Value": {
+              "_ImportTableIndexList": [
+                {
+                  "_EditImportBTableGuid": "7f31c315-3809-04dd-37dd-309fa9401679|4b4d90f5-86fb-4781-9fd0-7150ba9ea076"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "_SkipActionTblList": {
+            "_Value": {
+              "_ImportTableIndexList": [
+                {
+                  "_EditImportBTableGuid": "7f31c315-3809-04dd-37dd-309fa9401679|9dc3fea1-e665-4473-8abe-7c9a380a9826"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "_SkipActionTblList": {
+            "_Value": {
+              "_ImportTableIndexList": [
+                {
+                  "_EditImportBTableGuid": "7f31c315-3809-04dd-37dd-309fa9401679|01560ec8-db4b-4032-a1cd-615553ee687f"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "_SkipActionTblList": {
+            "_Value": {
+              "_ImportTableIndexList": [
+                {
+                  "_EditImportBTableGuid": "7f31c315-3809-04dd-37dd-309fa9401679|380865e2-047d-43c2-823b-f1125fc370b6"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "_SkipActionTblList": {
+            "_Value": {
+              "_ImportTableIndexList": [
+                {
+                  "_EditImportBTableGuid": "7f31c315-3809-04dd-37dd-309fa9401679|e43aa8cc-dec0-4b99-9773-07aaa02d707b"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "_SkipActionTblList": {
+            "_Value": {
+              "_ImportTableIndexList": [
+                {
+                  "_EditImportBTableGuid": "7f31c315-3809-04dd-37dd-309fa9401679|5ea19377-1247-497c-bbe6-1e711bafe42f"
+                },
+                {
+                  "_EditImportBTableGuid": "7f31c315-3809-04dd-37dd-309fa9401679|45823b30-462e-4d1f-9d13-1bbdcbfa40bd"
+                },
+                {
+                  "_EditImportBTableGuid": "7f31c315-3809-04dd-37dd-309fa9401679|9dc3fea1-e665-4473-8abe-7c9a380a9826"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "_EditCategory": {
+            "_Value": 3
+          },
+          "StandState": {
+            "_EditState": {
+              "STRUCT__Value_Type": "COMMON",
+              "STRUCT__Value_Value": 0
+            }
+          },
+          "BadConditions": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          },
+          "Status": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          },
+          "Health": {
+            "_EditHealthRate": {
+              "_Value": 0
+            }
+          },
+          "AIState": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          },
+          "HolderType": {
+            "_EditHolderType": {
+              "_Value": 0
+            }
+          },
+          "DangerLevel": {
+            "_EditCheckType": {
+              "_Value": 0
+            }
+          },
+          "NPCJackSituation": {
+            "_EditSituation": {
+              "_Value": 0
+            }
+          },
+          "DownDir": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          },
+          "GroundMaterial": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          },
+          "Stage": {
+            "_CheckStage": {
+              "_Value": 0
+            },
+            "_IsCheckAreaNo": {
+              "_Value": true
+            },
+            "_CheckAreaNo": {
+              "_Value": 0
+            },
+            "_IsExcludeHalfCombatArea": {
+              "_Value": false
+            }
+          },
+          "AIStatePrev": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          }
+        },
+        {
+          "_SkipActionTblList": {
+            "_Value": {
+              "_ImportTableIndexList": [
+                {
+                  "_EditImportBTableGuid": "7f31c315-3809-04dd-37dd-309fa9401679|01560ec8-db4b-4032-a1cd-615553ee687f"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "_SkipActionTblList": {
+            "_Value": {
+              "_ImportTableIndexList": [
+                {
+                  "_EditImportBTableGuid": "7f31c315-3809-04dd-37dd-309fa9401679|380865e2-047d-43c2-823b-f1125fc370b6"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "_SkipActionTblList": {
+            "_Value": {
+              "_ImportTableIndexList": [
+                {
+                  "_EditImportBTableGuid": "7f31c315-3809-04dd-37dd-309fa9401679|e43aa8cc-dec0-4b99-9773-07aaa02d707b"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "_SkipActionTblList": {
+            "_Value": {
+              "_ImportTableIndexList": [
+                {
+                  "_EditImportBTableGuid": "7f31c315-3809-04dd-37dd-309fa9401679|52a42b1a-101f-4588-97d2-6628a0330a01"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "_SkipActionTblList": {
+            "_Value": {
+              "_ImportTableIndexList": [
+                {
+                  "_EditImportBTableGuid": "7f31c315-3809-04dd-37dd-309fa9401679|01560ec8-db4b-4032-a1cd-615553ee687f"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "_SkipActionTblList": {
+            "_Value": {
+              "_ImportTableIndexList": [
+                {
+                  "_EditImportBTableGuid": "7f31c315-3809-04dd-37dd-309fa9401679|380865e2-047d-43c2-823b-f1125fc370b6"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "_SkipActionTblList": {
+            "_Value": {
+              "_ImportTableIndexList": [
+                {
+                  "_EditImportBTableGuid": "7f31c315-3809-04dd-37dd-309fa9401679|e43aa8cc-dec0-4b99-9773-07aaa02d707b"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "_SkipActionTblList": {
+            "_Value": {
+              "_ImportTableIndexList": [
+                {
+                  "_EditImportBTableGuid": "7f31c315-3809-04dd-37dd-309fa9401679|52a42b1a-101f-4588-97d2-6628a0330a01"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "_EditCategory": {
+            "_Value": 3
+          },
+          "StandState": {
+            "_EditState": {
+              "STRUCT__Value_Type": "COMMON",
+              "STRUCT__Value_Value": 0
+            }
+          },
+          "BadConditions": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          },
+          "Status": {
+            "_EditArg": {
+              "_Value": 1
+            }
+          },
+          "Health": {
+            "_EditHealthRate": {
+              "_Value": 0
+            }
+          },
+          "AIState": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          },
+          "HolderType": {
+            "_EditHolderType": {
+              "_Value": 0
+            }
+          },
+          "DangerLevel": {
+            "_EditCheckType": {
+              "_Value": 0
+            }
+          },
+          "NPCJackSituation": {
+            "_EditSituation": {
+              "_Value": 0
+            }
+          },
+          "DownDir": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          },
+          "GroundMaterial": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          },
+          "Stage": {
+            "_CheckStage": {
+              "_Value": 0
+            },
+            "_IsCheckAreaNo": {
+              "_Value": true
+            },
+            "_CheckAreaNo": {
+              "_Value": 0
+            },
+            "_IsExcludeHalfCombatArea": {
+              "_Value": false
+            }
+          },
+          "AIStatePrev": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          }
+        },
+        {
+          "_SkipActionTblList": {
+            "_Value": {
+              "_ImportTableIndexList": [
+                {
+                  "_EditImportBTableGuid": "7f31c315-3809-04dd-37dd-309fa9401679|52a42b1a-101f-4588-97d2-6628a0330a01"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "_SkipActionTblList": {
+            "_Value": {
+              "_ImportTableIndexList": [
+                {
+                  "_EditImportBTableGuid": "7f31c315-3809-04dd-37dd-309fa9401679|4b4d90f5-86fb-4781-9fd0-7150ba9ea076"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "_SkipActionTblList": {
+            "_Value": {
+              "_ImportTableIndexList": [
+                {
+                  "_EditImportBTableGuid": "7f31c315-3809-04dd-37dd-309fa9401679|9dc3fea1-e665-4473-8abe-7c9a380a9826"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "_SkipActionTblList": {
+            "_Value": {
+              "_ImportTableIndexList": [
+                {
+                  "_EditImportBTableGuid": "7f31c315-3809-04dd-37dd-309fa9401679|380865e2-047d-43c2-823b-f1125fc370b6"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "_SkipActionTblList": {
+            "_Value": {
+              "_ImportTableIndexList": [
+                {
+                  "_EditImportBTableGuid": "7f31c315-3809-04dd-37dd-309fa9401679|e43aa8cc-dec0-4b99-9773-07aaa02d707b"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "_EditCategory": {
+            "_Value": 3
+          },
+          "StandState": {
+            "_EditState": {
+              "STRUCT__Value_Type": "COMMON",
+              "STRUCT__Value_Value": 0
+            }
+          },
+          "BadConditions": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          },
+          "Status": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          },
+          "Health": {
+            "_EditHealthRate": {
+              "_Value": 0
+            }
+          },
+          "AIState": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          },
+          "HolderType": {
+            "_EditHolderType": {
+              "_Value": 0
+            }
+          },
+          "DangerLevel": {
+            "_EditCheckType": {
+              "_Value": 0
+            }
+          },
+          "NPCJackSituation": {
+            "_EditSituation": {
+              "_Value": 0
+            }
+          },
+          "DownDir": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          },
+          "GroundMaterial": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          },
+          "Stage": {
+            "_CheckStage": {
+              "_Value": 0
+            },
+            "_IsCheckAreaNo": {
+              "_Value": true
+            },
+            "_CheckAreaNo": {
+              "_Value": 0
+            },
+            "_IsExcludeHalfCombatArea": {
+              "_Value": false
+            }
+          },
+          "AIStatePrev": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          }
+        },
+        {
+          "_SkipActionTblList": {
+            "_Value": {
+              "_ImportTableIndexList": [
+                {
+                  "_EditImportBTableGuid": "7f31c315-3809-04dd-37dd-309fa9401679|52a42b1a-101f-4588-97d2-6628a0330a01"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "_SkipActionTblList": {
+            "_Value": {
+              "_ImportTableIndexList": [
+                {
+                  "_EditImportBTableGuid": "7f31c315-3809-04dd-37dd-309fa9401679|380865e2-047d-43c2-823b-f1125fc370b6"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "_SkipActionTblList": {
+            "_Value": {
+              "_ImportTableIndexList": [
+                {
+                  "_EditImportBTableGuid": "7f31c315-3809-04dd-37dd-309fa9401679|e43aa8cc-dec0-4b99-9773-07aaa02d707b"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "_SkipActionTblList": {
+            "_Value": {
+              "_ImportTableIndexList": [
+                {
+                  "_EditImportBTableGuid": "7f31c315-3809-04dd-37dd-309fa9401679|52a42b1a-101f-4588-97d2-6628a0330a01"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "_SkipActionTblList": {
+            "_Value": {
+              "_ImportTableIndexList": [
+                {
+                  "_EditImportBTableGuid": "7f31c315-3809-04dd-37dd-309fa9401679|52a42b1a-101f-4588-97d2-6628a0330a01"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "_SkipActionTblList": {
+            "_Value": {
+              "_ImportTableIndexList": [
+                {
+                  "_EditImportBTableGuid": "7f31c315-3809-04dd-37dd-309fa9401679|380865e2-047d-43c2-823b-f1125fc370b6"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "_SkipActionTblList": {
+            "_Value": {
+              "_ImportTableIndexList": [
+                {
+                  "_EditImportBTableGuid": "7f31c315-3809-04dd-37dd-309fa9401679|e43aa8cc-dec0-4b99-9773-07aaa02d707b"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "_SkipActionTblList": {
+            "_Value": {
+              "_ImportTableIndexList": [
+                {
+                  "_EditImportBTableGuid": "7f31c315-3809-04dd-37dd-309fa9401679|52a42b1a-101f-4588-97d2-6628a0330a01"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "_EditCategory": {
+            "_Value": 3
+          },
+          "StandState": {
+            "_EditState": {
+              "STRUCT__Value_Type": "COMMON",
+              "STRUCT__Value_Value": 0
+            }
+          },
+          "BadConditions": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          },
+          "Status": {
+            "_EditArg": {
+              "_Value": 1
+            }
+          },
+          "Health": {
+            "_EditHealthRate": {
+              "_Value": 0
+            }
+          },
+          "AIState": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          },
+          "HolderType": {
+            "_EditHolderType": {
+              "_Value": 0
+            }
+          },
+          "DangerLevel": {
+            "_EditCheckType": {
+              "_Value": 0
+            }
+          },
+          "NPCJackSituation": {
+            "_EditSituation": {
+              "_Value": 0
+            }
+          },
+          "DownDir": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          },
+          "GroundMaterial": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          },
+          "Stage": {
+            "_CheckStage": {
+              "_Value": 0
+            },
+            "_IsCheckAreaNo": {
+              "_Value": true
+            },
+            "_CheckAreaNo": {
+              "_Value": 0
+            },
+            "_IsExcludeHalfCombatArea": {
+              "_Value": false
+            }
+          },
+          "AIStatePrev": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          }
+        },
+        {
+          "_SkipActionTblList": {
+            "_Value": {
+              "_ImportTableIndexList": [
+                {
+                  "_EditImportBTableGuid": "7f31c315-3809-04dd-37dd-309fa9401679|52a42b1a-101f-4588-97d2-6628a0330a01"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "_SkipActionTblList": {
+            "_Value": {
+              "_ImportTableIndexList": [
+                {
+                  "_EditImportBTableGuid": "7f31c315-3809-04dd-37dd-309fa9401679|4b4d90f5-86fb-4781-9fd0-7150ba9ea076"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "_SkipActionTblList": {
+            "_Value": {
+              "_ImportTableIndexList": [
+                {
+                  "_EditImportBTableGuid": "7f31c315-3809-04dd-37dd-309fa9401679|9dc3fea1-e665-4473-8abe-7c9a380a9826"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "_SkipActionTblList": {
+            "_Value": {
+              "_ImportTableIndexList": [
+                {
+                  "_EditImportBTableGuid": "7f31c315-3809-04dd-37dd-309fa9401679|380865e2-047d-43c2-823b-f1125fc370b6"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "_EditCategory": {
+            "_Value": 3
+          },
+          "StandState": {
+            "_EditState": {
+              "STRUCT__Value_Type": "COMMON",
+              "STRUCT__Value_Value": 0
+            }
+          },
+          "BadConditions": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          },
+          "Status": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          },
+          "Health": {
+            "_EditHealthRate": {
+              "_Value": 0
+            }
+          },
+          "AIState": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          },
+          "HolderType": {
+            "_EditHolderType": {
+              "_Value": 0
+            }
+          },
+          "DangerLevel": {
+            "_EditCheckType": {
+              "_Value": 0
+            }
+          },
+          "NPCJackSituation": {
+            "_EditSituation": {
+              "_Value": 0
+            }
+          },
+          "DownDir": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          },
+          "GroundMaterial": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          },
+          "Stage": {
+            "_CheckStage": {
+              "_Value": 0
+            },
+            "_IsCheckAreaNo": {
+              "_Value": true
+            },
+            "_CheckAreaNo": {
+              "_Value": 0
+            },
+            "_IsExcludeHalfCombatArea": {
+              "_Value": false
+            }
+          },
+          "AIStatePrev": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          }
+        },
+        {
+          "_SkipActionTblList": {
+            "_Value": {
+              "_ImportTableIndexList": [
+                {
+                  "_EditImportBTableGuid": "7f31c315-3809-04dd-37dd-309fa9401679|52a42b1a-101f-4588-97d2-6628a0330a01"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "_SkipActionTblList": {
+            "_Value": {
+              "_ImportTableIndexList": [
+                {
+                  "_EditImportBTableGuid": "7f31c315-3809-04dd-37dd-309fa9401679|380865e2-047d-43c2-823b-f1125fc370b6"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "_SkipActionTblList": {
+            "_Value": {
+              "_ImportTableIndexList": [
+                {
+                  "_EditImportBTableGuid": "7f31c315-3809-04dd-37dd-309fa9401679|52a42b1a-101f-4588-97d2-6628a0330a01"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "_SkipActionTblList": {
+            "_Value": {
+              "_ImportTableIndexList": [
+                {
+                  "_EditImportBTableGuid": "7f31c315-3809-04dd-37dd-309fa9401679|52a42b1a-101f-4588-97d2-6628a0330a01"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "_SkipActionTblList": {
+            "_Value": {
+              "_ImportTableIndexList": [
+                {
+                  "_EditImportBTableGuid": "7f31c315-3809-04dd-37dd-309fa9401679|380865e2-047d-43c2-823b-f1125fc370b6"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "_SkipActionTblList": {
+            "_Value": {
+              "_ImportTableIndexList": [
+                {
+                  "_EditImportBTableGuid": "7f31c315-3809-04dd-37dd-309fa9401679|52a42b1a-101f-4588-97d2-6628a0330a01"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "_EditCategory": {
+            "_Value": 3
+          },
+          "StandState": {
+            "_EditState": {
+              "STRUCT__Value_Type": "COMMON",
+              "STRUCT__Value_Value": 0
+            }
+          },
+          "BadConditions": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          },
+          "Status": {
+            "_EditArg": {
+              "_Value": 1
+            }
+          },
+          "Health": {
+            "_EditHealthRate": {
+              "_Value": 0
+            }
+          },
+          "AIState": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          },
+          "HolderType": {
+            "_EditHolderType": {
+              "_Value": 0
+            }
+          },
+          "DangerLevel": {
+            "_EditCheckType": {
+              "_Value": 0
+            }
+          },
+          "NPCJackSituation": {
+            "_EditSituation": {
+              "_Value": 0
+            }
+          },
+          "DownDir": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          },
+          "GroundMaterial": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          },
+          "Stage": {
+            "_CheckStage": {
+              "_Value": 0
+            },
+            "_IsCheckAreaNo": {
+              "_Value": true
+            },
+            "_CheckAreaNo": {
+              "_Value": 0
+            },
+            "_IsExcludeHalfCombatArea": {
+              "_Value": false
+            }
+          },
+          "AIStatePrev": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          }
+        },
+        {
+          "_SkipActionTblList": {
+            "_Value": {
+              "_ImportTableIndexList": [
+                {
+                  "_EditImportBTableGuid": "7f31c315-3809-04dd-37dd-309fa9401679|52a42b1a-101f-4588-97d2-6628a0330a01"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "_SkipActionTblList": {
+            "_Value": {
+              "_ImportTableIndexList": [
+                {
+                  "_EditImportBTableGuid": "7f31c315-3809-04dd-37dd-309fa9401679|4b4d90f5-86fb-4781-9fd0-7150ba9ea076"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "_SkipActionTblList": {
+            "_Value": {
+              "_ImportTableIndexList": [
+                {
+                  "_EditImportBTableGuid": "7f31c315-3809-04dd-37dd-309fa9401679|9dc3fea1-e665-4473-8abe-7c9a380a9826"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "_EditCategory": {
+            "_Value": 3
+          },
+          "StandState": {
+            "_EditState": {
+              "STRUCT__Value_Type": "COMMON",
+              "STRUCT__Value_Value": 0
+            }
+          },
+          "BadConditions": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          },
+          "Status": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          },
+          "Health": {
+            "_EditHealthRate": {
+              "_Value": 0
+            }
+          },
+          "AIState": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          },
+          "HolderType": {
+            "_EditHolderType": {
+              "_Value": 0
+            }
+          },
+          "DangerLevel": {
+            "_EditCheckType": {
+              "_Value": 0
+            }
+          },
+          "NPCJackSituation": {
+            "_EditSituation": {
+              "_Value": 0
+            }
+          },
+          "DownDir": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          },
+          "GroundMaterial": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          },
+          "Stage": {
+            "_CheckStage": {
+              "_Value": 0
+            },
+            "_IsCheckAreaNo": {
+              "_Value": true
+            },
+            "_CheckAreaNo": {
+              "_Value": 0
+            },
+            "_IsExcludeHalfCombatArea": {
+              "_Value": false
+            }
+          },
+          "AIStatePrev": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          }
+        },
+        {
+          "_SkipActionTblList": {
+            "_Value": {
+              "_ImportTableIndexList": [
+                {
+                  "_EditImportBTableGuid": "7f31c315-3809-04dd-37dd-309fa9401679|52a42b1a-101f-4588-97d2-6628a0330a01"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "_SkipActionTblList": {
+            "_Value": {
+              "_ImportTableIndexList": [
+                {
+                  "_EditImportBTableGuid": "7f31c315-3809-04dd-37dd-309fa9401679|52a42b1a-101f-4588-97d2-6628a0330a01"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "_UseExportArgData": true
+    }
+  ]
+}

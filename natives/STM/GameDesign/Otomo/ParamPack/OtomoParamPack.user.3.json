@@ -1,0 +1,262 @@
+{
+  "resource_names": [
+    "Motion/Otomo/otomo.motbank",
+    "Motion/Talk/Airou/Talk_Airou.motbank",
+    "GameDesign/Otomo/_Prefab/Runtime/OtomoActionAgent.pfb",
+    "GameDesign/Otomo/_Prefab/Runtime/DragAirShip.pfb",
+    "GameDesign/Otomo/_Prefab/Runtime/DragAirShipNavigationObject.pfb"
+  ],
+  "children": [
+    {
+      "hash": 171102536,
+      "name": "GameDesign/Otomo/ActionData/Action/OtomoCommonMain_ActionParam.user"
+    },
+    {
+      "hash": 2804663564,
+      "name": "GameDesign/Otomo/ActionData/Action/OtomoCommonMain_ActionID.user"
+    },
+    {
+      "hash": 4121874154,
+      "name": "Motion/Otomo/otomo_meb.user"
+    },
+    {
+      "hash": 3607999196,
+      "name": "Motion/Otomo/otomo_mcb.user"
+    },
+    {
+      "hash": 4121874154,
+      "name": "Motion/Talk/Airou/Talk_Airou_meb.user"
+    },
+    {
+      "hash": 3607999196,
+      "name": "Motion/Talk/Airou/Talk_Airou_mcb.user"
+    },
+    {
+      "hash": 1579081934,
+      "name": "Motion/Otomo/Common/JointMap/Otomo_JointGroup.user"
+    },
+    {
+      "hash": 1793435899,
+      "name": "GameDesign/Otomo/SolverParam/OtomoSolverParam_Climb.user"
+    },
+    {
+      "hash": 3083631360,
+      "name": "GameDesign/Otomo/DataParam/IkControl/OtomoIkCtrlSetupParam.user"
+    },
+    {
+      "hash": 1409813978,
+      "name": "Motion/Otomo/Decorate/AnimationLOD/OtAnimationLod.user"
+    },
+    {
+      "hash": 1051956217,
+      "name": "GameDesign/Otomo/Shell/OtomoShellCreatorInfoData.user"
+    },
+    {
+      "hash": 584565261,
+      "name": "GameDesign/Otomo/Accessory/OtomoAccessory.user"
+    },
+    {
+      "hash": 290158795,
+      "name": "GameDesign/Otomo/DataParam/IkLookAt/OtomoEyeCtrlParam.user"
+    },
+    {
+      "hash": 3412408294,
+      "name": "GameDesign/Otomo/DataParam/Speech/OtomoSpeechDialoguePackages.user"
+    },
+    {
+      "hash": 1210043864,
+      "name": "GameDesign/Otomo/DataParam/FreeAct/OtomoFreeActParamPack.user"
+    },
+    {
+      "hash": 1800072456,
+      "name": "GameDesign/Otomo/DataParam/OtomoIdleGestureSettings.user"
+    },
+    {
+      "hash": 1409813978,
+      "name": "Motion/Otomo/Decorate/AnimationLOD/OtReplicaAnimationLod.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_ActionDataSetHolder": [
+        {
+          "_DataSet": [
+            {
+              "_Param": {
+                "index": 1,
+                "type": "ace.user_data.ActionParam",
+                "path": "GameDesign/Otomo/ActionData/Action/OtomoCommonMain_ActionParam.user"
+              },
+              "_ID": {
+                "_ActionID": {
+                  "index": 2,
+                  "type": "ace.user_data.ActionID",
+                  "path": "GameDesign/Otomo/ActionData/Action/OtomoCommonMain_ActionID.user"
+                },
+                "_ExportGuid": "b5bc2a30-d80b-4d18-b8eb-4bea4ef00deb"
+              }
+            },
+            {
+              "_Param": {},
+              "_ID": {
+                "_ActionID": {},
+                "_ExportGuid": "00000000-0000-0000-0000-000000000000"
+              }
+            },
+            {
+              "_Param": {},
+              "_ID": {
+                "_ActionID": {},
+                "_ExportGuid": "00000000-0000-0000-0000-000000000000"
+              }
+            },
+            {
+              "_Param": {},
+              "_ID": {
+                "_ActionID": {},
+                "_ExportGuid": "00000000-0000-0000-0000-000000000000"
+              }
+            }
+          ]
+        },
+        {
+          "_DataSet": [
+            {
+              "_Param": {},
+              "_ID": {
+                "_ActionID": {},
+                "_ExportGuid": "00000000-0000-0000-0000-000000000000"
+              }
+            },
+            {
+              "_Param": {},
+              "_ID": {
+                "_ActionID": {},
+                "_ExportGuid": "00000000-0000-0000-0000-000000000000"
+              }
+            },
+            {
+              "_Param": {},
+              "_ID": {
+                "_ActionID": {},
+                "_ExportGuid": "00000000-0000-0000-0000-000000000000"
+              }
+            },
+            {
+              "_Param": {},
+              "_ID": {
+                "_ActionID": {},
+                "_ExportGuid": "00000000-0000-0000-0000-000000000000"
+              }
+            }
+          ]
+        }
+      ],
+      "_MotionBankAssetsList": [
+        {
+          "_MotionBank": "Motion/Otomo/otomo.motbank",
+          "_MotionExtendBank": {
+            "index": 9,
+            "type": "ace.user_data.MotionExtendBank",
+            "path": "Motion/Otomo/otomo_meb.user"
+          },
+          "_MotionConnectBank": {
+            "index": 10,
+            "type": "ace.user_data.MotionConnectBank",
+            "path": "Motion/Otomo/otomo_mcb.user"
+          },
+          "_Order": 0
+        },
+        {
+          "_MotionBank": "Motion/Talk/Airou/Talk_Airou.motbank",
+          "_MotionExtendBank": {
+            "index": 12,
+            "type": "ace.user_data.MotionExtendBank",
+            "path": "Motion/Talk/Airou/Talk_Airou_meb.user"
+          },
+          "_MotionConnectBank": {
+            "index": 13,
+            "type": "ace.user_data.MotionConnectBank",
+            "path": "Motion/Talk/Airou/Talk_Airou_mcb.user"
+          },
+          "_Order": 0
+        }
+      ],
+      "_JointGroup": {
+        "index": 15,
+        "type": "ace.user_data.JointGroup",
+        "path": "Motion/Otomo/Common/JointMap/Otomo_JointGroup.user"
+      },
+      "_CharacterClimbParam": [
+        {
+          "_IsAutoControl": false,
+          "_ClimbParamUserData": {
+            "index": 16,
+            "type": "app.user_data.SolverParamClimb",
+            "path": "GameDesign/Otomo/SolverParam/OtomoSolverParam_Climb.user"
+          }
+        }
+      ],
+      "_CharacterClimbLandMoveParam": [],
+      "_JointControllerSetupParam": {},
+      "_IkControllerSetupParam": {
+        "index": 18,
+        "type": "ace.user_data.IkCtrlSetupParam",
+        "path": "GameDesign/Otomo/DataParam/IkControl/OtomoIkCtrlSetupParam.user"
+      },
+      "_AnimationLodParam": {
+        "index": 19,
+        "type": "app.user_data.CharacterAnimationLodParameter",
+        "path": "Motion/Otomo/Decorate/AnimationLOD/OtAnimationLod.user"
+      },
+      "_KeepOffsetFilter": {},
+      "_ShellCreatorInfoData": {
+        "index": 20,
+        "type": "ace.user_data.ShellCreatorInfoData",
+        "path": "GameDesign/Otomo/Shell/OtomoShellCreatorInfoData.user"
+      },
+      "_ActionAgentPrefab": {
+        "Standby": true,
+        "Path": "GameDesign/Otomo/_Prefab/Runtime/OtomoActionAgent.pfb"
+      },
+      "_AccessoryList": {
+        "index": 22,
+        "type": "app.user_data.AccessoryList",
+        "path": "GameDesign/Otomo/Accessory/OtomoAccessory.user"
+      },
+      "_EyeCtrlParam": {
+        "index": 23,
+        "type": "app.user_data.EyeControlParam",
+        "path": "GameDesign/Otomo/DataParam/IkLookAt/OtomoEyeCtrlParam.user"
+      },
+      "_SpeechDialoguePackages": {
+        "index": 24,
+        "type": "app.user_data.NpcSpeechDialoguePackages",
+        "path": "GameDesign/Otomo/DataParam/Speech/OtomoSpeechDialoguePackages.user"
+      },
+      "_FreeActParamPack": {
+        "index": 25,
+        "type": "app.user_data.OtomoFreeActParamPack",
+        "path": "GameDesign/Otomo/DataParam/FreeAct/OtomoFreeActParamPack.user"
+      },
+      "_IdleGestureSettings": {
+        "index": 26,
+        "type": "app.user_data.OtomoIdleGestureSettings",
+        "path": "GameDesign/Otomo/DataParam/OtomoIdleGestureSettings.user"
+      },
+      "_DragAirShip": {
+        "Standby": true,
+        "Path": "GameDesign/Otomo/_Prefab/Runtime/DragAirShip.pfb"
+      },
+      "_DragAirShipNavigationObject": {
+        "Standby": true,
+        "Path": "GameDesign/Otomo/_Prefab/Runtime/DragAirShipNavigationObject.pfb"
+      },
+      "_ReplicaAnimationLodParam": {
+        "index": 29,
+        "type": "app.user_data.CharacterAnimationLodParameter",
+        "path": "Motion/Otomo/Decorate/AnimationLOD/OtReplicaAnimationLod.user"
+      }
+    }
+  ]
+}

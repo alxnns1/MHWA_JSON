@@ -1,0 +1,252 @@
+{
+  "version": 38,
+  "header": {
+    "magic": [
+      82,
+      67,
+      79,
+      76
+    ],
+    "group_count": 2,
+    "user_data_count": 2,
+    "unknown_count": 2,
+    "request_set_count": 2,
+    "max_request_set_id": 1,
+    "ignore_tag_count": 0,
+    "auto_generate_joint_count": 0,
+    "user_data_size": 508,
+    "status": 0,
+    "resource_info_count": 0,
+    "user_data_info_count": 0,
+    "groups_offset": 112,
+    "data_offset": 592,
+    "request_set_offset": 1104,
+    "ignore_tag_offset": 1248,
+    "auto_generate_joint_offset": 1248,
+    "resource_info_table": 1248,
+    "user_data_info_table": 1248
+  },
+  "groups": [
+    {
+      "info": {
+        "guid": "cd22f39b-2d45-41b8-8c54-94d754ff1262",
+        "name": "",
+        "name_hash": 3375794498,
+        "shape_count": 1,
+        "mirror_shape_count": 0,
+        "mask_guid_count": 2,
+        "shapes_offset": 272,
+        "layer_index": 0,
+        "mask_bits": 0,
+        "mask_guid_offset": 1200,
+        "layer_guid": "8b712289-e894-4218-819b-180c19900de2",
+        "mask_guids": [
+          "21964e78-82d8-4b3a-b8bb-e20f1ffe1e40",
+          "03a14610-d9db-4dd2-b2d7-f8a51a4d2f3d"
+        ]
+      },
+      "shapes": [
+        {
+          "info": {
+            "guid": "57ec341e-4110-435e-8b61-78a8760c1ac7",
+            "name": "",
+            "name_hash": 2180083513,
+            "status": 0,
+            "layer_index": 0,
+            "attribute": -1,
+            "skip_id_bits": 0,
+            "shape_type": 4,
+            "ignore_tag_bits": 0,
+            "primary_joint_name": "",
+            "secondary_joint_name": "",
+            "primary_joint_name_hash": 2180083513,
+            "secondary_joint_name_hash": 2180083513
+          },
+          "data": {
+            "kind": "capsule",
+            "start": [
+              0.71334517,
+              0.0,
+              0.4039362
+            ],
+            "end": [
+              -2.4653704,
+              0.0,
+              10.824956
+            ],
+            "radius": 5.0
+          }
+        }
+      ],
+      "mirror_shapes": []
+    },
+    {
+      "info": {
+        "guid": "221627e7-1037-4200-85cd-45df91036260",
+        "name": "",
+        "name_hash": 2684304281,
+        "shape_count": 1,
+        "mirror_shape_count": 0,
+        "mask_guid_count": 1,
+        "shapes_offset": 432,
+        "layer_index": 0,
+        "mask_bits": 0,
+        "mask_guid_offset": 1232,
+        "layer_guid": "123410c1-64cd-43db-8eb2-805eae619318",
+        "mask_guids": [
+          "5d637fff-4c9b-4bfd-aa9b-96c8bca7c6fb"
+        ]
+      },
+      "shapes": [
+        {
+          "info": {
+            "guid": "c40e0d02-d162-45ef-815e-5b15eee7a6cf",
+            "name": "",
+            "name_hash": 2180083513,
+            "status": 0,
+            "layer_index": 0,
+            "attribute": -1,
+            "skip_id_bits": 0,
+            "shape_type": 1,
+            "ignore_tag_bits": 0,
+            "primary_joint_name": "",
+            "secondary_joint_name": "",
+            "primary_joint_name_hash": 2180083513,
+            "secondary_joint_name_hash": 2180083513
+          },
+          "data": {
+            "kind": "sphere",
+            "center": [
+              0.0,
+              0.0,
+              9.0
+            ],
+            "radius": 20.0
+          }
+        }
+      ],
+      "mirror_shapes": []
+    }
+  ],
+  "request_sets": [
+    {
+      "info": {
+        "id": 0,
+        "id_raw": 0,
+        "group_index": 0,
+        "request_set_user_data_index": 0,
+        "group_user_data_index_start": 1,
+        "request_set_index": 0,
+        "status": 0,
+        "name": "",
+        "name_hash": 1521396045,
+        "key_name": "",
+        "key_hash": 3375794498
+      },
+      "shape_guids": []
+    },
+    {
+      "info": {
+        "id": 1,
+        "id_raw": 1,
+        "group_index": 1,
+        "request_set_user_data_index": 2,
+        "group_user_data_index_start": 3,
+        "request_set_index": 1,
+        "status": 0,
+        "name": "",
+        "name_hash": 2927902569,
+        "key_name": "",
+        "key_hash": 2684304281
+      },
+      "shape_guids": []
+    }
+  ],
+  "ignore_tags": [],
+  "auto_generate_joints": [],
+  "resource_infos": [],
+  "rsz": [
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 0,
+      "_DamageTypeFixed": "SMASH",
+      "_DamageTypeCustom": -956543104,
+      "_DamageAngleFixed": "FRONT",
+      "_DamageAngleOffsetDeg": 0.0,
+      "_IsApplyMirrorDamageAngleOffsetDeg": false,
+      "_Attack": 0.0,
+      "_FixAttack": 0.0,
+      "_GuardType": "NORMAL",
+      "_VersusGuardPower": 0.0,
+      "_StageDamageTypeFixed": "NONE",
+      "_StageDamageExIDFixed": "NONE",
+      "_AttackAttrFixed": "NONE",
+      "_AttrValue": 0.0,
+      "_AttackCond": 1220034176,
+      "_IsForceCond": false,
+      "_CondValue": 0.0,
+      "_IsUseCondDefaultSec": true,
+      "_CondCustomSec": 0.0,
+      "_StunDamage": 0.0,
+      "_FlagBit": "NONE",
+      "_MultiHitTimer": 0.0,
+      "_HealValue": 0.0,
+      "_PriorityFixed": "PRIO_8",
+      "_PriorityTypeFixed": "ATTACK_FIRST",
+      "_DisableContactPointAdjust": false,
+      "_IsContactPointAdjustIgnoreDamageAngle": false,
+      "_PorterDodgeFixed": "AUTO",
+      "_ForceBreakLimeStoneType": "NONE",
+      "_IsEnterCombatMode": false,
+      "STRUCT__EmBlowVec__HasValue": false,
+      "STRUCT__EmBlowVec__Value": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "_EmRateAttack": 0.0,
+      "_EmZakoRateAttack": 0.0,
+      "_EmMinAttack": 0.0,
+      "STRUCT__OtomoFixAttack__HasValue": false,
+      "STRUCT__OtomoFixAttack__Value": 0.0,
+      "_IsKillableEnemy": true,
+      "_IsKillableEnemyZako": true,
+      "_EmAttackAttrFixed": "NONE",
+      "_EmAttackAttrRate": 0.0,
+      "_EmAttackSleepRate": 2.0,
+      "_BarrierSealedDamage": 0.0,
+      "_ActionType": "NONE"
+    },
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 0
+    },
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 1,
+      "_Type": "TYPE_01",
+      "_LookAtType": "BROKEN",
+      "_LookAtOffset": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "_LookAtSecond": 1.0,
+      "_IsCharacterAvoid": false,
+      "_IsDisableBomb": false,
+      "_IsDisableTrap": false,
+      "_IsDisableTrapMeat": false,
+      "_IsDisableBonfire": false
+    },
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 1
+    }
+  ]
+}

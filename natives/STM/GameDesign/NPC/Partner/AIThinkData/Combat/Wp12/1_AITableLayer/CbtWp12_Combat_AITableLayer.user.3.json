@@ -1,0 +1,142 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 3077009997,
+      "name": "GameDesign/NPC/Partner/CommonData/Param/WpGun/BulletLotteryTable_Wp12.user"
+    },
+    {
+      "hash": 1778747021,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Combat/Wp12/2_AITableAction/CbtWp12_Normal_BoostAction_AITableAction.user"
+    },
+    {
+      "hash": 1778747021,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Combat/Wp12/2_AITableAction/CbtWp12_CompressReload_AITableAction.user"
+    },
+    {
+      "hash": 1778747021,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Combat/Wp12/2_AITableAction/CbtWp12_EnergyModeEnd_AITableAction.user"
+    },
+    {
+      "hash": 1778747021,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Combat/Wp12/2_AITableAction/CbtWp12_ComboEN_AITableAction.user"
+    },
+    {
+      "hash": 1778747021,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Combat/Wp12/2_AITableAction/CbtWp12_Combo_AITableAction.user"
+    },
+    {
+      "hash": 2297270106,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Combat/WpGun/1_AITableLayer/CbtWpGun_BgAvoidCover_AITableLayer.user"
+    },
+    {
+      "hash": 1778747021,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Combat/WpGun/2_AITableAction/CbtWpGun_WeaponOn_AITableAction.user"
+    },
+    {
+      "hash": 1778747021,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Combat/WpGun/2_AITableAction/CbtWpGun_Approach_AITableAction.user"
+    },
+    {
+      "hash": 1778747021,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Combat/WpGun/2_AITableAction/CbtWpGun_KeepAway_AITableAction.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_ConditionParams": [
+        {
+          "_Param": {
+            "_BulletTable": {
+              "index": 1,
+              "type": "app.user_data.NpcBulletLotteryTable",
+              "path": "GameDesign/NPC/Partner/CommonData/Param/WpGun/BulletLotteryTable_Wp12.user"
+            }
+          },
+          "_Inverse": false,
+          "_IsContinue": false
+        }
+      ],
+      "_TableHolder": {
+        "_Setting": {
+          "_LayerType": "FROM_TOP",
+          "_DisableInterrupt": false
+        },
+        "_TableList": [
+          {
+            "_InstanceGuid": "18fc3f79-8ed6-4370-9617-50fe73c0a019",
+            "_TableData": {
+              "index": 5,
+              "type": "app.user_data.NpcAITableActionData",
+              "path": "GameDesign/NPC/Partner/AIThinkData/Combat/Wp12/2_AITableAction/CbtWp12_Normal_BoostAction_AITableAction.user"
+            }
+          },
+          {
+            "_InstanceGuid": "d92d0b10-3a2e-4ccb-b9cd-9bbf2178efbd",
+            "_TableData": {
+              "index": 7,
+              "type": "app.user_data.NpcAITableActionData",
+              "path": "GameDesign/NPC/Partner/AIThinkData/Combat/Wp12/2_AITableAction/CbtWp12_CompressReload_AITableAction.user"
+            }
+          },
+          {
+            "_InstanceGuid": "3bc7840f-52b0-4aea-9db9-56cb643ae48e",
+            "_TableData": {
+              "index": 9,
+              "type": "app.user_data.NpcAITableActionData",
+              "path": "GameDesign/NPC/Partner/AIThinkData/Combat/Wp12/2_AITableAction/CbtWp12_EnergyModeEnd_AITableAction.user"
+            }
+          },
+          {
+            "_InstanceGuid": "0da82e0b-c7a0-4e6d-b5f8-dcfc5bb0683c",
+            "_TableData": {
+              "index": 11,
+              "type": "app.user_data.NpcAITableActionData",
+              "path": "GameDesign/NPC/Partner/AIThinkData/Combat/Wp12/2_AITableAction/CbtWp12_ComboEN_AITableAction.user"
+            }
+          },
+          {
+            "_InstanceGuid": "8fbd89db-e13e-4f6c-9c92-7cc4836b08b4",
+            "_TableData": {
+              "index": 13,
+              "type": "app.user_data.NpcAITableActionData",
+              "path": "GameDesign/NPC/Partner/AIThinkData/Combat/Wp12/2_AITableAction/CbtWp12_Combo_AITableAction.user"
+            }
+          },
+          {
+            "_InstanceGuid": "1749a57d-0f0c-47ff-911b-1f5aefaadc44",
+            "_TableData": {
+              "index": 15,
+              "type": "app.user_data.NpcAITableLayerData",
+              "path": "GameDesign/NPC/Partner/AIThinkData/Combat/WpGun/1_AITableLayer/CbtWpGun_BgAvoidCover_AITableLayer.user"
+            }
+          },
+          {
+            "_InstanceGuid": "59d0a223-4947-4e97-bf19-68f59c8125db",
+            "_TableData": {
+              "index": 17,
+              "type": "app.user_data.NpcAITableActionData",
+              "path": "GameDesign/NPC/Partner/AIThinkData/Combat/WpGun/2_AITableAction/CbtWpGun_WeaponOn_AITableAction.user"
+            }
+          },
+          {
+            "_InstanceGuid": "5a17d30f-3a66-4b53-9994-959ec2dc2e1b",
+            "_TableData": {
+              "index": 19,
+              "type": "app.user_data.NpcAITableActionData",
+              "path": "GameDesign/NPC/Partner/AIThinkData/Combat/WpGun/2_AITableAction/CbtWpGun_Approach_AITableAction.user"
+            }
+          },
+          {
+            "_InstanceGuid": "2a38ca7d-4df7-4373-9776-5eab2ab7fc99",
+            "_TableData": {
+              "index": 21,
+              "type": "app.user_data.NpcAITableActionData",
+              "path": "GameDesign/NPC/Partner/AIThinkData/Combat/WpGun/2_AITableAction/CbtWpGun_KeepAway_AITableAction.user"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

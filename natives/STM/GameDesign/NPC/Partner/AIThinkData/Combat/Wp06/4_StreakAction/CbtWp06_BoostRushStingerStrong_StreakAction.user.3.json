@@ -1,0 +1,104 @@
+{
+  "resource_names": [],
+  "children": [],
+  "rsz": [
+    {
+      "_TerminateType": "ACTION_EXECUTED",
+      "_ActionEffectParam": {
+        "_Param": {}
+      },
+      "_LStickEffectParam": {
+        "_Param": {}
+      },
+      "_AimEffectParam": {
+        "_Param": {
+          "_StartType": "NONE",
+          "_EndType": "NONE",
+          "_CanAimWpOff": false,
+          "_UseParabora": "NONE",
+          "_NoUseFlickAim": false,
+          "_TraceAimType": "DEFAULT",
+          "_StartActionSelector": {
+            "_Category": 773579456,
+            "_Action": 0
+          },
+          "_EndActionSelector": {
+            "_Category": 773579456,
+            "_Action": 0
+          },
+          "_IsOverwritePartsType": false,
+          "_OverwritePartsType": "NEAR_PARTS"
+        }
+      },
+      "_EvaluatorParams": [
+        {
+          "_Param": {},
+          "_Inverse": false
+        },
+        {
+          "_Param": {},
+          "_Inverse": false
+        },
+        {
+          "_Param": {
+            "_Immediate": false,
+            "_Strict": false,
+            "_ActionSelector": {
+              "_Category": -1675163520,
+              "_Action": 22
+            }
+          },
+          "_Inverse": false
+        },
+        {
+          "_Param": {
+            "_Range": {
+              "start": 0.0,
+              "end": 3.0
+            },
+            "_IsOverwritePartsType": false,
+            "_OverwritePartsType": "NEAR_PARTS",
+            "_IsIgnoreY": true
+          },
+          "_Inverse": true
+        },
+        {
+          "_Param": {
+            "_AttackAABB": [
+              [
+                -1.2,
+                0.1,
+                0.8,
+                0.0
+              ],
+              [
+                1.2,
+                1.5,
+                6.2,
+                0.0
+              ]
+            ]
+          },
+          "_Inverse": false
+        },
+        {
+          "_Param": {},
+          "_Inverse": true
+        },
+        {
+          "_Param": {
+            "_HitRemainFrameRange": {
+              "start": -20.0,
+              "end": 60.0
+            },
+            "_IgnoreArea": false,
+            "_IgnoreDisabling": true,
+            "_IgnoreEffect": false,
+            "_CheckCanParry": false
+          },
+          "_Inverse": true
+        }
+      ]
+    }
+  ]
+}

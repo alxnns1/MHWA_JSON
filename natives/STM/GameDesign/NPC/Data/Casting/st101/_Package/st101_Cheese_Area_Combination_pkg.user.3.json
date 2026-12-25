@@ -1,0 +1,96 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 2982144844,
+      "name": "GameDesign/NPC/Data/Combination/3_Direct/Combi311_003/NpcCombi311_003_pkg_Cheese_Area.user"
+    },
+    {
+      "hash": 2982144844,
+      "name": "GameDesign/NPC/Data/Combination/3_Direct/Combi311_019/NpcCombi311_019_pkg.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_DataList": [
+        {
+          "_IsTaskAsset": false,
+          "_TaskAsset": {},
+          "_CombiAsset": {
+            "index": 1,
+            "type": "app.user_data.NpcCombinationPackage",
+            "path": "GameDesign/NPC/Data/Combination/3_Direct/Combi311_003/NpcCombi311_003_pkg_Cheese_Area.user"
+          },
+          "_TargetFixed": {
+            "_FixedID": -1
+          },
+          "_EnvironmentBit": {
+            "_Ruin": false,
+            "_BeforeAbnormal": false,
+            "_Abnormal": false,
+            "_AfterAbnormal": true,
+            "_Fertility": true
+          },
+          "_Schedule": "EVENING",
+          "_RandomWeight": 50,
+          "_ActionTime": {
+            "start": 100.0,
+            "end": 200.0
+          },
+          "_IsOnceDay": true,
+          "_MediatorKey_Place": "INVALID"
+        },
+        {
+          "_IsTaskAsset": false,
+          "_TaskAsset": {},
+          "_CombiAsset": {
+            "index": 7,
+            "type": "app.user_data.NpcCombinationPackage",
+            "path": "GameDesign/NPC/Data/Combination/3_Direct/Combi311_019/NpcCombi311_019_pkg.user"
+          },
+          "_TargetFixed": {
+            "_FixedID": -1
+          },
+          "_EnvironmentBit": {
+            "_Ruin": true,
+            "_BeforeAbnormal": false,
+            "_Abnormal": false,
+            "_AfterAbnormal": false,
+            "_Fertility": false
+          },
+          "_Schedule": "DAYTIME",
+          "_RandomWeight": 4,
+          "_ActionTime": {
+            "start": 100.0,
+            "end": 100.0
+          },
+          "_IsOnceDay": true,
+          "_MediatorKey_Place": "TYPE_23"
+        }
+      ],
+      "_SettingData": {
+        "_TargetList": [
+          {
+            "_FixedID": 56
+          },
+          {
+            "_FixedID": 32
+          },
+          {
+            "_FixedID": 46
+          },
+          {
+            "_FixedID": 1222785920
+          },
+          {
+            "_FixedID": -1920087296
+          },
+          {
+            "_FixedID": 920138880
+          }
+        ],
+        "_Priority": -1
+      }
+    }
+  ]
+}

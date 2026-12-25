@@ -1,0 +1,40 @@
+{
+  "resource_names": [],
+  "children": [],
+  "rsz": [
+    {
+      "_DefaultParam": {
+        "_CoolTime": {
+          "_Complete": {
+            "start": 30.0,
+            "end": 30.0
+          },
+          "_Cancel": {
+            "start": 5.0,
+            "end": 5.0
+          },
+          "_Group": {
+            "start": 0.0,
+            "end": 0.0
+          }
+        },
+        "_StartConditionParams": [
+          {
+            "_Param": {},
+            "_Inverse": false
+          }
+        ],
+        "_EndConditionParams": [
+          {
+            "_Param": {
+              "_ShellType": "ENERGY_WEAK_POINT_SNIPE"
+            },
+            "_Inverse": false
+          }
+        ],
+        "_ContinueConditionParams": []
+      },
+      "_OverwriteKindParams": []
+    }
+  ]
+}

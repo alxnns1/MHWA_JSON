@@ -1,0 +1,142 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 3955274629,
+      "name": "GameDesign/NPC/Data/Casting/ut102_02/Tree/JyuMrv_ut102_02_Tree_Rummage_01.user"
+    },
+    {
+      "hash": 3955274629,
+      "name": "GameDesign/NPC/Data/Casting/ut102_02/Tree/JyuMrv_ut102_02_Tree_Bed_01.user"
+    },
+    {
+      "hash": 3955274629,
+      "name": "GameDesign/NPC/Data/Casting/ut102_02/Tree/JyuMrv_ut102_02_Tree_Bed_02.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_DataList": [
+        {
+          "_IsTaskAsset": true,
+          "_TaskAsset": {
+            "index": 1,
+            "type": "app.user_data.NpcTaskData",
+            "path": "GameDesign/NPC/Data/Casting/ut102_02/Tree/JyuMrv_ut102_02_Tree_Rummage_01.user"
+          },
+          "_CombiAsset": {},
+          "_TargetFixed": {
+            "_FixedID": -1
+          },
+          "_EnvironmentBit": {
+            "_Ruin": true,
+            "_BeforeAbnormal": true,
+            "_Abnormal": false,
+            "_AfterAbnormal": false,
+            "_Fertility": false
+          },
+          "_Schedule": "DAYTIME",
+          "_RandomWeight": 100,
+          "_ActionTime": {
+            "start": 100.0,
+            "end": 50.0
+          },
+          "_IsOnceDay": false,
+          "_MediatorKey_Place": "INVALID"
+        },
+        {
+          "_IsTaskAsset": true,
+          "_TaskAsset": {
+            "index": 7,
+            "type": "app.user_data.NpcTaskData",
+            "path": "GameDesign/NPC/Data/Casting/ut102_02/Tree/JyuMrv_ut102_02_Tree_Bed_01.user"
+          },
+          "_CombiAsset": {},
+          "_TargetFixed": {
+            "_FixedID": -1
+          },
+          "_EnvironmentBit": {
+            "_Ruin": true,
+            "_BeforeAbnormal": true,
+            "_Abnormal": false,
+            "_AfterAbnormal": false,
+            "_Fertility": false
+          },
+          "_Schedule": "NIGHT",
+          "_RandomWeight": -1,
+          "_ActionTime": {
+            "start": 300.0,
+            "end": 200.0
+          },
+          "_IsOnceDay": false,
+          "_MediatorKey_Place": "INVALID"
+        },
+        {
+          "_IsTaskAsset": true,
+          "_TaskAsset": {
+            "index": 10,
+            "type": "app.user_data.NpcTaskData",
+            "path": "GameDesign/NPC/Data/Casting/ut102_02/Tree/JyuMrv_ut102_02_Tree_Bed_02.user"
+          },
+          "_CombiAsset": {},
+          "_TargetFixed": {
+            "_FixedID": -1
+          },
+          "_EnvironmentBit": {
+            "_Ruin": true,
+            "_BeforeAbnormal": true,
+            "_Abnormal": false,
+            "_AfterAbnormal": false,
+            "_Fertility": false
+          },
+          "_Schedule": "NIGHT",
+          "_RandomWeight": 100,
+          "_ActionTime": {
+            "start": 300.0,
+            "end": 200.0
+          },
+          "_IsOnceDay": false,
+          "_MediatorKey_Place": "INVALID"
+        },
+        {
+          "_IsTaskAsset": true,
+          "_TaskAsset": {
+            "index": 1,
+            "type": "app.user_data.NpcTaskData",
+            "path": "GameDesign/NPC/Data/Casting/ut102_02/Tree/JyuMrv_ut102_02_Tree_Rummage_01.user"
+          },
+          "_CombiAsset": {},
+          "_TargetFixed": {
+            "_FixedID": -1
+          },
+          "_EnvironmentBit": {
+            "_Ruin": true,
+            "_BeforeAbnormal": true,
+            "_Abnormal": false,
+            "_AfterAbnormal": false,
+            "_Fertility": false
+          },
+          "_Schedule": "NIGHT",
+          "_RandomWeight": 25,
+          "_ActionTime": {
+            "start": 100.0,
+            "end": 50.0
+          },
+          "_IsOnceDay": false,
+          "_MediatorKey_Place": "INVALID"
+        }
+      ],
+      "_SettingData": {
+        "_TargetList": [
+          {
+            "_FixedID": 551360256
+          },
+          {
+            "_FixedID": 108950704
+          }
+        ],
+        "_Priority": -1
+      }
+    }
+  ]
+}

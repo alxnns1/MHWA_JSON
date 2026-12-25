@@ -1,0 +1,50 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 2297270106,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Support/BadConditionRelease/1_AITableLayer/SptDmgBcr_AITableLayer.user"
+    },
+    {
+      "hash": 1778747021,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Hunting/Damage/2_AITableAction/HntDamage_Fungus_AITableAction.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_ConditionParams": [
+        {
+          "_Param": {
+            "_DamageActionType": "FUNGUS"
+          },
+          "_Inverse": false,
+          "_IsContinue": false
+        }
+      ],
+      "_TableHolder": {
+        "_Setting": {
+          "_LayerType": "FROM_TOP",
+          "_DisableInterrupt": false
+        },
+        "_TableList": [
+          {
+            "_InstanceGuid": "d185a813-adad-4a21-a740-34911ce25784",
+            "_TableData": {
+              "index": 4,
+              "type": "app.user_data.NpcAITableLayerData",
+              "path": "GameDesign/NPC/Partner/AIThinkData/Support/BadConditionRelease/1_AITableLayer/SptDmgBcr_AITableLayer.user"
+            }
+          },
+          {
+            "_InstanceGuid": "b9438f65-c944-484f-bb30-4f96b2f4a83e",
+            "_TableData": {
+              "index": 6,
+              "type": "app.user_data.NpcAITableActionData",
+              "path": "GameDesign/NPC/Partner/AIThinkData/Hunting/Damage/2_AITableAction/HntDamage_Fungus_AITableAction.user"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

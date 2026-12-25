@@ -1,0 +1,56 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 3955274629,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Advisor/U00002/6_TaskData/AdvLifeU00002_st404_FreeAct_01_TaskData.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_ConditionParams": [
+        {
+          "_Param": {
+            "_NpcID": "NPC420_00_036",
+            "_CheckGoalAction": true,
+            "_ActionSelector": {
+              "_Category": 0,
+              "_ActionID": 1116084352,
+              "_UseVariation": false,
+              "_Variation": -663541696
+            },
+            "_GoalActionSelector_ActionOnly": {
+              "_Category": -26042750,
+              "_ActionID": 1350586752
+            },
+            "_CheckRange": false,
+            "_Pos": [
+              94.232735,
+              252.33717,
+              803.40344,
+              0.0
+            ],
+            "_Range": 5.0
+          },
+          "_Inverse": false,
+          "_IsContinue": true
+        }
+      ],
+      "_ActionSetting": {
+        "_ForceInterrupt": false,
+        "_TableEnd": false
+      },
+      "_Param": {
+        "_Param": {
+          "_TaskData": {
+            "index": 7,
+            "type": "app.user_data.NpcTaskData",
+            "path": "GameDesign/NPC/Partner/AIThinkData/Advisor/U00002/6_TaskData/AdvLifeU00002_st404_FreeAct_01_TaskData.user"
+          },
+          "_TerminateTime": -1.0,
+          "_IsLifeWait": false
+        }
+      }
+    }
+  ]
+}

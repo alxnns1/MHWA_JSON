@@ -1,0 +1,58 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 77626988,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Hunting/_Common/3_StreakPlan/HntCmn_Desire_Variety_Toishi_StreakPlan.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_ConditionParams": [
+        {
+          "_Param": {
+            "_DesireFixedID": "TOISHI"
+          },
+          "_Inverse": false,
+          "_IsContinue": false
+        },
+        {
+          "_Param": {
+            "_TargetType": "COMBAT_ENEMY"
+          },
+          "_Inverse": false,
+          "_IsContinue": false
+        },
+        {
+          "_Param": {},
+          "_Inverse": false,
+          "_IsContinue": false
+        },
+        {
+          "_Param": {
+            "_WeaponTypeArray": [
+              "BOW",
+              "HEAVY_BOWGUN",
+              "LIGHT_BOWGUN"
+            ]
+          },
+          "_Inverse": true,
+          "_IsContinue": false
+        }
+      ],
+      "_ActionSetting": {
+        "_ForceInterrupt": false,
+        "_TableEnd": false
+      },
+      "_Param": {
+        "_Param": {
+          "_StreakPlanData": {
+            "index": 13,
+            "type": "app.user_data.NpcStreakPlanData",
+            "path": "GameDesign/NPC/Partner/AIThinkData/Hunting/_Common/3_StreakPlan/HntCmn_Desire_Variety_Toishi_StreakPlan.user"
+          }
+        }
+      }
+    }
+  ]
+}

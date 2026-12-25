@@ -1,0 +1,67 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 3077009997,
+      "name": "GameDesign/NPC/Partner/CommonData/Param/WpGun/BulletLotteryTable_Wp12.user"
+    },
+    {
+      "hash": 1778747021,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Combat/Wp12/2_AITableAction/CbtWp12_EnergyModeEndNearTrap_AITableAction.user"
+    },
+    {
+      "hash": 1778747021,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Combat/Wp12/2_AITableAction/CbtWp12_ComboNearTrap_AITableAction.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_ConditionParams": [
+        {
+          "_Param": {
+            "_WeaponTypeArray": [
+              "HEAVY_BOWGUN"
+            ]
+          },
+          "_Inverse": false,
+          "_IsContinue": false
+        },
+        {
+          "_Param": {
+            "_BulletTable": {
+              "index": 4,
+              "type": "app.user_data.NpcBulletLotteryTable",
+              "path": "GameDesign/NPC/Partner/CommonData/Param/WpGun/BulletLotteryTable_Wp12.user"
+            }
+          },
+          "_Inverse": false,
+          "_IsContinue": false
+        }
+      ],
+      "_TableHolder": {
+        "_Setting": {
+          "_LayerType": "FROM_TOP",
+          "_DisableInterrupt": false
+        },
+        "_TableList": [
+          {
+            "_InstanceGuid": "311dc410-9db7-44ba-a5b0-687c38a3e677",
+            "_TableData": {
+              "index": 8,
+              "type": "app.user_data.NpcAITableActionData",
+              "path": "GameDesign/NPC/Partner/AIThinkData/Combat/Wp12/2_AITableAction/CbtWp12_EnergyModeEndNearTrap_AITableAction.user"
+            }
+          },
+          {
+            "_InstanceGuid": "005f7a02-bd4c-4d37-98e5-f8a21752d569",
+            "_TableData": {
+              "index": 10,
+              "type": "app.user_data.NpcAITableActionData",
+              "path": "GameDesign/NPC/Partner/AIThinkData/Combat/Wp12/2_AITableAction/CbtWp12_ComboNearTrap_AITableAction.user"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

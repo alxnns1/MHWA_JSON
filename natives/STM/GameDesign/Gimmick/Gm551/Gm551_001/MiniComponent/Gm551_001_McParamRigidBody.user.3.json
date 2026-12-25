@@ -1,0 +1,91 @@
+{
+  "resource_names": [],
+  "children": [],
+  "rsz": [
+    {
+      "_FieldInfos": [
+        {
+          "_Name": "_IsDisappearSelfTimer",
+          "_IsInherited": false
+        },
+        {
+          "_Name": "_DisappearTime",
+          "_IsInherited": true
+        },
+        {
+          "_Name": "_IsDisappearSelfDistance",
+          "_IsInherited": false
+        },
+        {
+          "_Name": "_DisappearDistance",
+          "_IsInherited": false
+        },
+        {
+          "_Name": "_IsDisappearSelfSleep",
+          "_IsInherited": false
+        },
+        {
+          "_Name": "_DissolveTime",
+          "_IsInherited": false
+        },
+        {
+          "_Name": "_BreakReactionCoef",
+          "_IsInherited": false
+        },
+        {
+          "_Name": "_LinerVelocity",
+          "_IsInherited": false
+        },
+        {
+          "_Name": "_AngulerVelocity",
+          "_IsInherited": false
+        },
+        {
+          "_Name": "_EnableCallEffect",
+          "_IsInherited": false
+        },
+        {
+          "_Name": "_IsOwnerDestory",
+          "_IsInherited": false
+        }
+      ],
+      "_IsDisappearSelfTimer": true,
+      "_DisappearTime": 5.0,
+      "_IsDisappearSelfDistance": true,
+      "_DisappearDistance": 30.0,
+      "_IsDisappearSelfSleep": true,
+      "_DissolveTime": 1.0,
+      "_BreakReactionCoef": 3.0,
+      "_LinerVelocity": {
+        "_Coefficient": {
+          "start": 0.8,
+          "end": 1.2
+        },
+        "_ForceCoefficient": {
+          "start": 0.5,
+          "end": 0.8
+        }
+      },
+      "_AngulerVelocity": {
+        "_Coefficient": {
+          "start": 0.4,
+          "end": 0.8
+        },
+        "_AngulerVelocityX": {
+          "start": -1.0,
+          "end": 2.0
+        },
+        "_AngulerVelocityY": {
+          "start": -1.0,
+          "end": 2.0
+        },
+        "_AngulerVelocityZ": {
+          "start": -1.0,
+          "end": 2.0
+        }
+      },
+      "_EnableCallEffect": true,
+      "_IsOwnerDestory": true
+    }
+  ]
+}

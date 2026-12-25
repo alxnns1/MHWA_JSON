@@ -1,0 +1,4032 @@
+{
+  "resource_names": [
+    "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/BasicIdle/JyuMrv_BasicIdle_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/_TalkFSM/Idle/Idle_Jyu_Talk.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/CautionIdle/JyuMrv_CautionIdle_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/Turn/JyuMrv_BasicTurn_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/BasicMove/JyuMrv_BasicMove_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/_TalkFSM/Move/Move_Jyu_Talk.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/BasicRun/JyuMrv_BasicRun_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/_TalkFSM/Run/Run_Jyu_Talk.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/AvoidMove/JyuMrv_AvoidMove_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/_TalkFSM/AvoidMove/AvoidMove_Jyu_Talk.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/BumpedMove/JyuMrv_BumpedMove_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/PanicMove/JyuMrv_PanicMove_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/CheckLuggage/JyuMrv_CheckLuggage_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/Sit/JyuMrv_Sit_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/_TalkFSM/SitGround/SitGround_JyuMrv_Talk.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/SitCombi/JyuMrv_SitCombi_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/Lie/JyuMrv_Lie_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/BedJump/JyuMrv_BedJump_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/DurianStickTake/JyuMrv_DurianStickTake_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/DurianStickPut/JyuMrv_DurianStickPut_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/DurianStickPeck/JyuMrv_DurianStickPeck_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/DurianStickPeckVari2/JyuMrv_DurianStickPeckVari2_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/Gasagoso/JyuMrv_Gasagoso_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/JunkTake/JyuMrv_JunkTake_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/JunkPut/JyuMrv_JunkPut_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/PotTake/JyuMrv_PotTake_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/PotPut/JyuMrv_PotPut_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/Fishing/JyuMrv_Fishing_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/FishingVari2/JyuMrv_FishingVari2_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/FishingVari3/JyuMrv_FishingVari3_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/RodTake/JyuMrv_RodTake_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/RodPut/JyuMrv_RodPut_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/LookUp/JyuMrv_LookUp_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/CampfireIgnition/JyuMrv_CampfireIgnition_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/CampfireExtinguishing/JyuMrv_CampfireExtinguishing_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/HoneyHunt/JyuMrv_HoneyHunt_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/_TalkFSM/HoneyHunt/HoneyHunt_JyuMrv_Talk.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/HoneyHuntVari2/JyuMrv_HoneyHuntVari2_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/_TalkFSM/HoneyHunt/HoneyHunt_JyuMrv_Vari2_Talk.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/HoneyEat/JyuMrv_HoneyEat_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/_TalkFSM/HoneyEat/HoneyEat_JyuMrv_Talk.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/Kushiyaki/JyuMrv_Kushiyaki_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/_TalkFSM/Kushiyaki/Kushiyaki_JyuMrv_Talk.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/Dance/JyuMrv_Dance_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/_TalkFSM/Dance/Dance_JyuMrv_Talk.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/Sofa/JyuMrv_Sofa_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/_TalkFSM/Sofa/Sofa_JyuMrv_Talk.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/VictoryDance/JyuMrv_VictoryDance_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/ViewBonfire/JyuMrv_ViewBonfire_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/EnjoySit/JyuMrv_EnjoySit_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/PtRideSecondary/JyuMrv_PtRideSecondary_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/PtIdleSecondary/JyuMrv_PtIdleSecondary_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/PtRideTail/JyuMrv_PtRideTail_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/PtIdleTail/JyuMrv_PtIdleTail_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/PtDismountPorter/JyuMrv_PtDismountPorter_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/Threat/JyuMrv_Threat_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/DurianTake/JyuMrv_DurianTake_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/DurianPut/JyuMrv_DurianPut_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/RubbleTake/JyuMrv_RubbleTake_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/RubblePut/JyuMrv_RubblePut_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/TurnPl/JyuMrv_TurnPl_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/Grill/JyuMrv_Grill_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/_TalkFSM/Grill/Grill_JyuMrv_Talk.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/BedSet/JyuMrv_BedSet_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/FishHunt/JyuMrv_FishHunt_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/FishHuntVari2/JyuMrv_FishHuntVari2_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/FlowerSmell/JyuMrv_FlowerSmell_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/U14001Sleep/JyuMrv_U14001Sleep_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/IdleVari2/JyuMrv_IdleVari2_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/U14001Frenzy/JyuMrv_U14001Frenzy_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/Sumaki/JyuMrv_Sumaki_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/SumakiBailout/JyuMrv_SumakiBailout_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/SumakiBailoutVari2/JyuMrv_SumakiBailoutVari2_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/SumakiRescued/JyuMrv_SumakiRescued_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/U14001Sit/JyuMrv_U14001Sit_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/DropItem/JyuMrv_DropItem_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/FollowIdle/JyuMrv_FollowIdle_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/ShelterIdle/JyuMrv_ShelterIdle_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/FishingVari4/JyuMrv_FishingVari4_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/Ukiwa/JyuMrv_Ukiwa_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/ViewingFireworks/JyuMrv_ViewingFireworks_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/FireDance/JyuMrv_FireDance_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/FlowerSmellVari2/JyuMrv_FlowerSmellVari2_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/LieVari2/JyuMrv_LieVari2_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/StorySleep/JyuMrv_StorySleep_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/PtDozingSecondary/JyuMrv_PtDozingSecondary_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/DurianStickThreat/JyuMrv_DurianStickThreat_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/DurianStickVictorydance/JyuMrv_DurianStickVictorydance_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/DurianStickHappy/JyuMrv_DurianStickHappy_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/PtSleepingSecondary/JyuMrv_PtSleepingSecondary_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/ExcavationHpIdleLevel1/JyuMrv_ExcavationHpIdleLevel1_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/ExcavationHpIdleLevel2/JyuMrv_ExcavationHpIdleLevel2_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/ExcavationHpIdleLevel3/JyuMrv_ExcavationHpIdleLevel3_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/ExcavationHpIdleLevel4/JyuMrv_ExcavationHpIdleLevel4_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/ExcavationHpIdleLevel5/JyuMrv_ExcavationHpIdleLevel5_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/WaterJump/JyuMrv_WaterJump_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/ExcavationDepartBomb/JyuMrv_ExcavationDepartBomb_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/ExcavationDepartTackle/JyuMrv_ExcavationDepartTackle_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/ExcavationDepartStumble/JyuMrv_ExcavationDepartStumble_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/Mining/JyuMrv_Mining_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/DurianStickPeckLoopGround/JyuMrv_DurianStickPeckLoopGround_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/StoneTake/JyuMrv_StoneTake_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/StonePut/JyuMrv_StonePut_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/SitBench/JyuMrv_SitBench_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/StuckRock/JyuMrv_StuckRock_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/BuruburuDry/JyuMrv_BuruburuDry_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/ExcavationArrivalFailed/JyuMrv_ExcavationArrivalFailed_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/ExcavationArrivalNormal/JyuMrv_ExcavationArrivalNormal_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/ExcavationArrivalNormalVari/JyuMrv_ExcavationArrivalNormalVari_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/ExcavationArrivalSpecial/JyuMrv_ExcavationArrivalSpecial_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/ExcavationArrivalSpecialVari/JyuMrv_ExcavationArrivalSpecialVari_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/ReactionSuprised/JyuMrv_ReactionSuprised_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/ExcavationContact/JyuMrv_ExcavationContact_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/_TalkFSM/ExcavationContact/JyuMrv_ExcavationContact_Talk.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/BuruburuWithrod/JyuMrv_BuruburuWithrod_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/DurianStickPeckLoopUpward/JyuMrv_DurianStickPeckLoopUpward_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/GatherReactionToEmpty/JyuMrv_GatherReactionToEmpty_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/GatherReactionToFull/JyuMrv_GatherReactionToFull_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/WorryLookUp/JyuMrv_WorryLookUp_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/LobbyReplaceIdle/JyuMrv_LobbyReplaceIdle_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/LobbyReplaceRecitalBefore/JyuMrv_LobbyReplaceRecitalBefore_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/LobbyReplaceRecital/JyuMrv_LobbyReplaceRecital_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/U12016Idle/JyuMrv_U12016Idle_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/PtIdleTailUberKizunaevent/JyuMrv_PtIdleTailUberKizunaevent_Action.fsmv2"
+  ],
+  "children": [
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/BasicIdle/JyuMrv_BasicIdle_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/CautionIdle/JyuMrv_CautionIdle_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/Turn/JyuMrv_BasicTurn_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/BasicMove/JyuMrv_BasicMove_MotionPack.user"
+    },
+    {
+      "hash": 1974609106,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/_VariousData/ReachParam/JyuAru_BasicMove_ReachParam.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/BasicRun/JyuMrv_BasicRun_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/AvoidMove/JyuMrv_AvoidMove_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/BumpedMove/JyuMrv_BumpedMove_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/PanicMove/JyuMrv_PanicMove_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/CheckLuggage/JyuMrv_CheckLuggage_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/Sit/JyuMrv_Sit_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/SitCombi/JyuMrv_SitCombi_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/Lie/JyuMrv_Lie_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/BedJump/JyuMrv_BedJump_MotionPack.user"
+    },
+    {
+      "hash": 2488927324,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/_VariousData/ActionEffectData/JyuMrv_BedJump.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/DurianStickTake/JyuMrv_DurianStickTake_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/DurianStickPut/JyuMrv_DurianStickPut_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/DurianStickPeck/JyuMrv_DurianStickPeck_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/DurianStickPeckVari2/JyuMrv_DurianStickPeckVari2_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/Gasagoso/JyuMrv_Gasagoso_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/JunkTake/JyuMrv_JunkTake_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/JunkPut/JyuMrv_JunkPut_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/PotTake/JyuMrv_PotTake_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/PotPut/JyuMrv_PotPut_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/Fishing/JyuMrv_Fishing_MotionPack.user"
+    },
+    {
+      "hash": 2488927324,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/_VariousData/ActionEffectData/JyuMrv_Fishing.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/FishingVari2/JyuMrv_FishingVari2_MotionPack.user"
+    },
+    {
+      "hash": 2488927324,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/_VariousData/ActionEffectData/JyuMrv_Fishing_Vari2.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/FishingVari3/JyuMrv_FishingVari3_MotionPack.user"
+    },
+    {
+      "hash": 2488927324,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/_VariousData/ActionEffectData/JyuMrv_Fishing_Vari3.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/RodTake/JyuMrv_RodTake_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/RodPut/JyuMrv_RodPut_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/LookUp/JyuMrv_LookUp_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/CampfireIgnition/JyuMrv_CampfireIgnition_MotionPack.user"
+    },
+    {
+      "hash": 2488927324,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/_VariousData/ActionEffectData/JyuMrv_CampfireIgnition.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/CampfireExtinguishing/JyuMrv_CampfireExtinguishing_MotionPack.user"
+    },
+    {
+      "hash": 2488927324,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/_VariousData/ActionEffectData/JyuMrv_CampfireExtinguishing.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/HoneyHunt/JyuMrv_HoneyHunt_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/HoneyHuntVari2/JyuMrv_HoneyHuntVari2_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/HoneyEat/JyuMrv_HoneyEat_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/Kushiyaki/JyuMrv_Kushiyaki_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/Dance/JyuMrv_Dance_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/Sofa/JyuMrv_Sofa_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/VictoryDance/JyuMrv_VictoryDance_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/ViewBonfire/JyuMrv_ViewBonfire_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/EnjoySit/JyuMrv_EnjoySit_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/PtRideSecondary/JyuMrv_PtRideSecondary_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/PtIdleSecondary/JyuMrv_PtIdleSecondary_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/PtRideTail/JyuMrv_PtRideTail_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/PtIdleTail/JyuMrv_PtIdleTail_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/PtDismountPorter/JyuMrv_PtDismountPorter_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/Threat/JyuMrv_Threat_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/DurianTake/JyuMrv_DurianTake_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/DurianPut/JyuMrv_DurianPut_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/RubbleTake/JyuMrv_RubbleTake_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/RubblePut/JyuMrv_RubblePut_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/TurnPl/JyuMrv_TurnPl_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/Grill/JyuMrv_Grill_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/BedSet/JyuMrv_BedSet_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/FishHunt/JyuMrv_FishHunt_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/FishHuntVari2/JyuMrv_FishHuntVari2_MotionPack.user"
+    },
+    {
+      "hash": 2488927324,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/_VariousData/ActionEffectData/JyuMrv_FishHunt_Vari2.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/FlowerSmell/JyuMrv_FlowerSmell_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/U14001Sleep/JyuMrv_U14001Sleep_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/IdleVari2/JyuMrv_IdleVari2_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/U14001Frenzy/JyuMrv_U14001Frenzy_MotionPack.user"
+    },
+    {
+      "hash": 2488927324,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/_VariousData/ActionEffectData/JyuMrv_U14001Frenzy.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/Sumaki/JyuMrv_Sumaki_MotionPack.user"
+    },
+    {
+      "hash": 2488927324,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/_VariousData/ActionEffectData/JyuMrv_Sumaki.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/SumakiBailout/JyuMrv_SumakiBailout_MotionPack.user"
+    },
+    {
+      "hash": 2488927324,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/_VariousData/ActionEffectData/JyuMrv_SumakiBailout.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/SumakiBailoutVari2/JyuMrv_SumakiBailoutVari2_MotionPack.user"
+    },
+    {
+      "hash": 2488927324,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/_VariousData/ActionEffectData/JyuMrv_SumakiBailoutVari2.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/SumakiRescued/JyuMrv_SumakiRescued_MotionPack.user"
+    },
+    {
+      "hash": 2488927324,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/_VariousData/ActionEffectData/JyuMrv_SumakiRescued.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/U14001Sit/JyuMrv_U14001Sit_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/DropItem/JyuMrv_DropItem_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/FollowIdle/JyuMrv_FollowIdle_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/ShelterIdle/JyuMrv_ShelterIdle_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/FishingVari4/JyuMrv_FishingVari4_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/Ukiwa/JyuMrv_Ukiwa_MotionPack.user"
+    },
+    {
+      "hash": 2488927324,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/_VariousData/ActionEffectData/JyuMrv_Ukiwa.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/ViewingFireworks/JyuMrv_ViewingFireworks_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/FireDance/JyuMrv_FireDance_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/FlowerSmellVari2/JyuMrv_FlowerSmellVari2_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/LieVari2/JyuMrv_LieVari2_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/StorySleep/JyuMrv_StorySleep_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/PtDozingSecondary/JyuMrv_PtDozingSecondary_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/DurianStickThreat/JyuMrv_DurianStickThreat_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/DurianStickVictorydance/JyuMrv_DurianStickVictorydance_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/DurianStickHappy/JyuMrv_DurianStickHappy_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/PtSleepingSecondary/JyuMrv_PtSleepingSecondary_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/ExcavationHpIdleLevel1/JyuMrv_ExcavationHpIdleLevel1_MotionPack.user"
+    },
+    {
+      "hash": 2488927324,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/_VariousData/ActionEffectData/JyuMrv_DisableCulling.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/ExcavationHpIdleLevel2/JyuMrv_ExcavationHpIdleLevel2_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/ExcavationHpIdleLevel3/JyuMrv_ExcavationHpIdleLevel3_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/ExcavationHpIdleLevel4/JyuMrv_ExcavationHpIdleLevel4_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/ExcavationHpIdleLevel5/JyuMrv_ExcavationHpIdleLevel5_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/WaterJump/JyuMrv_WaterJump_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/ExcavationDepartBomb/JyuMrv_ExcavationDepartBomb_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/ExcavationDepartTackle/JyuMrv_ExcavationDepartTackle_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/ExcavationDepartStumble/JyuMrv_ExcavationDepartStumble_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/Mining/JyuMrv_Mining_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/DurianStickPeckLoopGround/JyuMrv_DurianStickPeckLoopGround_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/StoneTake/JyuMrv_StoneTake_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/StonePut/JyuMrv_StonePut_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/SitBench/JyuMrv_SitBench_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/StuckRock/JyuMrv_StuckRock_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/BuruburuDry/JyuMrv_BuruburuDry_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/ExcavationArrivalFailed/JyuMrv_ExcavationArrivalFailed_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/ExcavationArrivalNormal/JyuMrv_ExcavationArrivalNormal_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/ExcavationArrivalNormalVari/JyuMrv_ExcavationArrivalNormalVari_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/ExcavationArrivalSpecial/JyuMrv_ExcavationArrivalSpecial_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/ExcavationArrivalSpecialVari/JyuMrv_ExcavationArrivalSpecialVari_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/ReactionSuprised/JyuMrv_ReactionSuprised_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/ExcavationContact/JyuMrv_ExcavationContact_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/BuruburuWithrod/JyuMrv_BuruburuWithrod_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/DurianStickPeckLoopUpward/JyuMrv_DurianStickPeckLoopUpward_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/GatherReactionToEmpty/JyuMrv_GatherReactionToEmpty_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/GatherReactionToFull/JyuMrv_GatherReactionToFull_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/WorryLookUp/JyuMrv_WorryLookUp_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/LobbyReplaceIdle/JyuMrv_LobbyReplaceIdle_MotionPack.user"
+    },
+    {
+      "hash": 2488927324,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/_VariousData/ActionEffectData/JyuMrv_LobbyReplace.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/LobbyReplaceRecitalBefore/JyuMrv_LobbyReplaceRecitalBefore_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/LobbyReplaceRecital/JyuMrv_LobbyReplaceRecital_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/U12016Idle/JyuMrv_U12016Idle_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/PtIdleTailUberKizunaevent/JyuMrv_PtIdleTailUberKizunaevent_MotionPack.user"
+    },
+    {
+      "hash": 1959574914,
+      "name": "GameDesign/NPC/EnumMaker/NpcFsmLikeAction_Jyujin_Mrv.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_DataList": [
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/BasicIdle/JyuMrv_BasicIdle_Action.fsmv2",
+          "_TalkFsm": "GameDesign/NPC/Data/FsmLikeAction/_TalkFSM/Idle/Idle_Jyu_Talk.fsmv2",
+          "_MotionPack": {
+            "index": 1,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/BasicIdle/JyuMrv_BasicIdle_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": false,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": true,
+          "_AccessoryTypes": [
+            65535,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "IDLE",
+          "_ActionAttr": "IDLE|MRV_CAN_TRANSITION_THREAT",
+          "_LookAtAdjustType": "ALL"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/CautionIdle/JyuMrv_CautionIdle_Action.fsmv2",
+          "_TalkFsm": "",
+          "_MotionPack": {
+            "index": 6,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/CautionIdle/JyuMrv_CautionIdle_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": true,
+          "_AccessoryTypes": [
+            65535,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "IDLE",
+          "_ActionAttr": "MRV_CAN_TRANSITION_THREAT",
+          "_LookAtAdjustType": "ALL"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/Turn/JyuMrv_BasicTurn_Action.fsmv2",
+          "_TalkFsm": "",
+          "_MotionPack": {
+            "index": 9,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/Turn/JyuMrv_BasicTurn_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": false,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": false,
+          "_PlayStartMotion_Of_NextMoveAction": false,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": true,
+          "_AccessoryTypes": [
+            65535,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "IDLE",
+          "_ActionAttr": "TURN",
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/BasicMove/JyuMrv_BasicMove_Action.fsmv2",
+          "_TalkFsm": "GameDesign/NPC/Data/FsmLikeAction/_TalkFSM/Move/Move_Jyu_Talk.fsmv2",
+          "_MotionPack": {
+            "index": 13,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/BasicMove/JyuMrv_BasicMove_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": false,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": false,
+          "_PlayStartMotion_Of_NextMoveAction": false,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": true,
+          "_SelectedAccessory": true,
+          "_AccessoryTypes": [
+            65535,
+            65535,
+            65535
+          ],
+          "_ReachParam": {
+            "index": 14,
+            "type": "app.user_data.NpcReachCurveParam",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/_VariousData/ReachParam/JyuAru_BasicMove_ReachParam.user"
+          },
+          "_RetargetApplyType": "MOVE",
+          "_ActionAttr": "MOVE|WALK|MRV_CAN_TRANSITION_THREAT",
+          "_LookAtAdjustType": "ALL"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/BasicRun/JyuMrv_BasicRun_Action.fsmv2",
+          "_TalkFsm": "GameDesign/NPC/Data/FsmLikeAction/_TalkFSM/Run/Run_Jyu_Talk.fsmv2",
+          "_MotionPack": {
+            "index": 18,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/BasicRun/JyuMrv_BasicRun_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": false,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": false,
+          "_PlayStartMotion_Of_NextMoveAction": false,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": true,
+          "_SelectedAccessory": true,
+          "_AccessoryTypes": [
+            65535,
+            65535,
+            65535
+          ],
+          "_ReachParam": {
+            "index": 14,
+            "type": "app.user_data.NpcReachCurveParam",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/_VariousData/ReachParam/JyuAru_BasicMove_ReachParam.user"
+          },
+          "_RetargetApplyType": "MOVE",
+          "_ActionAttr": "MOVE|RUN",
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/AvoidMove/JyuMrv_AvoidMove_Action.fsmv2",
+          "_TalkFsm": "GameDesign/NPC/Data/FsmLikeAction/_TalkFSM/AvoidMove/AvoidMove_Jyu_Talk.fsmv2",
+          "_MotionPack": {
+            "index": 21,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/AvoidMove/JyuMrv_AvoidMove_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": false,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": false,
+          "_PlayStartMotion_Of_NextMoveAction": false,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": true,
+          "_SelectedAccessory": true,
+          "_AccessoryTypes": [
+            65535,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": "WALK|AVOID",
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/BumpedMove/JyuMrv_BumpedMove_Action.fsmv2",
+          "_TalkFsm": "GameDesign/NPC/Data/FsmLikeAction/_TalkFSM/AvoidMove/AvoidMove_Jyu_Talk.fsmv2",
+          "_MotionPack": {
+            "index": 25,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/BumpedMove/JyuMrv_BumpedMove_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": false,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": false,
+          "_PlayStartMotion_Of_NextMoveAction": false,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": true,
+          "_SelectedAccessory": true,
+          "_AccessoryTypes": [
+            65535,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": "WALK|AVOID",
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/PanicMove/JyuMrv_PanicMove_Action.fsmv2",
+          "_TalkFsm": "GameDesign/NPC/Data/FsmLikeAction/_TalkFSM/Move/Move_Jyu_Talk.fsmv2",
+          "_MotionPack": {
+            "index": 27,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/PanicMove/JyuMrv_PanicMove_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": false,
+          "_PlayStartMotion_Of_NextMoveAction": false,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": true,
+          "_SelectedAccessory": true,
+          "_AccessoryTypes": [
+            65535,
+            65535,
+            65535
+          ],
+          "_ReachParam": {
+            "index": 14,
+            "type": "app.user_data.NpcReachCurveParam",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/_VariousData/ReachParam/JyuAru_BasicMove_ReachParam.user"
+          },
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": "MOVE",
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/CheckLuggage/JyuMrv_CheckLuggage_Action.fsmv2",
+          "_TalkFsm": "GameDesign/NPC/Data/FsmLikeAction/_TalkFSM/Idle/Idle_Jyu_Talk.fsmv2",
+          "_MotionPack": {
+            "index": 30,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/CheckLuggage/JyuMrv_CheckLuggage_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": true,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            65535,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": "MRV_CAN_TRANSITION_THREAT",
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/Sit/JyuMrv_Sit_Action.fsmv2",
+          "_TalkFsm": "GameDesign/NPC/Data/FsmLikeAction/_TalkFSM/SitGround/SitGround_JyuMrv_Talk.fsmv2",
+          "_MotionPack": {
+            "index": 32,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/Sit/JyuMrv_Sit_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": true,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            65535,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "IDLE_vari1",
+          "_ActionAttr": "BENCH",
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/SitCombi/JyuMrv_SitCombi_Action.fsmv2",
+          "_TalkFsm": "GameDesign/NPC/Data/FsmLikeAction/_TalkFSM/SitGround/SitGround_JyuMrv_Talk.fsmv2",
+          "_MotionPack": {
+            "index": 36,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/SitCombi/JyuMrv_SitCombi_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": true,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            65535,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": "BENCH",
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/Lie/JyuMrv_Lie_Action.fsmv2",
+          "_TalkFsm": "",
+          "_MotionPack": {
+            "index": 38,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/Lie/JyuMrv_Lie_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": true,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": true,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            65535,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/BedJump/JyuMrv_BedJump_Action.fsmv2",
+          "_TalkFsm": "",
+          "_MotionPack": {
+            "index": 41,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/BedJump/JyuMrv_BedJump_MotionPack.user"
+          },
+          "_ActionEffectData": {
+            "index": 42,
+            "type": "app.user_data.NpcFsmLikeActionEffectData",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/_VariousData/ActionEffectData/JyuMrv_BedJump.user"
+          },
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": true,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            65535,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/DurianStickTake/JyuMrv_DurianStickTake_Action.fsmv2",
+          "_TalkFsm": "GameDesign/NPC/Data/FsmLikeAction/_TalkFSM/Idle/Idle_Jyu_Talk.fsmv2",
+          "_MotionPack": {
+            "index": 44,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/DurianStickTake/JyuMrv_DurianStickTake_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            65535,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/DurianStickPut/JyuMrv_DurianStickPut_Action.fsmv2",
+          "_TalkFsm": "GameDesign/NPC/Data/FsmLikeAction/_TalkFSM/Idle/Idle_Jyu_Talk.fsmv2",
+          "_MotionPack": {
+            "index": 46,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/DurianStickPut/JyuMrv_DurianStickPut_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            65535,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/DurianStickPeck/JyuMrv_DurianStickPeck_Action.fsmv2",
+          "_TalkFsm": "GameDesign/NPC/Data/FsmLikeAction/_TalkFSM/Idle/Idle_Jyu_Talk.fsmv2",
+          "_MotionPack": {
+            "index": 48,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/DurianStickPeck/JyuMrv_DurianStickPeck_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            -1999486208,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/DurianStickPeckVari2/JyuMrv_DurianStickPeckVari2_Action.fsmv2",
+          "_TalkFsm": "GameDesign/NPC/Data/FsmLikeAction/_TalkFSM/Idle/Idle_Jyu_Talk.fsmv2",
+          "_MotionPack": {
+            "index": 50,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/DurianStickPeckVari2/JyuMrv_DurianStickPeckVari2_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            -1999486208,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/Gasagoso/JyuMrv_Gasagoso_Action.fsmv2",
+          "_TalkFsm": "GameDesign/NPC/Data/FsmLikeAction/_TalkFSM/Idle/Idle_Jyu_Talk.fsmv2",
+          "_MotionPack": {
+            "index": 52,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/Gasagoso/JyuMrv_Gasagoso_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": true,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": true,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            65535,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": "MRV_CAN_TRANSITION_THREAT",
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/JunkTake/JyuMrv_JunkTake_Action.fsmv2",
+          "_TalkFsm": "GameDesign/NPC/Data/FsmLikeAction/_TalkFSM/Idle/Idle_Jyu_Talk.fsmv2",
+          "_MotionPack": {
+            "index": 54,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/JunkTake/JyuMrv_JunkTake_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            1491857536,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/JunkPut/JyuMrv_JunkPut_Action.fsmv2",
+          "_TalkFsm": "GameDesign/NPC/Data/FsmLikeAction/_TalkFSM/Idle/Idle_Jyu_Talk.fsmv2",
+          "_MotionPack": {
+            "index": 56,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/JunkPut/JyuMrv_JunkPut_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            1491857536,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/PotTake/JyuMrv_PotTake_Action.fsmv2",
+          "_TalkFsm": "GameDesign/NPC/Data/FsmLikeAction/_TalkFSM/Idle/Idle_Jyu_Talk.fsmv2",
+          "_MotionPack": {
+            "index": 58,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/PotTake/JyuMrv_PotTake_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            -1163219712,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/PotPut/JyuMrv_PotPut_Action.fsmv2",
+          "_TalkFsm": "GameDesign/NPC/Data/FsmLikeAction/_TalkFSM/Idle/Idle_Jyu_Talk.fsmv2",
+          "_MotionPack": {
+            "index": 60,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/PotPut/JyuMrv_PotPut_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            -1163219712,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/Fishing/JyuMrv_Fishing_Action.fsmv2",
+          "_TalkFsm": "GameDesign/NPC/Data/FsmLikeAction/_TalkFSM/Idle/Idle_Jyu_Talk.fsmv2",
+          "_MotionPack": {
+            "index": 62,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/Fishing/JyuMrv_Fishing_MotionPack.user"
+          },
+          "_ActionEffectData": {
+            "index": 63,
+            "type": "app.user_data.NpcFsmLikeActionEffectData",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/_VariousData/ActionEffectData/JyuMrv_Fishing.user"
+          },
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": true,
+          "_IsDiffTalkStance": true,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            822385920,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/FishingVari2/JyuMrv_FishingVari2_Action.fsmv2",
+          "_TalkFsm": "GameDesign/NPC/Data/FsmLikeAction/_TalkFSM/Idle/Idle_Jyu_Talk.fsmv2",
+          "_MotionPack": {
+            "index": 65,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/FishingVari2/JyuMrv_FishingVari2_MotionPack.user"
+          },
+          "_ActionEffectData": {
+            "index": 66,
+            "type": "app.user_data.NpcFsmLikeActionEffectData",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/_VariousData/ActionEffectData/JyuMrv_Fishing_Vari2.user"
+          },
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": true,
+          "_IsDiffTalkStance": true,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            822385920,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/FishingVari3/JyuMrv_FishingVari3_Action.fsmv2",
+          "_TalkFsm": "GameDesign/NPC/Data/FsmLikeAction/_TalkFSM/Idle/Idle_Jyu_Talk.fsmv2",
+          "_MotionPack": {
+            "index": 68,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/FishingVari3/JyuMrv_FishingVari3_MotionPack.user"
+          },
+          "_ActionEffectData": {
+            "index": 69,
+            "type": "app.user_data.NpcFsmLikeActionEffectData",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/_VariousData/ActionEffectData/JyuMrv_Fishing_Vari3.user"
+          },
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": true,
+          "_IsDiffTalkStance": true,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            822385920,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/RodTake/JyuMrv_RodTake_Action.fsmv2",
+          "_TalkFsm": "GameDesign/NPC/Data/FsmLikeAction/_TalkFSM/Idle/Idle_Jyu_Talk.fsmv2",
+          "_MotionPack": {
+            "index": 71,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/RodTake/JyuMrv_RodTake_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            822385920,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/RodPut/JyuMrv_RodPut_Action.fsmv2",
+          "_TalkFsm": "GameDesign/NPC/Data/FsmLikeAction/_TalkFSM/Idle/Idle_Jyu_Talk.fsmv2",
+          "_MotionPack": {
+            "index": 73,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/RodPut/JyuMrv_RodPut_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            822385920,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/LookUp/JyuMrv_LookUp_Action.fsmv2",
+          "_TalkFsm": "GameDesign/NPC/Data/FsmLikeAction/_TalkFSM/Idle/Idle_Jyu_Talk.fsmv2",
+          "_MotionPack": {
+            "index": 75,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/LookUp/JyuMrv_LookUp_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": true,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            65535,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/CampfireIgnition/JyuMrv_CampfireIgnition_Action.fsmv2",
+          "_TalkFsm": "GameDesign/NPC/Data/FsmLikeAction/_TalkFSM/Idle/Idle_Jyu_Talk.fsmv2",
+          "_MotionPack": {
+            "index": 77,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/CampfireIgnition/JyuMrv_CampfireIgnition_MotionPack.user"
+          },
+          "_ActionEffectData": {
+            "index": 78,
+            "type": "app.user_data.NpcFsmLikeActionEffectData",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/_VariousData/ActionEffectData/JyuMrv_CampfireIgnition.user"
+          },
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            65535,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/CampfireExtinguishing/JyuMrv_CampfireExtinguishing_Action.fsmv2",
+          "_TalkFsm": "GameDesign/NPC/Data/FsmLikeAction/_TalkFSM/Idle/Idle_Jyu_Talk.fsmv2",
+          "_MotionPack": {
+            "index": 80,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/CampfireExtinguishing/JyuMrv_CampfireExtinguishing_MotionPack.user"
+          },
+          "_ActionEffectData": {
+            "index": 81,
+            "type": "app.user_data.NpcFsmLikeActionEffectData",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/_VariousData/ActionEffectData/JyuMrv_CampfireExtinguishing.user"
+          },
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            65535,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/HoneyHunt/JyuMrv_HoneyHunt_Action.fsmv2",
+          "_TalkFsm": "GameDesign/NPC/Data/FsmLikeAction/_TalkFSM/HoneyHunt/HoneyHunt_JyuMrv_Talk.fsmv2",
+          "_MotionPack": {
+            "index": 83,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/HoneyHunt/JyuMrv_HoneyHunt_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": true,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            -1163219712,
+            -1999486208,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/HoneyHuntVari2/JyuMrv_HoneyHuntVari2_Action.fsmv2",
+          "_TalkFsm": "GameDesign/NPC/Data/FsmLikeAction/_TalkFSM/HoneyHunt/HoneyHunt_JyuMrv_Vari2_Talk.fsmv2",
+          "_MotionPack": {
+            "index": 85,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/HoneyHuntVari2/JyuMrv_HoneyHuntVari2_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": true,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            -1163219712,
+            -1999486208,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/HoneyEat/JyuMrv_HoneyEat_Action.fsmv2",
+          "_TalkFsm": "GameDesign/NPC/Data/FsmLikeAction/_TalkFSM/HoneyEat/HoneyEat_JyuMrv_Talk.fsmv2",
+          "_MotionPack": {
+            "index": 87,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/HoneyEat/JyuMrv_HoneyEat_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": true,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            -955486272,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/Kushiyaki/JyuMrv_Kushiyaki_Action.fsmv2",
+          "_TalkFsm": "GameDesign/NPC/Data/FsmLikeAction/_TalkFSM/Kushiyaki/Kushiyaki_JyuMrv_Talk.fsmv2",
+          "_MotionPack": {
+            "index": 89,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/Kushiyaki/JyuMrv_Kushiyaki_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": true,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": true,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            1255276288,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/Dance/JyuMrv_Dance_Action.fsmv2",
+          "_TalkFsm": "GameDesign/NPC/Data/FsmLikeAction/_TalkFSM/Dance/Dance_JyuMrv_Talk.fsmv2",
+          "_MotionPack": {
+            "index": 91,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/Dance/JyuMrv_Dance_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": true,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            65535,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/Sofa/JyuMrv_Sofa_Action.fsmv2",
+          "_TalkFsm": "GameDesign/NPC/Data/FsmLikeAction/_TalkFSM/Sofa/Sofa_JyuMrv_Talk.fsmv2",
+          "_MotionPack": {
+            "index": 93,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/Sofa/JyuMrv_Sofa_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": true,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": true,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            65535,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/VictoryDance/JyuMrv_VictoryDance_Action.fsmv2",
+          "_TalkFsm": "GameDesign/NPC/Data/FsmLikeAction/_TalkFSM/Idle/Idle_Jyu_Talk.fsmv2",
+          "_MotionPack": {
+            "index": 95,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/VictoryDance/JyuMrv_VictoryDance_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": true,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": true,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            65535,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/ViewBonfire/JyuMrv_ViewBonfire_Action.fsmv2",
+          "_TalkFsm": "",
+          "_MotionPack": {
+            "index": 97,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/ViewBonfire/JyuMrv_ViewBonfire_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": true,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            65535,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/EnjoySit/JyuMrv_EnjoySit_Action.fsmv2",
+          "_TalkFsm": "GameDesign/NPC/Data/FsmLikeAction/_TalkFSM/SitGround/SitGround_JyuMrv_Talk.fsmv2",
+          "_MotionPack": {
+            "index": 99,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/EnjoySit/JyuMrv_EnjoySit_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": true,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            65535,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/PtRideSecondary/JyuMrv_PtRideSecondary_Action.fsmv2",
+          "_TalkFsm": "",
+          "_MotionPack": {
+            "index": 101,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/PtRideSecondary/JyuMrv_PtRideSecondary_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": false,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            65535,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/PtIdleSecondary/JyuMrv_PtIdleSecondary_Action.fsmv2",
+          "_TalkFsm": "",
+          "_MotionPack": {
+            "index": 103,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/PtIdleSecondary/JyuMrv_PtIdleSecondary_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": false,
+          "_PlayStartMotion_Of_NextMoveAction": false,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            65535,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/PtRideTail/JyuMrv_PtRideTail_Action.fsmv2",
+          "_TalkFsm": "",
+          "_MotionPack": {
+            "index": 105,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/PtRideTail/JyuMrv_PtRideTail_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": false,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            65535,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/PtIdleTail/JyuMrv_PtIdleTail_Action.fsmv2",
+          "_TalkFsm": "",
+          "_MotionPack": {
+            "index": 107,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/PtIdleTail/JyuMrv_PtIdleTail_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": false,
+          "_PlayStartMotion_Of_NextMoveAction": false,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            65535,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/PtDismountPorter/JyuMrv_PtDismountPorter_Action.fsmv2",
+          "_TalkFsm": "",
+          "_MotionPack": {
+            "index": 109,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/PtDismountPorter/JyuMrv_PtDismountPorter_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": false,
+          "_PlayStartMotion_Of_NextMoveAction": false,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            65535,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/Threat/JyuMrv_Threat_Action.fsmv2",
+          "_TalkFsm": "",
+          "_MotionPack": {
+            "index": 111,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/Threat/JyuMrv_Threat_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": true,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            65535,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "ALL"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/DurianTake/JyuMrv_DurianTake_Action.fsmv2",
+          "_TalkFsm": "GameDesign/NPC/Data/FsmLikeAction/_TalkFSM/Idle/Idle_Jyu_Talk.fsmv2",
+          "_MotionPack": {
+            "index": 113,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/DurianTake/JyuMrv_DurianTake_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            1513790080,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/DurianPut/JyuMrv_DurianPut_Action.fsmv2",
+          "_TalkFsm": "GameDesign/NPC/Data/FsmLikeAction/_TalkFSM/Idle/Idle_Jyu_Talk.fsmv2",
+          "_MotionPack": {
+            "index": 115,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/DurianPut/JyuMrv_DurianPut_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            1513790080,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/RubbleTake/JyuMrv_RubbleTake_Action.fsmv2",
+          "_TalkFsm": "GameDesign/NPC/Data/FsmLikeAction/_TalkFSM/Idle/Idle_Jyu_Talk.fsmv2",
+          "_MotionPack": {
+            "index": 117,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/RubbleTake/JyuMrv_RubbleTake_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            -2099866368,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/RubblePut/JyuMrv_RubblePut_Action.fsmv2",
+          "_TalkFsm": "GameDesign/NPC/Data/FsmLikeAction/_TalkFSM/Idle/Idle_Jyu_Talk.fsmv2",
+          "_MotionPack": {
+            "index": 119,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/RubblePut/JyuMrv_RubblePut_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            -2099866368,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/TurnPl/JyuMrv_TurnPl_Action.fsmv2",
+          "_TalkFsm": "",
+          "_MotionPack": {
+            "index": 121,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/TurnPl/JyuMrv_TurnPl_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            65535,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/Grill/JyuMrv_Grill_Action.fsmv2",
+          "_TalkFsm": "GameDesign/NPC/Data/FsmLikeAction/_TalkFSM/Grill/Grill_JyuMrv_Talk.fsmv2",
+          "_MotionPack": {
+            "index": 123,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/Grill/JyuMrv_Grill_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": false,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            233496592,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "IDLE",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "ALL"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/BedSet/JyuMrv_BedSet_Action.fsmv2",
+          "_TalkFsm": "",
+          "_MotionPack": {
+            "index": 125,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/BedSet/JyuMrv_BedSet_MotionPack.user"
+          },
+          "_ActionEffectData": {
+            "index": 42,
+            "type": "app.user_data.NpcFsmLikeActionEffectData",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/_VariousData/ActionEffectData/JyuMrv_BedJump.user"
+          },
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            95856640,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/FishHunt/JyuMrv_FishHunt_Action.fsmv2",
+          "_TalkFsm": "GameDesign/NPC/Data/FsmLikeAction/_TalkFSM/Idle/Idle_Jyu_Talk.fsmv2",
+          "_MotionPack": {
+            "index": 127,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/FishHunt/JyuMrv_FishHunt_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": true,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            65535,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/FishHuntVari2/JyuMrv_FishHuntVari2_Action.fsmv2",
+          "_TalkFsm": "GameDesign/NPC/Data/FsmLikeAction/_TalkFSM/Idle/Idle_Jyu_Talk.fsmv2",
+          "_MotionPack": {
+            "index": 129,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/FishHuntVari2/JyuMrv_FishHuntVari2_MotionPack.user"
+          },
+          "_ActionEffectData": {
+            "index": 130,
+            "type": "app.user_data.NpcFsmLikeActionEffectData",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/_VariousData/ActionEffectData/JyuMrv_FishHunt_Vari2.user"
+          },
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": true,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            1288908544,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/FlowerSmell/JyuMrv_FlowerSmell_Action.fsmv2",
+          "_TalkFsm": "GameDesign/NPC/Data/FsmLikeAction/_TalkFSM/Idle/Idle_Jyu_Talk.fsmv2",
+          "_MotionPack": {
+            "index": 132,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/FlowerSmell/JyuMrv_FlowerSmell_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": true,
+          "_IsDiffTalkStance": true,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": true,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            203840016,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/U14001Sleep/JyuMrv_U14001Sleep_Action.fsmv2",
+          "_TalkFsm": "",
+          "_MotionPack": {
+            "index": 134,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/U14001Sleep/JyuMrv_U14001Sleep_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": true,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": true,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            65535,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": "SLEEP",
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/IdleVari2/JyuMrv_IdleVari2_Action.fsmv2",
+          "_TalkFsm": "GameDesign/NPC/Data/FsmLikeAction/_TalkFSM/Idle/Idle_Jyu_Talk.fsmv2",
+          "_MotionPack": {
+            "index": 137,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/IdleVari2/JyuMrv_IdleVari2_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": true,
+          "_AccessoryTypes": [
+            65535,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": "IDLE",
+          "_LookAtAdjustType": "ALL"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/U14001Frenzy/JyuMrv_U14001Frenzy_Action.fsmv2",
+          "_TalkFsm": "",
+          "_MotionPack": {
+            "index": 140,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/U14001Frenzy/JyuMrv_U14001Frenzy_MotionPack.user"
+          },
+          "_ActionEffectData": {
+            "index": 141,
+            "type": "app.user_data.NpcFsmLikeActionEffectData",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/_VariousData/ActionEffectData/JyuMrv_U14001Frenzy.user"
+          },
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": true,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            65535,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/Sumaki/JyuMrv_Sumaki_Action.fsmv2",
+          "_TalkFsm": "",
+          "_MotionPack": {
+            "index": 143,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/Sumaki/JyuMrv_Sumaki_MotionPack.user"
+          },
+          "_ActionEffectData": {
+            "index": 144,
+            "type": "app.user_data.NpcFsmLikeActionEffectData",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/_VariousData/ActionEffectData/JyuMrv_Sumaki.user"
+          },
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            65535,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/SumakiBailout/JyuMrv_SumakiBailout_Action.fsmv2",
+          "_TalkFsm": "",
+          "_MotionPack": {
+            "index": 146,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/SumakiBailout/JyuMrv_SumakiBailout_MotionPack.user"
+          },
+          "_ActionEffectData": {
+            "index": 147,
+            "type": "app.user_data.NpcFsmLikeActionEffectData",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/_VariousData/ActionEffectData/JyuMrv_SumakiBailout.user"
+          },
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            65535,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/SumakiBailoutVari2/JyuMrv_SumakiBailoutVari2_Action.fsmv2",
+          "_TalkFsm": "",
+          "_MotionPack": {
+            "index": 149,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/SumakiBailoutVari2/JyuMrv_SumakiBailoutVari2_MotionPack.user"
+          },
+          "_ActionEffectData": {
+            "index": 150,
+            "type": "app.user_data.NpcFsmLikeActionEffectData",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/_VariousData/ActionEffectData/JyuMrv_SumakiBailoutVari2.user"
+          },
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            65535,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/SumakiRescued/JyuMrv_SumakiRescued_Action.fsmv2",
+          "_TalkFsm": "",
+          "_MotionPack": {
+            "index": 152,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/SumakiRescued/JyuMrv_SumakiRescued_MotionPack.user"
+          },
+          "_ActionEffectData": {
+            "index": 153,
+            "type": "app.user_data.NpcFsmLikeActionEffectData",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/_VariousData/ActionEffectData/JyuMrv_SumakiRescued.user"
+          },
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            65535,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "ALL"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/U14001Sit/JyuMrv_U14001Sit_Action.fsmv2",
+          "_TalkFsm": "GameDesign/NPC/Data/FsmLikeAction/_TalkFSM/SitGround/SitGround_JyuMrv_Talk.fsmv2",
+          "_MotionPack": {
+            "index": 155,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/U14001Sit/JyuMrv_U14001Sit_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": true,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            65535,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/DropItem/JyuMrv_DropItem_Action.fsmv2",
+          "_TalkFsm": "",
+          "_MotionPack": {
+            "index": 157,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/DropItem/JyuMrv_DropItem_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": true,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            65535,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": "MRV_CAN_TRANSITION_THREAT",
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/FollowIdle/JyuMrv_FollowIdle_Action.fsmv2",
+          "_TalkFsm": "",
+          "_MotionPack": {
+            "index": 159,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/FollowIdle/JyuMrv_FollowIdle_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": false,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": true,
+          "_AccessoryTypes": [
+            65535,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "IDLE",
+          "_ActionAttr": "IDLE",
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/ShelterIdle/JyuMrv_ShelterIdle_Action.fsmv2",
+          "_TalkFsm": "",
+          "_MotionPack": {
+            "index": 161,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/ShelterIdle/JyuMrv_ShelterIdle_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            65535,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/FishingVari4/JyuMrv_FishingVari4_Action.fsmv2",
+          "_TalkFsm": "GameDesign/NPC/Data/FsmLikeAction/_TalkFSM/Idle/Idle_Jyu_Talk.fsmv2",
+          "_MotionPack": {
+            "index": 163,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/FishingVari4/JyuMrv_FishingVari4_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": true,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            822385920,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/Ukiwa/JyuMrv_Ukiwa_Action.fsmv2",
+          "_TalkFsm": "",
+          "_MotionPack": {
+            "index": 165,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/Ukiwa/JyuMrv_Ukiwa_MotionPack.user"
+          },
+          "_ActionEffectData": {
+            "index": 166,
+            "type": "app.user_data.NpcFsmLikeActionEffectData",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/_VariousData/ActionEffectData/JyuMrv_Ukiwa.user"
+          },
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": true,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            10076,
+            13632,
+            19009
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/ViewingFireworks/JyuMrv_ViewingFireworks_Action.fsmv2",
+          "_TalkFsm": "GameDesign/NPC/Data/FsmLikeAction/_TalkFSM/Idle/Idle_Jyu_Talk.fsmv2",
+          "_MotionPack": {
+            "index": 168,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/ViewingFireworks/JyuMrv_ViewingFireworks_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            65535,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/FireDance/JyuMrv_FireDance_Action.fsmv2",
+          "_TalkFsm": "",
+          "_MotionPack": {
+            "index": 170,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/FireDance/JyuMrv_FireDance_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": true,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            13312,
+            13312,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/FlowerSmellVari2/JyuMrv_FlowerSmellVari2_Action.fsmv2",
+          "_TalkFsm": "",
+          "_MotionPack": {
+            "index": 172,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/FlowerSmellVari2/JyuMrv_FlowerSmellVari2_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": true,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            11629,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/LieVari2/JyuMrv_LieVari2_Action.fsmv2",
+          "_TalkFsm": "",
+          "_MotionPack": {
+            "index": 174,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/LieVari2/JyuMrv_LieVari2_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": true,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            65535,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/StorySleep/JyuMrv_StorySleep_Action.fsmv2",
+          "_TalkFsm": "",
+          "_MotionPack": {
+            "index": 176,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/StorySleep/JyuMrv_StorySleep_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            65535,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/PtDozingSecondary/JyuMrv_PtDozingSecondary_Action.fsmv2",
+          "_TalkFsm": "",
+          "_MotionPack": {
+            "index": 178,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/PtDozingSecondary/JyuMrv_PtDozingSecondary_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            65535,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/DurianStickThreat/JyuMrv_DurianStickThreat_Action.fsmv2",
+          "_TalkFsm": "",
+          "_MotionPack": {
+            "index": 180,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/DurianStickThreat/JyuMrv_DurianStickThreat_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            -1999486208,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/DurianStickVictorydance/JyuMrv_DurianStickVictorydance_Action.fsmv2",
+          "_TalkFsm": "",
+          "_MotionPack": {
+            "index": 182,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/DurianStickVictorydance/JyuMrv_DurianStickVictorydance_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            -1999486208,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/DurianStickHappy/JyuMrv_DurianStickHappy_Action.fsmv2",
+          "_TalkFsm": "",
+          "_MotionPack": {
+            "index": 184,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/DurianStickHappy/JyuMrv_DurianStickHappy_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            -1999486208,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/PtSleepingSecondary/JyuMrv_PtSleepingSecondary_Action.fsmv2",
+          "_TalkFsm": "",
+          "_MotionPack": {
+            "index": 186,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/PtSleepingSecondary/JyuMrv_PtSleepingSecondary_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            65535,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/ExcavationHpIdleLevel1/JyuMrv_ExcavationHpIdleLevel1_Action.fsmv2",
+          "_TalkFsm": "",
+          "_MotionPack": {
+            "index": 188,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/ExcavationHpIdleLevel1/JyuMrv_ExcavationHpIdleLevel1_MotionPack.user"
+          },
+          "_ActionEffectData": {
+            "index": 189,
+            "type": "app.user_data.NpcFsmLikeActionEffectData",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/_VariousData/ActionEffectData/JyuMrv_DisableCulling.user"
+          },
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            65535,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/ExcavationHpIdleLevel2/JyuMrv_ExcavationHpIdleLevel2_Action.fsmv2",
+          "_TalkFsm": "",
+          "_MotionPack": {
+            "index": 191,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/ExcavationHpIdleLevel2/JyuMrv_ExcavationHpIdleLevel2_MotionPack.user"
+          },
+          "_ActionEffectData": {
+            "index": 189,
+            "type": "app.user_data.NpcFsmLikeActionEffectData",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/_VariousData/ActionEffectData/JyuMrv_DisableCulling.user"
+          },
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            65535,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/ExcavationHpIdleLevel3/JyuMrv_ExcavationHpIdleLevel3_Action.fsmv2",
+          "_TalkFsm": "",
+          "_MotionPack": {
+            "index": 193,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/ExcavationHpIdleLevel3/JyuMrv_ExcavationHpIdleLevel3_MotionPack.user"
+          },
+          "_ActionEffectData": {
+            "index": 189,
+            "type": "app.user_data.NpcFsmLikeActionEffectData",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/_VariousData/ActionEffectData/JyuMrv_DisableCulling.user"
+          },
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            65535,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/ExcavationHpIdleLevel4/JyuMrv_ExcavationHpIdleLevel4_Action.fsmv2",
+          "_TalkFsm": "",
+          "_MotionPack": {
+            "index": 195,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/ExcavationHpIdleLevel4/JyuMrv_ExcavationHpIdleLevel4_MotionPack.user"
+          },
+          "_ActionEffectData": {
+            "index": 189,
+            "type": "app.user_data.NpcFsmLikeActionEffectData",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/_VariousData/ActionEffectData/JyuMrv_DisableCulling.user"
+          },
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            65535,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/ExcavationHpIdleLevel5/JyuMrv_ExcavationHpIdleLevel5_Action.fsmv2",
+          "_TalkFsm": "",
+          "_MotionPack": {
+            "index": 197,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/ExcavationHpIdleLevel5/JyuMrv_ExcavationHpIdleLevel5_MotionPack.user"
+          },
+          "_ActionEffectData": {
+            "index": 189,
+            "type": "app.user_data.NpcFsmLikeActionEffectData",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/_VariousData/ActionEffectData/JyuMrv_DisableCulling.user"
+          },
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            65535,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/WaterJump/JyuMrv_WaterJump_Action.fsmv2",
+          "_TalkFsm": "",
+          "_MotionPack": {
+            "index": 199,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/WaterJump/JyuMrv_WaterJump_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            65535,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/ExcavationDepartBomb/JyuMrv_ExcavationDepartBomb_Action.fsmv2",
+          "_TalkFsm": "",
+          "_MotionPack": {
+            "index": 201,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/ExcavationDepartBomb/JyuMrv_ExcavationDepartBomb_MotionPack.user"
+          },
+          "_ActionEffectData": {
+            "index": 189,
+            "type": "app.user_data.NpcFsmLikeActionEffectData",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/_VariousData/ActionEffectData/JyuMrv_DisableCulling.user"
+          },
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            25152,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/ExcavationDepartTackle/JyuMrv_ExcavationDepartTackle_Action.fsmv2",
+          "_TalkFsm": "",
+          "_MotionPack": {
+            "index": 203,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/ExcavationDepartTackle/JyuMrv_ExcavationDepartTackle_MotionPack.user"
+          },
+          "_ActionEffectData": {
+            "index": 189,
+            "type": "app.user_data.NpcFsmLikeActionEffectData",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/_VariousData/ActionEffectData/JyuMrv_DisableCulling.user"
+          },
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            25152,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/ExcavationDepartStumble/JyuMrv_ExcavationDepartStumble_Action.fsmv2",
+          "_TalkFsm": "",
+          "_MotionPack": {
+            "index": 205,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/ExcavationDepartStumble/JyuMrv_ExcavationDepartStumble_MotionPack.user"
+          },
+          "_ActionEffectData": {
+            "index": 189,
+            "type": "app.user_data.NpcFsmLikeActionEffectData",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/_VariousData/ActionEffectData/JyuMrv_DisableCulling.user"
+          },
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            25152,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/Mining/JyuMrv_Mining_Action.fsmv2",
+          "_TalkFsm": "",
+          "_MotionPack": {
+            "index": 207,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/Mining/JyuMrv_Mining_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            46987172,
+            27891,
+            23786
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/DurianStickPeckLoopGround/JyuMrv_DurianStickPeckLoopGround_Action.fsmv2",
+          "_TalkFsm": "",
+          "_MotionPack": {
+            "index": 209,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/DurianStickPeckLoopGround/JyuMrv_DurianStickPeckLoopGround_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            -1999486208,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/StoneTake/JyuMrv_StoneTake_Action.fsmv2",
+          "_TalkFsm": "",
+          "_MotionPack": {
+            "index": 211,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/StoneTake/JyuMrv_StoneTake_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            7591,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/StonePut/JyuMrv_StonePut_Action.fsmv2",
+          "_TalkFsm": "",
+          "_MotionPack": {
+            "index": 213,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/StonePut/JyuMrv_StonePut_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            7591,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/SitBench/JyuMrv_SitBench_Action.fsmv2",
+          "_TalkFsm": "",
+          "_MotionPack": {
+            "index": 215,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/SitBench/JyuMrv_SitBench_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            65535,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": "BENCH",
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/StuckRock/JyuMrv_StuckRock_Action.fsmv2",
+          "_TalkFsm": "",
+          "_MotionPack": {
+            "index": 217,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/StuckRock/JyuMrv_StuckRock_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            65535,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/BuruburuDry/JyuMrv_BuruburuDry_Action.fsmv2",
+          "_TalkFsm": "",
+          "_MotionPack": {
+            "index": 219,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/BuruburuDry/JyuMrv_BuruburuDry_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": true,
+          "_AccessoryTypes": [
+            65535,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/ExcavationArrivalFailed/JyuMrv_ExcavationArrivalFailed_Action.fsmv2",
+          "_TalkFsm": "",
+          "_MotionPack": {
+            "index": 221,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/ExcavationArrivalFailed/JyuMrv_ExcavationArrivalFailed_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            26815,
+            3872,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/ExcavationArrivalFailed/JyuMrv_ExcavationArrivalFailed_Action.fsmv2",
+          "_TalkFsm": "",
+          "_MotionPack": {
+            "index": 221,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/ExcavationArrivalFailed/JyuMrv_ExcavationArrivalFailed_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            16783,
+            28332,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/ExcavationArrivalFailed/JyuMrv_ExcavationArrivalFailed_Action.fsmv2",
+          "_TalkFsm": "",
+          "_MotionPack": {
+            "index": 221,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/ExcavationArrivalFailed/JyuMrv_ExcavationArrivalFailed_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            65535,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/ExcavationArrivalNormal/JyuMrv_ExcavationArrivalNormal_Action.fsmv2",
+          "_TalkFsm": "",
+          "_MotionPack": {
+            "index": 225,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/ExcavationArrivalNormal/JyuMrv_ExcavationArrivalNormal_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            27481,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/ExcavationArrivalNormal/JyuMrv_ExcavationArrivalNormal_Action.fsmv2",
+          "_TalkFsm": "",
+          "_MotionPack": {
+            "index": 225,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/ExcavationArrivalNormal/JyuMrv_ExcavationArrivalNormal_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            65535,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/ExcavationArrivalNormal/JyuMrv_ExcavationArrivalNormal_Action.fsmv2",
+          "_TalkFsm": "",
+          "_MotionPack": {
+            "index": 225,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/ExcavationArrivalNormal/JyuMrv_ExcavationArrivalNormal_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            65535,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/ExcavationArrivalNormalVari/JyuMrv_ExcavationArrivalNormalVari_Action.fsmv2",
+          "_TalkFsm": "",
+          "_MotionPack": {
+            "index": 228,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/ExcavationArrivalNormalVari/JyuMrv_ExcavationArrivalNormalVari_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            9759,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/ExcavationArrivalNormalVari/JyuMrv_ExcavationArrivalNormalVari_Action.fsmv2",
+          "_TalkFsm": "",
+          "_MotionPack": {
+            "index": 228,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/ExcavationArrivalNormalVari/JyuMrv_ExcavationArrivalNormalVari_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            31042,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/ExcavationArrivalNormalVari/JyuMrv_ExcavationArrivalNormalVari_Action.fsmv2",
+          "_TalkFsm": "",
+          "_MotionPack": {
+            "index": 228,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/ExcavationArrivalNormalVari/JyuMrv_ExcavationArrivalNormalVari_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            65535,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/ExcavationArrivalSpecial/JyuMrv_ExcavationArrivalSpecial_Action.fsmv2",
+          "_TalkFsm": "",
+          "_MotionPack": {
+            "index": 232,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/ExcavationArrivalSpecial/JyuMrv_ExcavationArrivalSpecial_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            20562,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/ExcavationArrivalSpecial/JyuMrv_ExcavationArrivalSpecial_Action.fsmv2",
+          "_TalkFsm": "",
+          "_MotionPack": {
+            "index": 232,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/ExcavationArrivalSpecial/JyuMrv_ExcavationArrivalSpecial_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            13839,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/ExcavationArrivalSpecial/JyuMrv_ExcavationArrivalSpecial_Action.fsmv2",
+          "_TalkFsm": "",
+          "_MotionPack": {
+            "index": 232,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/ExcavationArrivalSpecial/JyuMrv_ExcavationArrivalSpecial_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            65535,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/ExcavationArrivalSpecialVari/JyuMrv_ExcavationArrivalSpecialVari_Action.fsmv2",
+          "_TalkFsm": "",
+          "_MotionPack": {
+            "index": 236,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/ExcavationArrivalSpecialVari/JyuMrv_ExcavationArrivalSpecialVari_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            29618,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/ExcavationArrivalSpecialVari/JyuMrv_ExcavationArrivalSpecialVari_Action.fsmv2",
+          "_TalkFsm": "",
+          "_MotionPack": {
+            "index": 236,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/ExcavationArrivalSpecialVari/JyuMrv_ExcavationArrivalSpecialVari_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            13627,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/ExcavationArrivalSpecialVari/JyuMrv_ExcavationArrivalSpecialVari_Action.fsmv2",
+          "_TalkFsm": "",
+          "_MotionPack": {
+            "index": 236,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/ExcavationArrivalSpecialVari/JyuMrv_ExcavationArrivalSpecialVari_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            65535,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/ReactionSuprised/JyuMrv_ReactionSuprised_Action.fsmv2",
+          "_TalkFsm": "",
+          "_MotionPack": {
+            "index": 240,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/ReactionSuprised/JyuMrv_ReactionSuprised_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": true,
+          "_AccessoryTypes": [
+            65535,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/ExcavationContact/JyuMrv_ExcavationContact_Action.fsmv2",
+          "_TalkFsm": "GameDesign/NPC/Data/FsmLikeAction/_TalkFSM/ExcavationContact/JyuMrv_ExcavationContact_Talk.fsmv2",
+          "_MotionPack": {
+            "index": 242,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/ExcavationContact/JyuMrv_ExcavationContact_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": true,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            18001,
+            18335,
+            7875
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "ALL"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/BuruburuWithrod/JyuMrv_BuruburuWithrod_Action.fsmv2",
+          "_TalkFsm": "",
+          "_MotionPack": {
+            "index": 244,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/BuruburuWithrod/JyuMrv_BuruburuWithrod_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            822385920,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/DurianStickPeckLoopUpward/JyuMrv_DurianStickPeckLoopUpward_Action.fsmv2",
+          "_TalkFsm": "",
+          "_MotionPack": {
+            "index": 246,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/DurianStickPeckLoopUpward/JyuMrv_DurianStickPeckLoopUpward_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            -1999486208,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/GatherReactionToEmpty/JyuMrv_GatherReactionToEmpty_Action.fsmv2",
+          "_TalkFsm": "",
+          "_MotionPack": {
+            "index": 248,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/GatherReactionToEmpty/JyuMrv_GatherReactionToEmpty_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": true,
+          "_AccessoryTypes": [
+            65535,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/GatherReactionToFull/JyuMrv_GatherReactionToFull_Action.fsmv2",
+          "_TalkFsm": "",
+          "_MotionPack": {
+            "index": 250,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/GatherReactionToFull/JyuMrv_GatherReactionToFull_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            65535,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/WorryLookUp/JyuMrv_WorryLookUp_Action.fsmv2",
+          "_TalkFsm": "",
+          "_MotionPack": {
+            "index": 252,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/WorryLookUp/JyuMrv_WorryLookUp_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            65535,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/LobbyReplaceIdle/JyuMrv_LobbyReplaceIdle_Action.fsmv2",
+          "_TalkFsm": "GameDesign/NPC/Data/FsmLikeAction/_TalkFSM/SitGround/SitGround_JyuMrv_Talk.fsmv2",
+          "_MotionPack": {
+            "index": 254,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/LobbyReplaceIdle/JyuMrv_LobbyReplaceIdle_MotionPack.user"
+          },
+          "_ActionEffectData": {
+            "index": 255,
+            "type": "app.user_data.NpcFsmLikeActionEffectData",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/_VariousData/ActionEffectData/JyuMrv_LobbyReplace.user"
+          },
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            65535,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/LobbyReplaceRecitalBefore/JyuMrv_LobbyReplaceRecitalBefore_Action.fsmv2",
+          "_TalkFsm": "",
+          "_MotionPack": {
+            "index": 257,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/LobbyReplaceRecitalBefore/JyuMrv_LobbyReplaceRecitalBefore_MotionPack.user"
+          },
+          "_ActionEffectData": {
+            "index": 255,
+            "type": "app.user_data.NpcFsmLikeActionEffectData",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/_VariousData/ActionEffectData/JyuMrv_LobbyReplace.user"
+          },
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            65535,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/LobbyReplaceRecital/JyuMrv_LobbyReplaceRecital_Action.fsmv2",
+          "_TalkFsm": "",
+          "_MotionPack": {
+            "index": 259,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/LobbyReplaceRecital/JyuMrv_LobbyReplaceRecital_MotionPack.user"
+          },
+          "_ActionEffectData": {
+            "index": 255,
+            "type": "app.user_data.NpcFsmLikeActionEffectData",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/_VariousData/ActionEffectData/JyuMrv_LobbyReplace.user"
+          },
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            65535,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/U12016Idle/JyuMrv_U12016Idle_Action.fsmv2",
+          "_TalkFsm": "GameDesign/NPC/Data/FsmLikeAction/_TalkFSM/Idle/Idle_Jyu_Talk.fsmv2",
+          "_MotionPack": {
+            "index": 261,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/U12016Idle/JyuMrv_U12016Idle_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": false,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": true,
+          "_AccessoryTypes": [
+            65535,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "IDLE",
+          "_ActionAttr": "IDLE",
+          "_LookAtAdjustType": "ALL"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/PtIdleTailUberKizunaevent/JyuMrv_PtIdleTailUberKizunaevent_Action.fsmv2",
+          "_TalkFsm": "",
+          "_MotionPack": {
+            "index": 263,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Jyujin_Moriver/PtIdleTailUberKizunaevent/JyuMrv_PtIdleTailUberKizunaevent_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": false,
+          "_PlayStartMotion_Of_NextMoveAction": false,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            65535,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        }
+      ],
+      "_ActionEnum": {
+        "index": 265,
+        "type": "ace.user_data.EnumMaker",
+        "path": "GameDesign/NPC/EnumMaker/NpcFsmLikeAction_Jyujin_Mrv.user"
+      }
+    }
+  ]
+}

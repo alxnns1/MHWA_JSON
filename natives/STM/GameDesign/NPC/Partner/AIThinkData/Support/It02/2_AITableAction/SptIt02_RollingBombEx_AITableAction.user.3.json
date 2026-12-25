@@ -1,0 +1,43 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 924172941,
+      "name": "GameDesign/NPC/Partner/CommonData/Desire/LotteryTable/SetBombEx_DesireLotteryTable_Random.user"
+    },
+    {
+      "hash": 77626988,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Support/It02/3_StreakPlan/SptIt02_RollingBombEx_StreakPlan.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_ConditionParams": [
+        {
+          "_Param": {
+            "_LotteryTable": {
+              "index": 1,
+              "type": "app.user_data.NpcDesireLotteryTable_Random",
+              "path": "GameDesign/NPC/Partner/CommonData/Desire/LotteryTable/SetBombEx_DesireLotteryTable_Random.user"
+            }
+          },
+          "_Inverse": false,
+          "_IsContinue": true
+        }
+      ],
+      "_ActionSetting": {
+        "_ForceInterrupt": false,
+        "_TableEnd": false
+      },
+      "_Param": {
+        "_Param": {
+          "_StreakPlanData": {
+            "index": 5,
+            "type": "app.user_data.NpcStreakPlanData",
+            "path": "GameDesign/NPC/Partner/AIThinkData/Support/It02/3_StreakPlan/SptIt02_RollingBombEx_StreakPlan.user"
+          }
+        }
+      }
+    }
+  ]
+}

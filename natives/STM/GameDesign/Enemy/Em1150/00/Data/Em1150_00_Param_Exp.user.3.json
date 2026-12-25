@@ -1,0 +1,53 @@
+{
+  "resource_names": [],
+  "children": [],
+  "rsz": [
+    {
+      "_CaptureNet": {
+        "_IsEnabled": false,
+        "_EmId": "INVALID",
+        "_CapturableNum": 1,
+        "_ConstrainJoint": "",
+        "_ReviveInterval": 0.5
+      },
+      "_EscapeFromElderDragon": {
+        "_ElderDragonEscapeTiming": "IMMEDIATE_ESCAPE",
+        "_DetectRadiusOfElderDragonZako": 60.0,
+        "_UseExitWhenEscapeFromElderDragon": false,
+        "_IsAreaMoveWhenUseEscapeModuleFromElderDragon": true,
+        "_DetectRadiusOfElderDragonWhileSleeping": 100.0
+      },
+      "_EscapeFromElderDragonSearchArea": {
+        "_IsEnabled": true,
+        "_Stages": [
+          {
+            "_Stage": "ST101",
+            "_Areas": [
+              {
+                "_AreaNo": 7,
+                "_CanMoveAreaBit": 1280
+              },
+              {
+                "_AreaNo": 8,
+                "_CanMoveAreaBit": 1152
+              },
+              {
+                "_AreaNo": 10,
+                "_CanMoveAreaBit": 384
+              }
+            ]
+          }
+        ]
+      },
+      "_HuntCompleteMotionCameraData": {
+        "_CameraMotionList": ""
+      },
+      "_AppearanceData": {
+        "_AppearanceParamArray": []
+      },
+      "_UniqueLifeActData": {
+        "_UniqueLifeActParamArray": []
+      }
+    }
+  ]
+}

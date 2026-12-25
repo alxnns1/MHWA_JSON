@@ -1,0 +1,105 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 570898789,
+      "name": "GameDesign/NPC/Data/GroupAIEvent/st201/ItemShopSale/_NpcCastingPackageList_st201_ItemShopSale.user"
+    },
+    {
+      "hash": 570898789,
+      "name": "GameDesign/NPC/Data/GroupAIEvent/st201/SupplyFoodMax/_NpcCastingPackageList_st201_SupplyFoodMax.user"
+    },
+    {
+      "hash": 570898789,
+      "name": "GameDesign/NPC/Data/GroupAIEvent/st201/SupplyFoodEmpty/_NpcCastingPackageList_st201_SupplyFoodEmpty.user"
+    },
+    {
+      "hash": 570898789,
+      "name": "GameDesign/NPC/Data/GroupAIEvent/st201/Rare_Animals_Set/_NpcCastingPackageList_st201_Rare_Animals_Set.user"
+    },
+    {
+      "hash": 1086757291,
+      "name": "GameDesign/NPC/Data/GroupAIEvent/BC/_Desire/GroupAI_BC_DesirePack.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_DataList": [
+        {
+          "_EndCondition": "DESIRE_END",
+          "_EventParam": {
+            "_CastingPackageList": {
+              "index": 1,
+              "type": "app.user_data.NpcCastingPackageList",
+              "path": "GameDesign/NPC/Data/GroupAIEvent/st201/ItemShopSale/_NpcCastingPackageList_st201_ItemShopSale.user"
+            },
+            "_CastingPackageList_MR": {},
+            "_ImmediateChange": false,
+            "_ForceTerminate": true,
+            "_ForceTerminateExit": true,
+            "_Layer": "EVENT"
+          },
+          "_EnumFixedID": 1376321024
+        },
+        {
+          "_EndCondition": "DESIRE_END",
+          "_EventParam": {},
+          "_EnumFixedID": -1851004416
+        },
+        {
+          "_EndCondition": "DESIRE_END",
+          "_EventParam": {
+            "_CastingPackageList": {
+              "index": 6,
+              "type": "app.user_data.NpcCastingPackageList",
+              "path": "GameDesign/NPC/Data/GroupAIEvent/st201/SupplyFoodMax/_NpcCastingPackageList_st201_SupplyFoodMax.user"
+            },
+            "_CastingPackageList_MR": {},
+            "_ImmediateChange": true,
+            "_ForceTerminate": true,
+            "_ForceTerminateExit": true,
+            "_Layer": "EVENT"
+          },
+          "_EnumFixedID": -2135833216
+        },
+        {
+          "_EndCondition": "DESIRE_END",
+          "_EventParam": {
+            "_CastingPackageList": {
+              "index": 9,
+              "type": "app.user_data.NpcCastingPackageList",
+              "path": "GameDesign/NPC/Data/GroupAIEvent/st201/SupplyFoodEmpty/_NpcCastingPackageList_st201_SupplyFoodEmpty.user"
+            },
+            "_CastingPackageList_MR": {},
+            "_ImmediateChange": true,
+            "_ForceTerminate": true,
+            "_ForceTerminateExit": true,
+            "_Layer": "EVENT"
+          },
+          "_EnumFixedID": 267927248
+        },
+        {
+          "_EndCondition": "DESIRE_END",
+          "_EventParam": {
+            "_CastingPackageList": {
+              "index": 12,
+              "type": "app.user_data.NpcCastingPackageList",
+              "path": "GameDesign/NPC/Data/GroupAIEvent/st201/Rare_Animals_Set/_NpcCastingPackageList_st201_Rare_Animals_Set.user"
+            },
+            "_CastingPackageList_MR": {},
+            "_ImmediateChange": true,
+            "_ForceTerminate": true,
+            "_ForceTerminateExit": false,
+            "_Layer": "EVENT"
+          },
+          "_EnumFixedID": 11464
+        }
+      ],
+      "_DesirePack": {
+        "index": 15,
+        "type": "app.user_data.NpcDesirePack",
+        "path": "GameDesign/NPC/Data/GroupAIEvent/BC/_Desire/GroupAI_BC_DesirePack.user"
+      }
+    }
+  ]
+}

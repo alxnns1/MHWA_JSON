@@ -1,0 +1,70 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 77626988,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Combat/Wp12/3_StreakPlan/CbtWp12_BoostReload_StreakPlan.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_ConditionParams": [
+        {
+          "_Param": {},
+          "_Inverse": false,
+          "_IsContinue": false
+        },
+        {
+          "_Param": {},
+          "_Inverse": false,
+          "_IsContinue": false
+        },
+        {
+          "_Param": {
+            "_Immediate": false,
+            "_Strict": false,
+            "_ActionSelector": {
+              "_Category": -869677760,
+              "_Action": 58
+            }
+          },
+          "_Inverse": false,
+          "_IsContinue": false
+        },
+        {
+          "_Param": {
+            "_HitRemainFrameRange": {
+              "start": 0.0,
+              "end": 55.0
+            },
+            "_IgnoreDisabling": true,
+            "_IgnoreEffect": false,
+            "_CheckCanGuard": false,
+            "_CheckCanParry": false,
+            "_IsUseWpOffFrameRange": false,
+            "_WpOffFrameRange": {
+              "start": 30.0,
+              "end": 30.0
+            },
+            "_IgnoreArea": false
+          },
+          "_Inverse": true,
+          "_IsContinue": false
+        }
+      ],
+      "_ActionSetting": {
+        "_ForceInterrupt": false,
+        "_TableEnd": false
+      },
+      "_Param": {
+        "_Param": {
+          "_StreakPlanData": {
+            "index": 11,
+            "type": "app.user_data.NpcStreakPlanData",
+            "path": "GameDesign/NPC/Partner/AIThinkData/Combat/Wp12/3_StreakPlan/CbtWp12_BoostReload_StreakPlan.user"
+          }
+        }
+      }
+    }
+  ]
+}

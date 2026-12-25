@@ -1,0 +1,44 @@
+{
+  "resource_names": [],
+  "children": [],
+  "rsz": [
+    {
+      "_DefaultParam": {
+        "_CoolTime": {
+          "_Complete": {
+            "start": 600.0,
+            "end": 120.0
+          },
+          "_Cancel": {
+            "start": 600.0,
+            "end": 120.0
+          },
+          "_Group": {
+            "start": 300.0,
+            "end": 600.0
+          }
+        },
+        "_StartConditionParams": [
+          {
+            "_Param": {},
+            "_Inverse": false
+          },
+          {
+            "_Param": {
+              "_Type": "NPC101_00_006"
+            },
+            "_Inverse": false
+          }
+        ],
+        "_EndConditionParams": [
+          {
+            "_Param": {},
+            "_Inverse": false
+          }
+        ],
+        "_ContinueConditionParams": []
+      },
+      "_OverwriteKindParams": []
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 77626988,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Combat/Wp06/3_StreakPlan/CbtWp06_Combat_Rush_StreakPlan.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_ConditionParams": [
+        {
+          "_Param": {},
+          "_Inverse": false,
+          "_IsContinue": false
+        },
+        {
+          "_Param": {},
+          "_Inverse": false,
+          "_IsContinue": false
+        },
+        {
+          "_Param": {
+            "_Range": {
+              "start": 5.0,
+              "end": 10.0
+            },
+            "_SeparateBoostMode": false,
+            "_Range_BoostOn": {
+              "start": 0.0,
+              "end": 0.0
+            },
+            "_Range_BoostOff": {
+              "start": 0.0,
+              "end": 0.0
+            }
+          },
+          "_Inverse": false,
+          "_IsContinue": false
+        },
+        {
+          "_Param": {},
+          "_Inverse": false,
+          "_IsContinue": false
+        },
+        {
+          "_Param": {},
+          "_Inverse": false,
+          "_IsContinue": false
+        },
+        {
+          "_Param": {
+            "_Immediate": false,
+            "_Strict": false,
+            "_IsWpSpOn": true,
+            "_ActionSelector": {
+              "_Category": -1675163520,
+              "_Action": 15
+            }
+          },
+          "_Inverse": false,
+          "_IsContinue": false
+        },
+        {
+          "_Param": {},
+          "_Inverse": true,
+          "_IsContinue": false
+        },
+        {
+          "_Param": {
+            "_HitRemainFrameRange": {
+              "start": -30.0,
+              "end": 110.0
+            },
+            "_IgnoreDisabling": true,
+            "_IgnoreEffect": true,
+            "_CheckCanGuard": false,
+            "_CheckCanParry": false,
+            "_IsUseWpOffFrameRange": false,
+            "_WpOffFrameRange": {
+              "start": 30.0,
+              "end": 30.0
+            },
+            "_IgnoreArea": false
+          },
+          "_Inverse": true,
+          "_IsContinue": false
+        }
+      ],
+      "_ActionSetting": {
+        "_ForceInterrupt": true,
+        "_TableEnd": false
+      },
+      "_Param": {
+        "_Param": {
+          "_StreakPlanData": {
+            "index": 19,
+            "type": "app.user_data.NpcStreakPlanData",
+            "path": "GameDesign/NPC/Partner/AIThinkData/Combat/Wp06/3_StreakPlan/CbtWp06_Combat_Rush_StreakPlan.user"
+          }
+        }
+      }
+    }
+  ]
+}

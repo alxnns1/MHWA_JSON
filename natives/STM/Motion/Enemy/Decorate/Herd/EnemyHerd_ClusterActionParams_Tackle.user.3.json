@@ -1,0 +1,155 @@
+{
+  "resource_names": [],
+  "children": [],
+  "rsz": [
+    {
+      "actionType": "app.herdclusteraction.HerdClusterAction_Tackle",
+      "bodyTackleSettings": {
+        "frontPressScale0": 0.5,
+        "backPressScale0": 10.0,
+        "hipOffset0": 1.5,
+        "hipRoll0": -0.5,
+        "hipYaw0": 1.0,
+        "frontPressScale1": -1.0,
+        "backPressScale1": -3.0,
+        "hipOffset1": -2.5,
+        "hipRoll1": 0.5,
+        "hipYaw1": -0.3,
+        "curve": [
+          {
+            "time": 0.0,
+            "val": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "time": 0.2389013,
+            "val": [
+              1.8067664e-7,
+              2.0174e-41,
+              2.048e-41
+            ]
+          },
+          {
+            "time": 0.8054967,
+            "val": [
+              0.00003099443,
+              2.0294e-41,
+              2.0675e-41
+            ]
+          },
+          {
+            "time": 1.0,
+            "val": [
+              0.007812503,
+              6.0116e-41,
+              6.0116e-41
+            ]
+          }
+        ],
+        "playFrames": 30.0,
+        "animationHalflife": 20.0,
+        "chainSettings": 2
+      },
+      "bodyHitSettings": {
+        "frontPressScale": 1.0,
+        "backPressScale": 1.0,
+        "hipOffset": -0.5,
+        "hipRoll": 0.2,
+        "hipYaw": 0.2,
+        "hitFrame": 30.0,
+        "playFrames": 50.0,
+        "animationHalflife": 4.0,
+        "chainSettings": 3
+      },
+      "tailTackleSettings": {
+        "frontPressScale0": 0.0,
+        "backPressScale0": 5.0,
+        "hipOffset0": 1.5,
+        "hipRoll0": -1.0,
+        "hipYaw0": -1.0,
+        "frontPressScale1": 0.0,
+        "backPressScale1": -3.0,
+        "hipOffset1": -2.0,
+        "hipRoll1": 0.3,
+        "hipYaw1": 0.6,
+        "curve": [
+          {
+            "time": 0.0,
+            "val": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "time": 0.2389013,
+            "val": [
+              1.8067664e-7,
+              2.0174e-41,
+              2.048e-41
+            ]
+          },
+          {
+            "time": 0.8054967,
+            "val": [
+              0.00003099443,
+              2.0294e-41,
+              2.0675e-41
+            ]
+          },
+          {
+            "time": 1.0,
+            "val": [
+              0.007812503,
+              6.0116e-41,
+              6.0116e-41
+            ]
+          }
+        ],
+        "playFrames": 30.0,
+        "animationHalflife": 20.0,
+        "chainSettings": 2
+      },
+      "tailHitSettings": {
+        "frontPressScale": -1.0,
+        "backPressScale": 0.0,
+        "hipOffset": -0.7,
+        "hipRoll": -0.2,
+        "hipYaw": 0.2,
+        "hitFrame": 30.0,
+        "playFrames": 50.0,
+        "animationHalflife": 4.0,
+        "chainSettings": 3
+      },
+      "ActionSubjectGroupParams": [
+        {
+          "Comment": "High",
+          "AnimationMultiplier": 1.0
+        },
+        {
+          "Comment": "Default",
+          "AnimationMultiplier": 1.0
+        },
+        {
+          "Comment": "Child",
+          "AnimationMultiplier": 1.0
+        },
+        {
+          "Comment": "Custom1",
+          "AnimationMultiplier": 1.0
+        },
+        {
+          "Comment": "Custom2",
+          "AnimationMultiplier": 1.0
+        },
+        {
+          "Comment": "Custom3",
+          "AnimationMultiplier": 1.0
+        }
+      ]
+    }
+  ]
+}

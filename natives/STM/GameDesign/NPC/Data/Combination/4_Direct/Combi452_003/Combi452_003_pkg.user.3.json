@@ -1,0 +1,130 @@
+{
+  "resource_names": [
+    "GameDesign/NPC/Data/Combination/4_Direct/Combi452_003/Combi452_003_fsm.fsmv2"
+  ],
+  "children": [
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/Combination/_MotionPack/Combi621_021_A_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/Combination/_MotionPack/Combi621_021_B_MotionPack.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_ParamHolder": {
+        "_Value": {
+          "_Fsm": "GameDesign/NPC/Data/Combination/4_Direct/Combi452_003/Combi452_003_fsm.fsmv2",
+          "_DisableTalk": true,
+          "_CanInterrupt": true,
+          "_IsInterruptEnd": true,
+          "_InterruptEndTime": {
+            "start": 2.0,
+            "end": 3.0
+          },
+          "_DisableUpstreamSkip": false,
+          "_CenterData": {
+            "_Pos": [
+              719.4645,
+              233.60753,
+              -72.09923,
+              0.0
+            ],
+            "_DegY": -55
+          },
+          "_Range": -1.0,
+          "_DestType": "PACKAGE_OFFSET",
+          "_CombiType": "INVALID",
+          "_ForceBind": false,
+          "_Situations": [
+            {
+              "_Character": {
+                "_DestData": {
+                  "_Pos": [
+                    0.67,
+                    0.0,
+                    -0.18,
+                    0.0
+                  ],
+                  "_DegY": -60
+                },
+                "_VisualChecker": {
+                  "_SkeletonType": "INVALID",
+                  "_Gender": "NOTHING",
+                  "_ParamPackOwCategory": "INVALID",
+                  "_VisualType": {
+                    "_Species": 0,
+                    "_ModelKindFixedID": 1897164032
+                  },
+                  "_ID": "NPC112_52_047"
+                },
+                "_IsTerminateAction": true,
+                "_MotionPack_Base": {
+                  "index": 6,
+                  "type": "app.user_data.NpcMotionPack_Base",
+                  "path": "GameDesign/NPC/Data/Combination/_MotionPack/Combi621_021_A_MotionPack.user"
+                },
+                "_MotionPack_Sub": {},
+                "_IsMotionPackFullLoad": false,
+                "_Accessories": {
+                  "_AccessoryTypes": [
+                    65535,
+                    65535,
+                    65535
+                  ]
+                }
+              }
+            },
+            {
+              "_Character": {
+                "_DestData": {
+                  "_Pos": [
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "_DegY": 0
+                },
+                "_VisualChecker": {
+                  "_SkeletonType": "INVALID",
+                  "_Gender": "NOTHING",
+                  "_ParamPackOwCategory": "INVALID",
+                  "_VisualType": {
+                    "_Species": 0,
+                    "_ModelKindFixedID": 1897164032
+                  },
+                  "_ID": "NPC112_52_071"
+                },
+                "_IsTerminateAction": true,
+                "_MotionPack_Base": {
+                  "index": 13,
+                  "type": "app.user_data.NpcMotionPack_Base",
+                  "path": "GameDesign/NPC/Data/Combination/_MotionPack/Combi621_021_B_MotionPack.user"
+                },
+                "_MotionPack_Sub": {},
+                "_IsMotionPackFullLoad": false,
+                "_Accessories": {
+                  "_AccessoryTypes": [
+                    65535,
+                    65535,
+                    65535
+                  ]
+                }
+              }
+            }
+          ],
+          "_LookAtDestinations": [],
+          "_IsBind": true,
+          "_DialogueID": "Dia_NpcGossip_st406_MR203_300",
+          "_DialogueID_Sub": "INVALID",
+          "_StartDist": 5.0,
+          "_CoolTime": -1.0,
+          "_CheckRayCast": true
+        }
+      }
+    }
+  ]
+}

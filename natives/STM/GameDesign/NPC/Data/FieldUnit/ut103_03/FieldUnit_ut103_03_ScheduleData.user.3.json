@@ -1,0 +1,92 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 1959574914,
+      "name": "GameDesign/NPC/EnumMaker/NpcFieldUnitPhase_ut103_03.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_PhaseEnum": {
+        "index": 1,
+        "type": "ace.user_data.EnumMaker",
+        "path": "GameDesign/NPC/EnumMaker/NpcFieldUnitPhase_ut103_03.user"
+      },
+      "_BasicParam": {
+        "_EnvParamList": {
+          "_ParamList": [
+            {
+              "EnumValue": "RUIN",
+              "_ElapsedRateRange": {
+                "start": 5.0,
+                "end": 75.0
+              },
+              "_DisableRemainMinute": 0.0
+            },
+            {
+              "EnumValue": "ABNORMAL",
+              "_ElapsedRateRange": {
+                "start": 0.0,
+                "end": 0.0
+              },
+              "_DisableRemainMinute": 0.0
+            },
+            {
+              "EnumValue": "FERTILITY",
+              "_ElapsedRateRange": {
+                "start": 7.0,
+                "end": 93.0
+              },
+              "_DisableRemainMinute": 0.0
+            }
+          ]
+        }
+      },
+      "_PhaseList": [
+        {
+          "_TimeRange": {
+            "start": 900.0,
+            "end": 10.0
+          },
+          "_PhaseFixedID": -1277148928
+        },
+        {
+          "_TimeRange": {
+            "start": 910.0,
+            "end": 190.0
+          },
+          "_PhaseFixedID": 1807904000
+        },
+        {
+          "_TimeRange": {
+            "start": 1100.0,
+            "end": 100.0
+          },
+          "_PhaseFixedID": 383649952
+        },
+        {
+          "_TimeRange": {
+            "start": 1200.0,
+            "end": 130.0
+          },
+          "_PhaseFixedID": 985841472
+        },
+        {
+          "_TimeRange": {
+            "start": 1330.0,
+            "end": 70.0
+          },
+          "_PhaseFixedID": 1285994496
+        },
+        {
+          "_TimeRange": {
+            "start": 1400.0,
+            "end": 300.0
+          },
+          "_PhaseFixedID": -1246186624
+        }
+      ]
+    }
+  ]
+}

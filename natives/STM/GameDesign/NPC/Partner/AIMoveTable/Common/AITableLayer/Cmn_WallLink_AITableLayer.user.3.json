@@ -1,0 +1,69 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 1778747021,
+      "name": "GameDesign/NPC/Partner/AIMoveTable/NpcAction/AITableAction/WallLink_Rolling_AITableAction.user"
+    },
+    {
+      "hash": 1778747021,
+      "name": "GameDesign/NPC/Partner/AIMoveTable/NpcAction/AITableAction/WallLink_Dush_AITableAction.user"
+    },
+    {
+      "hash": 1778747021,
+      "name": "GameDesign/NPC/Partner/AIMoveTable/NpcAction/AITableAction/WallLink_Run_AITableAction.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_ConditionParams": [
+        {
+          "_Param": {
+            "_NaviAttr": "IVY"
+          },
+          "_Inverse": false,
+          "_IsContinue": true
+        },
+        {
+          "_Param": {
+            "MoveAction": "CLIMB"
+          },
+          "_Inverse": true,
+          "_IsContinue": true
+        }
+      ],
+      "_TableHolder": {
+        "_Setting": {
+          "_LayerType": "FROM_TOP",
+          "_DisableInterrupt": false
+        },
+        "_TableList": [
+          {
+            "_InstanceGuid": "79515748-84c3-407b-b51c-301b15ed6fda",
+            "_TableData": {
+              "index": 6,
+              "type": "app.user_data.NpcAITableActionData",
+              "path": "GameDesign/NPC/Partner/AIMoveTable/NpcAction/AITableAction/WallLink_Rolling_AITableAction.user"
+            }
+          },
+          {
+            "_InstanceGuid": "f779e60e-cd2a-48d4-b938-3ae0c3fbbf42",
+            "_TableData": {
+              "index": 8,
+              "type": "app.user_data.NpcAITableActionData",
+              "path": "GameDesign/NPC/Partner/AIMoveTable/NpcAction/AITableAction/WallLink_Dush_AITableAction.user"
+            }
+          },
+          {
+            "_InstanceGuid": "776718cb-e268-42f7-b7cc-9ea59f8f7ff7",
+            "_TableData": {
+              "index": 10,
+              "type": "app.user_data.NpcAITableActionData",
+              "path": "GameDesign/NPC/Partner/AIMoveTable/NpcAction/AITableAction/WallLink_Run_AITableAction.user"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

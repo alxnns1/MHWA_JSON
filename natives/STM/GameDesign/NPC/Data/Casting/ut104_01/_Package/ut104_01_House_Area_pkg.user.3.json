@@ -1,0 +1,255 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 3955274629,
+      "name": "GameDesign/NPC/Data/Casting/ut104_01/House_Area/JyuMrv_ut104_01_House_Sit_01.user"
+    },
+    {
+      "hash": 3955274629,
+      "name": "GameDesign/NPC/Data/Casting/ut104_01/House_Area/JyuMrv_ut104_01_House_Sleep.user"
+    },
+    {
+      "hash": 3955274629,
+      "name": "GameDesign/NPC/Data/Casting/ut104_01/House_Area/JyuMrv_ut104_01_House_Fishing_01.user"
+    },
+    {
+      "hash": 3955274629,
+      "name": "GameDesign/NPC/Data/Casting/ut104_01/House_Area/JyuMrv_ut104_01_House_ViewLandscape.user"
+    },
+    {
+      "hash": 3955274629,
+      "name": "GameDesign/NPC/Data/Casting/ut104_01/House_Area/JyuMrv_ut104_01_House_Bonfire_Kushiyaki.user"
+    },
+    {
+      "hash": 3955274629,
+      "name": "GameDesign/NPC/Data/Casting/ut104_01/House_Area/JyuMrv_ut104_01_House_LookCollection.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_DataList": [
+        {
+          "_IsTaskAsset": true,
+          "_TaskAsset": {
+            "index": 1,
+            "type": "app.user_data.NpcTaskData",
+            "path": "GameDesign/NPC/Data/Casting/ut104_01/House_Area/JyuMrv_ut104_01_House_Sit_01.user"
+          },
+          "_CombiAsset": {},
+          "_TargetFixed": {
+            "_FixedID": -1
+          },
+          "_EnvironmentBit": {
+            "_Ruin": true,
+            "_BeforeAbnormal": true,
+            "_Abnormal": true,
+            "_AfterAbnormal": true,
+            "_Fertility": true
+          },
+          "_Schedule": "NONE",
+          "_RandomWeight": 50,
+          "_ActionTime": {
+            "start": 200.0,
+            "end": 100.0
+          },
+          "_IsOnceDay": false,
+          "_MediatorKey_Place": "INVALID"
+        },
+        {
+          "_IsTaskAsset": true,
+          "_TaskAsset": {
+            "index": 7,
+            "type": "app.user_data.NpcTaskData",
+            "path": "GameDesign/NPC/Data/Casting/ut104_01/House_Area/JyuMrv_ut104_01_House_Sleep.user"
+          },
+          "_CombiAsset": {},
+          "_TargetFixed": {
+            "_FixedID": -1
+          },
+          "_EnvironmentBit": {
+            "_Ruin": true,
+            "_BeforeAbnormal": true,
+            "_Abnormal": true,
+            "_AfterAbnormal": true,
+            "_Fertility": true
+          },
+          "_Schedule": "MIDNIGHT",
+          "_RandomWeight": -1,
+          "_ActionTime": {
+            "start": 0.0,
+            "end": 0.0
+          },
+          "_IsOnceDay": false,
+          "_MediatorKey_Place": "INVALID"
+        },
+        {
+          "_IsTaskAsset": true,
+          "_TaskAsset": {
+            "index": 10,
+            "type": "app.user_data.NpcTaskData",
+            "path": "GameDesign/NPC/Data/Casting/ut104_01/House_Area/JyuMrv_ut104_01_House_Fishing_01.user"
+          },
+          "_CombiAsset": {},
+          "_TargetFixed": {
+            "_FixedID": -1
+          },
+          "_EnvironmentBit": {
+            "_Ruin": true,
+            "_BeforeAbnormal": true,
+            "_Abnormal": false,
+            "_AfterAbnormal": true,
+            "_Fertility": true
+          },
+          "_Schedule": "MORNING",
+          "_RandomWeight": 75,
+          "_ActionTime": {
+            "start": 150.0,
+            "end": 150.0
+          },
+          "_IsOnceDay": false,
+          "_MediatorKey_Place": "INVALID"
+        },
+        {
+          "_IsTaskAsset": true,
+          "_TaskAsset": {
+            "index": 10,
+            "type": "app.user_data.NpcTaskData",
+            "path": "GameDesign/NPC/Data/Casting/ut104_01/House_Area/JyuMrv_ut104_01_House_Fishing_01.user"
+          },
+          "_CombiAsset": {},
+          "_TargetFixed": {
+            "_FixedID": -1
+          },
+          "_EnvironmentBit": {
+            "_Ruin": true,
+            "_BeforeAbnormal": true,
+            "_Abnormal": false,
+            "_AfterAbnormal": true,
+            "_Fertility": true
+          },
+          "_Schedule": "EVENING",
+          "_RandomWeight": 75,
+          "_ActionTime": {
+            "start": 150.0,
+            "end": 150.0
+          },
+          "_IsOnceDay": false,
+          "_MediatorKey_Place": "INVALID"
+        },
+        {
+          "_IsTaskAsset": true,
+          "_TaskAsset": {
+            "index": 16,
+            "type": "app.user_data.NpcTaskData",
+            "path": "GameDesign/NPC/Data/Casting/ut104_01/House_Area/JyuMrv_ut104_01_House_ViewLandscape.user"
+          },
+          "_CombiAsset": {},
+          "_TargetFixed": {
+            "_FixedID": -1
+          },
+          "_EnvironmentBit": {
+            "_Ruin": false,
+            "_BeforeAbnormal": false,
+            "_Abnormal": false,
+            "_AfterAbnormal": true,
+            "_Fertility": true
+          },
+          "_Schedule": "DAYTIME",
+          "_RandomWeight": 100,
+          "_ActionTime": {
+            "start": 300.0,
+            "end": 200.0
+          },
+          "_IsOnceDay": false,
+          "_MediatorKey_Place": "INVALID"
+        },
+        {
+          "_IsTaskAsset": true,
+          "_TaskAsset": {
+            "index": 20,
+            "type": "app.user_data.NpcTaskData",
+            "path": "GameDesign/NPC/Data/Casting/ut104_01/House_Area/JyuMrv_ut104_01_House_Bonfire_Kushiyaki.user"
+          },
+          "_CombiAsset": {},
+          "_TargetFixed": {
+            "_FixedID": -1
+          },
+          "_EnvironmentBit": {
+            "_Ruin": true,
+            "_BeforeAbnormal": true,
+            "_Abnormal": true,
+            "_AfterAbnormal": true,
+            "_Fertility": true
+          },
+          "_Schedule": "MORNING",
+          "_RandomWeight": 100,
+          "_ActionTime": {
+            "start": 50.0,
+            "end": 50.0
+          },
+          "_IsOnceDay": true,
+          "_MediatorKey_Place": "INVALID"
+        },
+        {
+          "_IsTaskAsset": true,
+          "_TaskAsset": {
+            "index": 20,
+            "type": "app.user_data.NpcTaskData",
+            "path": "GameDesign/NPC/Data/Casting/ut104_01/House_Area/JyuMrv_ut104_01_House_Bonfire_Kushiyaki.user"
+          },
+          "_CombiAsset": {},
+          "_TargetFixed": {
+            "_FixedID": -1
+          },
+          "_EnvironmentBit": {
+            "_Ruin": true,
+            "_BeforeAbnormal": true,
+            "_Abnormal": true,
+            "_AfterAbnormal": true,
+            "_Fertility": true
+          },
+          "_Schedule": "EVENING",
+          "_RandomWeight": -1,
+          "_ActionTime": {
+            "start": 100.0,
+            "end": 100.0
+          },
+          "_IsOnceDay": true,
+          "_MediatorKey_Place": "INVALID"
+        },
+        {
+          "_IsTaskAsset": true,
+          "_TaskAsset": {
+            "index": 23,
+            "type": "app.user_data.NpcTaskData",
+            "path": "GameDesign/NPC/Data/Casting/ut104_01/House_Area/JyuMrv_ut104_01_House_LookCollection.user"
+          },
+          "_CombiAsset": {},
+          "_TargetFixed": {
+            "_FixedID": -1
+          },
+          "_EnvironmentBit": {
+            "_Ruin": true,
+            "_BeforeAbnormal": true,
+            "_Abnormal": true,
+            "_AfterAbnormal": true,
+            "_Fertility": true
+          },
+          "_Schedule": "NONE",
+          "_RandomWeight": 25,
+          "_ActionTime": {
+            "start": 100.0,
+            "end": 50.0
+          },
+          "_IsOnceDay": false,
+          "_MediatorKey_Place": "INVALID"
+        }
+      ],
+      "_SettingData": {
+        "_TargetList": [],
+        "_Priority": -1
+      }
+    }
+  ]
+}

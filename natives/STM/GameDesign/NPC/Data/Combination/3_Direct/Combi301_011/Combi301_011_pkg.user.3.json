@@ -1,0 +1,108 @@
+{
+  "resource_names": [
+    "GameDesign/NPC/Data/Combination/3_Direct/Combi301_011/Combi301_011_fsm.fsmv2"
+  ],
+  "children": [],
+  "rsz": [
+    {
+      "_ParamHolder": {
+        "_Value": {
+          "_Fsm": "GameDesign/NPC/Data/Combination/3_Direct/Combi301_011/Combi301_011_fsm.fsmv2",
+          "_DisableTalk": false,
+          "_CanInterrupt": true,
+          "_IsInterruptEnd": true,
+          "_InterruptEndTime": {
+            "start": 2.0,
+            "end": 3.0
+          },
+          "_DisableUpstreamSkip": false,
+          "_CenterData": {
+            "_Pos": [
+              58.69957,
+              -0.030668736,
+              -139.97145,
+              0.0
+            ],
+            "_DegY": 0
+          },
+          "_Range": 1.2,
+          "_DestType": "WORLD",
+          "_CombiType": "INVALID",
+          "_ForceBind": false,
+          "_Situations": [
+            {
+              "_Character": {
+                "_DestData": {
+                  "_Pos": [
+                    58.40011,
+                    -0.0431571,
+                    -139.61526,
+                    0.0
+                  ],
+                  "_DegY": 150
+                },
+                "_VisualChecker": {
+                  "_SkeletonType": "RYUJIN_NML",
+                  "_Gender": "FEMALE",
+                  "_ParamPackOwCategory": "INVALID",
+                  "_VisualType": {
+                    "_Species": 3,
+                    "_ModelKindFixedID": 1897164032
+                  },
+                  "_ID": "INVALID"
+                },
+                "_IsTerminateAction": false,
+                "_MotionPack_Base": {},
+                "_MotionPack_Sub": {},
+                "_IsMotionPackFullLoad": false,
+                "_Accessories": {
+                  "_AccessoryTypes": [
+                    65535,
+                    65535,
+                    65535
+                  ]
+                }
+              }
+            },
+            {
+              "_Character": {
+                "_DestData": {
+                  "_Pos": [
+                    59.236576,
+                    0.02438879,
+                    -140.08914,
+                    0.0
+                  ],
+                  "_DegY": -70
+                },
+                "_VisualChecker": {
+                  "_SkeletonType": "JYUJIN_ARU",
+                  "_Gender": "NOTHING",
+                  "_ParamPackOwCategory": "INVALID",
+                  "_VisualType": {
+                    "_Species": 3,
+                    "_ModelKindFixedID": 1897164032
+                  },
+                  "_ID": "INVALID"
+                },
+                "_IsTerminateAction": false,
+                "_MotionPack_Base": {},
+                "_MotionPack_Sub": {},
+                "_IsMotionPackFullLoad": false,
+                "_Accessories": {
+                  "_AccessoryTypes": [
+                    65535,
+                    65535,
+                    65535
+                  ]
+                }
+              }
+            }
+          ],
+          "_LookAtDestinations": [],
+          "_IsBind": true
+        }
+      }
+    }
+  ]
+}

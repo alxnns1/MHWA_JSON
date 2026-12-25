@@ -1,0 +1,143 @@
+{
+  "resource_names": [
+    "GameDesign/Facility/ActingParam/st101BC_ProcessingShop_Collider.pfb"
+  ],
+  "children": [
+    {
+      "hash": 1613944900,
+      "name": "GameDesign/Facility/ActingParam/Common_ProcessingShop.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_FacilityID": "PROCESSING_SHOP",
+      "_FacilityCloseDist": 5.0,
+      "_FacilityCloseTime": 15.0,
+      "_FacilityOpenAngle": 160.0,
+      "_FacilityCloseAngle": 0.0,
+      "_IsWaitLeavePlayer": false,
+      "_IsNaviMovePlayer": false,
+      "_DisableSkipNaviMovePlayer": false,
+      "_UseFadeInOut": true,
+      "_TurnToPlayerInFade": false,
+      "_ColliderPrefab": {
+        "Standby": true,
+        "Path": "GameDesign/Facility/ActingParam/st101BC_ProcessingShop_Collider.pfb"
+      },
+      "_ActingData": [
+        {
+          "_Position": [
+            -762.4966,
+            57.622635,
+            747.285,
+            0.0
+          ],
+          "_AngleY": 137.56061,
+          "_Camera": {
+            "FOV": 35.0,
+            "RollDegree": 0.0,
+            "AttachJoint": {
+              "_Hash": 0
+            },
+            "IsAttachYNull": true,
+            "ControlOffset": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "AttachOffset": [
+              0.4771014,
+              1.2991024,
+              2.4714594,
+              0.0
+            ],
+            "RotationDegree": [
+              -3.5873048,
+              203.56943,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        {
+          "_Position": [
+            -762.1459,
+            57.634304,
+            747.5294,
+            0.0
+          ],
+          "_AngleY": 138.30956,
+          "_Camera": {
+            "FOV": 33.0,
+            "RollDegree": 0.0,
+            "AttachJoint": {
+              "_Hash": 0
+            },
+            "IsAttachYNull": true,
+            "ControlOffset": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "AttachOffset": [
+              -0.50461125,
+              1.2542105,
+              2.4758625,
+              0.0
+            ],
+            "RotationDegree": [
+              -7.3737106,
+              152.48685,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        {
+          "_Position": [
+            -761.8443,
+            57.601532,
+            747.8596,
+            0.0
+          ],
+          "_AngleY": 143.79779,
+          "_Camera": {
+            "FOV": 33.0,
+            "RollDegree": 0.0,
+            "AttachJoint": {
+              "_Hash": 0
+            },
+            "IsAttachYNull": true,
+            "ControlOffset": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "AttachOffset": [
+              -0.47153163,
+              1.3520187,
+              2.5261905,
+              0.0
+            ],
+            "RotationDegree": [
+              -8.2612505,
+              153.96866,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      ],
+      "_Detail": {
+        "_CommonData": {
+          "index": 10,
+          "type": "app.user_data.FacilityActingParam_ProcessingShop",
+          "path": "GameDesign/Facility/ActingParam/Common_ProcessingShop.user"
+        }
+      }
+    }
+  ]
+}

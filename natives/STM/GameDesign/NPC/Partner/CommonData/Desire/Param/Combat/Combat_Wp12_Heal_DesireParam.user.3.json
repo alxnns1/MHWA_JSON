@@ -1,0 +1,61 @@
+{
+  "resource_names": [],
+  "children": [],
+  "rsz": [
+    {
+      "_DefaultParam": {
+        "_CoolTime": {
+          "_Complete": {
+            "start": 480.0,
+            "end": 120.0
+          },
+          "_Cancel": {
+            "start": 15.0,
+            "end": 15.0
+          },
+          "_Group": {
+            "start": 720.0,
+            "end": 180.0
+          }
+        },
+        "_StartConditionParams": [
+          {
+            "_Param": {
+              "_CheckSkillArray": [
+                "HunterSkill_100",
+                "HunterSkill_060"
+              ]
+            },
+            "_Inverse": false
+          },
+          {
+            "_Param": {
+              "_HealthThreshold": 70.0,
+              "_CompareType": "LESS_OR_EQUAL"
+            },
+            "_Inverse": false
+          },
+          {
+            "_Param": {
+              "_Range": {
+                "start": 0.0,
+                "end": 45.0
+              }
+            },
+            "_Inverse": false
+          }
+        ],
+        "_EndConditionParams": [
+          {
+            "_Param": {
+              "_ShellType": "HEAL"
+            },
+            "_Inverse": false
+          }
+        ],
+        "_ContinueConditionParams": []
+      },
+      "_OverwriteKindParams": []
+    }
+  ]
+}

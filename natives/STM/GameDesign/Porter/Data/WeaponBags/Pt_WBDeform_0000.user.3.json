@@ -1,0 +1,134 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 2968159082,
+      "name": "GameDesign/Porter/Data/WeaponBags/Pt_WBJoint_0000_00.user"
+    },
+    {
+      "hash": 2968159082,
+      "name": "GameDesign/Porter/Data/WeaponBags/Pt_WBJoint_0000_01.user"
+    },
+    {
+      "hash": 2968159082,
+      "name": "GameDesign/Porter/Data/WeaponBags/Pt_WBJoint_0000_02.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_RelationTable": [
+        {
+          "_WeaponType": "INVALID",
+          "_BagType": "SHORT_SWORD_BAG"
+        },
+        {
+          "_WeaponType": "LONG_SWORD",
+          "_BagType": "LONG_SWORD_BAG"
+        },
+        {
+          "_WeaponType": "SHORT_SWORD",
+          "_BagType": "SHORT_SWORD_BAG"
+        },
+        {
+          "_WeaponType": "TWIN_SWORD",
+          "_BagType": "SHORT_SWORD_BAG"
+        },
+        {
+          "_WeaponType": "TACHI",
+          "_BagType": "SHORT_SWORD_BAG"
+        },
+        {
+          "_WeaponType": "HAMMER",
+          "_BagType": "HAMMER_BAG"
+        },
+        {
+          "_WeaponType": "WHISTLE",
+          "_BagType": "HAMMER_BAG"
+        },
+        {
+          "_WeaponType": "LANCE",
+          "_BagType": "LONG_SWORD_BAG"
+        },
+        {
+          "_WeaponType": "GUN_LANCE",
+          "_BagType": "LONG_SWORD_BAG"
+        },
+        {
+          "_WeaponType": "SLASH_AXE",
+          "_BagType": "LONG_SWORD_BAG"
+        },
+        {
+          "_WeaponType": "CHARGE_AXE",
+          "_BagType": "LONG_SWORD_BAG"
+        },
+        {
+          "_WeaponType": "ROD",
+          "_BagType": "SHORT_SWORD_BAG"
+        },
+        {
+          "_WeaponType": "BOW",
+          "_BagType": "LONG_SWORD_BAG"
+        },
+        {
+          "_WeaponType": "HEAVY_BOWGUN",
+          "_BagType": "LONG_SWORD_BAG"
+        },
+        {
+          "_WeaponType": "LIGHT_BOWGUN",
+          "_BagType": "LONG_SWORD_BAG"
+        }
+      ],
+      "_BagsTable": [
+        {
+          "_BagType": "LONG_SWORD_BAG",
+          "_ChannelName": {
+            "_Hash": 0
+          },
+          "_TextureIndex": 0,
+          "_ChainGroupPresetId": 0,
+          "_BlendRate": 1.0,
+          "_JointOffsetData": {
+            "index": 35,
+            "type": "app.user_data.JointOffsetData",
+            "path": "GameDesign/Porter/Data/WeaponBags/Pt_WBJoint_0000_00.user"
+          }
+        },
+        {
+          "_BagType": "HAMMER_BAG",
+          "_ChannelName": {
+            "_Hash": 3200085881
+          },
+          "_TextureIndex": 1,
+          "_ChainGroupPresetId": 1,
+          "_BlendRate": 1.0,
+          "_JointOffsetData": {
+            "index": 38,
+            "type": "app.user_data.JointOffsetData",
+            "path": "GameDesign/Porter/Data/WeaponBags/Pt_WBJoint_0000_01.user"
+          }
+        },
+        {
+          "_BagType": "SHORT_SWORD_BAG",
+          "_ChannelName": {
+            "_Hash": 3090563292
+          },
+          "_TextureIndex": 2,
+          "_ChainGroupPresetId": 2,
+          "_BlendRate": 0.5,
+          "_JointOffsetData": {
+            "index": 41,
+            "type": "app.user_data.JointOffsetData",
+            "path": "GameDesign/Porter/Data/WeaponBags/Pt_WBJoint_0000_02.user"
+          }
+        }
+      ],
+      "_EaseDuration": 0.7,
+      "_EaseType": "InOutCubic",
+      "_TexBlendMaterialIdx": 0,
+      "_TexBlendPropPrefix": "blend_{0}",
+      "_MotionInterpolationFrame": 10.0,
+      "_MotionInterpolationMode": "CrossFade",
+      "_MotionInterpolationCurve": "Smooth"
+    }
+  ]
+}

@@ -1,0 +1,309 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 4191357875,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Hunting/Damage/4_StreakAction/HntDamage_Down_StreakAction.user"
+    },
+    {
+      "hash": 4191357875,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Hunting/Damage/4_StreakAction/HntDamage_PorterRescue_StreakAction.user"
+    },
+    {
+      "hash": 4191357875,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Hunting/Damage/4_StreakAction/HntDamage_PorterRescueMove_StreakAction.user"
+    },
+    {
+      "hash": 4191357875,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Hunting/Damage/4_StreakAction/HntDamage_PorterRescueCancel_StreakAction.user"
+    },
+    {
+      "hash": 4191357875,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Hunting/Damage/4_StreakAction/HntDamage_Down_WaitForTransition_StreakAction.user"
+    },
+    {
+      "hash": 4191357875,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Hunting/Damage/4_StreakAction/HntDamage_Down_WaitForSafe_StreakAction.user"
+    },
+    {
+      "hash": 4191357875,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Hunting/Damage/4_StreakAction/HntDamage_Down_WakeUp_Safe_StreakAction.user"
+    },
+    {
+      "hash": 4191357875,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Hunting/Damage/4_StreakAction/HntDamage_Down_CanDodge_StreakAction.user"
+    },
+    {
+      "hash": 4191357875,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Hunting/Damage/4_StreakAction/HntDamage_Down_WakeUp_ChanceTime_1sec_StreakAction.user"
+    },
+    {
+      "hash": 4191357875,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Hunting/Damage/4_StreakAction/HntDamage_Down_WakeUpMotionStart_StreakAction.user"
+    },
+    {
+      "hash": 4191357875,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Hunting/Damage/4_StreakAction/HntDamage_Down_WaitForFly_StreakAction.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_ActionDataList": {
+        "_DataArray": [
+          {
+            "_InstanceGuid": "6079e41c-56c4-0c25-2dc2-89118586ab88",
+            "_ActionData": {
+              "index": 1,
+              "type": "app.user_data.NpcStreakActionData",
+              "path": "GameDesign/NPC/Partner/AIThinkData/Hunting/Damage/4_StreakAction/HntDamage_Down_StreakAction.user"
+            },
+            "_DerivedAction_Combo": {
+              "_DerivedActionParams": [
+                {
+                  "_ActionGuid": "4a9e9041-9579-41c6-a484-24c81d59499b",
+                  "_RandomWeight": -1
+                },
+                {
+                  "_ActionGuid": "000cc565-f07d-49bf-b674-cdc31020cdc3",
+                  "_RandomWeight": -1
+                }
+              ]
+            },
+            "_DerivedAction_Interrupt": {
+              "_DerivedActionParams": []
+            }
+          },
+          {
+            "_InstanceGuid": "cbf27b80-8b8b-4d68-918c-b7a9ca1ff8a6",
+            "_ActionData": {
+              "index": 7,
+              "type": "app.user_data.NpcStreakActionData",
+              "path": "GameDesign/NPC/Partner/AIThinkData/Hunting/Damage/4_StreakAction/HntDamage_PorterRescue_StreakAction.user"
+            },
+            "_DerivedAction_Combo": {
+              "_DerivedActionParams": [
+                {
+                  "_ActionGuid": "6079e41c-56c4-0c25-2dc2-89118586ab88",
+                  "_RandomWeight": 50
+                }
+              ]
+            },
+            "_DerivedAction_Interrupt": {
+              "_DerivedActionParams": []
+            }
+          },
+          {
+            "_InstanceGuid": "4a9e9041-9579-41c6-a484-24c81d59499b",
+            "_ActionData": {
+              "index": 11,
+              "type": "app.user_data.NpcStreakActionData",
+              "path": "GameDesign/NPC/Partner/AIThinkData/Hunting/Damage/4_StreakAction/HntDamage_PorterRescueMove_StreakAction.user"
+            },
+            "_DerivedAction_Combo": {
+              "_DerivedActionParams": []
+            },
+            "_DerivedAction_Interrupt": {
+              "_DerivedActionParams": []
+            }
+          },
+          {
+            "_InstanceGuid": "000cc565-f07d-49bf-b674-cdc31020cdc3",
+            "_ActionData": {
+              "index": 13,
+              "type": "app.user_data.NpcStreakActionData",
+              "path": "GameDesign/NPC/Partner/AIThinkData/Hunting/Damage/4_StreakAction/HntDamage_PorterRescueCancel_StreakAction.user"
+            },
+            "_DerivedAction_Combo": {
+              "_DerivedActionParams": []
+            },
+            "_DerivedAction_Interrupt": {
+              "_DerivedActionParams": []
+            }
+          },
+          {
+            "_InstanceGuid": "f280a753-0fe7-49f6-97f6-e75d81091743",
+            "_ActionData": {
+              "index": 15,
+              "type": "app.user_data.NpcStreakActionData",
+              "path": "GameDesign/NPC/Partner/AIThinkData/Hunting/Damage/4_StreakAction/HntDamage_Down_WaitForTransition_StreakAction.user"
+            },
+            "_DerivedAction_Combo": {
+              "_DerivedActionParams": [
+                {
+                  "_ActionGuid": "acde152a-5367-495e-96c9-a83b290ace86",
+                  "_RandomWeight": -1
+                }
+              ]
+            },
+            "_DerivedAction_Interrupt": {
+              "_DerivedActionParams": [
+                {
+                  "_ActionGuid": "cbf27b80-8b8b-4d68-918c-b7a9ca1ff8a6",
+                  "_RandomWeight": -1
+                }
+              ]
+            }
+          },
+          {
+            "_InstanceGuid": "acde152a-5367-495e-96c9-a83b290ace86",
+            "_ActionData": {
+              "index": 21,
+              "type": "app.user_data.NpcStreakActionData",
+              "path": "GameDesign/NPC/Partner/AIThinkData/Hunting/Damage/4_StreakAction/HntDamage_Down_WaitForSafe_StreakAction.user"
+            },
+            "_DerivedAction_Combo": {
+              "_DerivedActionParams": []
+            },
+            "_DerivedAction_Interrupt": {
+              "_DerivedActionParams": [
+                {
+                  "_ActionGuid": "cbf27b80-8b8b-4d68-918c-b7a9ca1ff8a6",
+                  "_RandomWeight": -1
+                },
+                {
+                  "_ActionGuid": "052a37af-632d-41a9-8a84-49391636232b",
+                  "_RandomWeight": -1
+                },
+                {
+                  "_ActionGuid": "e0842393-9bbc-4bc9-859b-bbb4d82ead88",
+                  "_RandomWeight": -1
+                },
+                {
+                  "_ActionGuid": "3ff1829e-425e-49b5-912c-c44fd15edc1d",
+                  "_RandomWeight": -1
+                }
+              ]
+            }
+          },
+          {
+            "_InstanceGuid": "052a37af-632d-41a9-8a84-49391636232b",
+            "_ActionData": {
+              "index": 27,
+              "type": "app.user_data.NpcStreakActionData",
+              "path": "GameDesign/NPC/Partner/AIThinkData/Hunting/Damage/4_StreakAction/HntDamage_Down_WakeUp_Safe_StreakAction.user"
+            },
+            "_DerivedAction_Combo": {
+              "_DerivedActionParams": []
+            },
+            "_DerivedAction_Interrupt": {
+              "_DerivedActionParams": []
+            }
+          },
+          {
+            "_InstanceGuid": "ebb13595-eeca-4d00-ab61-7e6fe843987a",
+            "_ActionData": {
+              "index": 29,
+              "type": "app.user_data.NpcStreakActionData",
+              "path": "GameDesign/NPC/Partner/AIThinkData/Hunting/Damage/4_StreakAction/HntDamage_Down_CanDodge_StreakAction.user"
+            },
+            "_DerivedAction_Combo": {
+              "_DerivedActionParams": []
+            },
+            "_DerivedAction_Interrupt": {
+              "_DerivedActionParams": []
+            }
+          },
+          {
+            "_InstanceGuid": "e0842393-9bbc-4bc9-859b-bbb4d82ead88",
+            "_ActionData": {
+              "index": 31,
+              "type": "app.user_data.NpcStreakActionData",
+              "path": "GameDesign/NPC/Partner/AIThinkData/Hunting/Damage/4_StreakAction/HntDamage_Down_WakeUp_ChanceTime_1sec_StreakAction.user"
+            },
+            "_DerivedAction_Combo": {
+              "_DerivedActionParams": []
+            },
+            "_DerivedAction_Interrupt": {
+              "_DerivedActionParams": []
+            }
+          },
+          {
+            "_InstanceGuid": "3ff1829e-425e-49b5-912c-c44fd15edc1d",
+            "_ActionData": {
+              "index": 33,
+              "type": "app.user_data.NpcStreakActionData",
+              "path": "GameDesign/NPC/Partner/AIThinkData/Hunting/Damage/4_StreakAction/HntDamage_Down_WakeUpMotionStart_StreakAction.user"
+            },
+            "_DerivedAction_Combo": {
+              "_DerivedActionParams": []
+            },
+            "_DerivedAction_Interrupt": {
+              "_DerivedActionParams": []
+            }
+          },
+          {
+            "_InstanceGuid": "d7919277-a87f-441f-a81c-58856aa29d97",
+            "_ActionData": {
+              "index": 35,
+              "type": "app.user_data.NpcStreakActionData",
+              "path": "GameDesign/NPC/Partner/AIThinkData/Hunting/Damage/4_StreakAction/HntDamage_Down_WaitForFly_StreakAction.user"
+            },
+            "_DerivedAction_Combo": {
+              "_DerivedActionParams": [
+                {
+                  "_ActionGuid": "cbf27b80-8b8b-4d68-918c-b7a9ca1ff8a6",
+                  "_RandomWeight": -1
+                },
+                {
+                  "_ActionGuid": "f280a753-0fe7-49f6-97f6-e75d81091743",
+                  "_RandomWeight": -1
+                }
+              ]
+            },
+            "_DerivedAction_Interrupt": {
+              "_DerivedActionParams": []
+            }
+          }
+        ]
+      },
+      "_DerivedAction_Activate": {
+        "_DerivedActionParams": [
+          {
+            "_ActionGuid": "cbf27b80-8b8b-4d68-918c-b7a9ca1ff8a6",
+            "_RandomWeight": -1
+          },
+          {
+            "_ActionGuid": "d7919277-a87f-441f-a81c-58856aa29d97",
+            "_RandomWeight": -1
+          },
+          {
+            "_ActionGuid": "f280a753-0fe7-49f6-97f6-e75d81091743",
+            "_RandomWeight": -1
+          },
+          {
+            "_ActionGuid": "6079e41c-56c4-0c25-2dc2-89118586ab88",
+            "_RandomWeight": -1
+          }
+        ]
+      },
+      "_DerivedAction_Activate_WpOn": {
+        "_DerivedActionParams": [
+          {
+            "_ActionGuid": "cbf27b80-8b8b-4d68-918c-b7a9ca1ff8a6",
+            "_RandomWeight": -1
+          },
+          {
+            "_ActionGuid": "d7919277-a87f-441f-a81c-58856aa29d97",
+            "_RandomWeight": -1
+          },
+          {
+            "_ActionGuid": "f280a753-0fe7-49f6-97f6-e75d81091743",
+            "_RandomWeight": -1
+          },
+          {
+            "_ActionGuid": "6079e41c-56c4-0c25-2dc2-89118586ab88",
+            "_RandomWeight": -1
+          }
+        ]
+      },
+      "_DerivedAction_Activate_Breaked": {
+        "_DerivedActionParams": []
+      },
+      "_DerivedAction_Always": {
+        "_DerivedActionParams": []
+      },
+      "_TargetType": "COMBAT_ENEMY",
+      "_TargetPartsType": "ROOT"
+    }
+  ]
+}

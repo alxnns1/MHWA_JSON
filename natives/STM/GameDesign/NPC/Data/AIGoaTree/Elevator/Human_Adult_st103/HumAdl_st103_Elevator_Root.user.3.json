@@ -1,0 +1,756 @@
+{
+  "resource_names": [],
+  "children": [],
+  "rsz": [
+    {
+      "_SelfGuid": "4f3bc305-0e65-4efb-a522-db99462729a1",
+      "_RootGoalNameHash": {
+        "_Hash": 4175418299
+      },
+      "_ParentAssetList": [],
+      "_CustomGoalList": [],
+      "_GoalList": [
+        {
+          "_GoalNameHash": {
+            "_Hash": 4175418299
+          },
+          "_BuildType": "SET",
+          "_SubGoalSelectType": "MOST_DESIRABILITY",
+          "_EndlessLoop": false,
+          "_ParallelWhenInterrupted": false,
+          "_UseableToReferent": false,
+          "_OverridableToReferent": false,
+          "_GoalParam": {
+            "_SubGoalWrapper": {
+              "_SubGoalList": [
+                {
+                  "_AssetGuid": "4f3bc305-0e65-4efb-a522-db99462729a1",
+                  "_GoalNameHash": {
+                    "_Hash": 2824318543
+                  },
+                  "_JustOnce": false,
+                  "_Inverse": false,
+                  "_IgnoreInterrupt": false,
+                  "_EvaluatorParam": {}
+                }
+              ],
+              "_InterruptGoalList": []
+            }
+          },
+          "_GoalEffectParams": [
+            {
+              "_Param": {
+                "_TargetType": "GOAL_ACTION_DEST",
+                "STRUCT__Reach__HasValue": false,
+                "STRUCT__Reach__Value": 0.0,
+                "_DisableStreet": false,
+                "_IsUseHunterNavFilter": false,
+                "_IsUseAdjuster": true,
+                "_AdjustParam": {
+                  "_AheadDist": 1.5,
+                  "_DetectDist": 6.0,
+                  "_AvoidRate": 1.0,
+                  "_IsAvoidPlayer": true,
+                  "_IsAvoidNpc": true,
+                  "_IsAvoidPoint": true,
+                  "_IsAvoidPorter": true,
+                  "_IsAvoidOtomo": true,
+                  "_IsAvoidEmZako": true,
+                  "_IsAvoidEmBoss": false,
+                  "_IsAvoidGimmick": true
+                }
+              }
+            }
+          ]
+        },
+        {
+          "_GoalNameHash": {
+            "_Hash": 2824318543
+          },
+          "_BuildType": "SET",
+          "_SubGoalSelectType": "MOST_DESIRABILITY",
+          "_EndlessLoop": false,
+          "_ParallelWhenInterrupted": false,
+          "_UseableToReferent": false,
+          "_OverridableToReferent": false,
+          "_GoalParam": {
+            "_SubGoalWrapper": {
+              "_SubGoalList": [
+                {
+                  "_AssetGuid": "4f3bc305-0e65-4efb-a522-db99462729a1",
+                  "_GoalNameHash": {
+                    "_Hash": 2715882593
+                  },
+                  "_JustOnce": false,
+                  "_Inverse": false,
+                  "_IgnoreInterrupt": false,
+                  "_EvaluatorParam": {}
+                }
+              ],
+              "_InterruptGoalList": [
+                {
+                  "_AssetGuid": "4f3bc305-0e65-4efb-a522-db99462729a1",
+                  "_GoalNameHash": {
+                    "_Hash": 836456167
+                  },
+                  "_JustOnce": true,
+                  "_Inverse": false,
+                  "_IgnoreInterrupt": false,
+                  "_EvaluatorParam": {}
+                }
+              ]
+            }
+          },
+          "_GoalEffectParams": []
+        },
+        {
+          "_GoalNameHash": {
+            "_Hash": 2715882593
+          },
+          "_BuildType": "SET",
+          "_SubGoalSelectType": "SEQUENTIAL",
+          "_EndlessLoop": false,
+          "_ParallelWhenInterrupted": false,
+          "_UseableToReferent": false,
+          "_OverridableToReferent": false,
+          "_GoalParam": {
+            "_SubGoalWrapper": {
+              "_SubGoalList": [
+                {
+                  "_AssetGuid": "4f3bc305-0e65-4efb-a522-db99462729a1",
+                  "_GoalNameHash": {
+                    "_Hash": 2270155556
+                  },
+                  "_JustOnce": false,
+                  "_Inverse": false,
+                  "_IgnoreInterrupt": false,
+                  "_EvaluatorParam": {
+                    "_Phase": "WAIT_BEHIND"
+                  }
+                },
+                {
+                  "_AssetGuid": "4f3bc305-0e65-4efb-a522-db99462729a1",
+                  "_GoalNameHash": {
+                    "_Hash": 3999997348
+                  },
+                  "_JustOnce": false,
+                  "_Inverse": false,
+                  "_IgnoreInterrupt": false,
+                  "_EvaluatorParam": {
+                    "_Phase": "WAIT_FRONT"
+                  }
+                },
+                {
+                  "_AssetGuid": "4f3bc305-0e65-4efb-a522-db99462729a1",
+                  "_GoalNameHash": {
+                    "_Hash": 2677035887
+                  },
+                  "_JustOnce": false,
+                  "_Inverse": false,
+                  "_IgnoreInterrupt": false,
+                  "_EvaluatorParam": {}
+                },
+                {
+                  "_AssetGuid": "4f3bc305-0e65-4efb-a522-db99462729a1",
+                  "_GoalNameHash": {
+                    "_Hash": 1916865028
+                  },
+                  "_JustOnce": false,
+                  "_Inverse": false,
+                  "_IgnoreInterrupt": false,
+                  "_EvaluatorParam": {}
+                }
+              ],
+              "_InterruptGoalList": []
+            }
+          },
+          "_GoalEffectParams": []
+        },
+        {
+          "_GoalNameHash": {
+            "_Hash": 2062063038
+          },
+          "_BuildType": "SET",
+          "_SubGoalSelectType": "MOST_DESIRABILITY",
+          "_EndlessLoop": false,
+          "_ParallelWhenInterrupted": false,
+          "_UseableToReferent": false,
+          "_OverridableToReferent": false,
+          "_GoalParam": {
+            "_SubGoalWrapper": {
+              "_SubGoalList": [],
+              "_InterruptGoalList": []
+            }
+          },
+          "_GoalEffectParams": []
+        },
+        {
+          "_GoalNameHash": {
+            "_Hash": 2270155556
+          },
+          "_BuildType": "SET",
+          "_SubGoalSelectType": "SEQUENTIAL",
+          "_EndlessLoop": false,
+          "_ParallelWhenInterrupted": false,
+          "_UseableToReferent": false,
+          "_OverridableToReferent": false,
+          "_GoalParam": {
+            "_SubGoalWrapper": {
+              "_SubGoalList": [
+                {
+                  "_AssetGuid": "4f3bc305-0e65-4efb-a522-db99462729a1",
+                  "_GoalNameHash": {
+                    "_Hash": 2769769164
+                  },
+                  "_JustOnce": false,
+                  "_Inverse": false,
+                  "_IgnoreInterrupt": false,
+                  "_EvaluatorParam": {}
+                },
+                {
+                  "_AssetGuid": "4f3bc305-0e65-4efb-a522-db99462729a1",
+                  "_GoalNameHash": {
+                    "_Hash": 2078107440
+                  },
+                  "_JustOnce": false,
+                  "_Inverse": false,
+                  "_IgnoreInterrupt": false,
+                  "_EvaluatorParam": {}
+                }
+              ],
+              "_InterruptGoalList": []
+            }
+          },
+          "_GoalEffectParams": [
+            {
+              "_Param": {
+                "_TargetType": "AI_ACTION_DEST",
+                "STRUCT__Reach__HasValue": false,
+                "STRUCT__Reach__Value": 0.0,
+                "_DisableStreet": false,
+                "_IsUseHunterNavFilter": false,
+                "_IsUseAdjuster": true,
+                "_AdjustParam": {
+                  "_AheadDist": 1.5,
+                  "_DetectDist": 6.0,
+                  "_AvoidRate": 1.0,
+                  "_IsAvoidPlayer": true,
+                  "_IsAvoidNpc": true,
+                  "_IsAvoidPoint": true,
+                  "_IsAvoidPorter": true,
+                  "_IsAvoidOtomo": true,
+                  "_IsAvoidEmZako": true,
+                  "_IsAvoidEmBoss": false,
+                  "_IsAvoidGimmick": true
+                }
+              }
+            }
+          ]
+        },
+        {
+          "_GoalNameHash": {
+            "_Hash": 2769769164
+          },
+          "_BuildType": "SET",
+          "_SubGoalSelectType": "MOST_DESIRABILITY",
+          "_EndlessLoop": false,
+          "_ParallelWhenInterrupted": false,
+          "_UseableToReferent": false,
+          "_OverridableToReferent": false,
+          "_GoalParam": {
+            "_SubGoalWrapper": {
+              "_SubGoalList": [],
+              "_InterruptGoalList": []
+            }
+          },
+          "_GoalEffectParams": [
+            {
+              "_Param": {
+                "_TargetDestination": "AI",
+                "_ImmediateActionSet": false,
+                "_ActionSelector": {
+                  "_Category": 1694294912,
+                  "_ActionID": 1156616320,
+                  "_UseVariation": false,
+                  "_Variation": -663541696
+                }
+              }
+            }
+          ]
+        },
+        {
+          "_GoalNameHash": {
+            "_Hash": 2078107440
+          },
+          "_BuildType": "SET",
+          "_SubGoalSelectType": "MOST_DESIRABILITY",
+          "_EndlessLoop": false,
+          "_ParallelWhenInterrupted": false,
+          "_UseableToReferent": false,
+          "_OverridableToReferent": false,
+          "_GoalParam": {
+            "_SubGoalWrapper": {
+              "_SubGoalList": [],
+              "_InterruptGoalList": [
+                {
+                  "_AssetGuid": "4f3bc305-0e65-4efb-a522-db99462729a1",
+                  "_GoalNameHash": {
+                    "_Hash": 2819453848
+                  },
+                  "_JustOnce": false,
+                  "_Inverse": false,
+                  "_IgnoreInterrupt": true,
+                  "_EvaluatorParam": {
+                    "_Phase": "WAIT_FRONT"
+                  }
+                }
+              ]
+            }
+          },
+          "_GoalEffectParams": [
+            {
+              "_Param": {
+                "_TargetDestination": "AI",
+                "_ImmediateActionSet": false,
+                "_ActionSelector": {
+                  "_Category": 1694294912,
+                  "_ActionID": 687509824,
+                  "_UseVariation": false,
+                  "_Variation": -663541696
+                }
+              }
+            }
+          ]
+        },
+        {
+          "_GoalNameHash": {
+            "_Hash": 3650784005
+          },
+          "_BuildType": "SET",
+          "_SubGoalSelectType": "MOST_DESIRABILITY",
+          "_EndlessLoop": false,
+          "_ParallelWhenInterrupted": false,
+          "_UseableToReferent": false,
+          "_OverridableToReferent": false,
+          "_GoalParam": {
+            "_SubGoalWrapper": {
+              "_SubGoalList": [],
+              "_InterruptGoalList": []
+            }
+          },
+          "_GoalEffectParams": []
+        },
+        {
+          "_GoalNameHash": {
+            "_Hash": 3999997348
+          },
+          "_BuildType": "SET",
+          "_SubGoalSelectType": "SEQUENTIAL",
+          "_EndlessLoop": false,
+          "_ParallelWhenInterrupted": false,
+          "_UseableToReferent": false,
+          "_OverridableToReferent": false,
+          "_GoalParam": {
+            "_SubGoalWrapper": {
+              "_SubGoalList": [
+                {
+                  "_AssetGuid": "4f3bc305-0e65-4efb-a522-db99462729a1",
+                  "_GoalNameHash": {
+                    "_Hash": 1983361484
+                  },
+                  "_JustOnce": false,
+                  "_Inverse": false,
+                  "_IgnoreInterrupt": false,
+                  "_EvaluatorParam": {}
+                },
+                {
+                  "_AssetGuid": "4f3bc305-0e65-4efb-a522-db99462729a1",
+                  "_GoalNameHash": {
+                    "_Hash": 1609003014
+                  },
+                  "_JustOnce": false,
+                  "_Inverse": false,
+                  "_IgnoreInterrupt": false,
+                  "_EvaluatorParam": {}
+                },
+                {
+                  "_AssetGuid": "4f3bc305-0e65-4efb-a522-db99462729a1",
+                  "_GoalNameHash": {
+                    "_Hash": 1956818576
+                  },
+                  "_JustOnce": false,
+                  "_Inverse": false,
+                  "_IgnoreInterrupt": false,
+                  "_EvaluatorParam": {}
+                }
+              ],
+              "_InterruptGoalList": []
+            }
+          },
+          "_GoalEffectParams": [
+            {
+              "_Param": {
+                "_TargetType": "AI_ACTION_DEST",
+                "STRUCT__Reach__HasValue": false,
+                "STRUCT__Reach__Value": 0.0,
+                "_DisableStreet": false,
+                "_IsUseHunterNavFilter": false,
+                "_IsUseAdjuster": true,
+                "_AdjustParam": {
+                  "_AheadDist": 1.5,
+                  "_DetectDist": 6.0,
+                  "_AvoidRate": 1.0,
+                  "_IsAvoidPlayer": true,
+                  "_IsAvoidNpc": true,
+                  "_IsAvoidPoint": true,
+                  "_IsAvoidPorter": true,
+                  "_IsAvoidOtomo": true,
+                  "_IsAvoidEmZako": true,
+                  "_IsAvoidEmBoss": false,
+                  "_IsAvoidGimmick": true
+                }
+              }
+            }
+          ]
+        },
+        {
+          "_GoalNameHash": {
+            "_Hash": 1983361484
+          },
+          "_BuildType": "SET",
+          "_SubGoalSelectType": "MOST_DESIRABILITY",
+          "_EndlessLoop": false,
+          "_ParallelWhenInterrupted": false,
+          "_UseableToReferent": false,
+          "_OverridableToReferent": false,
+          "_GoalParam": {
+            "_SubGoalWrapper": {
+              "_SubGoalList": [],
+              "_InterruptGoalList": []
+            }
+          },
+          "_GoalEffectParams": [
+            {
+              "_Param": {
+                "_TargetDestination": "AI",
+                "_ImmediateActionSet": false,
+                "_ActionSelector": {
+                  "_Category": 1694294912,
+                  "_ActionID": 1156616320,
+                  "_UseVariation": false,
+                  "_Variation": -663541696
+                }
+              }
+            }
+          ]
+        },
+        {
+          "_GoalNameHash": {
+            "_Hash": 1609003014
+          },
+          "_BuildType": "SET",
+          "_SubGoalSelectType": "MOST_DESIRABILITY",
+          "_EndlessLoop": false,
+          "_ParallelWhenInterrupted": false,
+          "_UseableToReferent": false,
+          "_OverridableToReferent": false,
+          "_GoalParam": {
+            "_SubGoalWrapper": {
+              "_SubGoalList": [],
+              "_InterruptGoalList": []
+            },
+            "_IsTerminated": false,
+            "_IsMainStreamEnd": true
+          },
+          "_GoalEffectParams": [
+            {
+              "_Param": {
+                "_TargetDestination": "AI",
+                "_ImmediateActionSet": false,
+                "_ActionSelector": {
+                  "_Category": 1694294912,
+                  "_ActionID": 687509824,
+                  "_UseVariation": false,
+                  "_Variation": -663541696
+                }
+              }
+            }
+          ]
+        },
+        {
+          "_GoalNameHash": {
+            "_Hash": 1956818576
+          },
+          "_BuildType": "SET",
+          "_SubGoalSelectType": "MOST_DESIRABILITY",
+          "_EndlessLoop": false,
+          "_ParallelWhenInterrupted": false,
+          "_UseableToReferent": false,
+          "_OverridableToReferent": false,
+          "_GoalParam": {
+            "_SubGoalWrapper": {
+              "_SubGoalList": [],
+              "_InterruptGoalList": [
+                {
+                  "_AssetGuid": "4f3bc305-0e65-4efb-a522-db99462729a1",
+                  "_GoalNameHash": {
+                    "_Hash": 2819453848
+                  },
+                  "_JustOnce": false,
+                  "_Inverse": false,
+                  "_IgnoreInterrupt": true,
+                  "_EvaluatorParam": {
+                    "_Phase": "GET_IN"
+                  }
+                }
+              ]
+            }
+          },
+          "_GoalEffectParams": [
+            {
+              "_Param": {
+                "_TargetDestination": "AI",
+                "_ImmediateActionSet": false,
+                "_ActionSelector": {
+                  "_Category": 1694294912,
+                  "_ActionID": 687509824,
+                  "_UseVariation": false,
+                  "_Variation": -663541696
+                }
+              }
+            }
+          ]
+        },
+        {
+          "_GoalNameHash": {
+            "_Hash": 3789738198
+          },
+          "_BuildType": "SET",
+          "_SubGoalSelectType": "MOST_DESIRABILITY",
+          "_EndlessLoop": false,
+          "_ParallelWhenInterrupted": false,
+          "_UseableToReferent": false,
+          "_OverridableToReferent": false,
+          "_GoalParam": {
+            "_SubGoalWrapper": {
+              "_SubGoalList": [],
+              "_InterruptGoalList": []
+            }
+          },
+          "_GoalEffectParams": []
+        },
+        {
+          "_GoalNameHash": {
+            "_Hash": 2677035887
+          },
+          "_BuildType": "SET",
+          "_SubGoalSelectType": "SEQUENTIAL",
+          "_EndlessLoop": false,
+          "_ParallelWhenInterrupted": false,
+          "_UseableToReferent": false,
+          "_OverridableToReferent": false,
+          "_GoalParam": {
+            "_SubGoalWrapper": {
+              "_SubGoalList": [
+                {
+                  "_AssetGuid": "4f3bc305-0e65-4efb-a522-db99462729a1",
+                  "_GoalNameHash": {
+                    "_Hash": 1862563282
+                  },
+                  "_JustOnce": false,
+                  "_Inverse": false,
+                  "_IgnoreInterrupt": false,
+                  "_EvaluatorParam": {}
+                }
+              ],
+              "_InterruptGoalList": []
+            }
+          },
+          "_GoalEffectParams": []
+        },
+        {
+          "_GoalNameHash": {
+            "_Hash": 1862563282
+          },
+          "_BuildType": "SET",
+          "_SubGoalSelectType": "MOST_DESIRABILITY",
+          "_EndlessLoop": false,
+          "_ParallelWhenInterrupted": false,
+          "_UseableToReferent": false,
+          "_OverridableToReferent": false,
+          "_GoalParam": {
+            "_SubGoalWrapper": {
+              "_SubGoalList": [],
+              "_InterruptGoalList": [
+                {
+                  "_AssetGuid": "4f3bc305-0e65-4efb-a522-db99462729a1",
+                  "_GoalNameHash": {
+                    "_Hash": 2819453848
+                  },
+                  "_JustOnce": false,
+                  "_Inverse": false,
+                  "_IgnoreInterrupt": false,
+                  "_EvaluatorParam": {
+                    "_Phase": "GET_OUT"
+                  }
+                }
+              ]
+            }
+          },
+          "_GoalEffectParams": [
+            {
+              "_Param": {
+                "_TargetDestination": "AI",
+                "_ImmediateActionSet": true,
+                "_ActionSelector": {
+                  "_Category": 1694294912,
+                  "_ActionID": 806560192,
+                  "_UseVariation": false,
+                  "_Variation": -663541696
+                }
+              }
+            }
+          ]
+        },
+        {
+          "_GoalNameHash": {
+            "_Hash": 2957881077
+          },
+          "_BuildType": "SET",
+          "_SubGoalSelectType": "MOST_DESIRABILITY",
+          "_EndlessLoop": false,
+          "_ParallelWhenInterrupted": false,
+          "_UseableToReferent": false,
+          "_OverridableToReferent": false,
+          "_GoalParam": {
+            "_SubGoalWrapper": {
+              "_SubGoalList": [],
+              "_InterruptGoalList": []
+            }
+          },
+          "_GoalEffectParams": []
+        },
+        {
+          "_GoalNameHash": {
+            "_Hash": 1916865028
+          },
+          "_BuildType": "SET",
+          "_SubGoalSelectType": "MOST_DESIRABILITY",
+          "_EndlessLoop": false,
+          "_ParallelWhenInterrupted": false,
+          "_UseableToReferent": false,
+          "_OverridableToReferent": false,
+          "_GoalParam": {
+            "_SubGoalWrapper": {
+              "_SubGoalList": [
+                {
+                  "_AssetGuid": "4f3bc305-0e65-4efb-a522-db99462729a1",
+                  "_GoalNameHash": {
+                    "_Hash": 2390405001
+                  },
+                  "_JustOnce": false,
+                  "_Inverse": false,
+                  "_IgnoreInterrupt": false,
+                  "_EvaluatorParam": {}
+                }
+              ],
+              "_InterruptGoalList": []
+            }
+          },
+          "_GoalEffectParams": []
+        },
+        {
+          "_GoalNameHash": {
+            "_Hash": 2390405001
+          },
+          "_BuildType": "SET",
+          "_SubGoalSelectType": "MOST_DESIRABILITY",
+          "_EndlessLoop": false,
+          "_ParallelWhenInterrupted": false,
+          "_UseableToReferent": false,
+          "_OverridableToReferent": false,
+          "_GoalParam": {
+            "_SubGoalWrapper": {
+              "_SubGoalList": [],
+              "_InterruptGoalList": []
+            }
+          },
+          "_GoalEffectParams": [
+            {
+              "_Param": {
+                "_Layer": "BASE",
+                "_ForceTerminate": false,
+                "_TerminationOrder": "MAINSTREAM"
+              }
+            }
+          ]
+        },
+        {
+          "_GoalNameHash": {
+            "_Hash": 3776407608
+          },
+          "_BuildType": "SET",
+          "_SubGoalSelectType": "MOST_DESIRABILITY",
+          "_EndlessLoop": false,
+          "_ParallelWhenInterrupted": false,
+          "_UseableToReferent": false,
+          "_OverridableToReferent": false,
+          "_GoalParam": {
+            "_SubGoalWrapper": {
+              "_SubGoalList": [],
+              "_InterruptGoalList": []
+            }
+          },
+          "_GoalEffectParams": []
+        },
+        {
+          "_GoalNameHash": {
+            "_Hash": 836456167
+          },
+          "_BuildType": "SET",
+          "_SubGoalSelectType": "MOST_DESIRABILITY",
+          "_EndlessLoop": false,
+          "_ParallelWhenInterrupted": false,
+          "_UseableToReferent": false,
+          "_OverridableToReferent": false,
+          "_GoalParam": {
+            "_SubGoalWrapper": {
+              "_SubGoalList": [],
+              "_InterruptGoalList": []
+            }
+          },
+          "_GoalEffectParams": [
+            {
+              "_Param": {}
+            },
+            {
+              "_Param": {
+                "_Layer": "BASE",
+                "_ForceTerminate": true,
+                "_TerminationOrder": "NONE"
+              }
+            }
+          ]
+        },
+        {
+          "_GoalNameHash": {
+            "_Hash": 2819453848
+          },
+          "_BuildType": "SET",
+          "_SubGoalSelectType": "MOST_DESIRABILITY",
+          "_EndlessLoop": false,
+          "_ParallelWhenInterrupted": false,
+          "_UseableToReferent": false,
+          "_OverridableToReferent": false,
+          "_GoalParam": {
+            "_SubGoalWrapper": {
+              "_SubGoalList": [],
+              "_InterruptGoalList": []
+            }
+          },
+          "_GoalEffectParams": []
+        }
+      ]
+    }
+  ]
+}

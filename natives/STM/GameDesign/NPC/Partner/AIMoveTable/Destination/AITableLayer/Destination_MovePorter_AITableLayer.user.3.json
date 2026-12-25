@@ -1,0 +1,113 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 1778747021,
+      "name": "GameDesign/NPC/Partner/AIMoveTable/Destination/AITableAction/Destination_PorterExternalSpeed_AITableAction.user"
+    },
+    {
+      "hash": 1778747021,
+      "name": "GameDesign/NPC/Partner/AIMoveTable/Destination/AITableAction/Destination_PorterStop_AITableAction.user"
+    },
+    {
+      "hash": 1778747021,
+      "name": "GameDesign/NPC/Partner/AIMoveTable/Destination/AITableAction/Destination_PorterWalk_AITableAction.user"
+    },
+    {
+      "hash": 1778747021,
+      "name": "GameDesign/NPC/Partner/AIMoveTable/Destination/AITableAction/Destination_PorterRun_AITableAction.user"
+    },
+    {
+      "hash": 1778747021,
+      "name": "GameDesign/NPC/Partner/AIMoveTable/Destination/AITableAction/Destination_PorterDash_AITableAction.user"
+    },
+    {
+      "hash": 1778747021,
+      "name": "GameDesign/NPC/Partner/AIMoveTable/Destination/AITableAction/Destination_PorterTop_AITableAction.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_ConditionParams": [
+        {
+          "_Param": {
+            "_NaviAttr": "PORTER_NG"
+          },
+          "_Inverse": true,
+          "_IsContinue": false
+        },
+        {
+          "_Param": {},
+          "_Inverse": false,
+          "_IsContinue": true
+        },
+        {
+          "_Param": {
+            "_Range": {
+              "start": 0.0,
+              "end": 25.0
+            }
+          },
+          "_Inverse": true,
+          "_IsContinue": true
+        }
+      ],
+      "_TableHolder": {
+        "_Setting": {
+          "_LayerType": "FROM_TOP",
+          "_DisableInterrupt": false
+        },
+        "_TableList": [
+          {
+            "_InstanceGuid": "e2f49132-35ad-45d3-8e0c-9d2f3a58d5b3",
+            "_TableData": {
+              "index": 8,
+              "type": "app.user_data.NpcAITableActionData",
+              "path": "GameDesign/NPC/Partner/AIMoveTable/Destination/AITableAction/Destination_PorterExternalSpeed_AITableAction.user"
+            }
+          },
+          {
+            "_InstanceGuid": "76083215-d435-4f55-b6d5-1f165d402769",
+            "_TableData": {
+              "index": 10,
+              "type": "app.user_data.NpcAITableActionData",
+              "path": "GameDesign/NPC/Partner/AIMoveTable/Destination/AITableAction/Destination_PorterStop_AITableAction.user"
+            }
+          },
+          {
+            "_InstanceGuid": "61d47f6a-ff42-4da5-8dda-a5f8e1bf3651",
+            "_TableData": {
+              "index": 12,
+              "type": "app.user_data.NpcAITableActionData",
+              "path": "GameDesign/NPC/Partner/AIMoveTable/Destination/AITableAction/Destination_PorterWalk_AITableAction.user"
+            }
+          },
+          {
+            "_InstanceGuid": "8b411abd-3a08-434a-8d40-5ae3af6a2ecf",
+            "_TableData": {
+              "index": 14,
+              "type": "app.user_data.NpcAITableActionData",
+              "path": "GameDesign/NPC/Partner/AIMoveTable/Destination/AITableAction/Destination_PorterRun_AITableAction.user"
+            }
+          },
+          {
+            "_InstanceGuid": "c5b24c9d-dea7-4464-9857-a1aac436bc57",
+            "_TableData": {
+              "index": 16,
+              "type": "app.user_data.NpcAITableActionData",
+              "path": "GameDesign/NPC/Partner/AIMoveTable/Destination/AITableAction/Destination_PorterDash_AITableAction.user"
+            }
+          },
+          {
+            "_InstanceGuid": "4607248b-985c-4f2b-85fb-71c5b7d9a30c",
+            "_TableData": {
+              "index": 18,
+              "type": "app.user_data.NpcAITableActionData",
+              "path": "GameDesign/NPC/Partner/AIMoveTable/Destination/AITableAction/Destination_PorterTop_AITableAction.user"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

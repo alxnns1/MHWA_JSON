@@ -1,0 +1,56 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 77626988,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Advisor/Support/3_StreakPlan/AdvSpt_SurveyCaptureBoss_StreakPlan.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_ConditionParams": [
+        {
+          "_Param": {
+            "_DesireFixedID": "SURVEY_CAPTURE_ENEMY"
+          },
+          "_Inverse": false,
+          "_IsContinue": false
+        },
+        {
+          "_Param": {
+            "_IsEnableBoss": false,
+            "_IsEnableLostParts": false,
+            "_IsEnableCaptureBoss": true,
+            "_IsEnableZako": false,
+            "_IsEnablePopComplete": false,
+            "_IsOnlyQuestTarget": true,
+            "_IsSafetyActPoint": true
+          },
+          "_Inverse": false,
+          "_IsContinue": false
+        },
+        {
+          "_Param": {
+            "_TargetType": "HAGITORI_ENEMY",
+            "_TargetPartsType": "HEAD"
+          },
+          "_Inverse": false,
+          "_IsContinue": false
+        }
+      ],
+      "_ActionSetting": {
+        "_ForceInterrupt": false,
+        "_TableEnd": false
+      },
+      "_Param": {
+        "_Param": {
+          "_StreakPlanData": {
+            "index": 8,
+            "type": "app.user_data.NpcStreakPlanData",
+            "path": "GameDesign/NPC/Partner/AIThinkData/Advisor/Support/3_StreakPlan/AdvSpt_SurveyCaptureBoss_StreakPlan.user"
+          }
+        }
+      }
+    }
+  ]
+}

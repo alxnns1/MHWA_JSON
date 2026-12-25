@@ -1,0 +1,86 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 1778747021,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Support/_Common/2_AITableAction/SptCmn_ChangeSlinger_Animal_AITableAction.user"
+    },
+    {
+      "hash": 1778747021,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Support/_Common/2_AITableAction/SptCmn_ChangeSlinger_Reserve_AITableAction.user"
+    },
+    {
+      "hash": 1778747021,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Support/_Common/2_AITableAction/SptCmn_ChangeSlinger_LostItem_AITableAction.user"
+    },
+    {
+      "hash": 1778747021,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Support/_Common/2_AITableAction/SptCmn_ChangeSlinger_PickItem_AITableAction.user"
+    },
+    {
+      "hash": 1778747021,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Support/_Common/2_AITableAction/SptCmn_ChangeSlinger_PouchItem_AITableAction.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_ConditionParams": [
+        {
+          "_Param": {
+            "_DesireFixedID": "CHANGED_SLINGER"
+          },
+          "_Inverse": false,
+          "_IsContinue": false
+        }
+      ],
+      "_TableHolder": {
+        "_Setting": {
+          "_LayerType": "FROM_TOP",
+          "_DisableInterrupt": false
+        },
+        "_TableList": [
+          {
+            "_InstanceGuid": "45c1f7e7-720f-42af-bcf9-9138bc6a4cc3",
+            "_TableData": {
+              "index": 4,
+              "type": "app.user_data.NpcAITableActionData",
+              "path": "GameDesign/NPC/Partner/AIThinkData/Support/_Common/2_AITableAction/SptCmn_ChangeSlinger_Animal_AITableAction.user"
+            }
+          },
+          {
+            "_InstanceGuid": "b40ccbb1-1216-48ba-a030-73eeca766dee",
+            "_TableData": {
+              "index": 6,
+              "type": "app.user_data.NpcAITableActionData",
+              "path": "GameDesign/NPC/Partner/AIThinkData/Support/_Common/2_AITableAction/SptCmn_ChangeSlinger_Reserve_AITableAction.user"
+            }
+          },
+          {
+            "_InstanceGuid": "138e3ece-b2f0-0899-11ec-5f18d8609ddd",
+            "_TableData": {
+              "index": 8,
+              "type": "app.user_data.NpcAITableActionData",
+              "path": "GameDesign/NPC/Partner/AIThinkData/Support/_Common/2_AITableAction/SptCmn_ChangeSlinger_LostItem_AITableAction.user"
+            }
+          },
+          {
+            "_InstanceGuid": "2640c037-3f5e-0470-3645-ff9d9ea36631",
+            "_TableData": {
+              "index": 10,
+              "type": "app.user_data.NpcAITableActionData",
+              "path": "GameDesign/NPC/Partner/AIThinkData/Support/_Common/2_AITableAction/SptCmn_ChangeSlinger_PickItem_AITableAction.user"
+            }
+          },
+          {
+            "_InstanceGuid": "216b842a-3097-09b7-1b53-613a71a555c8",
+            "_TableData": {
+              "index": 12,
+              "type": "app.user_data.NpcAITableActionData",
+              "path": "GameDesign/NPC/Partner/AIThinkData/Support/_Common/2_AITableAction/SptCmn_ChangeSlinger_PouchItem_AITableAction.user"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

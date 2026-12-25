@@ -1,0 +1,173 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 1206136644,
+      "name": "GameDesign/Player/ActionData/Common/GlobalParam/Part/Eye/VisualFixation_Default.user"
+    },
+    {
+      "hash": 1206136644,
+      "name": "GameDesign/Player/ActionData/Common/GlobalParam/Part/Eye/VisualFixation_Rattled.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_Interpolation": {
+        "_FadeInSpeed": 2.0,
+        "_FadeOutSpeed": 2.0,
+        "_DampingX": {
+          "_Damping": 0.99,
+          "_TimeScale": 1.0
+        },
+        "_DampingY": {
+          "_Damping": 0.99,
+          "_TimeScale": 1.0
+        },
+        "_DampingBasisAxis": {
+          "_Damping": 1.0,
+          "_TimeScale": 1.0
+        },
+        "_DampingMotionBasis": {
+          "_Damping": 0.95,
+          "_TimeScale": 1.0
+        },
+        "_DampingMotionBasisMode": {
+          "_Damping": 0.95,
+          "_TimeScale": 1.0
+        },
+        "_MaxBasisErrorRad": 0.5235988
+      },
+      "_Limit": {
+        "_LeftY": 150.0,
+        "_RightY": 150.0,
+        "_UpX": 100.0,
+        "_DownX": 100.0,
+        "_UpX_MinRate": 0.2,
+        "_DownX_MinRate": 0.2,
+        "_MaxMoveSpeed": 0.0
+      },
+      "_LRChangeOffsetDeg": 20.0,
+      "_UseFacial": true,
+      "_LeftJoints": {
+        "_EyeJoint": {
+          "_Hash": 925657027
+        },
+        "_LookUp": {
+          "_Hash": 2016033432
+        },
+        "_LookDown": {
+          "_Hash": 2657413722
+        },
+        "_LookLeft": {
+          "_Hash": 666983397
+        },
+        "_LookRight": {
+          "_Hash": 357364466
+        },
+        "_LookUpF": {
+          "_Hash": 3676012670
+        },
+        "_LookDownF": {
+          "_Hash": 1724967720
+        },
+        "_LookLeftF": {
+          "_Hash": 144721050
+        },
+        "_LookRightF": {
+          "_Hash": 4002600621
+        }
+      },
+      "_RightJoints": {
+        "_EyeJoint": {
+          "_Hash": 2718151395
+        },
+        "_LookUp": {
+          "_Hash": 2579733033
+        },
+        "_LookDown": {
+          "_Hash": 957002764
+        },
+        "_LookLeft": {
+          "_Hash": 576925455
+        },
+        "_LookRight": {
+          "_Hash": 3290844528
+        },
+        "_LookUpF": {
+          "_Hash": 3794889382
+        },
+        "_LookDownF": {
+          "_Hash": 3506587631
+        },
+        "_LookLeftF": {
+          "_Hash": 211718075
+        },
+        "_LookRightF": {
+          "_Hash": 3335245373
+        }
+      },
+      "_Detail": {
+        "_ParamChangeDuration": 0.5,
+        "_BlendRateMax": 1.0,
+        "_MoveDegX": 0.0,
+        "_MoveDegY": 0.0,
+        "_MotionRateX": 0.0,
+        "_MotionRateY": 0.0,
+        "_MotionRateZ": 1.0,
+        "_BlendRatePattern": "EaseType",
+        "_EaseType": "Linear",
+        "_EasingSpeed": 1.0,
+        "_SpringConst": 15.0,
+        "_DampingConst": 10.0,
+        "_AnimationCurve": [
+          {
+            "time": 0.0,
+            "val": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "time": 0.0,
+            "val": [
+              2.0,
+              0.0,
+              0.0
+            ]
+          }
+        ]
+      },
+      "_Fixations": [
+        {
+          "_Type": "DEFAULT",
+          "_Fixation": {
+            "index": 29,
+            "type": "app.user_data.VisualFixationParam",
+            "path": "GameDesign/Player/ActionData/Common/GlobalParam/Part/Eye/VisualFixation_Default.user"
+          }
+        },
+        {
+          "_Type": "RATTLED",
+          "_Fixation": {
+            "index": 32,
+            "type": "app.user_data.VisualFixationParam",
+            "path": "GameDesign/Player/ActionData/Common/GlobalParam/Part/Eye/VisualFixation_Rattled.user"
+          }
+        }
+      ],
+      "_LeftEyeOffset": [
+        0.0,
+        -6.0,
+        0.0,
+        0.0
+      ],
+      "_RightEyeOffset": [
+        0.0,
+        -6.0,
+        0.0,
+        0.0
+      ]
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 77626988,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Combat/Ex00/3_StreakPlan/CbtEx00_UniqueActionWpAttack_StreakPlan.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_ConditionParams": [
+        {
+          "_Param": {
+            "_Compare": "OR_LESS",
+            "_AttackCount": 0
+          },
+          "_Inverse": false,
+          "_IsContinue": false
+        }
+      ],
+      "_ActionSetting": {
+        "_ForceInterrupt": false,
+        "_TableEnd": false
+      },
+      "_Param": {
+        "_Param": {
+          "_StreakPlanData": {
+            "index": 4,
+            "type": "app.user_data.NpcStreakPlanData",
+            "path": "GameDesign/NPC/Partner/AIThinkData/Combat/Ex00/3_StreakPlan/CbtEx00_UniqueActionWpAttack_StreakPlan.user"
+          }
+        }
+      }
+    }
+  ]
+}

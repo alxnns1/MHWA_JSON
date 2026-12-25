@@ -1,0 +1,90 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 827657472,
+      "name": "GameDesign/NPC/Data/Gesture/Jyujin/LookAt/PackageList/JyuCmn_LookAt_BasicIdle.user"
+    },
+    {
+      "hash": 2578820324,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/_VariousData/MotionEffect/ZeroGravity_MotionEffect.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_PlayModeParam": {},
+      "_PackList": [
+        {
+          "_Hash": {
+            "_Hash": 3788196201
+          },
+          "_PlayMode": "SEQUENTIAL",
+          "_MotionGroupBankID": 4120,
+          "_MotionRefList": [
+            {
+              "_Enabled": true,
+              "_MotionGroupHash": 14794956495194916930,
+              "_AddMotion": false,
+              "_LoopCount": 1,
+              "_LR": "NONE",
+              "_RandomWeight": 50,
+              "_PlayConditions": []
+            }
+          ],
+          "_SealedArm": "NONE",
+          "_SealHeavy": false,
+          "_AccentMotionPack": {},
+          "_GesturePack": {
+            "_GesturePackageList_Sub": {},
+            "_GesturePackageList_Base": {},
+            "_GesturePackageList_LookAt": {
+              "index": 5,
+              "type": "app.user_data.NpcGesturePackageList",
+              "path": "GameDesign/NPC/Data/Gesture/Jyujin/LookAt/PackageList/JyuCmn_LookAt_BasicIdle.user"
+            }
+          },
+          "_MotionEffectData": {
+            "index": 7,
+            "type": "app.user_data.NpcMotionEffectData",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/_VariousData/MotionEffect/ZeroGravity_MotionEffect.user"
+          },
+          "_IsZeroGravity": false,
+          "_MotSeqFilter": "INVALID"
+        },
+        {
+          "_Hash": {
+            "_Hash": 2012280044
+          },
+          "_PlayMode": "SEQUENTIAL",
+          "_MotionGroupBankID": 4120,
+          "_MotionRefList": [
+            {
+              "_Enabled": true,
+              "_MotionGroupHash": 799334183547487328,
+              "_AddMotion": false,
+              "_LoopCount": 1,
+              "_LR": "NONE",
+              "_RandomWeight": 50,
+              "_PlayConditions": []
+            }
+          ],
+          "_SealedArm": "NONE",
+          "_SealHeavy": false,
+          "_AccentMotionPack": {},
+          "_GesturePack": {
+            "_GesturePackageList_Sub": {},
+            "_GesturePackageList_Base": {},
+            "_GesturePackageList_LookAt": {}
+          },
+          "_MotionEffectData": {
+            "index": 7,
+            "type": "app.user_data.NpcMotionEffectData",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/_VariousData/MotionEffect/ZeroGravity_MotionEffect.user"
+          },
+          "_IsZeroGravity": false,
+          "_MotSeqFilter": "INVALID"
+        }
+      ]
+    }
+  ]
+}

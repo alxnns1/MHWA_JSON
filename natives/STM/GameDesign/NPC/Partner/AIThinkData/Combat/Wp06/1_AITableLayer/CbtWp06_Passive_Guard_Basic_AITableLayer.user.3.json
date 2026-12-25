@@ -1,0 +1,86 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 1778747021,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Combat/Wp06/2_AITableAction/CbtWp06_GuardPower_Continue_AITableAction.user"
+    },
+    {
+      "hash": 1778747021,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Combat/Wp06/2_AITableAction/CbtWp06_BoostGuard_Normal_AITableAction.user"
+    },
+    {
+      "hash": 1778747021,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Combat/Wp06/2_AITableAction/CbtWp06_GuardPower_Basic_AITableAction.user"
+    },
+    {
+      "hash": 1778747021,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Combat/Wp06/2_AITableAction/CbtWp06_GuardJust_Basic_AITableAction.user"
+    },
+    {
+      "hash": 1778747021,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Combat/Wp06/2_AITableAction/CbtWp06_GuardNormal_Basic_AITableAction.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_ConditionParams": [
+        {
+          "_Param": {
+            "_LancerType": "BASIC"
+          },
+          "_Inverse": false,
+          "_IsContinue": false
+        }
+      ],
+      "_TableHolder": {
+        "_Setting": {
+          "_LayerType": "FROM_TOP",
+          "_DisableInterrupt": true
+        },
+        "_TableList": [
+          {
+            "_InstanceGuid": "355918e8-f377-478f-89eb-40c17537a7e9",
+            "_TableData": {
+              "index": 4,
+              "type": "app.user_data.NpcAITableActionData",
+              "path": "GameDesign/NPC/Partner/AIThinkData/Combat/Wp06/2_AITableAction/CbtWp06_GuardPower_Continue_AITableAction.user"
+            }
+          },
+          {
+            "_InstanceGuid": "266b6dc7-eabe-4e7c-8a1e-8fb24e5c9d43",
+            "_TableData": {
+              "index": 6,
+              "type": "app.user_data.NpcAITableActionData",
+              "path": "GameDesign/NPC/Partner/AIThinkData/Combat/Wp06/2_AITableAction/CbtWp06_BoostGuard_Normal_AITableAction.user"
+            }
+          },
+          {
+            "_InstanceGuid": "3b37c2a3-09c8-081c-0754-c822dbb23deb",
+            "_TableData": {
+              "index": 8,
+              "type": "app.user_data.NpcAITableActionData",
+              "path": "GameDesign/NPC/Partner/AIThinkData/Combat/Wp06/2_AITableAction/CbtWp06_GuardPower_Basic_AITableAction.user"
+            }
+          },
+          {
+            "_InstanceGuid": "2154cef5-2571-4c26-8dbb-860820f5bfc1",
+            "_TableData": {
+              "index": 10,
+              "type": "app.user_data.NpcAITableActionData",
+              "path": "GameDesign/NPC/Partner/AIThinkData/Combat/Wp06/2_AITableAction/CbtWp06_GuardJust_Basic_AITableAction.user"
+            }
+          },
+          {
+            "_InstanceGuid": "389624a3-a606-423e-9b93-5b0dd864699b",
+            "_TableData": {
+              "index": 12,
+              "type": "app.user_data.NpcAITableActionData",
+              "path": "GameDesign/NPC/Partner/AIThinkData/Combat/Wp06/2_AITableAction/CbtWp06_GuardNormal_Basic_AITableAction.user"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

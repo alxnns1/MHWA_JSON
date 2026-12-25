@@ -1,0 +1,112 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 3573756684,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/_VariousData/AccentMotionPack/HumUnqSub_Accent_TentSit_U00001_MotionPack.user"
+    },
+    {
+      "hash": 827657472,
+      "name": "GameDesign/NPC/Data/Gesture/Human/SubAction/PackageList/HumCmn_Sub_Shisetsu.user"
+    },
+    {
+      "hash": 2578820324,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/_VariousData/MotionEffect/HumUnq_TentSit_MotionEffect.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_PlayModeParam": {},
+      "_PackList": [
+        {
+          "_Hash": {
+            "_Hash": 2282138255
+          },
+          "_PlayMode": "SEQUENTIAL",
+          "_MotionGroupBankID": 1010,
+          "_MotionRefList": [
+            {
+              "_Enabled": true,
+              "_MotionGroupHash": 12323733902285510828,
+              "_AddMotion": false,
+              "_LoopCount": -1,
+              "_LR": "NONE",
+              "_RandomWeight": 50,
+              "_PlayConditions": []
+            }
+          ],
+          "_SealedArm": "NONE",
+          "_SealHeavy": false,
+          "_AccentMotionPack": {
+            "index": 5,
+            "type": "app.user_data.NpcMotionPack_Sub",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/_VariousData/AccentMotionPack/HumUnqSub_Accent_TentSit_U00001_MotionPack.user"
+          },
+          "_GesturePack": {
+            "_GesturePackageList_Sub": {
+              "index": 6,
+              "type": "app.user_data.NpcGesturePackageList",
+              "path": "GameDesign/NPC/Data/Gesture/Human/SubAction/PackageList/HumCmn_Sub_Shisetsu.user"
+            },
+            "_GesturePackageList_Base": {},
+            "_GesturePackageList_LookAt": {}
+          },
+          "_MotionEffectData": {
+            "index": 8,
+            "type": "app.user_data.NpcMotionEffectData",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/_VariousData/MotionEffect/HumUnq_TentSit_MotionEffect.user"
+          },
+          "_IsZeroGravity": true,
+          "_MotSeqFilter": "INVALID"
+        },
+        {
+          "_Hash": {
+            "_Hash": 1772825159
+          },
+          "_PlayMode": "RANDOM",
+          "_MotionGroupBankID": 1010,
+          "_MotionRefList": [
+            {
+              "_Enabled": true,
+              "_MotionGroupHash": 10947931268461951475,
+              "_AddMotion": false,
+              "_LoopCount": 1,
+              "_LR": "NONE",
+              "_RandomWeight": 50,
+              "_PlayConditions": []
+            },
+            {
+              "_Enabled": true,
+              "_MotionGroupHash": 17279809710402537091,
+              "_AddMotion": false,
+              "_LoopCount": 1,
+              "_LR": "NONE",
+              "_RandomWeight": 50,
+              "_PlayConditions": [
+                {
+                  "_Value": {},
+                  "_Inverse": false
+                }
+              ]
+            }
+          ],
+          "_SealedArm": "NONE",
+          "_SealHeavy": false,
+          "_AccentMotionPack": {},
+          "_GesturePack": {
+            "_GesturePackageList_Sub": {},
+            "_GesturePackageList_Base": {},
+            "_GesturePackageList_LookAt": {}
+          },
+          "_MotionEffectData": {
+            "index": 8,
+            "type": "app.user_data.NpcMotionEffectData",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/_VariousData/MotionEffect/HumUnq_TentSit_MotionEffect.user"
+          },
+          "_IsZeroGravity": true,
+          "_MotSeqFilter": "INVALID"
+        }
+      ]
+    }
+  ]
+}

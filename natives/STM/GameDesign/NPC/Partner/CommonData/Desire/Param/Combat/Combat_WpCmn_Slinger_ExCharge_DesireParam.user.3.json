@@ -1,0 +1,74 @@
+{
+  "resource_names": [],
+  "children": [],
+  "rsz": [
+    {
+      "_DefaultParam": {
+        "_CoolTime": {
+          "_Complete": {
+            "start": 5.0,
+            "end": 0.0
+          },
+          "_Cancel": {
+            "start": 10.0,
+            "end": 0.0
+          },
+          "_Group": {
+            "start": 0.0,
+            "end": 0.0
+          }
+        },
+        "_StartConditionParams": [
+          {
+            "_Param": {},
+            "_Inverse": true
+          },
+          {
+            "_Param": {
+              "_AmmoType": "EX_CHARGE",
+              "_CheckEnableShoot": true
+            },
+            "_Inverse": false
+          },
+          {
+            "_Param": {
+              "_Range": {
+                "start": 7.0,
+                "end": 33.0
+              }
+            },
+            "_Inverse": false
+          },
+          {
+            "_Param": {
+              "_TargetType": "TARGET_EM",
+              "_IsDungTarget": false,
+              "_TargetEnemyRange": 0.0,
+              "_SlingerTargetRange": 0.0,
+              "_PlToGM039Range": {
+                "start": 0.0,
+                "end": 0.0
+              }
+            },
+            "_Inverse": false
+          },
+          {
+            "_Param": {},
+            "_Inverse": false
+          }
+        ],
+        "_EndConditionParams": [
+          {
+            "_Param": {
+              "_IsWeakAmmo": false,
+              "_AmmoType": "EX_CHARGE"
+            },
+            "_Inverse": false
+          }
+        ],
+        "_ContinueConditionParams": []
+      },
+      "_OverwriteKindParams": []
+    }
+  ]
+}

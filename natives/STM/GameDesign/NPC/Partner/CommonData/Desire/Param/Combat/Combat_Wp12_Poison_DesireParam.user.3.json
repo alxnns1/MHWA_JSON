@@ -1,0 +1,69 @@
+{
+  "resource_names": [],
+  "children": [],
+  "rsz": [
+    {
+      "_DefaultParam": {
+        "_CoolTime": {
+          "_Complete": {
+            "start": 240.0,
+            "end": 180.0
+          },
+          "_Cancel": {
+            "start": 0.0,
+            "end": 0.0
+          },
+          "_Group": {
+            "start": 180.0,
+            "end": 180.0
+          }
+        },
+        "_StartConditionParams": [
+          {
+            "_Param": {
+              "_Condition": "POISON"
+            },
+            "_Inverse": true
+          },
+          {
+            "_Param": {},
+            "_Inverse": true
+          },
+          {
+            "_Param": {
+              "_Condition": "POISON",
+              "_UnitValue": 40.0,
+              "_AssumedHitCount": 18,
+              "_ActiveCount": 2
+            },
+            "_Inverse": false
+          },
+          {
+            "_Param": {},
+            "_Inverse": false
+          },
+          {
+            "_Param": {
+              "_IsDown": true,
+              "_IsPinch": true,
+              "_IsTired": true,
+              "_IsUniqueDown": false,
+              "_ActionIDList": []
+            },
+            "_Inverse": true
+          }
+        ],
+        "_EndConditionParams": [
+          {
+            "_Param": {
+              "_Condition": "POISON"
+            },
+            "_Inverse": false
+          }
+        ],
+        "_ContinueConditionParams": []
+      },
+      "_OverwriteKindParams": []
+    }
+  ]
+}

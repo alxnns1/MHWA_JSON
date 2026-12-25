@@ -1,0 +1,698 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 2804663564,
+      "name": "GameDesign/Enemy/Prop/0004_00/EmProp0004_00_ActionID.user"
+    },
+    {
+      "hash": 171102536,
+      "name": "GameDesign/Enemy/Prop/0004_00/EmProp0004_00_ActionParam.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_Info": {
+        "DecoParam": {
+          "RoutinePackList": [
+            {
+              "Comment": "通常",
+              "ActionLotteryTiming": {
+                "LeastPointNum": 2,
+                "Prob": 0.0
+              },
+              "_ActionPackList": {
+                "_ParamList": [
+                  {
+                    "EnumValue": "RUIN",
+                    "Enable": true,
+                    "ActionList": [
+                      {
+                        "ActionName": "待機(地上)",
+                        "ActionGuid": "5dbed536-3181-42cc-af2e-4fabf40c5e1c",
+                        "Prob": 25
+                      },
+                      {
+                        "ActionName": "毛繕い",
+                        "ActionGuid": "d81f6450-251c-43b3-b88b-578432a07efa",
+                        "Prob": 20
+                      },
+                      {
+                        "ActionName": "索敵(地上)",
+                        "ActionGuid": "ebbb7f4e-61a4-42e6-bd3b-64d72235226d",
+                        "Prob": 25
+                      },
+                      {
+                        "ActionName": "歩き(地上)",
+                        "ActionGuid": "e8b1963f-484a-4178-b4ce-1fea0bde879f",
+                        "Prob": 20
+                      },
+                      {
+                        "ActionName": "食事",
+                        "ActionGuid": "ea26de63-57bb-4c3d-8c33-2dcd041ac136",
+                        "Prob": 10
+                      }
+                    ]
+                  },
+                  {
+                    "EnumValue": "ABNORMAL",
+                    "Enable": false,
+                    "ActionList": []
+                  },
+                  {
+                    "EnumValue": "FERTILITY",
+                    "Enable": true,
+                    "ActionList": [
+                      {
+                        "ActionName": "待機(地上)",
+                        "ActionGuid": "5dbed536-3181-42cc-af2e-4fabf40c5e1c",
+                        "Prob": 25
+                      },
+                      {
+                        "ActionName": "毛繕い",
+                        "ActionGuid": "d81f6450-251c-43b3-b88b-578432a07efa",
+                        "Prob": 20
+                      },
+                      {
+                        "ActionName": "索敵(地上)",
+                        "ActionGuid": "ebbb7f4e-61a4-42e6-bd3b-64d72235226d",
+                        "Prob": 25
+                      },
+                      {
+                        "ActionName": "歩き(地上)",
+                        "ActionGuid": "e8b1963f-484a-4178-b4ce-1fea0bde879f",
+                        "Prob": 15
+                      },
+                      {
+                        "ActionName": "食事",
+                        "ActionGuid": "ea26de63-57bb-4c3d-8c33-2dcd041ac136",
+                        "Prob": 15
+                      }
+                    ]
+                  }
+                ]
+              }
+            },
+            {
+              "Comment": "通常固定",
+              "ActionLotteryTiming": {
+                "LeastPointNum": 2,
+                "Prob": 0.0
+              },
+              "_ActionPackList": {
+                "_ParamList": [
+                  {
+                    "EnumValue": "RUIN",
+                    "Enable": true,
+                    "ActionList": [
+                      {
+                        "ActionName": "待機(地上)",
+                        "ActionGuid": "5dbed536-3181-42cc-af2e-4fabf40c5e1c",
+                        "Prob": 40
+                      },
+                      {
+                        "ActionName": "毛繕い",
+                        "ActionGuid": "d81f6450-251c-43b3-b88b-578432a07efa",
+                        "Prob": 20
+                      },
+                      {
+                        "ActionName": "索敵(地上)",
+                        "ActionGuid": "ebbb7f4e-61a4-42e6-bd3b-64d72235226d",
+                        "Prob": 25
+                      },
+                      {
+                        "ActionName": "食事",
+                        "ActionGuid": "ea26de63-57bb-4c3d-8c33-2dcd041ac136",
+                        "Prob": 15
+                      }
+                    ]
+                  },
+                  {
+                    "EnumValue": "ABNORMAL",
+                    "Enable": false,
+                    "ActionList": []
+                  },
+                  {
+                    "EnumValue": "FERTILITY",
+                    "Enable": true,
+                    "ActionList": [
+                      {
+                        "ActionName": "待機(地上)",
+                        "ActionGuid": "5dbed536-3181-42cc-af2e-4fabf40c5e1c",
+                        "Prob": 35
+                      },
+                      {
+                        "ActionName": "毛繕い",
+                        "ActionGuid": "d81f6450-251c-43b3-b88b-578432a07efa",
+                        "Prob": 20
+                      },
+                      {
+                        "ActionName": "索敵(地上)",
+                        "ActionGuid": "ebbb7f4e-61a4-42e6-bd3b-64d72235226d",
+                        "Prob": 25
+                      },
+                      {
+                        "ActionName": "食事",
+                        "ActionGuid": "ea26de63-57bb-4c3d-8c33-2dcd041ac136",
+                        "Prob": 20
+                      }
+                    ]
+                  }
+                ]
+              }
+            },
+            {
+              "Comment": "食いしん坊",
+              "ActionLotteryTiming": {
+                "LeastPointNum": 2,
+                "Prob": 0.0
+              },
+              "_ActionPackList": {
+                "_ParamList": [
+                  {
+                    "EnumValue": "RUIN",
+                    "Enable": true,
+                    "ActionList": [
+                      {
+                        "ActionName": "待機(地上)",
+                        "ActionGuid": "5dbed536-3181-42cc-af2e-4fabf40c5e1c",
+                        "Prob": 30
+                      },
+                      {
+                        "ActionName": "毛繕い",
+                        "ActionGuid": "d81f6450-251c-43b3-b88b-578432a07efa",
+                        "Prob": 15
+                      },
+                      {
+                        "ActionName": "索敵(地上)",
+                        "ActionGuid": "ebbb7f4e-61a4-42e6-bd3b-64d72235226d",
+                        "Prob": 10
+                      },
+                      {
+                        "ActionName": "歩き(地上)",
+                        "ActionGuid": "e8b1963f-484a-4178-b4ce-1fea0bde879f",
+                        "Prob": 10
+                      },
+                      {
+                        "ActionName": "食事",
+                        "ActionGuid": "ea26de63-57bb-4c3d-8c33-2dcd041ac136",
+                        "Prob": 35
+                      }
+                    ]
+                  },
+                  {
+                    "EnumValue": "ABNORMAL",
+                    "Enable": false,
+                    "ActionList": []
+                  },
+                  {
+                    "EnumValue": "FERTILITY",
+                    "Enable": true,
+                    "ActionList": [
+                      {
+                        "ActionName": "待機(地上)",
+                        "ActionGuid": "5dbed536-3181-42cc-af2e-4fabf40c5e1c",
+                        "Prob": 20
+                      },
+                      {
+                        "ActionName": "毛繕い",
+                        "ActionGuid": "d81f6450-251c-43b3-b88b-578432a07efa",
+                        "Prob": 20
+                      },
+                      {
+                        "ActionName": "索敵(地上)",
+                        "ActionGuid": "ebbb7f4e-61a4-42e6-bd3b-64d72235226d",
+                        "Prob": 10
+                      },
+                      {
+                        "ActionName": "歩き(地上)",
+                        "ActionGuid": "e8b1963f-484a-4178-b4ce-1fea0bde879f",
+                        "Prob": 15
+                      },
+                      {
+                        "ActionName": "食事",
+                        "ActionGuid": "ea26de63-57bb-4c3d-8c33-2dcd041ac136",
+                        "Prob": 35
+                      }
+                    ]
+                  }
+                ]
+              }
+            },
+            {
+              "Comment": "食いしん坊固定",
+              "ActionLotteryTiming": {
+                "LeastPointNum": 2,
+                "Prob": 0.0
+              },
+              "_ActionPackList": {
+                "_ParamList": [
+                  {
+                    "EnumValue": "RUIN",
+                    "Enable": true,
+                    "ActionList": [
+                      {
+                        "ActionName": "待機(地上)",
+                        "ActionGuid": "5dbed536-3181-42cc-af2e-4fabf40c5e1c",
+                        "Prob": 30
+                      },
+                      {
+                        "ActionName": "毛繕い",
+                        "ActionGuid": "d81f6450-251c-43b3-b88b-578432a07efa",
+                        "Prob": 20
+                      },
+                      {
+                        "ActionName": "索敵(地上)",
+                        "ActionGuid": "ebbb7f4e-61a4-42e6-bd3b-64d72235226d",
+                        "Prob": 10
+                      },
+                      {
+                        "ActionName": "食事",
+                        "ActionGuid": "ea26de63-57bb-4c3d-8c33-2dcd041ac136",
+                        "Prob": 40
+                      }
+                    ]
+                  },
+                  {
+                    "EnumValue": "ABNORMAL",
+                    "Enable": false,
+                    "ActionList": []
+                  },
+                  {
+                    "EnumValue": "FERTILITY",
+                    "Enable": true,
+                    "ActionList": [
+                      {
+                        "ActionName": "待機(地上)",
+                        "ActionGuid": "5dbed536-3181-42cc-af2e-4fabf40c5e1c",
+                        "Prob": 25
+                      },
+                      {
+                        "ActionName": "毛繕い",
+                        "ActionGuid": "d81f6450-251c-43b3-b88b-578432a07efa",
+                        "Prob": 20
+                      },
+                      {
+                        "ActionName": "索敵(地上)",
+                        "ActionGuid": "ebbb7f4e-61a4-42e6-bd3b-64d72235226d",
+                        "Prob": 15
+                      },
+                      {
+                        "ActionName": "食事",
+                        "ActionGuid": "ea26de63-57bb-4c3d-8c33-2dcd041ac136",
+                        "Prob": 40
+                      }
+                    ]
+                  }
+                ]
+              }
+            },
+            {
+              "Comment": "毛繕い多め",
+              "ActionLotteryTiming": {
+                "LeastPointNum": 2,
+                "Prob": 0.0
+              },
+              "_ActionPackList": {
+                "_ParamList": [
+                  {
+                    "EnumValue": "RUIN",
+                    "Enable": true,
+                    "ActionList": [
+                      {
+                        "ActionName": "待機(地上)",
+                        "ActionGuid": "5dbed536-3181-42cc-af2e-4fabf40c5e1c",
+                        "Prob": 30
+                      },
+                      {
+                        "ActionName": "毛繕い",
+                        "ActionGuid": "d81f6450-251c-43b3-b88b-578432a07efa",
+                        "Prob": 35
+                      },
+                      {
+                        "ActionName": "索敵(地上)",
+                        "ActionGuid": "ebbb7f4e-61a4-42e6-bd3b-64d72235226d",
+                        "Prob": 15
+                      },
+                      {
+                        "ActionName": "歩き(地上)",
+                        "ActionGuid": "e8b1963f-484a-4178-b4ce-1fea0bde879f",
+                        "Prob": 10
+                      },
+                      {
+                        "ActionName": "食事",
+                        "ActionGuid": "ea26de63-57bb-4c3d-8c33-2dcd041ac136",
+                        "Prob": 10
+                      }
+                    ]
+                  },
+                  {
+                    "EnumValue": "ABNORMAL",
+                    "Enable": false,
+                    "ActionList": []
+                  },
+                  {
+                    "EnumValue": "FERTILITY",
+                    "Enable": true,
+                    "ActionList": [
+                      {
+                        "ActionName": "待機(地上)",
+                        "ActionGuid": "5dbed536-3181-42cc-af2e-4fabf40c5e1c",
+                        "Prob": 20
+                      },
+                      {
+                        "ActionName": "毛繕い",
+                        "ActionGuid": "d81f6450-251c-43b3-b88b-578432a07efa",
+                        "Prob": 40
+                      },
+                      {
+                        "ActionName": "索敵(地上)",
+                        "ActionGuid": "ebbb7f4e-61a4-42e6-bd3b-64d72235226d",
+                        "Prob": 15
+                      },
+                      {
+                        "ActionName": "待機(地上)",
+                        "ActionGuid": "5dbed536-3181-42cc-af2e-4fabf40c5e1c",
+                        "Prob": 15
+                      },
+                      {
+                        "ActionName": "食事",
+                        "ActionGuid": "ea26de63-57bb-4c3d-8c33-2dcd041ac136",
+                        "Prob": 10
+                      }
+                    ]
+                  }
+                ]
+              }
+            },
+            {
+              "Comment": "毛繕い多め固定",
+              "ActionLotteryTiming": {
+                "LeastPointNum": 2,
+                "Prob": 0.0
+              },
+              "_ActionPackList": {
+                "_ParamList": [
+                  {
+                    "EnumValue": "RUIN",
+                    "Enable": true,
+                    "ActionList": [
+                      {
+                        "ActionName": "待機(地上)",
+                        "ActionGuid": "5dbed536-3181-42cc-af2e-4fabf40c5e1c",
+                        "Prob": 30
+                      },
+                      {
+                        "ActionName": "毛繕い",
+                        "ActionGuid": "d81f6450-251c-43b3-b88b-578432a07efa",
+                        "Prob": 35
+                      },
+                      {
+                        "ActionName": "索敵(地上)",
+                        "ActionGuid": "ebbb7f4e-61a4-42e6-bd3b-64d72235226d",
+                        "Prob": 25
+                      },
+                      {
+                        "ActionName": "食事",
+                        "ActionGuid": "ea26de63-57bb-4c3d-8c33-2dcd041ac136",
+                        "Prob": 10
+                      }
+                    ]
+                  },
+                  {
+                    "EnumValue": "ABNORMAL",
+                    "Enable": false,
+                    "ActionList": []
+                  },
+                  {
+                    "EnumValue": "FERTILITY",
+                    "Enable": true,
+                    "ActionList": [
+                      {
+                        "ActionName": "待機(地上)",
+                        "ActionGuid": "5dbed536-3181-42cc-af2e-4fabf40c5e1c",
+                        "Prob": 25
+                      },
+                      {
+                        "ActionName": "毛繕い",
+                        "ActionGuid": "d81f6450-251c-43b3-b88b-578432a07efa",
+                        "Prob": 40
+                      },
+                      {
+                        "ActionName": "索敵(地上)",
+                        "ActionGuid": "ebbb7f4e-61a4-42e6-bd3b-64d72235226d",
+                        "Prob": 25
+                      },
+                      {
+                        "ActionName": "食事",
+                        "ActionGuid": "ea26de63-57bb-4c3d-8c33-2dcd041ac136",
+                        "Prob": 10
+                      }
+                    ]
+                  }
+                ]
+              }
+            },
+            {
+              "Comment": "索敵多め",
+              "ActionLotteryTiming": {
+                "LeastPointNum": 2,
+                "Prob": 0.0
+              },
+              "_ActionPackList": {
+                "_ParamList": [
+                  {
+                    "EnumValue": "RUIN",
+                    "Enable": true,
+                    "ActionList": [
+                      {
+                        "ActionName": "待機(地上)",
+                        "ActionGuid": "5dbed536-3181-42cc-af2e-4fabf40c5e1c",
+                        "Prob": 25
+                      },
+                      {
+                        "ActionName": "毛繕い",
+                        "ActionGuid": "d81f6450-251c-43b3-b88b-578432a07efa",
+                        "Prob": 10
+                      },
+                      {
+                        "ActionName": "索敵(地上)",
+                        "ActionGuid": "ebbb7f4e-61a4-42e6-bd3b-64d72235226d",
+                        "Prob": 35
+                      },
+                      {
+                        "ActionName": "歩き(地上)",
+                        "ActionGuid": "e8b1963f-484a-4178-b4ce-1fea0bde879f",
+                        "Prob": 25
+                      },
+                      {
+                        "ActionName": "食事",
+                        "ActionGuid": "ea26de63-57bb-4c3d-8c33-2dcd041ac136",
+                        "Prob": 5
+                      }
+                    ]
+                  },
+                  {
+                    "EnumValue": "ABNORMAL",
+                    "Enable": false,
+                    "ActionList": []
+                  },
+                  {
+                    "EnumValue": "FERTILITY",
+                    "Enable": true,
+                    "ActionList": [
+                      {
+                        "ActionName": "待機(地上)",
+                        "ActionGuid": "5dbed536-3181-42cc-af2e-4fabf40c5e1c",
+                        "Prob": 20
+                      },
+                      {
+                        "ActionName": "毛繕い",
+                        "ActionGuid": "d81f6450-251c-43b3-b88b-578432a07efa",
+                        "Prob": 10
+                      },
+                      {
+                        "ActionName": "索敵(地上)",
+                        "ActionGuid": "ebbb7f4e-61a4-42e6-bd3b-64d72235226d",
+                        "Prob": 35
+                      },
+                      {
+                        "ActionName": "歩き(地上)",
+                        "ActionGuid": "e8b1963f-484a-4178-b4ce-1fea0bde879f",
+                        "Prob": 25
+                      },
+                      {
+                        "ActionName": "食事",
+                        "ActionGuid": "ea26de63-57bb-4c3d-8c33-2dcd041ac136",
+                        "Prob": 10
+                      }
+                    ]
+                  }
+                ]
+              }
+            },
+            {
+              "Comment": "索敵多め固定",
+              "ActionLotteryTiming": {
+                "LeastPointNum": 2,
+                "Prob": 0.0
+              },
+              "_ActionPackList": {
+                "_ParamList": [
+                  {
+                    "EnumValue": "RUIN",
+                    "Enable": true,
+                    "ActionList": [
+                      {
+                        "ActionName": "待機(地上)",
+                        "ActionGuid": "5dbed536-3181-42cc-af2e-4fabf40c5e1c",
+                        "Prob": 30
+                      },
+                      {
+                        "ActionName": "毛繕い",
+                        "ActionGuid": "d81f6450-251c-43b3-b88b-578432a07efa",
+                        "Prob": 15
+                      },
+                      {
+                        "ActionName": "索敵(地上)",
+                        "ActionGuid": "ebbb7f4e-61a4-42e6-bd3b-64d72235226d",
+                        "Prob": 40
+                      },
+                      {
+                        "ActionName": "食事",
+                        "ActionGuid": "ea26de63-57bb-4c3d-8c33-2dcd041ac136",
+                        "Prob": 15
+                      }
+                    ]
+                  },
+                  {
+                    "EnumValue": "ABNORMAL",
+                    "Enable": false,
+                    "ActionList": []
+                  },
+                  {
+                    "EnumValue": "FERTILITY",
+                    "Enable": true,
+                    "ActionList": [
+                      {
+                        "ActionName": "待機(地上)",
+                        "ActionGuid": "5dbed536-3181-42cc-af2e-4fabf40c5e1c",
+                        "Prob": 30
+                      },
+                      {
+                        "ActionName": "毛繕い",
+                        "ActionGuid": "d81f6450-251c-43b3-b88b-578432a07efa",
+                        "Prob": 20
+                      },
+                      {
+                        "ActionName": "索敵(地上)",
+                        "ActionGuid": "ebbb7f4e-61a4-42e6-bd3b-64d72235226d",
+                        "Prob": 40
+                      },
+                      {
+                        "ActionName": "食事",
+                        "ActionGuid": "ea26de63-57bb-4c3d-8c33-2dcd041ac136",
+                        "Prob": 10
+                      }
+                    ]
+                  }
+                ]
+              }
+            },
+            {
+              "Comment": "歩きがち",
+              "ActionLotteryTiming": {
+                "LeastPointNum": 2,
+                "Prob": 0.0
+              },
+              "_ActionPackList": {
+                "_ParamList": [
+                  {
+                    "EnumValue": "RUIN",
+                    "Enable": true,
+                    "ActionList": [
+                      {
+                        "ActionName": "待機(地上)",
+                        "ActionGuid": "5dbed536-3181-42cc-af2e-4fabf40c5e1c",
+                        "Prob": 20
+                      },
+                      {
+                        "ActionName": "毛繕い",
+                        "ActionGuid": "d81f6450-251c-43b3-b88b-578432a07efa",
+                        "Prob": 15
+                      },
+                      {
+                        "ActionName": "索敵(地上)",
+                        "ActionGuid": "ebbb7f4e-61a4-42e6-bd3b-64d72235226d",
+                        "Prob": 20
+                      },
+                      {
+                        "ActionName": "歩き(地上)",
+                        "ActionGuid": "e8b1963f-484a-4178-b4ce-1fea0bde879f",
+                        "Prob": 35
+                      },
+                      {
+                        "ActionName": "食事",
+                        "ActionGuid": "ea26de63-57bb-4c3d-8c33-2dcd041ac136",
+                        "Prob": 10
+                      }
+                    ]
+                  },
+                  {
+                    "EnumValue": "ABNORMAL",
+                    "Enable": false,
+                    "ActionList": []
+                  },
+                  {
+                    "EnumValue": "FERTILITY",
+                    "Enable": true,
+                    "ActionList": [
+                      {
+                        "ActionName": "待機(地上)",
+                        "ActionGuid": "5dbed536-3181-42cc-af2e-4fabf40c5e1c",
+                        "Prob": 20
+                      },
+                      {
+                        "ActionName": "毛繕い",
+                        "ActionGuid": "d81f6450-251c-43b3-b88b-578432a07efa",
+                        "Prob": 20
+                      },
+                      {
+                        "ActionName": "索敵(地上)",
+                        "ActionGuid": "ebbb7f4e-61a4-42e6-bd3b-64d72235226d",
+                        "Prob": 15
+                      },
+                      {
+                        "ActionName": "歩き(地上)",
+                        "ActionGuid": "e8b1963f-484a-4178-b4ce-1fea0bde879f",
+                        "Prob": 35
+                      },
+                      {
+                        "ActionName": "食事",
+                        "ActionGuid": "ea26de63-57bb-4c3d-8c33-2dcd041ac136",
+                        "Prob": 10
+                      }
+                    ]
+                  }
+                ]
+              }
+            }
+          ],
+          "ActionID": {
+            "_ActionID": {
+              "index": 67,
+              "type": "ace.user_data.ActionID",
+              "path": "GameDesign/Enemy/Prop/0004_00/EmProp0004_00_ActionID.user"
+            },
+            "_ExportGuid": "8a1e202b-5f4d-4f17-beaf-780a06123485"
+          },
+          "ActionParam": {
+            "index": 69,
+            "type": "ace.user_data.ActionParam",
+            "path": "GameDesign/Enemy/Prop/0004_00/EmProp0004_00_ActionParam.user"
+          }
+        }
+      }
+    }
+  ]
+}

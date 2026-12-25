@@ -1,0 +1,45 @@
+{
+  "resource_names": [],
+  "children": [],
+  "rsz": [
+    {
+      "_TerminateType": "AIM_EXECUTED",
+      "_ActionEffectParam": {
+        "_Param": {
+          "STRUCT__ActionTime__HasValue": false,
+          "STRUCT__ActionTime__Value": 0.0,
+          "_ImmediateActionSet": false,
+          "_UseVariation": false,
+          "_VariIntervalTime": {
+            "start": 20.0,
+            "end": 20.0
+          },
+          "_VariProbability": {
+            "start": 50.0,
+            "end": 0.0
+          },
+          "_IsContinue": true,
+          "_DisableGesture": false,
+          "_DisableIdleStanceChange": true
+        }
+      },
+      "_LStickEffectParam": {
+        "_Param": {}
+      },
+      "_AimEffectParam": {
+        "_Param": {
+          "_DelayTime": 0.0,
+          "_IsAlphaZero": false,
+          "_IsDisableAlphaFade": false,
+          "_IsAlphaZero_Porter": false,
+          "_IsDisableAlphaFade_Porter": false,
+          "_WaitTime": {
+            "start": 15.0,
+            "end": 0.0
+          }
+        }
+      },
+      "_EvaluatorParams": []
+    }
+  ]
+}

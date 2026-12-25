@@ -1,0 +1,664 @@
+{
+  "resource_names": [],
+  "children": [],
+  "rsz": [
+    {
+      "_DataList": [
+        {
+          "_EnumName": "INVALID",
+          "_EnumValue": -1,
+          "_FixedID": -1358398592
+        },
+        {
+          "_EnumName": "ARU_BASIC_IDLE",
+          "_EnumValue": 0,
+          "_FixedID": 1085671296
+        },
+        {
+          "_EnumName": "ARU_BASIC_TURN",
+          "_EnumValue": 1,
+          "_FixedID": 1484855936
+        },
+        {
+          "_EnumName": "ARU_BASIC_MOVE",
+          "_EnumValue": 2,
+          "_FixedID": 76749648
+        },
+        {
+          "_EnumName": "ARU_BASIC_RUN",
+          "_EnumValue": 3,
+          "_FixedID": -185969152
+        },
+        {
+          "_EnumName": "ARU_BUMPED_MOVE",
+          "_EnumValue": 4,
+          "_FixedID": 1747037696
+        },
+        {
+          "_EnumName": "ARU_AVOID_MOVE",
+          "_EnumValue": 5,
+          "_FixedID": -46700076
+        },
+        {
+          "_EnumName": "ARU_SIT",
+          "_EnumValue": 6,
+          "_FixedID": -748588
+        },
+        {
+          "_EnumName": "ARU_SIT_COMBI",
+          "_EnumValue": 7,
+          "_FixedID": 1434
+        },
+        {
+          "_EnumName": "ARU_BOX_TAKE",
+          "_EnumValue": 8,
+          "_FixedID": 35333948
+        },
+        {
+          "_EnumName": "ARU_BOX_PUT",
+          "_EnumValue": 9,
+          "_FixedID": 1203223680
+        },
+        {
+          "_EnumName": "ARU_BOX_THROW",
+          "_EnumValue": 10,
+          "_FixedID": 335031104
+        },
+        {
+          "_EnumName": "ARU_STRAW_TAKE",
+          "_EnumValue": 11,
+          "_FixedID": 1828341632
+        },
+        {
+          "_EnumName": "ARU_STRAW_PUT",
+          "_EnumValue": 12,
+          "_FixedID": -473560256
+        },
+        {
+          "_EnumName": "ARU_STRAW_THROW",
+          "_EnumValue": 13,
+          "_FixedID": -1551666048
+        },
+        {
+          "_EnumName": "ARU_CHECK_LUGGAGE",
+          "_EnumValue": 14,
+          "_FixedID": -772901440
+        },
+        {
+          "_EnumName": "ARU_CAMP_SETUP",
+          "_EnumValue": 15,
+          "_FixedID": 438855296
+        },
+        {
+          "_EnumName": "ARU_CAMP_SETUP_VARI2",
+          "_EnumValue": 16,
+          "_FixedID": -1887548160
+        },
+        {
+          "_EnumName": "ARU_CAMP_REPAIR",
+          "_EnumValue": 17,
+          "_FixedID": -176521424
+        },
+        {
+          "_EnumName": "ARU_CAMP_REPAIR_VARI2",
+          "_EnumValue": 18,
+          "_FixedID": -2145509760
+        },
+        {
+          "_EnumName": "ARU_CAMP_REMOVE",
+          "_EnumValue": 19,
+          "_FixedID": 250443872
+        },
+        {
+          "_EnumName": "ARU_CAMP_REMOVE_VARI2",
+          "_EnumValue": 20,
+          "_FixedID": -1733641728
+        },
+        {
+          "_EnumName": "ARU_LIE",
+          "_EnumValue": 21,
+          "_FixedID": -814474688
+        },
+        {
+          "_EnumName": "ARU_MERNOS_CARE",
+          "_EnumValue": 22,
+          "_FixedID": -1924401024
+        },
+        {
+          "_EnumName": "ARU_JUNK_TAKE",
+          "_EnumValue": 23,
+          "_FixedID": 1430751744
+        },
+        {
+          "_EnumName": "ARU_JUNK_PUT",
+          "_EnumValue": 24,
+          "_FixedID": -777358208
+        },
+        {
+          "_EnumName": "ARU_JUMP",
+          "_EnumValue": 25,
+          "_FixedID": -1000053248
+        },
+        {
+          "_EnumName": "ARU_FIREWOOD_TAKE",
+          "_EnumValue": 26,
+          "_FixedID": -1151902336
+        },
+        {
+          "_EnumName": "ARU_FIREWOOD_PUT",
+          "_EnumValue": 27,
+          "_FixedID": -727859072
+        },
+        {
+          "_EnumName": "ARU_APPEAL",
+          "_EnumValue": 28,
+          "_FixedID": -373758880
+        },
+        {
+          "_EnumName": "ARU_SWING",
+          "_EnumValue": 29,
+          "_FixedID": 311198752
+        },
+        {
+          "_EnumName": "ARU_FIGHTING",
+          "_EnumValue": 30,
+          "_FixedID": 1063049472
+        },
+        {
+          "_EnumName": "ARU_FOOD_STORE_TENDER",
+          "_EnumValue": 31,
+          "_FixedID": 1063145280
+        },
+        {
+          "_EnumName": "ARU_BBQ_CHECK",
+          "_EnumValue": 32,
+          "_FixedID": -1151509248
+        },
+        {
+          "_EnumName": "ARU_INSTRUCTIONS",
+          "_EnumValue": 33,
+          "_FixedID": -1310309120
+        },
+        {
+          "_EnumName": "ARU_PT_IDLE_SECONDARY",
+          "_EnumValue": 34,
+          "_FixedID": 827216512
+        },
+        {
+          "_EnumName": "ARU_THROW_APPLE",
+          "_EnumValue": 35,
+          "_FixedID": 756626240
+        },
+        {
+          "_EnumName": "ARU_APPLE_BOX_TAKE",
+          "_EnumValue": 36,
+          "_FixedID": 48090400
+        },
+        {
+          "_EnumName": "ARU_APPLE_BOX_PUT",
+          "_EnumValue": 37,
+          "_FixedID": -611609152
+        },
+        {
+          "_EnumName": "ARU_SUPPORT_LEADER",
+          "_EnumValue": 38,
+          "_FixedID": 1793048576
+        },
+        {
+          "_EnumName": "ARU_BARREL_MAINT",
+          "_EnumValue": 39,
+          "_FixedID": 659019008
+        },
+        {
+          "_EnumName": "ARU_PAINTER",
+          "_EnumValue": 40,
+          "_FixedID": -1967575424
+        },
+        {
+          "_EnumName": "ARU_PAINTER_SHOOTING",
+          "_EnumValue": 41,
+          "_FixedID": -1034370560
+        },
+        {
+          "_EnumName": "ARU_FAST_TRAVEL_DEPARTURE",
+          "_EnumValue": 42,
+          "_FixedID": 609470784
+        },
+        {
+          "_EnumName": "ARU_FAST_TRAVEL_RETURN",
+          "_EnumValue": 43,
+          "_FixedID": 156557440
+        },
+        {
+          "_EnumName": "ARU_FIRE_BREATHING",
+          "_EnumValue": 44,
+          "_FixedID": 383892032
+        },
+        {
+          "_EnumName": "ARU_FULL_WAGON",
+          "_EnumValue": 45,
+          "_FixedID": -1877498112
+        },
+        {
+          "_EnumName": "ARU_FULL_WAGON_VARI2",
+          "_EnumValue": 46,
+          "_FixedID": 29586
+        },
+        {
+          "_EnumName": "ARU_ASSIST_IDLE",
+          "_EnumValue": 47,
+          "_FixedID": 1127570560
+        },
+        {
+          "_EnumName": "ARU_ASSIST_MOVE",
+          "_EnumValue": 48,
+          "_FixedID": 855307456
+        },
+        {
+          "_EnumName": "ARU_ASSIST_ITEM_LIFT",
+          "_EnumValue": 49,
+          "_FixedID": 535095456
+        },
+        {
+          "_EnumName": "ARU_ASSIST_ITEM_SET",
+          "_EnumValue": 50,
+          "_FixedID": 241886320
+        },
+        {
+          "_EnumName": "ARU_ASSIST_REACTION",
+          "_EnumValue": 51,
+          "_FixedID": -1158444544
+        },
+        {
+          "_EnumName": "ARU_ASSIST_ACT",
+          "_EnumValue": 52,
+          "_FixedID": 178692160
+        },
+        {
+          "_EnumName": "ARU_ASSIST_JUMP_DOWN",
+          "_EnumValue": 53,
+          "_FixedID": 1521344384
+        },
+        {
+          "_EnumName": "ARU_ASSIST_JUMP_UP",
+          "_EnumValue": 54,
+          "_FixedID": 911496576
+        },
+        {
+          "_EnumName": "ARU_EGG_TAKE",
+          "_EnumValue": 55,
+          "_FixedID": 4986
+        },
+        {
+          "_EnumName": "ARU_EGG_FADEOUT",
+          "_EnumValue": 56,
+          "_FixedID": 5679
+        },
+        {
+          "_EnumName": "ARU_SHELTER_IDLE",
+          "_EnumValue": 57,
+          "_FixedID": 16655
+        },
+        {
+          "_EnumName": "ARU_SURPRISED",
+          "_EnumValue": 58,
+          "_FixedID": 15478
+        },
+        {
+          "_EnumName": "ARU_DISAPPOINTED",
+          "_EnumValue": 59,
+          "_FixedID": 821
+        },
+        {
+          "_EnumName": "ARU_APPLE_BOX_EMPTY_TAKE",
+          "_EnumValue": 60,
+          "_FixedID": 12093
+        },
+        {
+          "_EnumName": "ARU_APPLE_BOX_EMPTY_PUT",
+          "_EnumValue": 61,
+          "_FixedID": 5219
+        },
+        {
+          "_EnumName": "ARU_FOLLOW_IDLE",
+          "_EnumValue": 62,
+          "_FixedID": 9
+        },
+        {
+          "_EnumName": "ARU_CARPENTER_IDLE",
+          "_EnumValue": 63,
+          "_FixedID": 22079
+        },
+        {
+          "_EnumName": "ARU_STORY_TURN",
+          "_EnumValue": 64,
+          "_FixedID": 461
+        },
+        {
+          "_EnumName": "ARU_BARREL_TAKE",
+          "_EnumValue": 65,
+          "_FixedID": 22882
+        },
+        {
+          "_EnumName": "ARU_BARREL_PUT",
+          "_EnumValue": 66,
+          "_FixedID": 5030
+        },
+        {
+          "_EnumName": "ARU_BOWLING_TENDER",
+          "_EnumValue": 67,
+          "_FixedID": 32216
+        },
+        {
+          "_EnumName": "ARU_BOWLING_BELL",
+          "_EnumValue": 68,
+          "_FixedID": 32589
+        },
+        {
+          "_EnumName": "ARU_DELIVER",
+          "_EnumValue": 69,
+          "_FixedID": 21452
+        },
+        {
+          "_EnumName": "ARU_BOWLING_PIN_CHECK",
+          "_EnumValue": 70,
+          "_FixedID": 1036
+        },
+        {
+          "_EnumName": "ARU_PIN2_TAKE",
+          "_EnumValue": 71,
+          "_FixedID": 4617
+        },
+        {
+          "_EnumName": "ARU_PIN2_PUT",
+          "_EnumValue": 72,
+          "_FixedID": 25961
+        },
+        {
+          "_EnumName": "ARU_PIN5_TAKE",
+          "_EnumValue": 73,
+          "_FixedID": 21744
+        },
+        {
+          "_EnumName": "ARU_PIN5_PUT",
+          "_EnumValue": 74,
+          "_FixedID": 22596
+        },
+        {
+          "_EnumName": "ARU_HANAMI",
+          "_EnumValue": 75,
+          "_FixedID": 25839
+        },
+        {
+          "_EnumName": "ARU_VIEWING_RECITAL",
+          "_EnumValue": 76,
+          "_FixedID": 1350
+        },
+        {
+          "_EnumName": "ARU_VIEWING_FIREWORKS",
+          "_EnumValue": 77,
+          "_FixedID": 5632
+        },
+        {
+          "_EnumName": "ARU_VIEWING_RECITAL_SIT",
+          "_EnumValue": 78,
+          "_FixedID": 32603
+        },
+        {
+          "_EnumName": "ARU_DELIVER_MOVE",
+          "_EnumValue": 79,
+          "_FixedID": 19636
+        },
+        {
+          "_EnumName": "ARU_DELIVER_RUN",
+          "_EnumValue": 80,
+          "_FixedID": 32264
+        },
+        {
+          "_EnumName": "ARU_BOWLING_LIVELY_VARI1",
+          "_EnumValue": 81,
+          "_FixedID": 14130
+        },
+        {
+          "_EnumName": "ARU_BOWLING_LIVELY_VARI2",
+          "_EnumValue": 82,
+          "_FixedID": 2139
+        },
+        {
+          "_EnumName": "ARU_BOWLING_LIVELY_VARI3",
+          "_EnumValue": 83,
+          "_FixedID": 2823
+        },
+        {
+          "_EnumName": "ARU_BOWLING_LIVELY_VARI4",
+          "_EnumValue": 84,
+          "_FixedID": 16874
+        },
+        {
+          "_EnumName": "ARU_BOWLING_LIVELY_VARI5",
+          "_EnumValue": 85,
+          "_FixedID": 11173
+        },
+        {
+          "_EnumName": "ARU_BOWLING_LIVELY_VARI6",
+          "_EnumValue": 86,
+          "_FixedID": 27427
+        },
+        {
+          "_EnumName": "ARU_DANCE",
+          "_EnumValue": 87,
+          "_FixedID": 2632
+        },
+        {
+          "_EnumName": "ARU_FLOOR_PAINTING",
+          "_EnumValue": 88,
+          "_FixedID": 30873
+        },
+        {
+          "_EnumName": "ARU_MARIONETTE",
+          "_EnumValue": 89,
+          "_FixedID": 11909
+        },
+        {
+          "_EnumName": "ARU_DOLL_SIT",
+          "_EnumValue": 90,
+          "_FixedID": 6898
+        },
+        {
+          "_EnumName": "ARU_DOLL_SIT_COMBI",
+          "_EnumValue": 91,
+          "_FixedID": 22352
+        },
+        {
+          "_EnumName": "ARU_CONFETTI",
+          "_EnumValue": 92,
+          "_FixedID": 4183
+        },
+        {
+          "_EnumName": "ARU_COLLAB03",
+          "_EnumValue": 93,
+          "_FixedID": 25881
+        },
+        {
+          "_EnumName": "ARU_BALLOON_TAKE",
+          "_EnumValue": 94,
+          "_FixedID": 11689
+        },
+        {
+          "_EnumName": "ARU_BALLOON_PUT",
+          "_EnumValue": 95,
+          "_FixedID": 21269
+        },
+        {
+          "_EnumName": "ARU_BALLOON_FLY",
+          "_EnumValue": 96,
+          "_FixedID": 23767
+        },
+        {
+          "_EnumName": "ARU_BALLOON_LIVELY",
+          "_EnumValue": 97,
+          "_FixedID": 3388
+        },
+        {
+          "_EnumName": "ARU_BALLOON_LIVELY_VARI2",
+          "_EnumValue": 98,
+          "_FixedID": 5495
+        },
+        {
+          "_EnumName": "ARU_BALLOON_COMBI",
+          "_EnumValue": 99,
+          "_FixedID": 8167
+        },
+        {
+          "_EnumName": "ARU_BALLOON_MOVE",
+          "_EnumValue": 100,
+          "_FixedID": 30476
+        },
+        {
+          "_EnumName": "ARU_BALLOON_RUN",
+          "_EnumValue": 101,
+          "_FixedID": 2724
+        },
+        {
+          "_EnumName": "ARU_BALLOON_IDLE",
+          "_EnumValue": 102,
+          "_FixedID": 4768
+        },
+        {
+          "_EnumName": "ARU_BALLOON_BUMPED_MOVE",
+          "_EnumValue": 103,
+          "_FixedID": 13365
+        },
+        {
+          "_EnumName": "ARU_NYATA_BENCH",
+          "_EnumValue": 104,
+          "_FixedID": 6756
+        },
+        {
+          "_EnumName": "ARU_MAINTENANCE_CANNON",
+          "_EnumValue": 105,
+          "_FixedID": 28735
+        },
+        {
+          "_EnumName": "ARU_SHOOT_DESK_IDLE",
+          "_EnumValue": 106,
+          "_FixedID": 19920
+        },
+        {
+          "_EnumName": "ARU_SHOOT_BELL",
+          "_EnumValue": 107,
+          "_FixedID": 7085
+        },
+        {
+          "_EnumName": "ARU_PT_RIDE_SECONDARY",
+          "_EnumValue": 108,
+          "_FixedID": 13319
+        },
+        {
+          "_EnumName": "ARU_WEAPON_CHECK",
+          "_EnumValue": 109,
+          "_FixedID": 2311
+        },
+        {
+          "_EnumName": "ARU_ASSIST_OT_HEALTH_ENTRY",
+          "_EnumValue": 110,
+          "_FixedID": 26261
+        },
+        {
+          "_EnumName": "ARU_ASSIST_OT_HEALTH_IDLE",
+          "_EnumValue": 111,
+          "_FixedID": 7624
+        },
+        {
+          "_EnumName": "ARU_ASSIST_OT_HEALTH_ACT",
+          "_EnumValue": 112,
+          "_FixedID": 28480
+        },
+        {
+          "_EnumName": "ARU_ASSIST_OT_HEALTH_EXIT",
+          "_EnumValue": 113,
+          "_FixedID": 19351
+        },
+        {
+          "_EnumName": "ARU_ASSIST_OT_DOWN_ENTRY",
+          "_EnumValue": 114,
+          "_FixedID": 19898
+        },
+        {
+          "_EnumName": "ARU_ASSIST_OT_DOWN_IDLE",
+          "_EnumValue": 115,
+          "_FixedID": 11000
+        },
+        {
+          "_EnumName": "ARU_ASSIST_OT_DOWN_ACT",
+          "_EnumValue": 116,
+          "_FixedID": 31807
+        },
+        {
+          "_EnumName": "ARU_ASSIST_OT_DOWN_EXIT",
+          "_EnumValue": 117,
+          "_FixedID": 31052
+        },
+        {
+          "_EnumName": "ARU_CANNON_TAKE",
+          "_EnumValue": 118,
+          "_FixedID": 4835
+        },
+        {
+          "_EnumName": "ARU_CANNON_PUT",
+          "_EnumValue": 119,
+          "_FixedID": 5428
+        },
+        {
+          "_EnumName": "ARU_ASSIST_OT_DURIAN_ENTRY",
+          "_EnumValue": 120,
+          "_FixedID": 12244
+        },
+        {
+          "_EnumName": "ARU_ASSIST_OT_DURIAN_IDLE",
+          "_EnumValue": 121,
+          "_FixedID": 15912
+        },
+        {
+          "_EnumName": "ARU_ASSIST_OT_DURIAN_ACT",
+          "_EnumValue": 122,
+          "_FixedID": 26669
+        },
+        {
+          "_EnumName": "ARU_ASSIST_OT_BOOST_TAKE",
+          "_EnumValue": 123,
+          "_FixedID": 24952
+        },
+        {
+          "_EnumName": "ARU_ASSIST_OT_BOOST_PUT",
+          "_EnumValue": 124,
+          "_FixedID": 2244
+        },
+        {
+          "_EnumName": "ARU_ASSIST_OT_BOOST_SET",
+          "_EnumValue": 125,
+          "_FixedID": 13027
+        },
+        {
+          "_EnumName": "ARU_ASSIST_OT_BOOST_MOVE",
+          "_EnumValue": 126,
+          "_FixedID": 3758
+        },
+        {
+          "_EnumName": "ARU_SIT_BENCH",
+          "_EnumValue": 127,
+          "_FixedID": 5138
+        },
+        {
+          "_EnumName": "ARU_INSTRUCTIONS_ST406",
+          "_EnumValue": 128,
+          "_FixedID": 32586
+        }
+      ],
+      "_ExportNamespaceName": "app",
+      "_ExportClassName": "NpcDef",
+      "_ExportEnumName": "FSM_LIKE_ACTION_JYUJIN",
+      "_EnumNameOfMaxElementCount": "MAX"
+    }
+  ]
+}

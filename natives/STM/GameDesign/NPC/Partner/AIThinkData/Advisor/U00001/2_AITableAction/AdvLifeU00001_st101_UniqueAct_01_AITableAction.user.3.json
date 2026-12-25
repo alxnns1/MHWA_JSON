@@ -1,0 +1,39 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 3955274629,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Advisor/U00001/6_TaskData/AdvLifeU00001_st101_UniqueWait_TaskData.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_ConditionParams": [
+        {
+          "_Param": {
+            "_GroupType": "ST101",
+            "_Env": "ABNORMAL",
+            "_Schedule": "NONE"
+          },
+          "_Inverse": false,
+          "_IsContinue": true
+        }
+      ],
+      "_ActionSetting": {
+        "_ForceInterrupt": false,
+        "_TableEnd": false
+      },
+      "_Param": {
+        "_Param": {
+          "_TaskData": {
+            "index": 6,
+            "type": "app.user_data.NpcTaskData",
+            "path": "GameDesign/NPC/Partner/AIThinkData/Advisor/U00001/6_TaskData/AdvLifeU00001_st101_UniqueWait_TaskData.user"
+          },
+          "_TerminateTime": -1.0,
+          "_IsLifeWait": false
+        }
+      }
+    }
+  ]
+}

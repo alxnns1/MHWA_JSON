@@ -1,0 +1,1211 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 1959574914,
+      "name": "GameDesign/NPC/Partner/CommonData/EnumMaker/NpcPartnerSpeechSituation.user"
+    },
+    {
+      "hash": 2116153641,
+      "name": "GameDesign/NPC/Partner/CommonData/SituationSpeech/NpcSpeechConditionPackages.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_DataList": [
+        {
+          "_DialogueParams": [],
+          "_Probability": 0,
+          "_EnumFixedID": 0
+        },
+        {
+          "_DialogueParams": [
+            {
+              "_ConditionParams": [],
+              "_Weight": 100,
+              "_DialogueID": "Dia_NPC112_00_021_Battle_0066"
+            },
+            {
+              "_ConditionParams": [],
+              "_Weight": 100,
+              "_DialogueID": "Dia_NPC112_00_021_Battle_0067"
+            },
+            {
+              "_ConditionParams": [],
+              "_Weight": 100,
+              "_DialogueID": "Dia_NPC112_00_021_Battle_0068"
+            },
+            {
+              "_ConditionParams": [
+                {
+                  "_Param": {},
+                  "_Inverse": false
+                }
+              ],
+              "_Weight": 100,
+              "_DialogueID": "Dia_NPC112_00_021_Battle_0085"
+            },
+            {
+              "_ConditionParams": [
+                {
+                  "_Param": {},
+                  "_Inverse": false
+                }
+              ],
+              "_Weight": 100,
+              "_DialogueID": "Dia_NPC112_00_021_Battle_0086"
+            }
+          ],
+          "_Probability": 70,
+          "_EnumFixedID": 1
+        },
+        {
+          "_DialogueParams": [
+            {
+              "_ConditionParams": [
+                {
+                  "_Param": {
+                    "_CrownType": "NONE"
+                  },
+                  "_Inverse": false
+                }
+              ],
+              "_Weight": 100,
+              "_DialogueID": "Dia_NPC112_00_021_Battle_0001"
+            },
+            {
+              "_ConditionParams": [
+                {
+                  "_Param": {
+                    "_CrownType": "NONE"
+                  },
+                  "_Inverse": false
+                }
+              ],
+              "_Weight": 100,
+              "_DialogueID": "Dia_NPC112_00_021_Battle_0002"
+            },
+            {
+              "_ConditionParams": [
+                {
+                  "_Param": {
+                    "_CrownType": "KING"
+                  },
+                  "_Inverse": false
+                }
+              ],
+              "_Weight": 100,
+              "_DialogueID": "Dia_NPC112_00_021_Battle_0058"
+            },
+            {
+              "_ConditionParams": [
+                {
+                  "_Param": {
+                    "_CrownType": "KING"
+                  },
+                  "_Inverse": false
+                }
+              ],
+              "_Weight": 0,
+              "_DialogueID": "Dia_NPC112_00_021_Battle_0059"
+            },
+            {
+              "_ConditionParams": [
+                {
+                  "_Param": {
+                    "_CrownType": "SMALL"
+                  },
+                  "_Inverse": false
+                }
+              ],
+              "_Weight": 100,
+              "_DialogueID": "Dia_NPC112_00_021_Battle_0060"
+            },
+            {
+              "_ConditionParams": [
+                {
+                  "_Param": {
+                    "_CrownType": "SMALL"
+                  },
+                  "_Inverse": false
+                }
+              ],
+              "_Weight": 100,
+              "_DialogueID": "Dia_NPC112_00_021_Battle_0061"
+            }
+          ],
+          "_Probability": 70,
+          "_EnumFixedID": 2
+        },
+        {
+          "_DialogueParams": [
+            {
+              "_ConditionParams": [],
+              "_Weight": 100,
+              "_DialogueID": "Dia_NPC112_00_021_Battle_0003"
+            },
+            {
+              "_ConditionParams": [],
+              "_Weight": 100,
+              "_DialogueID": "Dia_NPC112_00_021_Battle_0004"
+            },
+            {
+              "_ConditionParams": [],
+              "_Weight": 100,
+              "_DialogueID": "Dia_NPC112_00_021_Battle_0050"
+            },
+            {
+              "_ConditionParams": [],
+              "_Weight": 100,
+              "_DialogueID": "Dia_NPC112_00_021_Battle_0051"
+            }
+          ],
+          "_Probability": 50,
+          "_EnumFixedID": 3
+        },
+        {
+          "_DialogueParams": [
+            {
+              "_ConditionParams": [],
+              "_Weight": 100,
+              "_DialogueID": "Dia_NPC112_00_021_Battle_0024"
+            },
+            {
+              "_ConditionParams": [],
+              "_Weight": 100,
+              "_DialogueID": "Dia_NPC112_00_021_Battle_0025"
+            },
+            {
+              "_ConditionParams": [],
+              "_Weight": 0,
+              "_DialogueID": "Dia_NPC112_00_021_Battle_0026"
+            },
+            {
+              "_ConditionParams": [],
+              "_Weight": 100,
+              "_DialogueID": "Dia_NPC112_00_021_Battle_0072"
+            }
+          ],
+          "_Probability": 50,
+          "_EnumFixedID": 4
+        },
+        {
+          "_DialogueParams": [
+            {
+              "_ConditionParams": [],
+              "_Weight": 0,
+              "_DialogueID": "Dia_NPC112_00_021_Battle_0024"
+            },
+            {
+              "_ConditionParams": [],
+              "_Weight": 0,
+              "_DialogueID": "Dia_NPC112_00_021_Battle_0025"
+            },
+            {
+              "_ConditionParams": [],
+              "_Weight": 100,
+              "_DialogueID": "Dia_NPC112_00_021_Battle_0026"
+            },
+            {
+              "_ConditionParams": [],
+              "_Weight": 100,
+              "_DialogueID": "Dia_NPC112_00_021_Battle_0072"
+            }
+          ],
+          "_Probability": 30,
+          "_EnumFixedID": 5
+        },
+        {
+          "_DialogueParams": [],
+          "_Probability": 100,
+          "_EnumFixedID": 6
+        },
+        {
+          "_DialogueParams": [
+            {
+              "_ConditionParams": [],
+              "_Weight": 100,
+              "_DialogueID": "Dia_NPC112_00_021_Battle_0027"
+            },
+            {
+              "_ConditionParams": [],
+              "_Weight": 100,
+              "_DialogueID": "Dia_NPC112_00_021_Battle_0028"
+            },
+            {
+              "_ConditionParams": [],
+              "_Weight": 0,
+              "_DialogueID": "Dia_NPC112_00_021_Battle_0073"
+            },
+            {
+              "_ConditionParams": [],
+              "_Weight": 100,
+              "_DialogueID": "Dia_NPC112_00_021_Battle_0074"
+            }
+          ],
+          "_Probability": 50,
+          "_EnumFixedID": 7
+        },
+        {
+          "_DialogueParams": [
+            {
+              "_ConditionParams": [],
+              "_Weight": 100,
+              "_DialogueID": "Dia_NPC112_00_021_Battle_0029"
+            },
+            {
+              "_ConditionParams": [],
+              "_Weight": 100,
+              "_DialogueID": "Dia_NPC112_00_021_Battle_0030"
+            },
+            {
+              "_ConditionParams": [],
+              "_Weight": 100,
+              "_DialogueID": "Dia_NPC112_00_021_Battle_0031"
+            }
+          ],
+          "_Probability": 70,
+          "_EnumFixedID": 8
+        },
+        {
+          "_DialogueParams": [
+            {
+              "_ConditionParams": [],
+              "_Weight": 100,
+              "_DialogueID": "Dia_NPC112_00_021_Battle_0029"
+            },
+            {
+              "_ConditionParams": [],
+              "_Weight": 100,
+              "_DialogueID": "Dia_NPC112_00_021_Battle_0030"
+            },
+            {
+              "_ConditionParams": [],
+              "_Weight": 0,
+              "_DialogueID": "Dia_NPC112_00_021_Battle_0031"
+            }
+          ],
+          "_Probability": 70,
+          "_EnumFixedID": 9
+        },
+        {
+          "_DialogueParams": [
+            {
+              "_ConditionParams": [],
+              "_Weight": 100,
+              "_DialogueID": "Dia_NPC112_00_021_Battle_0029"
+            },
+            {
+              "_ConditionParams": [],
+              "_Weight": 100,
+              "_DialogueID": "Dia_NPC112_00_021_Battle_0030"
+            },
+            {
+              "_ConditionParams": [],
+              "_Weight": 100,
+              "_DialogueID": "Dia_NPC112_00_021_Battle_0031"
+            }
+          ],
+          "_Probability": 70,
+          "_EnumFixedID": 10
+        },
+        {
+          "_DialogueParams": [
+            {
+              "_ConditionParams": [],
+              "_Weight": 0,
+              "_DialogueID": "Dia_NPC112_00_021_OnQuest_0001"
+            },
+            {
+              "_ConditionParams": [],
+              "_Weight": 100,
+              "_DialogueID": "Dia_NPC112_00_021_OnQuest_0002"
+            },
+            {
+              "_ConditionParams": [],
+              "_Weight": 0,
+              "_DialogueID": "Dia_NPC112_00_021_OnQuest_0003"
+            },
+            {
+              "_ConditionParams": [],
+              "_Weight": 0,
+              "_DialogueID": "Dia_NPC112_00_021_OnQuest_0004"
+            },
+            {
+              "_ConditionParams": [],
+              "_Weight": 100,
+              "_DialogueID": "Dia_NPC112_00_021_OnQuest_0005"
+            }
+          ],
+          "_Probability": 30,
+          "_EnumFixedID": 11
+        },
+        {
+          "_DialogueParams": [
+            {
+              "_ConditionParams": [],
+              "_Weight": 0,
+              "_DialogueID": "Dia_NPC112_00_021_OnQuest_0001"
+            },
+            {
+              "_ConditionParams": [],
+              "_Weight": 0,
+              "_DialogueID": "Dia_NPC112_00_021_OnQuest_0002"
+            },
+            {
+              "_ConditionParams": [],
+              "_Weight": 100,
+              "_DialogueID": "Dia_NPC112_00_021_OnQuest_0003"
+            },
+            {
+              "_ConditionParams": [],
+              "_Weight": 0,
+              "_DialogueID": "Dia_NPC112_00_021_OnQuest_0004"
+            },
+            {
+              "_ConditionParams": [],
+              "_Weight": 0,
+              "_DialogueID": "Dia_NPC112_00_021_OnQuest_0005"
+            }
+          ],
+          "_Probability": 30,
+          "_EnumFixedID": 12
+        },
+        {
+          "_DialogueParams": [
+            {
+              "_ConditionParams": [],
+              "_Weight": 100,
+              "_DialogueID": "Dia_NPC112_00_021_OnQuest_0020"
+            },
+            {
+              "_ConditionParams": [],
+              "_Weight": 100,
+              "_DialogueID": "Dia_NPC112_00_021_OnQuest_0021"
+            }
+          ],
+          "_Probability": 70,
+          "_EnumFixedID": 49
+        },
+        {
+          "_DialogueParams": [
+            {
+              "_ConditionParams": [],
+              "_Weight": 30,
+              "_DialogueID": "Dia_NPC112_00_021_Battle_0062"
+            },
+            {
+              "_ConditionParams": [],
+              "_Weight": 100,
+              "_DialogueID": "Dia_NPC112_00_021_Battle_0063"
+            }
+          ],
+          "_Probability": 70,
+          "_EnumFixedID": 50
+        },
+        {
+          "_DialogueParams": [
+            {
+              "_ConditionParams": [],
+              "_Weight": 100,
+              "_DialogueID": "Dia_NPC112_00_021_Battle_0005"
+            },
+            {
+              "_ConditionParams": [],
+              "_Weight": 100,
+              "_DialogueID": "Dia_NPC112_00_021_Battle_0006"
+            }
+          ],
+          "_Probability": 50,
+          "_EnumFixedID": 13
+        },
+        {
+          "_DialogueParams": [
+            {
+              "_ConditionParams": [],
+              "_Weight": 100,
+              "_DialogueID": "Dia_NPC112_00_021_Battle_0007"
+            },
+            {
+              "_ConditionParams": [],
+              "_Weight": 100,
+              "_DialogueID": "Dia_NPC112_00_021_Battle_0008"
+            }
+          ],
+          "_Probability": 30,
+          "_EnumFixedID": 14
+        },
+        {
+          "_DialogueParams": [
+            {
+              "_ConditionParams": [],
+              "_Weight": 100,
+              "_DialogueID": "Dia_NPC112_00_021_OnQuest_0006"
+            },
+            {
+              "_ConditionParams": [],
+              "_Weight": 100,
+              "_DialogueID": "Dia_NPC112_00_021_OnQuest_0007"
+            },
+            {
+              "_ConditionParams": [],
+              "_Weight": 100,
+              "_DialogueID": "Dia_NPC112_00_021_OnQuest_0008"
+            }
+          ],
+          "_Probability": 30,
+          "_EnumFixedID": 15
+        },
+        {
+          "_DialogueParams": [],
+          "_Probability": 0,
+          "_EnumFixedID": 16
+        },
+        {
+          "_DialogueParams": [
+            {
+              "_ConditionParams": [],
+              "_Weight": 100,
+              "_DialogueID": "Dia_NPC112_00_021_Battle_0010"
+            },
+            {
+              "_ConditionParams": [],
+              "_Weight": 100,
+              "_DialogueID": "Dia_NPC112_00_021_Battle_0011"
+            }
+          ],
+          "_Probability": 70,
+          "_EnumFixedID": 17
+        },
+        {
+          "_DialogueParams": [
+            {
+              "_ConditionParams": [],
+              "_Weight": 100,
+              "_DialogueID": "Dia_NPC112_00_021_Battle_0038"
+            },
+            {
+              "_ConditionParams": [],
+              "_Weight": 100,
+              "_DialogueID": "Dia_NPC112_00_021_Battle_0039"
+            }
+          ],
+          "_Probability": 100,
+          "_EnumFixedID": 18
+        },
+        {
+          "_DialogueParams": [
+            {
+              "_ConditionParams": [],
+              "_Weight": 100,
+              "_DialogueID": "Dia_NPC112_00_021_Battle_0083"
+            },
+            {
+              "_ConditionParams": [],
+              "_Weight": 100,
+              "_DialogueID": "Dia_NPC112_00_021_Battle_0084"
+            }
+          ],
+          "_Probability": 70,
+          "_EnumFixedID": 67
+        },
+        {
+          "_DialogueParams": [
+            {
+              "_ConditionParams": [],
+              "_Weight": 100,
+              "_DialogueID": "Dia_NPC112_00_021_OnQuest_0018"
+            },
+            {
+              "_ConditionParams": [],
+              "_Weight": 100,
+              "_DialogueID": "Dia_NPC112_00_021_OnQuest_0019"
+            }
+          ],
+          "_Probability": 70,
+          "_EnumFixedID": 51
+        },
+        {
+          "_DialogueParams": [
+            {
+              "_ConditionParams": [],
+              "_Weight": 100,
+              "_DialogueID": "Dia_NPC112_00_021_OnQuest_0016"
+            },
+            {
+              "_ConditionParams": [],
+              "_Weight": 100,
+              "_DialogueID": "Dia_NPC112_00_021_OnQuest_0017"
+            }
+          ],
+          "_Probability": 70,
+          "_EnumFixedID": 54
+        },
+        {
+          "_DialogueParams": [
+            {
+              "_ConditionParams": [],
+              "_Weight": 100,
+              "_DialogueID": "Dia_NPC112_00_021_Battle_0070"
+            },
+            {
+              "_ConditionParams": [],
+              "_Weight": 100,
+              "_DialogueID": "Dia_NPC112_00_021_Battle_0071"
+            }
+          ],
+          "_Probability": 50,
+          "_EnumFixedID": 68
+        },
+        {
+          "_DialogueParams": [
+            {
+              "_ConditionParams": [],
+              "_Weight": 100,
+              "_DialogueID": "Dia_NPC112_00_021_Battle_0052"
+            },
+            {
+              "_ConditionParams": [],
+              "_Weight": 100,
+              "_DialogueID": "Dia_NPC112_00_021_Battle_0053"
+            }
+          ],
+          "_Probability": 50,
+          "_EnumFixedID": 19
+        },
+        {
+          "_DialogueParams": [
+            {
+              "_ConditionParams": [],
+              "_Weight": 100,
+              "_DialogueID": "Dia_NPC112_00_021_Battle_0036"
+            },
+            {
+              "_ConditionParams": [],
+              "_Weight": 100,
+              "_DialogueID": "Dia_NPC112_00_021_Battle_0037"
+            },
+            {
+              "_ConditionParams": [],
+              "_Weight": 100,
+              "_DialogueID": "Dia_NPC112_00_021_Battle_0079"
+            },
+            {
+              "_ConditionParams": [],
+              "_Weight": 100,
+              "_DialogueID": "Dia_NPC112_00_021_Battle_0080"
+            }
+          ],
+          "_Probability": 50,
+          "_EnumFixedID": 20
+        },
+        {
+          "_DialogueParams": [
+            {
+              "_ConditionParams": [],
+              "_Weight": 100,
+              "_DialogueID": "Dia_NPC112_00_021_Battle_0036"
+            },
+            {
+              "_ConditionParams": [],
+              "_Weight": 100,
+              "_DialogueID": "Dia_NPC112_00_021_Battle_0037"
+            },
+            {
+              "_ConditionParams": [],
+              "_Weight": 100,
+              "_DialogueID": "Dia_NPC112_00_021_Battle_0079"
+            },
+            {
+              "_ConditionParams": [],
+              "_Weight": 100,
+              "_DialogueID": "Dia_NPC112_00_021_Battle_0080"
+            }
+          ],
+          "_Probability": 50,
+          "_EnumFixedID": 21
+        },
+        {
+          "_DialogueParams": [
+            {
+              "_ConditionParams": [],
+              "_Weight": 100,
+              "_DialogueID": "Dia_NPC112_00_021_Battle_0034"
+            },
+            {
+              "_ConditionParams": [],
+              "_Weight": 100,
+              "_DialogueID": "Dia_NPC112_00_021_Battle_0035"
+            },
+            {
+              "_ConditionParams": [],
+              "_Weight": 100,
+              "_DialogueID": "Dia_NPC112_00_021_Battle_0076"
+            }
+          ],
+          "_Probability": 50,
+          "_EnumFixedID": 22
+        },
+        {
+          "_DialogueParams": [
+            {
+              "_ConditionParams": [],
+              "_Weight": 100,
+              "_DialogueID": "Dia_NPC112_00_021_Battle_0034"
+            },
+            {
+              "_ConditionParams": [],
+              "_Weight": 100,
+              "_DialogueID": "Dia_NPC112_00_021_Battle_0035"
+            },
+            {
+              "_ConditionParams": [],
+              "_Weight": 100,
+              "_DialogueID": "Dia_NPC112_00_021_Battle_0076"
+            }
+          ],
+          "_Probability": 70,
+          "_EnumFixedID": 23
+        },
+        {
+          "_DialogueParams": [],
+          "_Probability": 100,
+          "_EnumFixedID": 64
+        },
+        {
+          "_DialogueParams": [],
+          "_Probability": 100,
+          "_EnumFixedID": 66
+        },
+        {
+          "_DialogueParams": [
+            {
+              "_ConditionParams": [],
+              "_Weight": 100,
+              "_DialogueID": "Dia_NPC112_00_021_Battle_0032"
+            },
+            {
+              "_ConditionParams": [],
+              "_Weight": 100,
+              "_DialogueID": "Dia_NPC112_00_021_Battle_0033"
+            },
+            {
+              "_ConditionParams": [],
+              "_Weight": 100,
+              "_DialogueID": "Dia_NPC112_00_021_Battle_0075"
+            }
+          ],
+          "_Probability": 70,
+          "_EnumFixedID": 24
+        },
+        {
+          "_DialogueParams": [],
+          "_Probability": 100,
+          "_EnumFixedID": 48
+        },
+        {
+          "_DialogueParams": [],
+          "_Probability": 100,
+          "_EnumFixedID": 46
+        },
+        {
+          "_DialogueParams": [],
+          "_Probability": 100,
+          "_EnumFixedID": 70
+        },
+        {
+          "_DialogueParams": [
+            {
+              "_ConditionParams": [
+                {
+                  "_Param": {},
+                  "_Inverse": true
+                }
+              ],
+              "_Weight": 100,
+              "_DialogueID": "Dia_NPC112_00_021_Battle_0081"
+            },
+            {
+              "_ConditionParams": [
+                {
+                  "_Param": {},
+                  "_Inverse": true
+                }
+              ],
+              "_Weight": 0,
+              "_DialogueID": "Dia_NPC112_00_021_Battle_0082"
+            }
+          ],
+          "_Probability": 50,
+          "_EnumFixedID": 25
+        },
+        {
+          "_DialogueParams": [
+            {
+              "_ConditionParams": [],
+              "_Weight": 100,
+              "_DialogueID": "Dia_NPC112_00_021_Battle_0064"
+            },
+            {
+              "_ConditionParams": [],
+              "_Weight": 100,
+              "_DialogueID": "Dia_NPC112_00_021_Battle_0065"
+            }
+          ],
+          "_Probability": 50,
+          "_EnumFixedID": 61
+        },
+        {
+          "_DialogueParams": [
+            {
+              "_ConditionParams": [],
+              "_Weight": 100,
+              "_DialogueID": "Dia_NPC112_00_021_Tactics_0005"
+            },
+            {
+              "_ConditionParams": [],
+              "_Weight": 100,
+              "_DialogueID": "Dia_NPC112_00_021_Tactics_0006"
+            }
+          ],
+          "_Probability": 100,
+          "_EnumFixedID": 53
+        },
+        {
+          "_DialogueParams": [
+            {
+              "_ConditionParams": [],
+              "_Weight": 100,
+              "_DialogueID": "Dia_NPC112_00_021_Tactics_0003"
+            },
+            {
+              "_ConditionParams": [],
+              "_Weight": 100,
+              "_DialogueID": "Dia_NPC112_00_021_Tactics_0004"
+            }
+          ],
+          "_Probability": 30,
+          "_EnumFixedID": 52
+        },
+        {
+          "_DialogueParams": [
+            {
+              "_ConditionParams": [],
+              "_Weight": 100,
+              "_DialogueID": "Dia_NPC112_00_021_Tactics_0001"
+            },
+            {
+              "_ConditionParams": [],
+              "_Weight": 100,
+              "_DialogueID": "Dia_NPC112_00_021_Tactics_0002"
+            }
+          ],
+          "_Probability": 50,
+          "_EnumFixedID": 45
+        },
+        {
+          "_DialogueParams": [
+            {
+              "_ConditionParams": [],
+              "_Weight": 100,
+              "_DialogueID": "Dia_NPC112_00_021_Tactics_0001"
+            },
+            {
+              "_ConditionParams": [],
+              "_Weight": 100,
+              "_DialogueID": "Dia_NPC112_00_021_Tactics_0002"
+            }
+          ],
+          "_Probability": 100,
+          "_EnumFixedID": 26
+        },
+        {
+          "_DialogueParams": [
+            {
+              "_ConditionParams": [],
+              "_Weight": 100,
+              "_DialogueID": "Dia_NPC112_00_021_Battle_0014"
+            },
+            {
+              "_ConditionParams": [],
+              "_Weight": 100,
+              "_DialogueID": "Dia_NPC112_00_021_Battle_0015"
+            }
+          ],
+          "_Probability": 100,
+          "_EnumFixedID": 27
+        },
+        {
+          "_DialogueParams": [
+            {
+              "_ConditionParams": [],
+              "_Weight": 100,
+              "_DialogueID": "Dia_NPC112_00_021_Battle_0016"
+            },
+            {
+              "_ConditionParams": [],
+              "_Weight": 100,
+              "_DialogueID": "Dia_NPC112_00_021_Battle_0017"
+            },
+            {
+              "_ConditionParams": [],
+              "_Weight": 100,
+              "_DialogueID": "Dia_NPC112_00_021_Battle_0069"
+            }
+          ],
+          "_Probability": 70,
+          "_EnumFixedID": 28
+        },
+        {
+          "_DialogueParams": [
+            {
+              "_ConditionParams": [],
+              "_Weight": 100,
+              "_DialogueID": "Dia_NPC112_00_021_Battle_0018"
+            },
+            {
+              "_ConditionParams": [],
+              "_Weight": 100,
+              "_DialogueID": "Dia_NPC112_00_021_Battle_0019"
+            }
+          ],
+          "_Probability": 50,
+          "_EnumFixedID": 29
+        },
+        {
+          "_DialogueParams": [
+            {
+              "_ConditionParams": [],
+              "_Weight": 100,
+              "_DialogueID": "Dia_NPC112_00_021_Battle_0012"
+            },
+            {
+              "_ConditionParams": [],
+              "_Weight": 100,
+              "_DialogueID": "Dia_NPC112_00_021_Battle_0013"
+            }
+          ],
+          "_Probability": 30,
+          "_EnumFixedID": 30
+        },
+        {
+          "_DialogueParams": [],
+          "_Probability": 100,
+          "_EnumFixedID": 65
+        },
+        {
+          "_DialogueParams": [
+            {
+              "_ConditionParams": [],
+              "_Weight": 100,
+              "_DialogueID": "Dia_NPC112_00_021_Battle_0020"
+            },
+            {
+              "_ConditionParams": [],
+              "_Weight": 100,
+              "_DialogueID": "Dia_NPC112_00_021_Battle_0021"
+            }
+          ],
+          "_Probability": 30,
+          "_EnumFixedID": 31
+        },
+        {
+          "_DialogueParams": [
+            {
+              "_ConditionParams": [],
+              "_Weight": 100,
+              "_DialogueID": "Dia_NPC112_00_021_Battle_0022"
+            },
+            {
+              "_ConditionParams": [],
+              "_Weight": 100,
+              "_DialogueID": "Dia_NPC112_00_021_Battle_0023"
+            }
+          ],
+          "_Probability": 30,
+          "_EnumFixedID": 32
+        },
+        {
+          "_DialogueParams": [
+            {
+              "_ConditionParams": [],
+              "_Weight": 100,
+              "_DialogueID": "Dia_NPC112_00_021_Battle_0048"
+            },
+            {
+              "_ConditionParams": [],
+              "_Weight": 100,
+              "_DialogueID": "Dia_NPC112_00_021_Battle_0049"
+            }
+          ],
+          "_Probability": 30,
+          "_EnumFixedID": 44
+        },
+        {
+          "_DialogueParams": [
+            {
+              "_ConditionParams": [
+                {
+                  "_Param": {
+                    "Timing": "PLAYING_UNIQUE_MISSION_01"
+                  },
+                  "_Inverse": false
+                }
+              ],
+              "_Weight": 100,
+              "_DialogueID": "Dia_NPC112_00_021_Tactics_0011"
+            },
+            {
+              "_ConditionParams": [
+                {
+                  "_Param": {
+                    "Timing": "PLAYING_UNIQUE_MISSION_01"
+                  },
+                  "_Inverse": true
+                }
+              ],
+              "_Weight": 100,
+              "_DialogueID": "Dia_NPC112_00_021_Tactics_0012"
+            }
+          ],
+          "_Probability": 100,
+          "_EnumFixedID": 69
+        },
+        {
+          "_DialogueParams": [
+            {
+              "_ConditionParams": [],
+              "_Weight": 100,
+              "_DialogueID": "Dia_NPC112_00_021_Battle_0042"
+            },
+            {
+              "_ConditionParams": [],
+              "_Weight": 100,
+              "_DialogueID": "Dia_NPC112_00_021_Battle_0043"
+            },
+            {
+              "_ConditionParams": [],
+              "_Weight": 100,
+              "_DialogueID": "Dia_NPC112_00_021_Battle_0056"
+            },
+            {
+              "_ConditionParams": [],
+              "_Weight": 100,
+              "_DialogueID": "Dia_NPC112_00_021_Battle_0057"
+            }
+          ],
+          "_Probability": 50,
+          "_EnumFixedID": 33
+        },
+        {
+          "_DialogueParams": [
+            {
+              "_ConditionParams": [],
+              "_Weight": 100,
+              "_DialogueID": "Dia_NPC112_00_021_Battle_0040"
+            },
+            {
+              "_ConditionParams": [],
+              "_Weight": 100,
+              "_DialogueID": "Dia_NPC112_00_021_Battle_0041"
+            },
+            {
+              "_ConditionParams": [],
+              "_Weight": 100,
+              "_DialogueID": "Dia_NPC112_00_021_Battle_0054"
+            },
+            {
+              "_ConditionParams": [],
+              "_Weight": 100,
+              "_DialogueID": "Dia_NPC112_00_021_Battle_0055"
+            }
+          ],
+          "_Probability": 30,
+          "_EnumFixedID": 34
+        },
+        {
+          "_DialogueParams": [
+            {
+              "_ConditionParams": [],
+              "_Weight": 100,
+              "_DialogueID": "Dia_NPC112_00_021_Battle_0044"
+            },
+            {
+              "_ConditionParams": [],
+              "_Weight": 0,
+              "_DialogueID": "Dia_NPC112_00_021_Battle_0045"
+            }
+          ],
+          "_Probability": 30,
+          "_EnumFixedID": 35
+        },
+        {
+          "_DialogueParams": [
+            {
+              "_ConditionParams": [],
+              "_Weight": 0,
+              "_DialogueID": "Dia_NPC112_00_021_Battle_0044"
+            },
+            {
+              "_ConditionParams": [],
+              "_Weight": 100,
+              "_DialogueID": "Dia_NPC112_00_021_Battle_0045"
+            }
+          ],
+          "_Probability": 30,
+          "_EnumFixedID": 36
+        },
+        {
+          "_DialogueParams": [],
+          "_Probability": 100,
+          "_EnumFixedID": 63
+        },
+        {
+          "_DialogueParams": [
+            {
+              "_ConditionParams": [
+                {
+                  "_Param": {
+                    "_UniqueType": "NONE"
+                  },
+                  "_Inverse": false
+                }
+              ],
+              "_Weight": 100,
+              "_DialogueID": "Dia_NPC112_00_021_Battle_0046"
+            },
+            {
+              "_ConditionParams": [
+                {
+                  "_Param": {
+                    "_UniqueType": "NONE"
+                  },
+                  "_Inverse": false
+                }
+              ],
+              "_Weight": 100,
+              "_DialogueID": "Dia_NPC112_00_021_Battle_0047"
+            },
+            {
+              "_ConditionParams": [
+                {
+                  "_Param": {
+                    "_UniqueType": "UNIQUE_01"
+                  },
+                  "_Inverse": false
+                }
+              ],
+              "_Weight": 100,
+              "_DialogueID": "Dia_stCh7401_Ms740020_0213"
+            }
+          ],
+          "_Probability": 100,
+          "_EnumFixedID": 37
+        },
+        {
+          "_DialogueParams": [
+            {
+              "_ConditionParams": [],
+              "_Weight": 100,
+              "_DialogueID": "Dia_NPC112_00_021_OnQuest_0012"
+            },
+            {
+              "_ConditionParams": [],
+              "_Weight": 100,
+              "_DialogueID": "Dia_NPC112_00_021_OnQuest_0013"
+            }
+          ],
+          "_Probability": 30,
+          "_EnumFixedID": 38
+        },
+        {
+          "_DialogueParams": [
+            {
+              "_ConditionParams": [],
+              "_Weight": 100,
+              "_DialogueID": "Dia_NPC112_00_021_OnQuest_0014"
+            },
+            {
+              "_ConditionParams": [],
+              "_Weight": 100,
+              "_DialogueID": "Dia_NPC112_00_021_OnQuest_0015"
+            }
+          ],
+          "_Probability": 50,
+          "_EnumFixedID": 39
+        },
+        {
+          "_DialogueParams": [
+            {
+              "_ConditionParams": [],
+              "_Weight": 100,
+              "_DialogueID": "Dia_NPC112_00_021_OnQuest_0009"
+            },
+            {
+              "_ConditionParams": [],
+              "_Weight": 100,
+              "_DialogueID": "Dia_NPC112_00_021_OnQuest_0010"
+            },
+            {
+              "_ConditionParams": [],
+              "_Weight": 100,
+              "_DialogueID": "Dia_NPC112_00_021_OnQuest_0011"
+            }
+          ],
+          "_Probability": 3,
+          "_EnumFixedID": 40
+        },
+        {
+          "_DialogueParams": [],
+          "_Probability": 100,
+          "_EnumFixedID": 41
+        },
+        {
+          "_DialogueParams": [],
+          "_Probability": 100,
+          "_EnumFixedID": 42
+        },
+        {
+          "_DialogueParams": [],
+          "_Probability": 100,
+          "_EnumFixedID": 55
+        },
+        {
+          "_DialogueParams": [],
+          "_Probability": 100,
+          "_EnumFixedID": 56
+        },
+        {
+          "_DialogueParams": [],
+          "_Probability": 100,
+          "_EnumFixedID": 57
+        },
+        {
+          "_DialogueParams": [],
+          "_Probability": 100,
+          "_EnumFixedID": 58
+        },
+        {
+          "_DialogueParams": [],
+          "_Probability": 100,
+          "_EnumFixedID": 59
+        },
+        {
+          "_DialogueParams": [],
+          "_Probability": 100,
+          "_EnumFixedID": 60
+        }
+      ],
+      "_SpeechSituationEnum": {
+        "index": 208,
+        "type": "ace.user_data.EnumMaker",
+        "path": "GameDesign/NPC/Partner/CommonData/EnumMaker/NpcPartnerSpeechSituation.user"
+      },
+      "_ConditionPackages": {
+        "index": 209,
+        "type": "app.user_data.NpcSpeechConditionPackages",
+        "path": "GameDesign/NPC/Partner/CommonData/SituationSpeech/NpcSpeechConditionPackages.user"
+      }
+    }
+  ]
+}

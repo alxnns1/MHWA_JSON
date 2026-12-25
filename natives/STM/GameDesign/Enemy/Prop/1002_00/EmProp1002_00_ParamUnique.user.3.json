@@ -1,0 +1,242 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 2804663564,
+      "name": "GameDesign/Enemy/Prop/1002_00/EmProp1002_00_ActionID.user"
+    },
+    {
+      "hash": 171102536,
+      "name": "GameDesign/Enemy/Prop/1002_00/EmProp1002_00_ActionParam.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_Info": {
+        "DecoParam": {
+          "RoutinePackList": [
+            {
+              "Comment": "固定/動作少なめ",
+              "ActionLotteryTiming": {
+                "LeastPointNum": 2,
+                "Prob": 0.0
+              },
+              "_ActionPackList": {
+                "_ParamList": [
+                  {
+                    "EnumValue": "RUIN",
+                    "Enable": true,
+                    "ActionList": [
+                      {
+                        "ActionName": "待機(地上)",
+                        "ActionGuid": "cdafe3fe-4a05-472e-a59c-75c10957d0d1",
+                        "Prob": 60
+                      },
+                      {
+                        "ActionName": "索敵(地上)",
+                        "ActionGuid": "0eafa00d-7b6b-49f7-be28-4323275a997f",
+                        "Prob": 15
+                      },
+                      {
+                        "ActionName": "リフレッシュ(地上)",
+                        "ActionGuid": "1245eb07-8738-484a-b866-cb4705fb9a37",
+                        "Prob": 25
+                      }
+                    ]
+                  },
+                  {
+                    "EnumValue": "ABNORMAL",
+                    "Enable": true,
+                    "ActionList": [
+                      {
+                        "ActionName": "待機(地上)",
+                        "ActionGuid": "cdafe3fe-4a05-472e-a59c-75c10957d0d1",
+                        "Prob": 90
+                      },
+                      {
+                        "ActionName": "索敵(地上)",
+                        "ActionGuid": "0eafa00d-7b6b-49f7-be28-4323275a997f",
+                        "Prob": 10
+                      }
+                    ]
+                  },
+                  {
+                    "EnumValue": "FERTILITY",
+                    "Enable": true,
+                    "ActionList": [
+                      {
+                        "ActionName": "待機(地上)",
+                        "ActionGuid": "cdafe3fe-4a05-472e-a59c-75c10957d0d1",
+                        "Prob": 55
+                      },
+                      {
+                        "ActionName": "索敵(地上)",
+                        "ActionGuid": "0eafa00d-7b6b-49f7-be28-4323275a997f",
+                        "Prob": 15
+                      },
+                      {
+                        "ActionName": "リフレッシュ(地上)",
+                        "ActionGuid": "1245eb07-8738-484a-b866-cb4705fb9a37",
+                        "Prob": 30
+                      }
+                    ]
+                  }
+                ]
+              }
+            },
+            {
+              "Comment": "固定/動作多め",
+              "ActionLotteryTiming": {
+                "LeastPointNum": 2,
+                "Prob": 0.0
+              },
+              "_ActionPackList": {
+                "_ParamList": [
+                  {
+                    "EnumValue": "RUIN",
+                    "Enable": true,
+                    "ActionList": [
+                      {
+                        "ActionName": "待機(地上)",
+                        "ActionGuid": "cdafe3fe-4a05-472e-a59c-75c10957d0d1",
+                        "Prob": 45
+                      },
+                      {
+                        "ActionName": "索敵(地上)",
+                        "ActionGuid": "0eafa00d-7b6b-49f7-be28-4323275a997f",
+                        "Prob": 25
+                      },
+                      {
+                        "ActionName": "リフレッシュ(地上)",
+                        "ActionGuid": "1245eb07-8738-484a-b866-cb4705fb9a37",
+                        "Prob": 30
+                      }
+                    ]
+                  },
+                  {
+                    "EnumValue": "ABNORMAL",
+                    "Enable": true,
+                    "ActionList": [
+                      {
+                        "ActionName": "待機(地上)",
+                        "ActionGuid": "cdafe3fe-4a05-472e-a59c-75c10957d0d1",
+                        "Prob": 65
+                      },
+                      {
+                        "ActionName": "索敵(地上)",
+                        "ActionGuid": "0eafa00d-7b6b-49f7-be28-4323275a997f",
+                        "Prob": 35
+                      }
+                    ]
+                  },
+                  {
+                    "EnumValue": "FERTILITY",
+                    "Enable": true,
+                    "ActionList": [
+                      {
+                        "ActionName": "待機(地上)",
+                        "ActionGuid": "cdafe3fe-4a05-472e-a59c-75c10957d0d1",
+                        "Prob": 40
+                      },
+                      {
+                        "ActionName": "索敵(地上)",
+                        "ActionGuid": "0eafa00d-7b6b-49f7-be28-4323275a997f",
+                        "Prob": 25
+                      },
+                      {
+                        "ActionName": "リフレッシュ(地上)",
+                        "ActionGuid": "1245eb07-8738-484a-b866-cb4705fb9a37",
+                        "Prob": 35
+                      }
+                    ]
+                  }
+                ]
+              }
+            },
+            {
+              "Comment": "移動あり",
+              "ActionLotteryTiming": {
+                "LeastPointNum": 2,
+                "Prob": 0.0
+              },
+              "_ActionPackList": {
+                "_ParamList": [
+                  {
+                    "EnumValue": "RUIN",
+                    "Enable": true,
+                    "ActionList": [
+                      {
+                        "ActionName": "待機(地上)",
+                        "ActionGuid": "cdafe3fe-4a05-472e-a59c-75c10957d0d1",
+                        "Prob": 40
+                      },
+                      {
+                        "ActionName": "索敵(地上)",
+                        "ActionGuid": "0eafa00d-7b6b-49f7-be28-4323275a997f",
+                        "Prob": 25
+                      },
+                      {
+                        "ActionName": "リフレッシュ(地上)",
+                        "ActionGuid": "1245eb07-8738-484a-b866-cb4705fb9a37",
+                        "Prob": 25
+                      },
+                      {
+                        "ActionName": "移動(地上)",
+                        "ActionGuid": "dfec1259-9a4e-4445-8663-4922f64090a7",
+                        "Prob": 10
+                      }
+                    ]
+                  },
+                  {
+                    "EnumValue": "ABNORMAL",
+                    "Enable": false,
+                    "ActionList": []
+                  },
+                  {
+                    "EnumValue": "FERTILITY",
+                    "Enable": true,
+                    "ActionList": [
+                      {
+                        "ActionName": "待機(地上)",
+                        "ActionGuid": "cdafe3fe-4a05-472e-a59c-75c10957d0d1",
+                        "Prob": 20
+                      },
+                      {
+                        "ActionName": "索敵(地上)",
+                        "ActionGuid": "0eafa00d-7b6b-49f7-be28-4323275a997f",
+                        "Prob": 35
+                      },
+                      {
+                        "ActionName": "リフレッシュ(地上)",
+                        "ActionGuid": "1245eb07-8738-484a-b866-cb4705fb9a37",
+                        "Prob": 30
+                      },
+                      {
+                        "ActionName": "移動(地上)",
+                        "ActionGuid": "dfec1259-9a4e-4445-8663-4922f64090a7",
+                        "Prob": 15
+                      }
+                    ]
+                  }
+                ]
+              }
+            }
+          ],
+          "ActionID": {
+            "_ActionID": {
+              "index": 33,
+              "type": "ace.user_data.ActionID",
+              "path": "GameDesign/Enemy/Prop/1002_00/EmProp1002_00_ActionID.user"
+            },
+            "_ExportGuid": "b4c97899-fc6a-4452-823b-a8b1ef45a22e"
+          },
+          "ActionParam": {
+            "index": 35,
+            "type": "ace.user_data.ActionParam",
+            "path": "GameDesign/Enemy/Prop/1002_00/EmProp1002_00_ActionParam.user"
+          }
+        }
+      }
+    }
+  ]
+}

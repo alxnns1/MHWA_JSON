@@ -1,0 +1,98 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 1375765233,
+      "name": "GameDesign/NPC/Data/GroupAIEvent/BC/_Desire/GroupAI_BC_DesireParam_ItemShopSale.user"
+    },
+    {
+      "hash": 1375765233,
+      "name": "GameDesign/NPC/Data/GroupAIEvent/BC/_Desire/GroupAI_BC_DesireParam_ItemShopSale_ShipArrival.user"
+    },
+    {
+      "hash": 1375765233,
+      "name": "GameDesign/NPC/Data/GroupAIEvent/BC/_Desire/GroupAI_BC_DesireParam_SupplyFoodMax.user"
+    },
+    {
+      "hash": 1375765233,
+      "name": "GameDesign/NPC/Data/GroupAIEvent/BC/_Desire/GroupAI_BC_DesireParam_SupplyFoodEmpty.user"
+    },
+    {
+      "hash": 1375765233,
+      "name": "GameDesign/NPC/Data/GroupAIEvent/BC/_Desire/GroupAI_BC_DesireParam_RareAnimal.user"
+    },
+    {
+      "hash": 1959574914,
+      "name": "GameDesign/NPC/EnumMaker/NpcGroupAIDesire_BC.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_DataList": [
+        {
+          "_DesireParam": {
+            "index": 1,
+            "type": "app.user_data.NpcDesireParam",
+            "path": "GameDesign/NPC/Data/GroupAIEvent/BC/_Desire/GroupAI_BC_DesireParam_ItemShopSale.user"
+          },
+          "_IsEnable": true,
+          "_Category": "GROUP_AI",
+          "_RetryCount": 1,
+          "_EnumFixedID": 1376321024
+        },
+        {
+          "_DesireParam": {
+            "index": 4,
+            "type": "app.user_data.NpcDesireParam",
+            "path": "GameDesign/NPC/Data/GroupAIEvent/BC/_Desire/GroupAI_BC_DesireParam_ItemShopSale_ShipArrival.user"
+          },
+          "_IsEnable": true,
+          "_Category": "GROUP_AI",
+          "_RetryCount": 1,
+          "_EnumFixedID": -1851004416
+        },
+        {
+          "_DesireParam": {
+            "index": 6,
+            "type": "app.user_data.NpcDesireParam",
+            "path": "GameDesign/NPC/Data/GroupAIEvent/BC/_Desire/GroupAI_BC_DesireParam_SupplyFoodMax.user"
+          },
+          "_IsEnable": true,
+          "_Category": "GROUP_AI",
+          "_RetryCount": 1,
+          "_EnumFixedID": -2135833216
+        },
+        {
+          "_DesireParam": {
+            "index": 8,
+            "type": "app.user_data.NpcDesireParam",
+            "path": "GameDesign/NPC/Data/GroupAIEvent/BC/_Desire/GroupAI_BC_DesireParam_SupplyFoodEmpty.user"
+          },
+          "_IsEnable": true,
+          "_Category": "GROUP_AI",
+          "_RetryCount": 1,
+          "_EnumFixedID": 267927248
+        },
+        {
+          "_DesireParam": {
+            "index": 10,
+            "type": "app.user_data.NpcDesireParam",
+            "path": "GameDesign/NPC/Data/GroupAIEvent/BC/_Desire/GroupAI_BC_DesireParam_RareAnimal.user"
+          },
+          "_IsEnable": true,
+          "_Category": "GROUP_AI",
+          "_RetryCount": 1,
+          "_EnumFixedID": 11464
+        }
+      ],
+      "_TimerParam": {
+        "_Param": {}
+      },
+      "_DesireEnum": {
+        "index": 14,
+        "type": "ace.user_data.EnumMaker",
+        "path": "GameDesign/NPC/EnumMaker/NpcGroupAIDesire_BC.user"
+      }
+    }
+  ]
+}

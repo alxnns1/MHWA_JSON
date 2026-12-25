@@ -1,0 +1,44 @@
+{
+  "resource_names": [],
+  "children": [],
+  "rsz": [
+    {
+      "_DefaultParam": {
+        "_CoolTime": {
+          "_Complete": {
+            "start": 0.0,
+            "end": 0.0
+          },
+          "_Cancel": {
+            "start": 0.0,
+            "end": 0.0
+          },
+          "_Group": {
+            "start": 0.0,
+            "end": 0.0
+          }
+        },
+        "_StartConditionParams": [
+          {
+            "_Param": {
+              "STRUCT__IsSuccess__HasValue": true,
+              "STRUCT__IsSuccess__Value": false
+            },
+            "_Inverse": false
+          }
+        ],
+        "_EndConditionParams": [
+          {
+            "_Param": {
+              "STRUCT__IsSuccess__HasValue": true,
+              "STRUCT__IsSuccess__Value": false
+            },
+            "_Inverse": true
+          }
+        ],
+        "_ContinueConditionParams": []
+      },
+      "_OverwriteKindParams": []
+    }
+  ]
+}

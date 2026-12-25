@@ -1,0 +1,183 @@
+{
+  "resource_names": [
+    "GameDesign/NPC/Data/Combination/3_Direct/Combi311_001/Combi311_001_fsm.fsmv2"
+  ],
+  "children": [
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/Combination/_MotionPack/Combi_HumAdlMale_Stand_MotionPack.user"
+    },
+    {
+      "hash": 3573756684,
+      "name": "GameDesign/NPC/Data/Combination/_MotionPack/Combi_HumAdlMale_Stand_MotionPack_Sub.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/Combination/_MotionPack/Combi_HumAdlFemale_Stand_MotionPack.user"
+    },
+    {
+      "hash": 3573756684,
+      "name": "GameDesign/NPC/Data/Combination/_MotionPack/Combi_HumAdlFemale_Stand_MotionPack_Sub.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_ParamHolder": {
+        "_Value": {
+          "_Fsm": "GameDesign/NPC/Data/Combination/3_Direct/Combi311_001/Combi311_001_fsm.fsmv2",
+          "_DisableTalk": false,
+          "_CanInterrupt": true,
+          "_IsInterruptEnd": true,
+          "_InterruptEndTime": {
+            "start": 2.0,
+            "end": 3.0
+          },
+          "_DisableUpstreamSkip": false,
+          "_CenterData": {
+            "_Pos": [
+              -845.2394,
+              11.64432,
+              1027.354,
+              0.0
+            ],
+            "_DegY": 0
+          },
+          "_Range": 1.25,
+          "_DestType": "WORLD",
+          "_CombiType": "INVALID",
+          "_ForceBind": false,
+          "_Situations": [
+            {
+              "_Character": {
+                "_DestData": {
+                  "_Pos": [
+                    -844.7906,
+                    11.73223,
+                    1027.062,
+                    0.0
+                  ],
+                  "_DegY": -65
+                },
+                "_VisualChecker": {
+                  "_SkeletonType": "HUMAN_ADL",
+                  "_Gender": "MALE",
+                  "_ParamPackOwCategory": "INVALID",
+                  "_VisualType": {
+                    "_Species": 3,
+                    "_ModelKindFixedID": -1
+                  },
+                  "_ID": "INVALID"
+                },
+                "_IsTerminateAction": false,
+                "_MotionPack_Base": {
+                  "index": 6,
+                  "type": "app.user_data.NpcMotionPack_Base",
+                  "path": "GameDesign/NPC/Data/Combination/_MotionPack/Combi_HumAdlMale_Stand_MotionPack.user"
+                },
+                "_MotionPack_Sub": {
+                  "index": 7,
+                  "type": "app.user_data.NpcMotionPack_Sub",
+                  "path": "GameDesign/NPC/Data/Combination/_MotionPack/Combi_HumAdlMale_Stand_MotionPack_Sub.user"
+                },
+                "_IsMotionPackFullLoad": false,
+                "_Accessories": {
+                  "_AccessoryTypes": [
+                    65535,
+                    65535,
+                    65535
+                  ]
+                }
+              }
+            },
+            {
+              "_Character": {
+                "_DestData": {
+                  "_Pos": [
+                    -845.8768,
+                    11.41306,
+                    1026.923,
+                    0.0
+                  ],
+                  "_DegY": 85
+                },
+                "_VisualChecker": {
+                  "_SkeletonType": "HUMAN_ADL",
+                  "_Gender": "MALE",
+                  "_ParamPackOwCategory": "INVALID",
+                  "_VisualType": {
+                    "_Species": 3,
+                    "_ModelKindFixedID": -1
+                  },
+                  "_ID": "INVALID"
+                },
+                "_IsTerminateAction": false,
+                "_MotionPack_Base": {
+                  "index": 6,
+                  "type": "app.user_data.NpcMotionPack_Base",
+                  "path": "GameDesign/NPC/Data/Combination/_MotionPack/Combi_HumAdlMale_Stand_MotionPack.user"
+                },
+                "_MotionPack_Sub": {
+                  "index": 7,
+                  "type": "app.user_data.NpcMotionPack_Sub",
+                  "path": "GameDesign/NPC/Data/Combination/_MotionPack/Combi_HumAdlMale_Stand_MotionPack_Sub.user"
+                },
+                "_IsMotionPackFullLoad": false,
+                "_Accessories": {
+                  "_AccessoryTypes": [
+                    65535,
+                    65535,
+                    65535
+                  ]
+                }
+              }
+            },
+            {
+              "_Character": {
+                "_DestData": {
+                  "_Pos": [
+                    -845.2567,
+                    11.72609,
+                    1028.1,
+                    0.0
+                  ],
+                  "_DegY": 160
+                },
+                "_VisualChecker": {
+                  "_SkeletonType": "HUMAN_ADL",
+                  "_Gender": "FEMALE",
+                  "_ParamPackOwCategory": "INVALID",
+                  "_VisualType": {
+                    "_Species": 3,
+                    "_ModelKindFixedID": -1
+                  },
+                  "_ID": "INVALID"
+                },
+                "_IsTerminateAction": false,
+                "_MotionPack_Base": {
+                  "index": 16,
+                  "type": "app.user_data.NpcMotionPack_Base",
+                  "path": "GameDesign/NPC/Data/Combination/_MotionPack/Combi_HumAdlFemale_Stand_MotionPack.user"
+                },
+                "_MotionPack_Sub": {
+                  "index": 17,
+                  "type": "app.user_data.NpcMotionPack_Sub",
+                  "path": "GameDesign/NPC/Data/Combination/_MotionPack/Combi_HumAdlFemale_Stand_MotionPack_Sub.user"
+                },
+                "_IsMotionPackFullLoad": false,
+                "_Accessories": {
+                  "_AccessoryTypes": [
+                    65535,
+                    65535,
+                    65535
+                  ]
+                }
+              }
+            }
+          ],
+          "_LookAtDestinations": [],
+          "_IsBind": true
+        }
+      }
+    }
+  ]
+}

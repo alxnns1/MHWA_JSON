@@ -1,0 +1,85 @@
+{
+  "resource_names": [
+    "GameDesign/Gimmick/Gm003/Gm003_000/Shell/Gm003_000_SignShell.pfb",
+    "GameDesign/Gimmick/Gm003/Gm003_000/Shell/Gm003_000_AttackShell.pfb"
+  ],
+  "children": [
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Gimmick/Gm003/Gm003_000/Shell/Gm003_000_SignShellMainParam.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Gimmick/Gm003/Gm003_000/Shell/Gm003_000_SignShellEffectParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Gimmick/Gm003/Gm003_000/Shell/Gm003_000_AttackShellMainParam.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Gimmick/Gm003/Gm003_000/Shell/Gm003_000_AttackShellEffectParam.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_DataList": [
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 1,
+            "_ShellPoolMax": 10,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": -1,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Gimmick/Gm003/Gm003_000/Shell/Gm003_000_SignShell.pfb"
+            },
+            "_MainParam": {
+              "index": 2,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Gimmick/Gm003/Gm003_000/Shell/Gm003_000_SignShellMainParam.user"
+            },
+            "_EffectParam": {
+              "index": 3,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Gimmick/Gm003/Gm003_000/Shell/Gm003_000_SignShellEffectParam.user"
+            },
+            "_ShellNameHash": 557493856
+          },
+          "_FixedID": 1
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 1,
+            "_ShellPoolMax": 10,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 0,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Gimmick/Gm003/Gm003_000/Shell/Gm003_000_AttackShell.pfb"
+            },
+            "_MainParam": {
+              "index": 7,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Gimmick/Gm003/Gm003_000/Shell/Gm003_000_AttackShellMainParam.user"
+            },
+            "_EffectParam": {
+              "index": 8,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Gimmick/Gm003/Gm003_000/Shell/Gm003_000_AttackShellEffectParam.user"
+            },
+            "_ShellNameHash": 1482917473
+          },
+          "_FixedID": 2
+        }
+      ],
+      "_ShellPrefabDataList": []
+    }
+  ]
+}

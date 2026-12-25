@@ -1,0 +1,480 @@
+{
+  "resource_names": [
+    "GameDesign/Camera/_Prefab/InterpolationCamera.pfb",
+    "GameDesign/Camera/_Prefab/RailCamera.pfb",
+    "GameDesign/Camera/_Prefab/RailInterpolationCamera.pfb",
+    "GameDesign/Camera/_Prefab/CutSceneCamera.pfb",
+    "GameDesign/Camera/_Prefab/CutSceneFadeCamera.pfb",
+    "GameDesign/Camera/_Prefab/DialogueCamera.pfb",
+    "GameDesign/Camera/_Prefab/TentCamera.pfb",
+    "GameDesign/Camera/_Prefab/MiniCampCamera.pfb",
+    "GameDesign/Camera/_Prefab/FacilityCamera.pfb",
+    "GameDesign/Camera/_Prefab/CharaMakeCamera.pfb",
+    "GameDesign/Camera/_Prefab/ConstCamera.pfb",
+    "GameDesign/Camera/_Prefab/PhotoCamera.pfb",
+    "GameDesign/Camera/_Prefab/MotionCamera.pfb",
+    "GameDesign/Camera/_Prefab/MotionBlendCamera.pfb",
+    "GameDesign/Camera/_Prefab/MyHouseSettingCamera.pfb",
+    "_Develop/MyHouseTest/Camera/MyHouseFreeCamera.pfb",
+    "GameDesign/Camera/_Prefab/RenderCamera/SubspaceRenderCamera.pfb",
+    "GameDesign/Camera/_Prefab/RenderCamera/EquipPreviewRenderCamera.pfb",
+    "GameDesign/Camera/_Prefab/RenderCamera/MyHousePreviewRenderCamera.pfb",
+    "GameDesign/Camera/_Prefab/CameraEmptyTarget.pfb",
+    "GameDesign/Camera/_Prefab/PhotoCameraAgent.pfb"
+  ],
+  "children": [
+    {
+      "hash": 2520423203,
+      "name": "GameDesign/Camera/TentCameraSetting.user"
+    },
+    {
+      "hash": 4032693987,
+      "name": "GameDesign/Camera/MiniCampCameraSetting.user"
+    },
+    {
+      "hash": 4073447340,
+      "name": "GameDesign/Camera/GuildCardCameraSetting.user"
+    },
+    {
+      "hash": 3448774929,
+      "name": "GameDesign/Camera/FacilityCameraSetting.user"
+    },
+    {
+      "hash": 3661767454,
+      "name": "GameDesign/Camera/PhotoCameraSetting.user"
+    },
+    {
+      "hash": 110853654,
+      "name": "GameDesign/Camera/PhotoPostSetting.user"
+    },
+    {
+      "hash": 4148970805,
+      "name": "GameDesign/Dialogue/Camera/DialogueCameraParamList.user"
+    },
+    {
+      "hash": 468122364,
+      "name": "GameDesign/GUI/Common/_UserData/CaptureEquipParam.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_AdjustPaniniRangeParam": {
+        "_Enabled": true,
+        "_MinFov": 30.0,
+        "_MinParam": {
+          "_Enabled": true,
+          "_ProjectionCoef": 0.07,
+          "_VerticalExpantion": 0.1
+        },
+        "_MaxFov": 50.0,
+        "_MaxParam": {
+          "_Enabled": true,
+          "_ProjectionCoef": 0.25,
+          "_VerticalExpantion": 0.2
+        }
+      },
+      "_DitherDepthParam": {
+        "_StandardFov": 40.0,
+        "_Presets": [
+          {
+            "_SetID": "STAGE",
+            "_Param": {
+              "FarLengthOffset": -0.5,
+              "NearLengthOffset": 1.7,
+              "FarAlpha": 1.0,
+              "NearAlpha": 0.0,
+              "MinimumLength": 1.5,
+              "CorrectWide": 3.0
+            }
+          },
+          {
+            "_SetID": "STAGE_WIDE",
+            "_Param": {
+              "FarLengthOffset": -0.5,
+              "NearLengthOffset": 2.3,
+              "FarAlpha": 0.8,
+              "NearAlpha": 0.0,
+              "MinimumLength": 1.8,
+              "CorrectWide": 5.0
+            }
+          },
+          {
+            "_SetID": "LIFE_AREA",
+            "_Param": {
+              "FarLengthOffset": -2.0,
+              "NearLengthOffset": 0.3,
+              "FarAlpha": 0.8,
+              "NearAlpha": 0.0,
+              "MinimumLength": 0.8,
+              "CorrectWide": 0.0
+            }
+          },
+          {
+            "_SetID": "CRAWL",
+            "_Param": {
+              "FarLengthOffset": -2.0,
+              "NearLengthOffset": 0.4,
+              "FarAlpha": 1.0,
+              "NearAlpha": 0.0,
+              "MinimumLength": 0.5,
+              "CorrectWide": 0.0
+            }
+          },
+          {
+            "_SetID": "STAGE_ST104",
+            "_Param": {
+              "FarLengthOffset": -0.5,
+              "NearLengthOffset": 2.5,
+              "FarAlpha": 0.88,
+              "NearAlpha": 0.0,
+              "MinimumLength": 1.3,
+              "CorrectWide": 5.0
+            }
+          },
+          {
+            "_SetID": "LIFE_AREA_ST404",
+            "_Param": {
+              "FarLengthOffset": -2.0,
+              "NearLengthOffset": 0.6,
+              "FarAlpha": 0.9,
+              "NearAlpha": 0.0,
+              "MinimumLength": 1.0,
+              "CorrectWide": 0.0
+            }
+          },
+          {
+            "_SetID": "STAGE_ST403",
+            "_Param": {
+              "FarLengthOffset": -0.3,
+              "NearLengthOffset": 3.0,
+              "FarAlpha": 0.8,
+              "NearAlpha": 0.0,
+              "MinimumLength": 1.0,
+              "CorrectWide": 3.0
+            }
+          },
+          {
+            "_SetID": "BONFIRE",
+            "_Param": {
+              "FarLengthOffset": -0.5,
+              "NearLengthOffset": 0.5,
+              "FarAlpha": 1.0,
+              "NearAlpha": 0.0,
+              "MinimumLength": 1.0,
+              "CorrectWide": 3.0
+            }
+          },
+          {
+            "_SetID": "STAGE_ST401",
+            "_Param": {
+              "FarLengthOffset": -0.5,
+              "NearLengthOffset": 2.0,
+              "FarAlpha": 1.0,
+              "NearAlpha": 0.0,
+              "MinimumLength": 1.5,
+              "CorrectWide": 3.0
+            }
+          },
+          {
+            "_SetID": "PHOTO",
+            "_Param": {
+              "FarLengthOffset": -3.0,
+              "NearLengthOffset": 0.3,
+              "FarAlpha": 1.0,
+              "NearAlpha": 0.0,
+              "MinimumLength": 0.3,
+              "CorrectWide": 1.0
+            }
+          },
+          {
+            "_SetID": "BATTLE_RIDE",
+            "_Param": {
+              "FarLengthOffset": -0.5,
+              "NearLengthOffset": 5.0,
+              "FarAlpha": 0.9,
+              "NearAlpha": 0.0,
+              "MinimumLength": 3.0,
+              "CorrectWide": 5.0
+            }
+          },
+          {
+            "_SetID": "MAP_OPEN",
+            "_Param": {
+              "FarLengthOffset": -3.0,
+              "NearLengthOffset": 1.2,
+              "FarAlpha": 1.0,
+              "NearAlpha": 0.0,
+              "MinimumLength": 0.5,
+              "CorrectWide": 1.0
+            }
+          },
+          {
+            "_SetID": "SP_CLEAR_CAM",
+            "_Param": {
+              "FarLengthOffset": -2.0,
+              "NearLengthOffset": 0.3,
+              "FarAlpha": 0.9,
+              "NearAlpha": 0.0,
+              "MinimumLength": 0.8,
+              "CorrectWide": 1.0
+            }
+          },
+          {
+            "_SetID": "STAGE_ST405",
+            "_Param": {
+              "FarLengthOffset": -0.5,
+              "NearLengthOffset": 2.3,
+              "FarAlpha": 0.8,
+              "NearAlpha": 0.0,
+              "MinimumLength": 1.8,
+              "CorrectWide": 5.0
+            }
+          },
+          {
+            "_SetID": "Gm963_PullOut",
+            "_Param": {
+              "FarLengthOffset": -0.5,
+              "NearLengthOffset": 0.0,
+              "FarAlpha": 1.0,
+              "NearAlpha": 1.0,
+              "MinimumLength": 0.8,
+              "CorrectWide": 3.0
+            }
+          },
+          {
+            "_SetID": "STAGE_ST512",
+            "_Param": {
+              "FarLengthOffset": -0.5,
+              "NearLengthOffset": 1.7,
+              "FarAlpha": 1.0,
+              "NearAlpha": 0.0,
+              "MinimumLength": 1.5,
+              "CorrectWide": 3.0
+            }
+          },
+          {
+            "_SetID": "CAMPBOX_ACCESS",
+            "_Param": {
+              "FarLengthOffset": -1.0,
+              "NearLengthOffset": 1.6,
+              "FarAlpha": 1.0,
+              "NearAlpha": 0.0,
+              "MinimumLength": 0.3,
+              "CorrectWide": 1.0
+            }
+          },
+          {
+            "_SetID": "ST512_EDIT",
+            "_Param": {
+              "FarLengthOffset": -50.0,
+              "NearLengthOffset": 0.5,
+              "FarAlpha": 0.8,
+              "NearAlpha": 0.0,
+              "MinimumLength": 0.5,
+              "CorrectWide": 0.0
+            }
+          },
+          {
+            "_SetID": "SAVEDATA_SELECT",
+            "_Param": {
+              "FarLengthOffset": 0.0,
+              "NearLengthOffset": 0.0,
+              "FarAlpha": 1.0,
+              "NearAlpha": 1.0,
+              "MinimumLength": 0.0,
+              "CorrectWide": 0.0
+            }
+          }
+        ],
+        "_StageSetting": [
+          {
+            "_StageID": "INVALID",
+            "_SetID": "STAGE"
+          },
+          {
+            "_StageID": "ST102",
+            "_SetID": "STAGE_WIDE"
+          },
+          {
+            "_StageID": "ST104",
+            "_SetID": "STAGE_ST104"
+          },
+          {
+            "_StageID": "ST404",
+            "_SetID": "LIFE_AREA_ST404"
+          },
+          {
+            "_StageID": "ST402",
+            "_SetID": "STAGE_ST104"
+          },
+          {
+            "_StageID": "ST403",
+            "_SetID": "STAGE_ST403"
+          },
+          {
+            "_StageID": "ST401",
+            "_SetID": "STAGE_ST401"
+          },
+          {
+            "_StageID": "ST405",
+            "_SetID": "STAGE_ST405"
+          }
+        ],
+        "_LifeAreaSetting": [
+          {
+            "_LifeAreaID": "INVALID",
+            "_SetID": "LIFE_AREA"
+          },
+          {
+            "_LifeAreaID": "ST404_VLG",
+            "_SetID": "LIFE_AREA_ST404"
+          }
+        ],
+        "_CircleFarLengthOffset": 0.3,
+        "_CircleNearLengthOffset": 6.0,
+        "_CircleFarAlpha": 0.45,
+        "_CircleNearAlpha": 0.2,
+        "_CircleMinimumLength": 1.0
+      },
+      "_DiscoveryParam": {
+        "_SearchRangeBoss": 100.0,
+        "_SearchRangeZako": 60.0,
+        "_SearchInterval": 1.0,
+        "_TrackRequireTime": 0.05,
+        "_QuestNoHitDuration": 1.0,
+        "_QuestCameraInterval": 5.0,
+        "_LookatFollowSpeed": 4.5,
+        "_LookatDuration": 2.5,
+        "_LookatFadeInTime": 0.5,
+        "_LookatFadeOutTime": 0.8,
+        "_LookatFadeEase": "InOutQuad",
+        "_LookatBreakTime": 0.8,
+        "_LookCameraInterval": 5.0
+      },
+      "_TentCameraSetting": {
+        "index": 60,
+        "type": "app.user_data.TentCameraSetting",
+        "path": "GameDesign/Camera/TentCameraSetting.user"
+      },
+      "_MiniCampCameraSetting": {
+        "index": 61,
+        "type": "app.user_data.MiniCampCameraSetting",
+        "path": "GameDesign/Camera/MiniCampCameraSetting.user"
+      },
+      "_GuildCardCameraSetting": {
+        "index": 62,
+        "type": "app.user_data.GuildCardCameraSetting",
+        "path": "GameDesign/Camera/GuildCardCameraSetting.user"
+      },
+      "_FacilityCameraSetting": {
+        "index": 63,
+        "type": "app.user_data.FacilityCameraSetting",
+        "path": "GameDesign/Camera/FacilityCameraSetting.user"
+      },
+      "_PhotoCameraSetting": {
+        "index": 64,
+        "type": "app.user_data.PhotoCameraSetting",
+        "path": "GameDesign/Camera/PhotoCameraSetting.user"
+      },
+      "_PhotoPostSetting": {
+        "index": 65,
+        "type": "app.user_data.PhotoPostSetting",
+        "path": "GameDesign/Camera/PhotoPostSetting.user"
+      },
+      "_DialogueCameraParamList": {
+        "index": 66,
+        "type": "app.user_data.DialogueCameraParamList",
+        "path": "GameDesign/Dialogue/Camera/DialogueCameraParamList.user"
+      },
+      "_EquipData": {
+        "index": 67,
+        "type": "app.user_data.CaptureEquipParam",
+        "path": "GameDesign/GUI/Common/_UserData/CaptureEquipParam.user"
+      },
+      "_InterpolationCameraPrefab": {
+        "Standby": true,
+        "Path": "GameDesign/Camera/_Prefab/InterpolationCamera.pfb"
+      },
+      "_EventCameraPrefab": {
+        "Standby": true,
+        "Path": "GameDesign/Camera/_Prefab/RailCamera.pfb"
+      },
+      "_EventIntepolationCameraPrefab": {
+        "Standby": true,
+        "Path": "GameDesign/Camera/_Prefab/RailInterpolationCamera.pfb"
+      },
+      "_CutsceneCameraPrefab": {
+        "Standby": true,
+        "Path": "GameDesign/Camera/_Prefab/CutSceneCamera.pfb"
+      },
+      "_CutsceneInCameraPrefab": {
+        "Standby": true,
+        "Path": "GameDesign/Camera/_Prefab/CutSceneFadeCamera.pfb"
+      },
+      "_DialogueCameraPrefab": {
+        "Standby": true,
+        "Path": "GameDesign/Camera/_Prefab/DialogueCamera.pfb"
+      },
+      "_TentCameraPrefab": {
+        "Standby": true,
+        "Path": "GameDesign/Camera/_Prefab/TentCamera.pfb"
+      },
+      "_MiniCampCameraPrefab": {
+        "Standby": true,
+        "Path": "GameDesign/Camera/_Prefab/MiniCampCamera.pfb"
+      },
+      "_FacilityCameraPrefab": {
+        "Standby": true,
+        "Path": "GameDesign/Camera/_Prefab/FacilityCamera.pfb"
+      },
+      "_CharaMakeCameraPrefab": {
+        "Standby": true,
+        "Path": "GameDesign/Camera/_Prefab/CharaMakeCamera.pfb"
+      },
+      "_ConstCameraPrefab": {
+        "Standby": true,
+        "Path": "GameDesign/Camera/_Prefab/ConstCamera.pfb"
+      },
+      "_PhotoCameraPrefab": {
+        "Standby": true,
+        "Path": "GameDesign/Camera/_Prefab/PhotoCamera.pfb"
+      },
+      "_MotionCameraPrefab": {
+        "Standby": true,
+        "Path": "GameDesign/Camera/_Prefab/MotionCamera.pfb"
+      },
+      "_MotionBlendCameraPrefab": {
+        "Standby": true,
+        "Path": "GameDesign/Camera/_Prefab/MotionBlendCamera.pfb"
+      },
+      "_MyHouseSettingCameraPrefab": {
+        "Standby": true,
+        "Path": "GameDesign/Camera/_Prefab/MyHouseSettingCamera.pfb"
+      },
+      "_MyHouseFreeCameraPrefab": {
+        "Standby": true,
+        "Path": "_Develop/MyHouseTest/Camera/MyHouseFreeCamera.pfb"
+      },
+      "_SubspaceRenderCameraPrefab": {
+        "Standby": true,
+        "Path": "GameDesign/Camera/_Prefab/RenderCamera/SubspaceRenderCamera.pfb"
+      },
+      "_FacilityRenderCameraPrefab": {
+        "Standby": true,
+        "Path": "GameDesign/Camera/_Prefab/RenderCamera/EquipPreviewRenderCamera.pfb"
+      },
+      "_MyHouseRenderCameraPrefab": {
+        "Standby": true,
+        "Path": "GameDesign/Camera/_Prefab/RenderCamera/MyHousePreviewRenderCamera.pfb"
+      },
+      "_AttachEmptyObjectPrefab": {
+        "Standby": true,
+        "Path": "GameDesign/Camera/_Prefab/CameraEmptyTarget.pfb"
+      },
+      "_PhotoCameraAgentPrefab": {
+        "Standby": true,
+        "Path": "GameDesign/Camera/_Prefab/PhotoCameraAgent.pfb"
+      }
+    }
+  ]
+}

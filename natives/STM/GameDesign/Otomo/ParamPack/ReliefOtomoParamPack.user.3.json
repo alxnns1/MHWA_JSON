@@ -1,0 +1,236 @@
+{
+  "resource_names": [
+    "Motion/Otomo/otomo.motbank",
+    "Motion/NPC_Cat/Relief_Raptor_Cat/Relief_Raptor_Cat.motbank",
+    "GameDesign/Otomo/_Prefab/Runtime/OtomoActionAgent.pfb"
+  ],
+  "children": [
+    {
+      "hash": 171102536,
+      "name": "GameDesign/Otomo/ActionData/Action/OtomoCommonMain_ActionParam.user"
+    },
+    {
+      "hash": 2804663564,
+      "name": "GameDesign/Otomo/ActionData/Action/OtomoCommonMain_ActionID.user"
+    },
+    {
+      "hash": 171102536,
+      "name": "GameDesign/Otomo/ActionData/Action/NpcOtomoCommonMain_ActionParam.user"
+    },
+    {
+      "hash": 2804663564,
+      "name": "GameDesign/Otomo/ActionData/Action/NpcOtomoCommonMain_ActionID.user"
+    },
+    {
+      "hash": 4121874154,
+      "name": "Motion/Otomo/otomo_meb.user"
+    },
+    {
+      "hash": 3607999196,
+      "name": "Motion/Otomo/otomo_mcb.user"
+    },
+    {
+      "hash": 4121874154,
+      "name": "Motion/NPC_Cat/Relief_Raptor_Cat/Relief_Raptor_Cat_meb.user"
+    },
+    {
+      "hash": 3607999196,
+      "name": "Motion/NPC_Cat/Relief_Raptor_Cat/Relief_Raptor_Cat_mcb.user"
+    },
+    {
+      "hash": 1793435899,
+      "name": "GameDesign/Otomo/SolverParam/OtomoSolverParam_Climb.user"
+    },
+    {
+      "hash": 1409813978,
+      "name": "Motion/Otomo/Decorate/AnimationLOD/OtAnimationLod.user"
+    },
+    {
+      "hash": 1051956217,
+      "name": "GameDesign/Otomo/Shell/ReliefOtomoShellCreatorInfoData.user"
+    },
+    {
+      "hash": 584565261,
+      "name": "GameDesign/Otomo/Accessory/OtomoAccessory.user"
+    },
+    {
+      "hash": 290158795,
+      "name": "GameDesign/Otomo/DataParam/IkLookAt/OtomoEyeCtrlParam.user"
+    },
+    {
+      "hash": 1800072456,
+      "name": "GameDesign/Otomo/DataParam/OtomoIdleGestureSettings.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_ActionDataSetHolder": [
+        {
+          "_DataSet": [
+            {
+              "_Param": {
+                "index": 1,
+                "type": "ace.user_data.ActionParam",
+                "path": "GameDesign/Otomo/ActionData/Action/OtomoCommonMain_ActionParam.user"
+              },
+              "_ID": {
+                "_ActionID": {
+                  "index": 2,
+                  "type": "ace.user_data.ActionID",
+                  "path": "GameDesign/Otomo/ActionData/Action/OtomoCommonMain_ActionID.user"
+                },
+                "_ExportGuid": "b5bc2a30-d80b-4d18-b8eb-4bea4ef00deb"
+              }
+            },
+            {
+              "_Param": {},
+              "_ID": {
+                "_ActionID": {},
+                "_ExportGuid": "00000000-0000-0000-0000-000000000000"
+              }
+            },
+            {
+              "_Param": {
+                "index": 7,
+                "type": "ace.user_data.ActionParam",
+                "path": "GameDesign/Otomo/ActionData/Action/NpcOtomoCommonMain_ActionParam.user"
+              },
+              "_ID": {
+                "_ActionID": {
+                  "index": 8,
+                  "type": "ace.user_data.ActionID",
+                  "path": "GameDesign/Otomo/ActionData/Action/NpcOtomoCommonMain_ActionID.user"
+                },
+                "_ExportGuid": "c3b82045-77b8-4625-b26c-bab279102c6f"
+              }
+            },
+            {
+              "_Param": {},
+              "_ID": {
+                "_ActionID": {},
+                "_ExportGuid": "00000000-0000-0000-0000-000000000000"
+              }
+            }
+          ]
+        },
+        {
+          "_DataSet": [
+            {
+              "_Param": {},
+              "_ID": {
+                "_ActionID": {},
+                "_ExportGuid": "00000000-0000-0000-0000-000000000000"
+              }
+            },
+            {
+              "_Param": {},
+              "_ID": {
+                "_ActionID": {},
+                "_ExportGuid": "00000000-0000-0000-0000-000000000000"
+              }
+            },
+            {
+              "_Param": {},
+              "_ID": {
+                "_ActionID": {},
+                "_ExportGuid": "00000000-0000-0000-0000-000000000000"
+              }
+            },
+            {
+              "_Param": {},
+              "_ID": {
+                "_ActionID": {},
+                "_ExportGuid": "00000000-0000-0000-0000-000000000000"
+              }
+            }
+          ]
+        }
+      ],
+      "_MotionBankAssetsList": [
+        {
+          "_MotionBank": "Motion/Otomo/otomo.motbank",
+          "_MotionExtendBank": {
+            "index": 13,
+            "type": "ace.user_data.MotionExtendBank",
+            "path": "Motion/Otomo/otomo_meb.user"
+          },
+          "_MotionConnectBank": {
+            "index": 14,
+            "type": "ace.user_data.MotionConnectBank",
+            "path": "Motion/Otomo/otomo_mcb.user"
+          },
+          "_Order": 0
+        },
+        {
+          "_MotionBank": "Motion/NPC_Cat/Relief_Raptor_Cat/Relief_Raptor_Cat.motbank",
+          "_MotionExtendBank": {
+            "index": 16,
+            "type": "ace.user_data.MotionExtendBank",
+            "path": "Motion/NPC_Cat/Relief_Raptor_Cat/Relief_Raptor_Cat_meb.user"
+          },
+          "_MotionConnectBank": {
+            "index": 17,
+            "type": "ace.user_data.MotionConnectBank",
+            "path": "Motion/NPC_Cat/Relief_Raptor_Cat/Relief_Raptor_Cat_mcb.user"
+          },
+          "_Order": 0
+        }
+      ],
+      "_JointGroup": {},
+      "_CharacterClimbParam": [
+        {
+          "_IsAutoControl": false,
+          "_ClimbParamUserData": {
+            "index": 19,
+            "type": "app.user_data.SolverParamClimb",
+            "path": "GameDesign/Otomo/SolverParam/OtomoSolverParam_Climb.user"
+          }
+        }
+      ],
+      "_CharacterClimbLandMoveParam": [],
+      "_JointControllerSetupParam": {},
+      "_IkControllerSetupParam": {},
+      "_AnimationLodParam": {
+        "index": 21,
+        "type": "app.user_data.CharacterAnimationLodParameter",
+        "path": "Motion/Otomo/Decorate/AnimationLOD/OtAnimationLod.user"
+      },
+      "_KeepOffsetFilter": {},
+      "_ShellCreatorInfoData": {
+        "index": 22,
+        "type": "ace.user_data.ShellCreatorInfoData",
+        "path": "GameDesign/Otomo/Shell/ReliefOtomoShellCreatorInfoData.user"
+      },
+      "_ActionAgentPrefab": {
+        "Standby": true,
+        "Path": "GameDesign/Otomo/_Prefab/Runtime/OtomoActionAgent.pfb"
+      },
+      "_AccessoryList": {
+        "index": 24,
+        "type": "app.user_data.AccessoryList",
+        "path": "GameDesign/Otomo/Accessory/OtomoAccessory.user"
+      },
+      "_EyeCtrlParam": {
+        "index": 25,
+        "type": "app.user_data.EyeControlParam",
+        "path": "GameDesign/Otomo/DataParam/IkLookAt/OtomoEyeCtrlParam.user"
+      },
+      "_SpeechDialoguePackages": {},
+      "_FreeActParamPack": {},
+      "_IdleGestureSettings": {
+        "index": 26,
+        "type": "app.user_data.OtomoIdleGestureSettings",
+        "path": "GameDesign/Otomo/DataParam/OtomoIdleGestureSettings.user"
+      },
+      "_DragAirShip": {
+        "Standby": true,
+        "Path": ""
+      },
+      "_DragAirShipNavigationObject": {
+        "Standby": true,
+        "Path": ""
+      },
+      "_ReplicaAnimationLodParam": {}
+    }
+  ]
+}

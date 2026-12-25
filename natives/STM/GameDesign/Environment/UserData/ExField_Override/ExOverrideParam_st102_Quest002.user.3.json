@@ -1,0 +1,48 @@
+{
+  "resource_names": [],
+  "children": [],
+  "rsz": [
+    {
+      "_OverrideID": "QUEST_07",
+      "_StageType": "ST102",
+      "_IsSetMainEnvironment": false,
+      "_IsFixEnvironment": false,
+      "_IsTransitionEnv": false,
+      "_EnvType": "FERTILITY",
+      "_PopEmOverrideEvents": [],
+      "_BattlefieldOverrideEvents": [],
+      "_GimmickOverrideEvents": [],
+      "_AnimalOverrideEvents": [
+        {
+          "_Enabled": false,
+          "_ExecMinute_Real": -5.0,
+          "_StayMinute_Real": 70,
+          "_AnimalEvent": "PARALYSIS_FROG_MANY",
+          "_AreaNo": 2,
+          "_AreaID": "st102_02",
+          "_PopProbability": 100
+        },
+        {
+          "_Enabled": false,
+          "_ExecMinute_Real": -5.0,
+          "_StayMinute_Real": 70,
+          "_AnimalEvent": "PARALYSIS_FROG_MANY",
+          "_AreaNo": 8,
+          "_AreaID": "st102_08",
+          "_PopProbability": 100
+        },
+        {
+          "_Enabled": false,
+          "_ExecMinute_Real": -5.0,
+          "_StayMinute_Real": 70,
+          "_AnimalEvent": "PARALYSIS_FROG_MANY",
+          "_AreaNo": 10,
+          "_AreaID": "st102_10",
+          "_PopProbability": 100
+        }
+      ],
+      "_IsExtentSchedule": false,
+      "_LayoutData": {}
+    }
+  ]
+}

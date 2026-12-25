@@ -1,0 +1,76 @@
+{
+  "resource_names": [],
+  "children": [],
+  "rsz": [
+    {
+      "_TerminateType": "ACTION_EXECUTED",
+      "_ActionEffectParam": {
+        "_Param": {
+          "_ActionSelector": {
+            "_Category": -1675163520,
+            "_Action": 53
+          },
+          "_ActionEnd": false,
+          "_IgnoreError": false,
+          "_RetryCommad": false,
+          "_UseNormalCommad": true
+        }
+      },
+      "_LStickEffectParam": {
+        "_Param": {}
+      },
+      "_AimEffectParam": {
+        "_Param": {
+          "_StartType": "NONE",
+          "_EndType": "NONE",
+          "_CanAimWpOff": false,
+          "_UseParabora": "NONE",
+          "_NoUseFlickAim": false,
+          "_TraceAimType": "DEFAULT",
+          "_StartActionSelector": {
+            "_Category": 773579456,
+            "_Action": 0
+          },
+          "_EndActionSelector": {
+            "_Category": 773579456,
+            "_Action": 0
+          },
+          "_IsOverwritePartsType": false,
+          "_OverwritePartsType": "NEAR_PARTS"
+        }
+      },
+      "_EvaluatorParams": [
+        {
+          "_Param": {
+            "_Immediate": true,
+            "_Strict": false,
+            "_ActionSelector": {
+              "_Category": -1675163520,
+              "_Action": 53
+            }
+          },
+          "_Inverse": false
+        },
+        {
+          "_Param": {
+            "_AttackAABB": [
+              [
+                -3.0,
+                0.5,
+                -3.0,
+                0.0
+              ],
+              [
+                3.0,
+                1.5,
+                3.6,
+                0.0
+              ]
+            ]
+          },
+          "_Inverse": false
+        }
+      ]
+    }
+  ]
+}

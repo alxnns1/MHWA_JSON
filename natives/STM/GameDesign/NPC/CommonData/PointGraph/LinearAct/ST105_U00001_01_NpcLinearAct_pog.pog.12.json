@@ -1,0 +1,114 @@
+{
+  "version": 12,
+  "hash1": 15961207891260207222,
+  "hash2": 14829735430164339081,
+  "userdata": [
+    {
+      "hash": 3372011198,
+      "crc": 3452816845,
+      "path": "GameDesign/NPC/Data/FsmLikeAction/Human_Unique_Advisor/BasicMove/HumUnq_Advisor_BasicMove_MotionPack.user"
+    },
+    {
+      "hash": 3573756684,
+      "crc": 3452816845,
+      "path": "GameDesign/NPC/CommonData/PointGraph/LinearAct/MotionPack/HumUnqSub_Accent_U00001_MotionPack.user"
+    }
+  ],
+  "points": [
+    {
+      "a": [
+        76.804016,
+        -44.128433,
+        97.671,
+        0.0
+      ],
+      "b": [
+        76.804016,
+        -44.128433,
+        97.671,
+        0.0
+      ],
+      "c": [
+        0,
+        -1,
+        -1,
+        0
+      ]
+    }
+  ],
+  "graph": [],
+  "nodes": [
+    {
+      "v0": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "LocalPosition": [
+        76.804016,
+        -44.128433,
+        97.671,
+        0.0
+      ],
+      "Attributes": 0,
+      "STRUCT__DegY__HasValue": true,
+      "STRUCT__DegY__Value": 53.0,
+      "_MoveType": "WALK",
+      "_MoveBlendRate": 0.5,
+      "_DisableNavigation": false,
+      "_DisableAvoid": false,
+      "STRUCT__Reach__HasValue": false,
+      "STRUCT__Reach__Value": 0.0,
+      "_MaskGestureTagBit": 0,
+      "_ConditionData": {},
+      "_Param": {
+        "_LoopType": "TIMER",
+        "_WaitTime": 20.0,
+        "_MissionID": "INVALID",
+        "_FlagIndex": -1,
+        "_LoopCount": 1,
+        "_HideModel": false,
+        "_ActionSelector": {
+          "_Category": 3,
+          "_ActionID": -1795526784,
+          "_UseVariation": false,
+          "_Variation": -663541696
+        }
+      }
+    },
+    {
+      "_MotionPack": {
+        "index": 1,
+        "type": "app.user_data.NpcMotionPack_Base",
+        "path": "GameDesign/NPC/Data/FsmLikeAction/Human_Unique_Advisor/BasicMove/HumUnq_Advisor_BasicMove_MotionPack.user"
+      },
+      "_MotionPack_Sub": {
+        "index": 2,
+        "type": "app.user_data.NpcMotionPack_Sub",
+        "path": "GameDesign/NPC/CommonData/PointGraph/LinearAct/MotionPack/HumUnqSub_Accent_U00001_MotionPack.user"
+      },
+      "_HoldMotionPackSelector": {
+        "_Category": 923327552,
+        "_HoldMotionPackID": -638524608
+      },
+      "_FollowParam": {
+        "_TargetNpc": "INVALID",
+        "_DefaultSpeedLv": "WALK",
+        "_MoveTypeDests": [],
+        "_StopAngle": 0.0
+      },
+      "_MaskGestureTagBit": 0,
+      "_DisableMoveStartAccent": false,
+      "_IsLoop": false,
+      "_IsFinishIdle": false,
+      "_IsFinishAction": false,
+      "_ActionSelector": {
+        "_Category": 0,
+        "_ActionID": 1116084352,
+        "_UseVariation": false,
+        "_Variation": -663541696
+      }
+    }
+  ]
+}

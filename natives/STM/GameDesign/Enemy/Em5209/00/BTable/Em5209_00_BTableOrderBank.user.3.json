@@ -1,0 +1,81 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 3498178241,
+      "name": "Ace/Data/BTable/DefaultBTableOrderList.user"
+    },
+    {
+      "hash": 3498178241,
+      "name": "GameDesign/Enemy/CommonData/Data/EmCommonBTableOrderList.user"
+    },
+    {
+      "hash": 3498178241,
+      "name": "GameDesign/Enemy/Em5209/00/BTable/Em5209_00_BTableOrderList.user"
+    },
+    {
+      "hash": 2804663564,
+      "name": "GameDesign/Enemy/Em5209/00/Action/Em5209_00_ActionID.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_OperatorWorkFactory": {
+        "_WorkType": "app.btable.cEnemyBTableOperatorWork"
+      },
+      "_CommandWorkFactory": {
+        "_WorkType": "app.cEnemyBTableCommandWork"
+      },
+      "_OrderLists": [
+        {
+          "_OrderList": {
+            "index": 3,
+            "type": "ace.btable.user_data.BTableOrderList",
+            "path": "Ace/Data/BTable/DefaultBTableOrderList.user"
+          }
+        },
+        {
+          "_OrderList": {
+            "index": 5,
+            "type": "ace.btable.user_data.BTableOrderList",
+            "path": "GameDesign/Enemy/CommonData/Data/EmCommonBTableOrderList.user"
+          }
+        },
+        {
+          "_OrderList": {
+            "index": 7,
+            "type": "ace.btable.user_data.BTableOrderList",
+            "path": "GameDesign/Enemy/Em5209/00/BTable/Em5209_00_BTableOrderList.user"
+          }
+        }
+      ],
+      "_OperatorArgumentSettingList": [],
+      "_CommandArgumentSettingList": [
+        {
+          "_AssetDataList": [
+            {
+              "_Asset": {
+                "_ActionID": {
+                  "index": 9,
+                  "type": "ace.user_data.ActionID",
+                  "path": "GameDesign/Enemy/Em5209/00/Action/Em5209_00_ActionID.user"
+                },
+                "_ExportGuid": "889c9e8b-f31a-0452-11e2-f406c3f63c05"
+              },
+              "_ParamAsset": {}
+            }
+          ]
+        },
+        {},
+        {},
+        {},
+        {},
+        {
+          "_ParamParts": {}
+        }
+      ],
+      "_VariableAsset": {},
+      "_VariableListAsset": {}
+    }
+  ]
+}

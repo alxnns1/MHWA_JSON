@@ -1,0 +1,65 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 3314998623,
+      "name": "GameDesign/NPC/Partner/CommonData/PointQuery/Combat/EX00_PLApproach_PQSScoring.user"
+    },
+    {
+      "hash": 276629481,
+      "name": "GameDesign/NPC/Partner/CommonData/PointQuery/Combat/EX00_Approach_PQSVerticalData.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_TerminateType": "LSTICK_EXECUTED",
+      "_ActionEffectParam": {
+        "_Param": {}
+      },
+      "_LStickEffectParam": {
+        "_Param": {
+          "_Reach": 0.5,
+          "_ContinueMove": true,
+          "_StopWhenReached": true,
+          "_MoveType": "EX_00_FOLLOW",
+          "_UseAIMoveEnd": true,
+          "_FixedSpeedLv": "INVALID",
+          "_IsMoveStopTurn": false,
+          "_StopTurnDir": "PL_AXIS_Z",
+          "_DegRange": {
+            "start": 0.0,
+            "end": 180.0
+          },
+          "_IsOverwritePartsType": false,
+          "_OverwritePartsType": "NEAR_PARTS",
+          "_TargetParam": {
+            "_ScoringData": {
+              "index": 4,
+              "type": "app.user_data.NpcPQSScoringData",
+              "path": "GameDesign/NPC/Partner/CommonData/PointQuery/Combat/EX00_PLApproach_PQSScoring.user"
+            },
+            "_VerticalData": {
+              "index": 5,
+              "type": "app.user_data.NpcPQSVerticalData",
+              "path": "GameDesign/NPC/Partner/CommonData/PointQuery/Combat/EX00_Approach_PQSVerticalData.user"
+            },
+            "_RelayingData": {},
+            "_RouteType": "HIGHSCORE_POINT",
+            "_DirectionType": "INVALID",
+            "_EnvLayer": "SHORT",
+            "_IsEnableJointTarget": false,
+            "_AbsolutelyOverwrite": false,
+            "_JudgeLength": 2.0,
+            "_IsPredictMove": false,
+            "STRUCT__UseRootPointWhenTargetFar__HasValue": false,
+            "STRUCT__UseRootPointWhenTargetFar__Value": 0.0
+          }
+        }
+      },
+      "_AimEffectParam": {
+        "_Param": {}
+      },
+      "_EvaluatorParams": []
+    }
+  ]
+}

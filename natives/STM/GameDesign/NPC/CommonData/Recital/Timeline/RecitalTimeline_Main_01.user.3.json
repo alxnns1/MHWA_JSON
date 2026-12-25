@@ -1,0 +1,241 @@
+{
+  "resource_names": [
+    "Art/Light/LUT/Stage/st502/st502_BlackOut.tex",
+    "Art/Light/LUT/Stage/st502/st502_WhiteOut.tex"
+  ],
+  "children": [
+    {
+      "hash": 2315235570,
+      "name": "GameDesign/NPC/CommonData/Recital/Timeline/RecitalTimelineConfig.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_BoxHolders": [
+        {
+          "_Param": {
+            "_Value": {
+              "STRUCT__TimeRange_STRUCT__Start__Hour": 20,
+              "STRUCT__TimeRange_STRUCT__Start__Minute": 20,
+              "STRUCT__TimeRange_STRUCT__Start__Second": 0,
+              "STRUCT__TimeRange_STRUCT__End__Hour": 4,
+              "STRUCT__TimeRange_STRUCT__End__Minute": 30,
+              "STRUCT__TimeRange_STRUCT__End__Second": 0,
+              "_Enabled": true,
+              "_Interpolation": {
+                "_In": {
+                  "_Time": 10.0,
+                  "_EaseType": "Linear"
+                },
+                "_UseOut": true,
+                "_Out": {
+                  "_Time": 10.0,
+                  "_EaseType": "Linear"
+                }
+              }
+            }
+          }
+        },
+        {
+          "_Param": {
+            "_Value": {
+              "STRUCT__TimeRange_STRUCT__Start__Hour": 20,
+              "STRUCT__TimeRange_STRUCT__Start__Minute": 5,
+              "STRUCT__TimeRange_STRUCT__Start__Second": 0,
+              "STRUCT__TimeRange_STRUCT__End__Hour": 20,
+              "STRUCT__TimeRange_STRUCT__End__Minute": 37,
+              "STRUCT__TimeRange_STRUCT__End__Second": 15,
+              "_Enabled": true,
+              "_Interpolation": {
+                "_In": {
+                  "_Time": 63.5,
+                  "_EaseType": "InCubic"
+                },
+                "_UseOut": true,
+                "_Out": {
+                  "_Time": 2.0,
+                  "_EaseType": "OutSine"
+                }
+              },
+              "_Density": 4.0,
+              "_DensitySub": 4.0
+            }
+          }
+        },
+        {
+          "_Param": {
+            "_Value": {
+              "STRUCT__TimeRange_STRUCT__Start__Hour": 20,
+              "STRUCT__TimeRange_STRUCT__Start__Minute": 37,
+              "STRUCT__TimeRange_STRUCT__Start__Second": 16,
+              "STRUCT__TimeRange_STRUCT__End__Hour": 4,
+              "STRUCT__TimeRange_STRUCT__End__Minute": 16,
+              "STRUCT__TimeRange_STRUCT__End__Second": 0,
+              "_Enabled": true,
+              "_Interpolation": {
+                "_In": {
+                  "_Time": 0.0,
+                  "_EaseType": "Linear"
+                },
+                "_UseOut": false,
+                "_Out": {
+                  "_Time": 5.0,
+                  "_EaseType": "Linear"
+                }
+              },
+              "_Density": 0.15,
+              "_DensitySub": 0.0
+            }
+          }
+        },
+        {
+          "_Param": {
+            "_Value": {
+              "STRUCT__TimeRange_STRUCT__Start__Hour": 4,
+              "STRUCT__TimeRange_STRUCT__Start__Minute": 15,
+              "STRUCT__TimeRange_STRUCT__Start__Second": 0,
+              "STRUCT__TimeRange_STRUCT__End__Hour": 4,
+              "STRUCT__TimeRange_STRUCT__End__Minute": 22,
+              "STRUCT__TimeRange_STRUCT__End__Second": 0,
+              "_Enabled": true,
+              "_Interpolation": {
+                "_In": {
+                  "_Time": 5.0,
+                  "_EaseType": "Linear"
+                },
+                "_UseOut": true,
+                "_Out": {
+                  "_Time": 5.0,
+                  "_EaseType": "Linear"
+                }
+              },
+              "_Density": 0.0,
+              "_DensitySub": 0.0
+            }
+          }
+        },
+        {
+          "_Param": {
+            "_Value": {
+              "STRUCT__TimeRange_STRUCT__Start__Hour": 19,
+              "STRUCT__TimeRange_STRUCT__Start__Minute": 50,
+              "STRUCT__TimeRange_STRUCT__Start__Second": 0,
+              "STRUCT__TimeRange_STRUCT__End__Hour": 20,
+              "STRUCT__TimeRange_STRUCT__End__Minute": 45,
+              "STRUCT__TimeRange_STRUCT__End__Second": 0,
+              "_Enabled": true,
+              "_Interpolation": {
+                "_In": {
+                  "_Time": 1.0,
+                  "_EaseType": "Linear"
+                },
+                "_UseOut": true,
+                "_Out": {
+                  "_Time": 10.0,
+                  "_EaseType": "Linear"
+                }
+              },
+              "_Noise": 2.0,
+              "_NoiseSub": 2.0
+            }
+          }
+        },
+        {
+          "_Param": {
+            "_Value": {
+              "STRUCT__TimeRange_STRUCT__Start__Hour": 4,
+              "STRUCT__TimeRange_STRUCT__Start__Minute": 15,
+              "STRUCT__TimeRange_STRUCT__Start__Second": 0,
+              "STRUCT__TimeRange_STRUCT__End__Hour": 4,
+              "STRUCT__TimeRange_STRUCT__End__Minute": 22,
+              "STRUCT__TimeRange_STRUCT__End__Second": 0,
+              "_Enabled": true,
+              "_Interpolation": {
+                "_In": {
+                  "_Time": 1.0,
+                  "_EaseType": "Linear"
+                },
+                "_UseOut": true,
+                "_Out": {
+                  "_Time": 1.0,
+                  "_EaseType": "Linear"
+                }
+              },
+              "_Noise": 0.0,
+              "_NoiseSub": 0.0
+            }
+          }
+        },
+        {
+          "_Param": {
+            "_Value": {
+              "STRUCT__TimeRange_STRUCT__Start__Hour": 20,
+              "STRUCT__TimeRange_STRUCT__Start__Minute": 30,
+              "STRUCT__TimeRange_STRUCT__Start__Second": 0,
+              "STRUCT__TimeRange_STRUCT__End__Hour": 20,
+              "STRUCT__TimeRange_STRUCT__End__Minute": 37,
+              "STRUCT__TimeRange_STRUCT__End__Second": 45,
+              "_Enabled": true,
+              "_Interpolation": {
+                "_In": {
+                  "_Priority": 0,
+                  "_Time": 15.0,
+                  "_EaseType": "Linear"
+                },
+                "_UseOut": true,
+                "_Out": {
+                  "_Priority": 0,
+                  "_Time": 0.6,
+                  "_EaseType": "InSine"
+                }
+              },
+              "_ExtraColorCorrect": {
+                "_ColorCube2BlendRate": 0.0,
+                "_ColorCube2": "Art/Light/LUT/Stage/st502/st502_BlackOut.tex"
+              },
+              "_ColorCube2BlendRateLimit": 1.0,
+              "_ExitTimeMargin": 0.3
+            }
+          }
+        },
+        {
+          "_Param": {
+            "_Value": {
+              "STRUCT__TimeRange_STRUCT__Start__Hour": 4,
+              "STRUCT__TimeRange_STRUCT__Start__Minute": 14,
+              "STRUCT__TimeRange_STRUCT__Start__Second": 0,
+              "STRUCT__TimeRange_STRUCT__End__Hour": 4,
+              "STRUCT__TimeRange_STRUCT__End__Minute": 18,
+              "STRUCT__TimeRange_STRUCT__End__Second": 0,
+              "_Enabled": true,
+              "_Interpolation": {
+                "_In": {
+                  "_Priority": 0,
+                  "_Time": 1.0,
+                  "_EaseType": "InCubic"
+                },
+                "_UseOut": true,
+                "_Out": {
+                  "_Priority": 0,
+                  "_Time": 2.0,
+                  "_EaseType": "OutCubic"
+                }
+              },
+              "_ExtraColorCorrect": {
+                "_ColorCube2BlendRate": 0.0,
+                "_ColorCube2": "Art/Light/LUT/Stage/st502/st502_WhiteOut.tex"
+              },
+              "_ColorCube2BlendRateLimit": 0.4,
+              "_ExitTimeMargin": 0.3
+            }
+          }
+        }
+      ],
+      "_Config": {
+        "index": 45,
+        "type": "app.user_data.RecitalTimelineConfig",
+        "path": "GameDesign/NPC/CommonData/Recital/Timeline/RecitalTimelineConfig.user"
+      }
+    }
+  ]
+}

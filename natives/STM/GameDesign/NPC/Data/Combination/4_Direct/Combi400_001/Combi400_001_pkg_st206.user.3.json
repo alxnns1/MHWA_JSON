@@ -1,0 +1,146 @@
+{
+  "resource_names": [
+    "GameDesign/NPC/Data/Combination/4_Direct/Combi400_001/Combi400_001_fsm.fsmv2"
+  ],
+  "children": [
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/Combination/_MotionPack/Combi400_001_A_MotionPack.user"
+    },
+    {
+      "hash": 3573756684,
+      "name": "GameDesign/NPC/Data/Combination/_MotionPack/Combi400_001_A_MotionPack_Sub.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/Combination/_MotionPack/Combi400_001_B_MotionPack.user"
+    },
+    {
+      "hash": 3573756684,
+      "name": "GameDesign/NPC/Data/Combination/_MotionPack/Combi400_001_B_MotionPack_Sub.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_ParamHolder": {
+        "_Value": {
+          "_Fsm": "GameDesign/NPC/Data/Combination/4_Direct/Combi400_001/Combi400_001_fsm.fsmv2",
+          "_DisableTalk": false,
+          "_CanInterrupt": true,
+          "_IsInterruptEnd": false,
+          "_InterruptEndTime": {
+            "start": 15.0,
+            "end": 15.0
+          },
+          "_DisableUpstreamSkip": false,
+          "_CenterData": {
+            "_Pos": [
+              288.97195,
+              -98.489174,
+              -532.45294,
+              0.0
+            ],
+            "_DegY": -135
+          },
+          "_Range": 1.5,
+          "_DestType": "PACKAGE_OFFSET",
+          "_CombiType": "INVALID",
+          "_ForceBind": false,
+          "_Situations": [
+            {
+              "_Character": {
+                "_DestData": {
+                  "_Pos": [
+                    0.6,
+                    0.0,
+                    0.1,
+                    0.0
+                  ],
+                  "_DegY": -80
+                },
+                "_VisualChecker": {
+                  "_SkeletonType": "INVALID",
+                  "_Gender": "NOTHING",
+                  "_ParamPackOwCategory": "INVALID",
+                  "_VisualType": {
+                    "_Species": 0,
+                    "_ModelKindFixedID": 1897164032
+                  },
+                  "_ID": "NPC101_02_001"
+                },
+                "_IsTerminateAction": false,
+                "_MotionPack_Base": {
+                  "index": 6,
+                  "type": "app.user_data.NpcMotionPack_Base",
+                  "path": "GameDesign/NPC/Data/Combination/_MotionPack/Combi400_001_A_MotionPack.user"
+                },
+                "_MotionPack_Sub": {
+                  "index": 7,
+                  "type": "app.user_data.NpcMotionPack_Sub",
+                  "path": "GameDesign/NPC/Data/Combination/_MotionPack/Combi400_001_A_MotionPack_Sub.user"
+                },
+                "_IsMotionPackFullLoad": false,
+                "_Accessories": {
+                  "_AccessoryTypes": [
+                    65535,
+                    65535,
+                    65535
+                  ]
+                }
+              }
+            },
+            {
+              "_Character": {
+                "_DestData": {
+                  "_Pos": [
+                    -0.5,
+                    0.0,
+                    -0.1,
+                    0.0
+                  ],
+                  "_DegY": 80
+                },
+                "_VisualChecker": {
+                  "_SkeletonType": "INVALID",
+                  "_Gender": "NOTHING",
+                  "_ParamPackOwCategory": "INVALID",
+                  "_VisualType": {
+                    "_Species": 0,
+                    "_ModelKindFixedID": 1897164032
+                  },
+                  "_ID": "NPC320_12_016"
+                },
+                "_IsTerminateAction": false,
+                "_MotionPack_Base": {
+                  "index": 14,
+                  "type": "app.user_data.NpcMotionPack_Base",
+                  "path": "GameDesign/NPC/Data/Combination/_MotionPack/Combi400_001_B_MotionPack.user"
+                },
+                "_MotionPack_Sub": {
+                  "index": 15,
+                  "type": "app.user_data.NpcMotionPack_Sub",
+                  "path": "GameDesign/NPC/Data/Combination/_MotionPack/Combi400_001_B_MotionPack_Sub.user"
+                },
+                "_IsMotionPackFullLoad": false,
+                "_Accessories": {
+                  "_AccessoryTypes": [
+                    65535,
+                    65535,
+                    65535
+                  ]
+                }
+              }
+            }
+          ],
+          "_LookAtDestinations": [],
+          "_IsBind": true,
+          "_DialogueID": "Dia_NpcGossip_AllStage_MR003_300",
+          "_DialogueID_Sub": "INVALID",
+          "_StartDist": 5.0,
+          "_CoolTime": -1.0,
+          "_CheckRayCast": true
+        }
+      }
+    }
+  ]
+}

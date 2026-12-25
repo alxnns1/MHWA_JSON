@@ -1,0 +1,484 @@
+{
+  "resource_names": [],
+  "children": [],
+  "rsz": [
+    {
+      "_DataList": [
+        {
+          "_ObjectiveID": 0,
+          "_ObjectivePrefab": {
+            "Standby": false,
+            "Path": "GameDesign/Mission/Mission001030/Objective00/Ms001030_Ob00.pfb"
+          },
+          "_PreClearObjectiveIDList": [],
+          "_SkipConditionObjectiveIDList": [],
+          "_RewindStoryFlagList": [
+            "STORY_FLAG_PROLOGUE_ITEMCHANGE"
+          ],
+          "_PlStartPosData": {
+            "EnableWarp": true,
+            "EnableForceWarpMissionQuest": false,
+            "PlStartPos": [
+              -0.617656,
+              -9.326346e-8,
+              -0.7864484,
+              0.0,
+              -3.22454e-8,
+              1.0,
+              -9.326346e-8,
+              0.0,
+              0.7864484,
+              -3.22454e-8,
+              -0.617656,
+              0.0,
+              -1270.989,
+              25.90324,
+              1521.423,
+              1.0
+            ]
+          },
+          "_SetGameOverMsgID": "00000000-0000-0000-0000-000000000000",
+          "_EventListData": [
+            "evc0101",
+            "egm0006",
+            "egm0004",
+            "egm0003",
+            "evc0002",
+            "egm0005"
+          ],
+          "_ManualEventListData": [
+            "egm0002",
+            "egm0003",
+            "egm0004",
+            "egm0005",
+            "egm0006"
+          ],
+          "_EmThinkOffIDSets": [],
+          "_SkipSeenDialogueIDList": [
+            "Dia_stCh01_Ms001030_0010",
+            "Dia_stCh01_Ms001030_0020",
+            "Dia_stCh01_Ms001030_0030",
+            "Dia_stCh01_Ms001030_0028",
+            "Dia_stCh01_Ms001030_0040",
+            "Dia_stCh01_Ms001030_0041",
+            "Dia_stCh01_Ms001030_0043",
+            "Dia_stCh01_Ms001030_0045"
+          ],
+          "_SkipItemChangeList": [
+            {
+              "ItemId": "ITEM_0304",
+              "ChangeNum": -6,
+              "StockType": "POUCH"
+            }
+          ],
+          "_SkipSeenTutorialPanelList": [],
+          "_SkipSeenTipsList": [
+            "TIPS_TUTORIAL_000001"
+          ],
+          "_SkipDiscoveryEmList": [
+            {
+              "TargetEmID": "EM1154_00_0",
+              "IsKeyRoleID": false,
+              "RoleID": "NORMAL",
+              "TargetStoryIDList": [],
+              "RemoveStoryID": false,
+              "TargetGroupIDList": [],
+              "RemoveTargetGroupID": false
+            }
+          ],
+          "_SkipAcceptableQuestMissionID": [],
+          "_SkipUnacceptableQuestMissionID": [],
+          "_SkipClearOnMissionObjectiveList": [],
+          "_SkipClearOffMissionObjectiveList": [],
+          "_SkipDiscoveredSimpleCampPlaceList": [],
+          "_IsSideMissionAccept": false
+        },
+        {
+          "_ObjectiveID": 1,
+          "_ObjectivePrefab": {
+            "Standby": false,
+            "Path": "GameDesign/Mission/Mission001030/Objective01/Ms001030_Ob01.pfb"
+          },
+          "_PreClearObjectiveIDList": [
+            0
+          ],
+          "_SkipConditionObjectiveIDList": [],
+          "_RewindStoryFlagList": [
+            "Ms001030_02",
+            "STORY_FLAG_PROLOGUE_ITEMCHANGE",
+            "STORY_FLAG_PROLOGUE_ITEMCHANGE_FIN"
+          ],
+          "_PlStartPosData": {
+            "EnableWarp": true,
+            "EnableForceWarpMissionQuest": false,
+            "PlStartPos": [
+              -0.617656,
+              -9.326346e-8,
+              -0.7864484,
+              0.0,
+              -3.22454e-8,
+              1.0,
+              -9.326346e-8,
+              0.0,
+              0.7864484,
+              -3.22454e-8,
+              -0.617656,
+              0.0,
+              -1270.989,
+              25.90324,
+              1521.423,
+              1.0
+            ]
+          },
+          "_SetGameOverMsgID": "00000000-0000-0000-0000-000000000000",
+          "_EventListData": [
+            "egm0002",
+            "evc0003"
+          ],
+          "_ManualEventListData": [],
+          "_EmThinkOffIDSets": [],
+          "_SkipSeenDialogueIDList": [
+            "Dia_stCh01_Ms001030_0070",
+            "Dia_stCh01_Ms001030_0080",
+            "Dia_stCh01_Ms001030_0090",
+            "Dia_stCh01_Ms001030_0100",
+            "Dia_stCh01_Ms001030_0110",
+            "Dia_Otomo_Battle_0086",
+            "Dia_stCh01_Ms001030_0060",
+            "Dia_stCh01_Ms001030_0191"
+          ],
+          "_SkipItemChangeList": [],
+          "_SkipSeenTutorialPanelList": [],
+          "_SkipSeenTipsList": [],
+          "_SkipDiscoveryEmList": [],
+          "_SkipAcceptableQuestMissionID": [],
+          "_SkipUnacceptableQuestMissionID": [],
+          "_SkipClearOnMissionObjectiveList": [],
+          "_SkipClearOffMissionObjectiveList": [],
+          "_SkipDiscoveredSimpleCampPlaceList": [],
+          "_IsSideMissionAccept": false
+        },
+        {
+          "_ObjectiveID": 2,
+          "_ObjectivePrefab": {
+            "Standby": false,
+            "Path": "GameDesign/Mission/Mission001030/Objective02/Ms001030_Ob02.pfb"
+          },
+          "_PreClearObjectiveIDList": [
+            1
+          ],
+          "_SkipConditionObjectiveIDList": [],
+          "_RewindStoryFlagList": [
+            "Ms001030_13",
+            "Ms001030_03"
+          ],
+          "_PlStartPosData": {
+            "EnableWarp": true,
+            "EnableForceWarpMissionQuest": false,
+            "PlStartPos": [
+              -0.9478381,
+              1.4311958e-7,
+              0.31875205,
+              0.0,
+              1.02865584e-7,
+              1.0,
+              -1.4311958e-7,
+              0.0,
+              -0.31875205,
+              -1.02865584e-7,
+              -0.9478381,
+              0.0,
+              -963.67926,
+              5.4015126,
+              1359.7559,
+              1.0
+            ]
+          },
+          "_SetGameOverMsgID": "00000000-0000-0000-0000-000000000000",
+          "_EventListData": [],
+          "_ManualEventListData": [],
+          "_EmThinkOffIDSets": [
+            {
+              "_ID": "EM5002_00_0",
+              "_RoleID": "NORMAL",
+              "_StoryTargetIDs": []
+            },
+            {
+              "_ID": "EM5009_00_0",
+              "_RoleID": "NORMAL",
+              "_StoryTargetIDs": []
+            }
+          ],
+          "_SkipSeenDialogueIDList": [
+            "Dia_stCh01_Ms001030_0145",
+            "Dia_stCh01_Ms001030_0130",
+            "Dia_stCh01_Ms001030_0140",
+            "Dia_stCh01_Ms001030_0150",
+            "Dia_stCh01_Ms001030_0160",
+            "Dia_stCh01_Ms001030_0162",
+            "Dia_stCh01_Ms001030_0170",
+            "Dia_stCh01_Ms001030_0126"
+          ],
+          "_SkipItemChangeList": [],
+          "_SkipSeenTutorialPanelList": [
+            "PANEL_TUTORIAL_000018"
+          ],
+          "_SkipSeenTipsList": [
+            "TIPS_TUTORIAL_000003"
+          ],
+          "_SkipDiscoveryEmList": [],
+          "_SkipAcceptableQuestMissionID": [],
+          "_SkipUnacceptableQuestMissionID": [],
+          "_SkipClearOnMissionObjectiveList": [],
+          "_SkipClearOffMissionObjectiveList": [],
+          "_SkipDiscoveredSimpleCampPlaceList": [],
+          "_IsSideMissionAccept": false
+        },
+        {
+          "_ObjectiveID": 3,
+          "_ObjectivePrefab": {
+            "Standby": false,
+            "Path": "GameDesign/Mission/Mission001030/Objective03/Ms001030_Ob03.pfb"
+          },
+          "_PreClearObjectiveIDList": [
+            2
+          ],
+          "_SkipConditionObjectiveIDList": [],
+          "_RewindStoryFlagList": [],
+          "_PlStartPosData": {
+            "EnableWarp": true,
+            "EnableForceWarpMissionQuest": false,
+            "PlStartPos": [
+              -0.8539648,
+              1.289451e-7,
+              -0.5203308,
+              0.0,
+              7.242804e-8,
+              1.0,
+              1.289451e-7,
+              0.0,
+              0.5203308,
+              7.242804e-8,
+              -0.8539648,
+              0.0,
+              -961.5729,
+              20.883417,
+              1084.2795,
+              1.0
+            ]
+          },
+          "_SetGameOverMsgID": "00000000-0000-0000-0000-000000000000",
+          "_EventListData": [
+            "evc0004"
+          ],
+          "_ManualEventListData": [],
+          "_EmThinkOffIDSets": [
+            {
+              "_ID": "EM5003_00_0",
+              "_RoleID": "NORMAL",
+              "_StoryTargetIDs": []
+            }
+          ],
+          "_SkipSeenDialogueIDList": [],
+          "_SkipItemChangeList": [],
+          "_SkipSeenTutorialPanelList": [],
+          "_SkipSeenTipsList": [],
+          "_SkipDiscoveryEmList": [
+            {
+              "TargetEmID": "EM0152_00_0",
+              "IsKeyRoleID": false,
+              "RoleID": "NORMAL",
+              "TargetStoryIDList": [],
+              "RemoveStoryID": false,
+              "TargetGroupIDList": [],
+              "RemoveTargetGroupID": false
+            }
+          ],
+          "_SkipAcceptableQuestMissionID": [],
+          "_SkipUnacceptableQuestMissionID": [],
+          "_SkipClearOnMissionObjectiveList": [],
+          "_SkipClearOffMissionObjectiveList": [],
+          "_SkipDiscoveredSimpleCampPlaceList": [],
+          "_IsSideMissionAccept": false
+        },
+        {
+          "_ObjectiveID": 4,
+          "_ObjectivePrefab": {
+            "Standby": false,
+            "Path": "GameDesign/Mission/Mission001030/Objective04/Ms001030_Ob04.pfb"
+          },
+          "_PreClearObjectiveIDList": [
+            3
+          ],
+          "_SkipConditionObjectiveIDList": [],
+          "_RewindStoryFlagList": [
+            "Ms001030_14"
+          ],
+          "_PlStartPosData": {
+            "EnableWarp": true,
+            "EnableForceWarpMissionQuest": false,
+            "PlStartPos": [
+              -0.9987829,
+              -1.50812e-7,
+              0.04932351,
+              0.0,
+              -1.584434e-7,
+              1.0,
+              -1.50812e-7,
+              0.0,
+              -0.04932351,
+              -1.584434e-7,
+              -0.9987829,
+              0.0,
+              -950.5642,
+              -10.0452,
+              1054.732,
+              1.0
+            ]
+          },
+          "_SetGameOverMsgID": "00000000-0000-0000-0000-000000000000",
+          "_EventListData": [],
+          "_ManualEventListData": [],
+          "_EmThinkOffIDSets": [
+            {
+              "_ID": "EM5003_00_0",
+              "_RoleID": "NORMAL",
+              "_StoryTargetIDs": []
+            }
+          ],
+          "_SkipSeenDialogueIDList": [
+            "Dia_stCh01_Ms001030_0200",
+            "Dia_NPC102_00_001_OnQuest_0006",
+            "Dia_stCh01_Ms001030_0180"
+          ],
+          "_SkipItemChangeList": [],
+          "_SkipSeenTutorialPanelList": [
+            "PANEL_TUTORIAL_000062"
+          ],
+          "_SkipSeenTipsList": [
+            "TIPS_TUTORIAL_000146",
+            "TIPS_TUTORIAL_000124",
+            "TIPS_TUTORIAL_000056"
+          ],
+          "_SkipDiscoveryEmList": [],
+          "_SkipAcceptableQuestMissionID": [],
+          "_SkipUnacceptableQuestMissionID": [],
+          "_SkipClearOnMissionObjectiveList": [],
+          "_SkipClearOffMissionObjectiveList": [],
+          "_SkipDiscoveredSimpleCampPlaceList": [],
+          "_IsSideMissionAccept": false
+        },
+        {
+          "_ObjectiveID": 5,
+          "_ObjectivePrefab": {
+            "Standby": false,
+            "Path": "GameDesign/Mission/Mission001030/Objective05/Ms001030_Ob05.pfb"
+          },
+          "_PreClearObjectiveIDList": [
+            4
+          ],
+          "_SkipConditionObjectiveIDList": [],
+          "_RewindStoryFlagList": [],
+          "_PlStartPosData": {
+            "EnableWarp": true,
+            "EnableForceWarpMissionQuest": false,
+            "PlStartPos": [
+              -0.9478381,
+              1.4311958e-7,
+              0.31875205,
+              0.0,
+              1.02865584e-7,
+              1.0,
+              -1.4311958e-7,
+              0.0,
+              -0.31875205,
+              -1.02865584e-7,
+              -0.9478381,
+              0.0,
+              -963.67926,
+              5.4015126,
+              1359.7559,
+              1.0
+            ]
+          },
+          "_SetGameOverMsgID": "00000000-0000-0000-0000-000000000000",
+          "_EventListData": [],
+          "_ManualEventListData": [],
+          "_EmThinkOffIDSets": [],
+          "_SkipSeenDialogueIDList": [
+            "Dia_stCh01_Ms001030_0450",
+            "Dia_stCh01_Ms001040_0020"
+          ],
+          "_SkipItemChangeList": [],
+          "_SkipSeenTutorialPanelList": [],
+          "_SkipSeenTipsList": [
+            "TIPS_TUTORIAL_000146"
+          ],
+          "_SkipDiscoveryEmList": [],
+          "_SkipAcceptableQuestMissionID": [],
+          "_SkipUnacceptableQuestMissionID": [],
+          "_SkipClearOnMissionObjectiveList": [],
+          "_SkipClearOffMissionObjectiveList": [],
+          "_SkipDiscoveredSimpleCampPlaceList": [],
+          "_IsSideMissionAccept": false
+        },
+        {
+          "_ObjectiveID": 6,
+          "_ObjectivePrefab": {
+            "Standby": false,
+            "Path": "GameDesign/Mission/Mission001030/Objective06/Ms001030_Ob06.pfb"
+          },
+          "_PreClearObjectiveIDList": [
+            5
+          ],
+          "_SkipConditionObjectiveIDList": [],
+          "_RewindStoryFlagList": [
+            "Ms001030_04"
+          ],
+          "_PlStartPosData": {
+            "EnableWarp": true,
+            "EnableForceWarpMissionQuest": false,
+            "PlStartPos": [
+              0.2956455,
+              -8.4859174e-8,
+              0.9552977,
+              0.0,
+              -1.5882279e-8,
+              1.0,
+              9.374533e-8,
+              0.0,
+              -0.9552977,
+              -4.2887677e-8,
+              0.2956455,
+              0.0,
+              -945.7028,
+              -9.245025,
+              1054.133,
+              1.0
+            ]
+          },
+          "_SetGameOverMsgID": "00000000-0000-0000-0000-000000000000",
+          "_EventListData": [
+            "evc0005",
+            "evc0005"
+          ],
+          "_ManualEventListData": [],
+          "_EmThinkOffIDSets": [],
+          "_SkipSeenDialogueIDList": [
+            "Dia_stCh01_Ms001030_0460"
+          ],
+          "_SkipItemChangeList": [],
+          "_SkipSeenTutorialPanelList": [],
+          "_SkipSeenTipsList": [],
+          "_SkipDiscoveryEmList": [],
+          "_SkipAcceptableQuestMissionID": [],
+          "_SkipUnacceptableQuestMissionID": [],
+          "_SkipClearOnMissionObjectiveList": [],
+          "_SkipClearOffMissionObjectiveList": [],
+          "_SkipDiscoveredSimpleCampPlaceList": [],
+          "_IsSideMissionAccept": false
+        }
+      ]
+    }
+  ]
+}

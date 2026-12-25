@@ -1,0 +1,275 @@
+{
+  "version": 38,
+  "header": {
+    "magic": [
+      82,
+      67,
+      79,
+      76
+    ],
+    "group_count": 3,
+    "user_data_count": 3,
+    "unknown_count": 6,
+    "request_set_count": 3,
+    "max_request_set_id": 200,
+    "ignore_tag_count": 0,
+    "auto_generate_joint_count": 0,
+    "user_data_size": 280,
+    "status": 0,
+    "resource_info_count": 0,
+    "user_data_info_count": 1,
+    "groups_offset": 112,
+    "data_offset": 832,
+    "request_set_offset": 1120,
+    "ignore_tag_offset": 1312,
+    "auto_generate_joint_offset": 1312,
+    "resource_info_table": 1312,
+    "user_data_info_table": 1312
+  },
+  "groups": [
+    {
+      "info": {
+        "guid": "aef4765a-9ff0-0fab-0069-131d2fea842b",
+        "name": "",
+        "name_hash": 3046868390,
+        "shape_count": 2,
+        "mirror_shape_count": 0,
+        "mask_guid_count": 1,
+        "shapes_offset": 352,
+        "layer_index": 0,
+        "mask_bits": 0,
+        "mask_guid_offset": 1264,
+        "layer_guid": "123410c1-64cd-43db-8eb2-805eae619318",
+        "mask_guids": [
+          "db1ae534-4b20-4ebd-aa18-1dabb357ad33"
+        ]
+      },
+      "shapes": [
+        {
+          "info": {
+            "guid": "0843c839-71c7-44a4-bbac-e97376ae647d",
+            "name": "",
+            "name_hash": 1105097552,
+            "status": 0,
+            "layer_index": 0,
+            "attribute": -1,
+            "skip_id_bits": 0,
+            "shape_type": 3,
+            "ignore_tag_bits": 0,
+            "primary_joint_name": "Head",
+            "secondary_joint_name": "Chest",
+            "primary_joint_name_hash": 935285574,
+            "secondary_joint_name_hash": 3471977595
+          },
+          "data": {
+            "kind": "capsule",
+            "start": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "end": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "radius": 0.8
+          }
+        },
+        {
+          "info": {
+            "guid": "9b4f28cf-e059-494e-88bc-ccb2c40852d3",
+            "name": "",
+            "name_hash": 241038468,
+            "status": 0,
+            "layer_index": 0,
+            "attribute": -1,
+            "skip_id_bits": 0,
+            "shape_type": 3,
+            "ignore_tag_bits": 0,
+            "primary_joint_name": "Chest",
+            "secondary_joint_name": "Tail4",
+            "primary_joint_name_hash": 3471977595,
+            "secondary_joint_name_hash": 2536768673
+          },
+          "data": {
+            "kind": "capsule",
+            "start": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "end": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "radius": 0.8
+          }
+        }
+      ],
+      "mirror_shapes": []
+    },
+    {
+      "info": {
+        "guid": "d1c135dd-33b1-0356-26e8-c385a96e995b",
+        "name": "",
+        "name_hash": 1975351074,
+        "shape_count": 0,
+        "mirror_shape_count": 0,
+        "mask_guid_count": 1,
+        "shapes_offset": 672,
+        "layer_index": 0,
+        "mask_bits": 0,
+        "mask_guid_offset": 1280,
+        "layer_guid": "123410c1-64cd-43db-8eb2-805eae619318",
+        "mask_guids": [
+          "5d637fff-4c9b-4bfd-aa9b-96c8bca7c6fb"
+        ]
+      },
+      "shapes": [],
+      "mirror_shapes": []
+    },
+    {
+      "info": {
+        "guid": "df6ba712-9d53-001e-0c7c-85b2abe5597c",
+        "name": "",
+        "name_hash": 4076401732,
+        "shape_count": 1,
+        "mirror_shape_count": 0,
+        "mask_guid_count": 1,
+        "shapes_offset": 672,
+        "layer_index": 0,
+        "mask_bits": 0,
+        "mask_guid_offset": 1296,
+        "layer_guid": "a5ba1ce4-aa17-4c00-97c4-1bf0e61c35e6",
+        "mask_guids": [
+          "8626915e-aee1-42d0-a562-7bd612b97bdd"
+        ]
+      },
+      "shapes": [
+        {
+          "info": {
+            "guid": "006c63d1-7705-0ff0-3a20-4edba87aa44b",
+            "name": "",
+            "name_hash": 2180083513,
+            "status": 0,
+            "layer_index": 0,
+            "attribute": -1,
+            "skip_id_bits": 0,
+            "shape_type": 1,
+            "ignore_tag_bits": 0,
+            "primary_joint_name": "",
+            "secondary_joint_name": "",
+            "primary_joint_name_hash": 2180083513,
+            "secondary_joint_name_hash": 2180083513
+          },
+          "data": {
+            "kind": "sphere",
+            "center": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "radius": 1.0
+          }
+        }
+      ],
+      "mirror_shapes": []
+    }
+  ],
+  "request_sets": [
+    {
+      "info": {
+        "id": 0,
+        "id_raw": 100,
+        "group_index": 0,
+        "request_set_user_data_index": 0,
+        "group_user_data_index_start": 1,
+        "request_set_index": 0,
+        "status": 0,
+        "name": "",
+        "name_hash": 2772973265,
+        "key_name": "Hagitori",
+        "key_hash": 2824171595
+      },
+      "shape_guids": []
+    },
+    {
+      "info": {
+        "id": 1,
+        "id_raw": 200,
+        "group_index": 1,
+        "request_set_user_data_index": 3,
+        "group_user_data_index_start": 4,
+        "request_set_index": 1,
+        "status": 2,
+        "name": "",
+        "name_hash": 483317014,
+        "key_name": "DownSensorPLPut",
+        "key_hash": 757139940
+      },
+      "shape_guids": []
+    },
+    {
+      "info": {
+        "id": 2,
+        "id_raw": 101,
+        "group_index": 2,
+        "request_set_user_data_index": 4,
+        "group_user_data_index_start": 5,
+        "request_set_index": 2,
+        "status": 1,
+        "name": "",
+        "name_hash": 4286995858,
+        "key_name": "SensorReceiver",
+        "key_hash": 1613301400
+      },
+      "shape_guids": []
+    }
+  ],
+  "ignore_tags": [],
+  "auto_generate_joints": [],
+  "resource_infos": [],
+  "rsz": [
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 0,
+      "_HitType": "POS_ONLY",
+      "_OwnRangeDegree": 0.0,
+      "STRUCT__OwnRangeDegreeRiding__HasValue": false,
+      "STRUCT__OwnRangeDegreeRiding__Value": 0.0,
+      "_TargetRangeDegree": 0.0,
+      "_UniqueIndex": "PARTS_01",
+      "_FreeInt": 0,
+      "_FreeFloat": 0.0
+    },
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 0
+    },
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 0
+    },
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 1,
+      "_Type": "CLIBMABLE_DIE"
+    },
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 2
+    },
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 2
+    }
+  ]
+}

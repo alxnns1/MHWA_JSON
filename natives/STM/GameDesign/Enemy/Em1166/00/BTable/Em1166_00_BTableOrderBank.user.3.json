@@ -1,0 +1,124 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 3498178241,
+      "name": "Ace/Data/BTable/DefaultBTableOrderList.user"
+    },
+    {
+      "hash": 3498178241,
+      "name": "GameDesign/Enemy/CommonData/Data/EmCommonBTableOrderList.user"
+    },
+    {
+      "hash": 3498178241,
+      "name": "Ace/Data/BTable/CommonBTableOrderList_VariableFull.user"
+    },
+    {
+      "hash": 3498178241,
+      "name": "GameDesign/Enemy/Em1166/00/BTable/Em1166_00_BTableOrderList.user"
+    },
+    {
+      "hash": 2804663564,
+      "name": "GameDesign/Enemy/Em1166/00/Action/Em1166_00_ActionID.user"
+    },
+    {
+      "hash": 171102536,
+      "name": "GameDesign/Enemy/Em1166/00/Action/Em1166_00_ActionParam.user"
+    },
+    {
+      "hash": 2140255392,
+      "name": "GameDesign/Enemy/Em1166/00/Data/Em1166_00_Param_Parts.user"
+    },
+    {
+      "hash": 3292512421,
+      "name": "GameDesign/Enemy/Em1166/00/BTable/Em1166_00_BTableVariableList.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_OperatorWorkFactory": {
+        "_WorkType": "app.btable.cEnemyBTableOperatorWork"
+      },
+      "_CommandWorkFactory": {
+        "_WorkType": "app.cEnemyBTableCommandWork"
+      },
+      "_OrderLists": [
+        {
+          "_OrderList": {
+            "index": 3,
+            "type": "ace.btable.user_data.BTableOrderList",
+            "path": "Ace/Data/BTable/DefaultBTableOrderList.user"
+          }
+        },
+        {
+          "_OrderList": {
+            "index": 5,
+            "type": "ace.btable.user_data.BTableOrderList",
+            "path": "GameDesign/Enemy/CommonData/Data/EmCommonBTableOrderList.user"
+          }
+        },
+        {
+          "_OrderList": {
+            "index": 7,
+            "type": "ace.btable.user_data.BTableOrderList",
+            "path": "Ace/Data/BTable/CommonBTableOrderList_VariableFull.user"
+          }
+        },
+        {
+          "_OrderList": {
+            "index": 9,
+            "type": "ace.btable.user_data.BTableOrderList",
+            "path": "GameDesign/Enemy/Em1166/00/BTable/Em1166_00_BTableOrderList.user"
+          }
+        }
+      ],
+      "_OperatorArgumentSettingList": [],
+      "_CommandArgumentSettingList": [
+        {
+          "_AssetDataList": [
+            {
+              "_Asset": {
+                "_ActionID": {
+                  "index": 11,
+                  "type": "ace.user_data.ActionID",
+                  "path": "GameDesign/Enemy/Em1166/00/Action/Em1166_00_ActionID.user"
+                },
+                "_ExportGuid": "8da9960f-0948-0b69-1ea8-28844de1c4cf"
+              },
+              "_ParamAsset": {
+                "index": 13,
+                "type": "ace.user_data.ActionParam",
+                "path": "GameDesign/Enemy/Em1166/00/Action/Em1166_00_ActionParam.user"
+              }
+            }
+          ]
+        },
+        {},
+        {},
+        {},
+        {},
+        {
+          "_ParamParts": {
+            "index": 20,
+            "type": "app.user_data.EmParamParts",
+            "path": "GameDesign/Enemy/Em1166/00/Data/Em1166_00_Param_Parts.user"
+          }
+        },
+        {
+          "_Asset": {},
+          "_ListAsset": {
+            "index": 22,
+            "type": "ace.btable.user_data.BTableVariableList",
+            "path": "GameDesign/Enemy/Em1166/00/BTable/Em1166_00_BTableVariableList.user"
+          }
+        }
+      ],
+      "_VariableAsset": {},
+      "_VariableListAsset": {
+        "index": 22,
+        "type": "ace.btable.user_data.BTableVariableList",
+        "path": "GameDesign/Enemy/Em1166/00/BTable/Em1166_00_BTableVariableList.user"
+      }
+    }
+  ]
+}

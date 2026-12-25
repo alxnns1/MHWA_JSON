@@ -1,0 +1,63 @@
+{
+  "resource_names": [],
+  "children": [],
+  "rsz": [
+    {
+      "_PhysicsSettingList": [
+        {
+          "_BodyIdList": [
+            0
+          ],
+          "_PhysicsValueType": "AngularVelocity",
+          "_ContactPoint": true,
+          "_AntiRepeatTime": 0.8,
+          "_TriggerAll": false,
+          "_ThresholdTriggerList": [
+            {
+              "_Threshold": 4.2,
+              "_TriggerId": 1083409492
+            }
+          ]
+        },
+        {
+          "_BodyIdList": [
+            0
+          ],
+          "_PhysicsValueType": "Momentum",
+          "_ContactPoint": true,
+          "_AntiRepeatTime": 0.8,
+          "_TriggerAll": false,
+          "_ThresholdTriggerList": [
+            {
+              "_Threshold": 6000.0,
+              "_TriggerId": 1799933893
+            }
+          ]
+        }
+      ],
+      "_BodyMaterialParamList": [
+        {
+          "_BodyId": 0,
+          "_UpdateOverlapping": true
+        }
+      ],
+      "_LimitContact": {
+        "IsEnableLimit": false,
+        "Limit": 0
+      },
+      "_LimitOverlapping": {
+        "IsEnableLimit": false,
+        "Limit": 0
+      },
+      "_EnabeClearLimitOverlapping": true,
+      "_LimitAntiUpdate": {
+        "IsEnableLimit": false,
+        "Limit": 0
+      },
+      "_LimitUpdate": {
+        "IsEnableLimit": false,
+        "Limit": 0
+      }
+    }
+  ]
+}

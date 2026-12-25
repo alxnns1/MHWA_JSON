@@ -1,0 +1,155 @@
+{
+  "resource_names": [],
+  "children": [],
+  "rsz": [
+    {
+      "_QuestClearRaffle": {
+        "_ParamList": [
+          {
+            "EnumValue": "NOTE",
+            "IsPorterRiding": false,
+            "NotCheckPtRiding": false,
+            "CheckOtomo": false,
+            "CheckPorter": false,
+            "CheckSpace": false,
+            "CheckWaistWater": false,
+            "Ms001135Clear": false,
+            "Ms003210Clear": false,
+            "CheckMissionQuest": false,
+            "Rate": 5
+          },
+          {
+            "EnumValue": "OTOMO_STROKE",
+            "IsPorterRiding": false,
+            "NotCheckPtRiding": false,
+            "CheckOtomo": true,
+            "CheckPorter": false,
+            "CheckSpace": true,
+            "CheckWaistWater": true,
+            "Ms001135Clear": false,
+            "Ms003210Clear": false,
+            "CheckMissionQuest": false,
+            "Rate": 20
+          },
+          {
+            "EnumValue": "OTOMO_HOLD",
+            "IsPorterRiding": false,
+            "NotCheckPtRiding": false,
+            "CheckOtomo": true,
+            "CheckPorter": false,
+            "CheckSpace": true,
+            "CheckWaistWater": false,
+            "Ms001135Clear": false,
+            "Ms003210Clear": false,
+            "CheckMissionQuest": false,
+            "Rate": 20
+          },
+          {
+            "EnumValue": "PT_EAT",
+            "IsPorterRiding": false,
+            "NotCheckPtRiding": false,
+            "CheckOtomo": false,
+            "CheckPorter": true,
+            "CheckSpace": true,
+            "CheckWaistWater": false,
+            "Ms001135Clear": true,
+            "Ms003210Clear": false,
+            "CheckMissionQuest": false,
+            "Rate": 20
+          },
+          {
+            "EnumValue": "OTOMO_PT_EAT",
+            "IsPorterRiding": false,
+            "NotCheckPtRiding": false,
+            "CheckOtomo": true,
+            "CheckPorter": true,
+            "CheckSpace": true,
+            "CheckWaistWater": true,
+            "Ms001135Clear": false,
+            "Ms003210Clear": false,
+            "CheckMissionQuest": false,
+            "Rate": 50
+          },
+          {
+            "EnumValue": "OTOMO_PT_HOLD",
+            "IsPorterRiding": false,
+            "NotCheckPtRiding": false,
+            "CheckOtomo": true,
+            "CheckPorter": true,
+            "CheckSpace": true,
+            "CheckWaistWater": false,
+            "Ms001135Clear": true,
+            "Ms003210Clear": true,
+            "CheckMissionQuest": false,
+            "Rate": 50
+          },
+          {
+            "EnumValue": "RIDE_PT_STROKE",
+            "IsPorterRiding": true,
+            "NotCheckPtRiding": false,
+            "CheckOtomo": false,
+            "CheckPorter": true,
+            "CheckSpace": false,
+            "CheckWaistWater": false,
+            "Ms001135Clear": true,
+            "Ms003210Clear": false,
+            "CheckMissionQuest": false,
+            "Rate": 5
+          },
+          {
+            "EnumValue": "RIDE_ADVISOR",
+            "IsPorterRiding": true,
+            "NotCheckPtRiding": false,
+            "CheckOtomo": false,
+            "CheckPorter": true,
+            "CheckSpace": true,
+            "CheckWaistWater": false,
+            "Ms001135Clear": false,
+            "Ms003210Clear": false,
+            "CheckMissionQuest": false,
+            "Rate": 20
+          },
+          {
+            "EnumValue": "DLC_00",
+            "IsPorterRiding": false,
+            "NotCheckPtRiding": true,
+            "CheckOtomo": false,
+            "CheckPorter": false,
+            "CheckSpace": true,
+            "CheckWaistWater": true,
+            "Ms001135Clear": false,
+            "Ms003210Clear": false,
+            "CheckMissionQuest": true,
+            "Rate": 50
+          },
+          {
+            "EnumValue": "DLC_01",
+            "IsPorterRiding": false,
+            "NotCheckPtRiding": true,
+            "CheckOtomo": false,
+            "CheckPorter": false,
+            "CheckSpace": true,
+            "CheckWaistWater": true,
+            "Ms001135Clear": false,
+            "Ms003210Clear": false,
+            "CheckMissionQuest": true,
+            "Rate": 50
+          }
+        ]
+      },
+      "_DlcRaffleInfo": {
+        "_Type1Weight": 2,
+        "_Type2Weight": 2,
+        "_Type3Weight": 1
+      },
+      "_SpaceAround": 3.0,
+      "_SpaceFront": 4.2,
+      "_EmDieBodyClimbHeightMax": 2.0,
+      "_WaistWaterHeight": 0.5,
+      "_AdvisorDistanceMax": 50.0,
+      "_AdvisorSpaceFront": 7.2,
+      "STRUCT__SpaceHeight__Min": 1.0,
+      "STRUCT__SpaceHeight__Max": 3.0
+    }
+  ]
+}

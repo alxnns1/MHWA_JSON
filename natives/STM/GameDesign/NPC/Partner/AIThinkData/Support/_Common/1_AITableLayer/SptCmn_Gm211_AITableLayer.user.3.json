@@ -1,0 +1,86 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 1778747021,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Support/_Common/2_AITableAction/SptCmn_Gm211_Attack_AITableAction.user"
+    },
+    {
+      "hash": 1778747021,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Support/_Common/2_AITableAction/SptCmn_Gm211_InMove_AITableAction.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_ConditionParams": [
+        {
+          "_Param": {
+            "_GimmickType": "GM211",
+            "_CheckGimmickBaseState": true,
+            "_GimmickState": "ENABLE",
+            "_Range": {
+              "start": 0.0,
+              "end": 10.0
+            },
+            "_CheckGunner": true,
+            "_Range_Gunner": {
+              "start": 0.0,
+              "end": 20.0
+            }
+          },
+          "_Inverse": false,
+          "_IsContinue": true
+        },
+        {
+          "_Param": {},
+          "_Inverse": true,
+          "_IsContinue": true
+        },
+        {
+          "_Param": {
+            "_CompareType": "EQUAL",
+            "_MaxStockCount": true,
+            "_Stock": 3,
+            "_CheckBoostMode": false
+          },
+          "_Inverse": true,
+          "_IsContinue": true
+        },
+        {
+          "_Param": {
+            "_CompareType": "LESS",
+            "_MaxStockCount": false,
+            "_Stock": 2,
+            "_CheckBoostMode": false
+          },
+          "_Inverse": false,
+          "_IsContinue": false
+        }
+      ],
+      "_TableHolder": {
+        "_Setting": {
+          "_LayerType": "FROM_TOP",
+          "_DisableInterrupt": false
+        },
+        "_TableList": [
+          {
+            "_InstanceGuid": "b2bb5106-8e69-413b-9944-372bd0e93953",
+            "_TableData": {
+              "index": 10,
+              "type": "app.user_data.NpcAITableActionData",
+              "path": "GameDesign/NPC/Partner/AIThinkData/Support/_Common/2_AITableAction/SptCmn_Gm211_Attack_AITableAction.user"
+            }
+          },
+          {
+            "_InstanceGuid": "2492260e-b25a-4229-b753-edd6e5423322",
+            "_TableData": {
+              "index": 12,
+              "type": "app.user_data.NpcAITableActionData",
+              "path": "GameDesign/NPC/Partner/AIThinkData/Support/_Common/2_AITableAction/SptCmn_Gm211_InMove_AITableAction.user"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

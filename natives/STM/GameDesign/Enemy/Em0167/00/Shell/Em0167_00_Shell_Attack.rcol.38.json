@@ -1,0 +1,2403 @@
+{
+  "version": 38,
+  "header": {
+    "magic": [
+      82,
+      67,
+      79,
+      76
+    ],
+    "group_count": 7,
+    "user_data_count": 27,
+    "unknown_count": 27,
+    "request_set_count": 7,
+    "max_request_set_id": 6,
+    "ignore_tag_count": 0,
+    "auto_generate_joint_count": 0,
+    "user_data_size": 4376,
+    "status": 0,
+    "resource_info_count": 0,
+    "user_data_info_count": 2,
+    "groups_offset": 112,
+    "data_offset": 6912,
+    "request_set_offset": 11296,
+    "ignore_tag_offset": 12416,
+    "auto_generate_joint_offset": 12416,
+    "resource_info_table": 12416,
+    "user_data_info_table": 12416
+  },
+  "groups": [
+    {
+      "info": {
+        "guid": "630c9eee-ca19-42d5-bed2-ab52ca1fa9f5",
+        "name": "",
+        "name_hash": 3616497089,
+        "shape_count": 1,
+        "mirror_shape_count": 0,
+        "mask_guid_count": 7,
+        "shapes_offset": 672,
+        "layer_index": 0,
+        "mask_bits": 0,
+        "mask_guid_offset": 11632,
+        "layer_guid": "8b712289-e894-4218-819b-180c19900de2",
+        "mask_guids": [
+          "21964e78-82d8-4b3a-b8bb-e20f1ffe1e40",
+          "de74ded7-3a39-4e95-a725-af017affbd19",
+          "03a14610-d9db-4dd2-b2d7-f8a51a4d2f3d",
+          "2c7c3a09-6534-4d7b-b527-acd7f92ee08b",
+          "38e47421-a268-4f32-86ca-b8b46dfa733a",
+          "3b9ee1bb-4ca8-46ce-8510-98a828f86098",
+          "2707e2d2-8402-430e-8d9e-a2a66297b36d"
+        ]
+      },
+      "shapes": [
+        {
+          "info": {
+            "guid": "cce7d900-baa5-4229-8f96-1c7968f38932",
+            "name": "",
+            "name_hash": 2180083513,
+            "status": 0,
+            "layer_index": 0,
+            "attribute": -1,
+            "skip_id_bits": 0,
+            "shape_type": 1,
+            "ignore_tag_bits": 0,
+            "primary_joint_name": "",
+            "secondary_joint_name": "",
+            "primary_joint_name_hash": 2180083513,
+            "secondary_joint_name_hash": 2180083513
+          },
+          "data": {
+            "kind": "sphere",
+            "center": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "radius": 20.0
+          }
+        }
+      ],
+      "mirror_shapes": []
+    },
+    {
+      "info": {
+        "guid": "7ed3eb31-ef03-4adb-8b61-6b6f3f3722df",
+        "name": "",
+        "name_hash": 1867025400,
+        "shape_count": 6,
+        "mirror_shape_count": 6,
+        "mask_guid_count": 7,
+        "shapes_offset": 832,
+        "layer_index": 0,
+        "mask_bits": 0,
+        "mask_guid_offset": 11632,
+        "layer_guid": "8b712289-e894-4218-819b-180c19900de2",
+        "mask_guids": [
+          "21964e78-82d8-4b3a-b8bb-e20f1ffe1e40",
+          "de74ded7-3a39-4e95-a725-af017affbd19",
+          "03a14610-d9db-4dd2-b2d7-f8a51a4d2f3d",
+          "2c7c3a09-6534-4d7b-b527-acd7f92ee08b",
+          "38e47421-a268-4f32-86ca-b8b46dfa733a",
+          "3b9ee1bb-4ca8-46ce-8510-98a828f86098",
+          "2707e2d2-8402-430e-8d9e-a2a66297b36d"
+        ]
+      },
+      "shapes": [
+        {
+          "info": {
+            "guid": "cc0393de-5716-4d13-8832-9fe73a4d6656",
+            "name": "",
+            "name_hash": 3492227698,
+            "status": 0,
+            "layer_index": 0,
+            "attribute": -1,
+            "skip_id_bits": 0,
+            "shape_type": 3,
+            "ignore_tag_bits": 0,
+            "primary_joint_name": "",
+            "secondary_joint_name": "",
+            "primary_joint_name_hash": 2180083513,
+            "secondary_joint_name_hash": 2180083513
+          },
+          "data": {
+            "kind": "capsule",
+            "start": [
+              0.0,
+              0.0,
+              -1.0
+            ],
+            "end": [
+              0.0,
+              -0.2,
+              -7.0
+            ],
+            "radius": 2.0
+          }
+        },
+        {
+          "info": {
+            "guid": "c4cb992e-9166-4385-b4a7-453bfd9031fb",
+            "name": "",
+            "name_hash": 2613522790,
+            "status": 0,
+            "layer_index": 0,
+            "attribute": -1,
+            "skip_id_bits": 0,
+            "shape_type": 3,
+            "ignore_tag_bits": 0,
+            "primary_joint_name": "",
+            "secondary_joint_name": "",
+            "primary_joint_name_hash": 2180083513,
+            "secondary_joint_name_hash": 2180083513
+          },
+          "data": {
+            "kind": "capsule",
+            "start": [
+              0.0,
+              0.0,
+              -1.0
+            ],
+            "end": [
+              1.7,
+              -0.2,
+              -7.0
+            ],
+            "radius": 2.0
+          }
+        },
+        {
+          "info": {
+            "guid": "c251824e-8b83-45f1-8197-9f3379dc5650",
+            "name": "",
+            "name_hash": 166785640,
+            "status": 0,
+            "layer_index": 0,
+            "attribute": -1,
+            "skip_id_bits": 0,
+            "shape_type": 3,
+            "ignore_tag_bits": 0,
+            "primary_joint_name": "",
+            "secondary_joint_name": "",
+            "primary_joint_name_hash": 2180083513,
+            "secondary_joint_name_hash": 2180083513
+          },
+          "data": {
+            "kind": "capsule",
+            "start": [
+              0.0,
+              0.0,
+              -1.0
+            ],
+            "end": [
+              -1.7,
+              -0.2,
+              -7.0
+            ],
+            "radius": 2.0
+          }
+        },
+        {
+          "info": {
+            "guid": "0e3a9598-c12a-49b2-b3a7-435687cdcaa4",
+            "name": "",
+            "name_hash": 1563722849,
+            "status": 0,
+            "layer_index": 0,
+            "attribute": -1,
+            "skip_id_bits": 0,
+            "shape_type": 3,
+            "ignore_tag_bits": 0,
+            "primary_joint_name": "",
+            "secondary_joint_name": "",
+            "primary_joint_name_hash": 2180083513,
+            "secondary_joint_name_hash": 2180083513
+          },
+          "data": {
+            "kind": "capsule",
+            "start": [
+              0.0,
+              0.0,
+              -1.0
+            ],
+            "end": [
+              0.0,
+              -3.0,
+              -7.0
+            ],
+            "radius": 2.0
+          }
+        },
+        {
+          "info": {
+            "guid": "67975a27-19e6-4ec9-b704-ccd8e07dbe86",
+            "name": "",
+            "name_hash": 3216654396,
+            "status": 0,
+            "layer_index": 0,
+            "attribute": -1,
+            "skip_id_bits": 0,
+            "shape_type": 3,
+            "ignore_tag_bits": 0,
+            "primary_joint_name": "",
+            "secondary_joint_name": "",
+            "primary_joint_name_hash": 2180083513,
+            "secondary_joint_name_hash": 2180083513
+          },
+          "data": {
+            "kind": "capsule",
+            "start": [
+              0.0,
+              0.0,
+              -1.0
+            ],
+            "end": [
+              1.7,
+              -3.0,
+              -7.0
+            ],
+            "radius": 2.0
+          }
+        },
+        {
+          "info": {
+            "guid": "9ac06088-c5e3-450e-b20b-c8442267dbf8",
+            "name": "",
+            "name_hash": 1109864215,
+            "status": 0,
+            "layer_index": 0,
+            "attribute": -1,
+            "skip_id_bits": 0,
+            "shape_type": 3,
+            "ignore_tag_bits": 0,
+            "primary_joint_name": "",
+            "secondary_joint_name": "",
+            "primary_joint_name_hash": 2180083513,
+            "secondary_joint_name_hash": 2180083513
+          },
+          "data": {
+            "kind": "capsule",
+            "start": [
+              0.0,
+              0.0,
+              -1.0
+            ],
+            "end": [
+              -1.7,
+              -3.0,
+              -6.5
+            ],
+            "radius": 2.0
+          }
+        }
+      ],
+      "mirror_shapes": [
+        {
+          "info": {
+            "guid": "cc0393de-5716-4d13-8832-9fe73a4d6656",
+            "name": "",
+            "name_hash": 3492227698,
+            "status": 1,
+            "layer_index": 0,
+            "attribute": -1,
+            "skip_id_bits": 0,
+            "shape_type": 3,
+            "ignore_tag_bits": 0,
+            "primary_joint_name": "",
+            "secondary_joint_name": "",
+            "primary_joint_name_hash": 2180083513,
+            "secondary_joint_name_hash": 2180083513
+          },
+          "data": {
+            "kind": "capsule",
+            "start": [
+              0.0,
+              0.0,
+              -1.0
+            ],
+            "end": [
+              0.0,
+              -0.2,
+              -7.0
+            ],
+            "radius": 2.0
+          }
+        },
+        {
+          "info": {
+            "guid": "c4cb992e-9166-4385-b4a7-453bfd9031fb",
+            "name": "",
+            "name_hash": 2613522790,
+            "status": 1,
+            "layer_index": 0,
+            "attribute": -1,
+            "skip_id_bits": 0,
+            "shape_type": 3,
+            "ignore_tag_bits": 0,
+            "primary_joint_name": "",
+            "secondary_joint_name": "",
+            "primary_joint_name_hash": 2180083513,
+            "secondary_joint_name_hash": 2180083513
+          },
+          "data": {
+            "kind": "capsule",
+            "start": [
+              0.0,
+              0.0,
+              -1.0
+            ],
+            "end": [
+              1.7,
+              -0.2,
+              -7.0
+            ],
+            "radius": 2.0
+          }
+        },
+        {
+          "info": {
+            "guid": "c251824e-8b83-45f1-8197-9f3379dc5650",
+            "name": "",
+            "name_hash": 166785640,
+            "status": 1,
+            "layer_index": 0,
+            "attribute": -1,
+            "skip_id_bits": 0,
+            "shape_type": 3,
+            "ignore_tag_bits": 0,
+            "primary_joint_name": "",
+            "secondary_joint_name": "",
+            "primary_joint_name_hash": 2180083513,
+            "secondary_joint_name_hash": 2180083513
+          },
+          "data": {
+            "kind": "capsule",
+            "start": [
+              0.0,
+              0.0,
+              -1.0
+            ],
+            "end": [
+              -1.7,
+              -0.2,
+              -7.0
+            ],
+            "radius": 2.0
+          }
+        },
+        {
+          "info": {
+            "guid": "0e3a9598-c12a-49b2-b3a7-435687cdcaa4",
+            "name": "",
+            "name_hash": 1563722849,
+            "status": 1,
+            "layer_index": 0,
+            "attribute": -1,
+            "skip_id_bits": 0,
+            "shape_type": 3,
+            "ignore_tag_bits": 0,
+            "primary_joint_name": "",
+            "secondary_joint_name": "",
+            "primary_joint_name_hash": 2180083513,
+            "secondary_joint_name_hash": 2180083513
+          },
+          "data": {
+            "kind": "capsule",
+            "start": [
+              0.0,
+              0.0,
+              -1.0
+            ],
+            "end": [
+              0.0,
+              -3.0,
+              -7.0
+            ],
+            "radius": 2.0
+          }
+        },
+        {
+          "info": {
+            "guid": "67975a27-19e6-4ec9-b704-ccd8e07dbe86",
+            "name": "",
+            "name_hash": 3216654396,
+            "status": 1,
+            "layer_index": 0,
+            "attribute": -1,
+            "skip_id_bits": 0,
+            "shape_type": 3,
+            "ignore_tag_bits": 0,
+            "primary_joint_name": "",
+            "secondary_joint_name": "",
+            "primary_joint_name_hash": 2180083513,
+            "secondary_joint_name_hash": 2180083513
+          },
+          "data": {
+            "kind": "capsule",
+            "start": [
+              0.0,
+              0.0,
+              -1.0
+            ],
+            "end": [
+              1.7,
+              -3.0,
+              -7.0
+            ],
+            "radius": 2.0
+          }
+        },
+        {
+          "info": {
+            "guid": "9ac06088-c5e3-450e-b20b-c8442267dbf8",
+            "name": "",
+            "name_hash": 1109864215,
+            "status": 1,
+            "layer_index": 0,
+            "attribute": -1,
+            "skip_id_bits": 0,
+            "shape_type": 3,
+            "ignore_tag_bits": 0,
+            "primary_joint_name": "",
+            "secondary_joint_name": "",
+            "primary_joint_name_hash": 2180083513,
+            "secondary_joint_name_hash": 2180083513
+          },
+          "data": {
+            "kind": "capsule",
+            "start": [
+              0.0,
+              0.0,
+              -1.0
+            ],
+            "end": [
+              -1.7,
+              -3.0,
+              -6.5
+            ],
+            "radius": 2.0
+          }
+        }
+      ]
+    },
+    {
+      "info": {
+        "guid": "c120e767-2781-4731-9f09-f0ab4313c5dc",
+        "name": "",
+        "name_hash": 2866719334,
+        "shape_count": 6,
+        "mirror_shape_count": 6,
+        "mask_guid_count": 7,
+        "shapes_offset": 2752,
+        "layer_index": 0,
+        "mask_bits": 0,
+        "mask_guid_offset": 11632,
+        "layer_guid": "8b712289-e894-4218-819b-180c19900de2",
+        "mask_guids": [
+          "21964e78-82d8-4b3a-b8bb-e20f1ffe1e40",
+          "de74ded7-3a39-4e95-a725-af017affbd19",
+          "03a14610-d9db-4dd2-b2d7-f8a51a4d2f3d",
+          "2c7c3a09-6534-4d7b-b527-acd7f92ee08b",
+          "38e47421-a268-4f32-86ca-b8b46dfa733a",
+          "3b9ee1bb-4ca8-46ce-8510-98a828f86098",
+          "2707e2d2-8402-430e-8d9e-a2a66297b36d"
+        ]
+      },
+      "shapes": [
+        {
+          "info": {
+            "guid": "0edc7f2f-c0b2-4c7f-8467-c4099f42f950",
+            "name": "",
+            "name_hash": 3492227698,
+            "status": 0,
+            "layer_index": 0,
+            "attribute": -1,
+            "skip_id_bits": 0,
+            "shape_type": 3,
+            "ignore_tag_bits": 0,
+            "primary_joint_name": "",
+            "secondary_joint_name": "",
+            "primary_joint_name_hash": 2180083513,
+            "secondary_joint_name_hash": 2180083513
+          },
+          "data": {
+            "kind": "capsule",
+            "start": [
+              0.0,
+              0.0,
+              -0.5
+            ],
+            "end": [
+              0.0,
+              0.3,
+              -4.2
+            ],
+            "radius": 1.6
+          }
+        },
+        {
+          "info": {
+            "guid": "72e344c1-58c0-4bfc-90ca-a556eeabe6e6",
+            "name": "",
+            "name_hash": 2613522790,
+            "status": 0,
+            "layer_index": 0,
+            "attribute": -1,
+            "skip_id_bits": 0,
+            "shape_type": 3,
+            "ignore_tag_bits": 0,
+            "primary_joint_name": "",
+            "secondary_joint_name": "",
+            "primary_joint_name_hash": 2180083513,
+            "secondary_joint_name_hash": 2180083513
+          },
+          "data": {
+            "kind": "capsule",
+            "start": [
+              0.0,
+              0.0,
+              -0.5
+            ],
+            "end": [
+              0.8,
+              0.3,
+              -3.4
+            ],
+            "radius": 1.6
+          }
+        },
+        {
+          "info": {
+            "guid": "07a3487b-42d8-476e-b112-a6a9f169befd",
+            "name": "",
+            "name_hash": 166785640,
+            "status": 0,
+            "layer_index": 0,
+            "attribute": -1,
+            "skip_id_bits": 0,
+            "shape_type": 3,
+            "ignore_tag_bits": 0,
+            "primary_joint_name": "",
+            "secondary_joint_name": "",
+            "primary_joint_name_hash": 2180083513,
+            "secondary_joint_name_hash": 2180083513
+          },
+          "data": {
+            "kind": "capsule",
+            "start": [
+              0.0,
+              0.0,
+              -0.5
+            ],
+            "end": [
+              -0.8,
+              0.3,
+              -3.4
+            ],
+            "radius": 1.6
+          }
+        },
+        {
+          "info": {
+            "guid": "79187fe0-a4d4-46c5-8f0f-bb274aec07d0",
+            "name": "",
+            "name_hash": 1563722849,
+            "status": 0,
+            "layer_index": 0,
+            "attribute": -1,
+            "skip_id_bits": 0,
+            "shape_type": 3,
+            "ignore_tag_bits": 0,
+            "primary_joint_name": "",
+            "secondary_joint_name": "",
+            "primary_joint_name_hash": 2180083513,
+            "secondary_joint_name_hash": 2180083513
+          },
+          "data": {
+            "kind": "capsule",
+            "start": [
+              0.0,
+              0.0,
+              -0.5
+            ],
+            "end": [
+              0.0,
+              -1.7,
+              -4.2
+            ],
+            "radius": 1.6
+          }
+        },
+        {
+          "info": {
+            "guid": "0bde9f8d-d61f-4f32-aea4-58e055a19095",
+            "name": "",
+            "name_hash": 3216654396,
+            "status": 0,
+            "layer_index": 0,
+            "attribute": -1,
+            "skip_id_bits": 0,
+            "shape_type": 3,
+            "ignore_tag_bits": 0,
+            "primary_joint_name": "",
+            "secondary_joint_name": "",
+            "primary_joint_name_hash": 2180083513,
+            "secondary_joint_name_hash": 2180083513
+          },
+          "data": {
+            "kind": "capsule",
+            "start": [
+              0.0,
+              0.0,
+              -0.5
+            ],
+            "end": [
+              0.8,
+              -1.7,
+              -3.4
+            ],
+            "radius": 1.6
+          }
+        },
+        {
+          "info": {
+            "guid": "00560b31-9d7c-453b-a3c7-c948d0141caa",
+            "name": "",
+            "name_hash": 1109864215,
+            "status": 0,
+            "layer_index": 0,
+            "attribute": -1,
+            "skip_id_bits": 0,
+            "shape_type": 3,
+            "ignore_tag_bits": 0,
+            "primary_joint_name": "",
+            "secondary_joint_name": "",
+            "primary_joint_name_hash": 2180083513,
+            "secondary_joint_name_hash": 2180083513
+          },
+          "data": {
+            "kind": "capsule",
+            "start": [
+              0.0,
+              0.0,
+              -0.5
+            ],
+            "end": [
+              -0.8,
+              -1.7,
+              -3.4
+            ],
+            "radius": 1.6
+          }
+        }
+      ],
+      "mirror_shapes": [
+        {
+          "info": {
+            "guid": "0edc7f2f-c0b2-4c7f-8467-c4099f42f950",
+            "name": "",
+            "name_hash": 3492227698,
+            "status": 1,
+            "layer_index": 0,
+            "attribute": -1,
+            "skip_id_bits": 0,
+            "shape_type": 3,
+            "ignore_tag_bits": 0,
+            "primary_joint_name": "",
+            "secondary_joint_name": "",
+            "primary_joint_name_hash": 2180083513,
+            "secondary_joint_name_hash": 2180083513
+          },
+          "data": {
+            "kind": "capsule",
+            "start": [
+              0.0,
+              0.0,
+              -0.5
+            ],
+            "end": [
+              0.0,
+              0.3,
+              -4.2
+            ],
+            "radius": 1.6
+          }
+        },
+        {
+          "info": {
+            "guid": "72e344c1-58c0-4bfc-90ca-a556eeabe6e6",
+            "name": "",
+            "name_hash": 2613522790,
+            "status": 1,
+            "layer_index": 0,
+            "attribute": -1,
+            "skip_id_bits": 0,
+            "shape_type": 3,
+            "ignore_tag_bits": 0,
+            "primary_joint_name": "",
+            "secondary_joint_name": "",
+            "primary_joint_name_hash": 2180083513,
+            "secondary_joint_name_hash": 2180083513
+          },
+          "data": {
+            "kind": "capsule",
+            "start": [
+              0.0,
+              0.0,
+              -0.5
+            ],
+            "end": [
+              0.8,
+              0.3,
+              -3.4
+            ],
+            "radius": 1.6
+          }
+        },
+        {
+          "info": {
+            "guid": "07a3487b-42d8-476e-b112-a6a9f169befd",
+            "name": "",
+            "name_hash": 166785640,
+            "status": 1,
+            "layer_index": 0,
+            "attribute": -1,
+            "skip_id_bits": 0,
+            "shape_type": 3,
+            "ignore_tag_bits": 0,
+            "primary_joint_name": "",
+            "secondary_joint_name": "",
+            "primary_joint_name_hash": 2180083513,
+            "secondary_joint_name_hash": 2180083513
+          },
+          "data": {
+            "kind": "capsule",
+            "start": [
+              0.0,
+              0.0,
+              -0.5
+            ],
+            "end": [
+              -0.8,
+              0.3,
+              -3.4
+            ],
+            "radius": 1.6
+          }
+        },
+        {
+          "info": {
+            "guid": "79187fe0-a4d4-46c5-8f0f-bb274aec07d0",
+            "name": "",
+            "name_hash": 1563722849,
+            "status": 1,
+            "layer_index": 0,
+            "attribute": -1,
+            "skip_id_bits": 0,
+            "shape_type": 3,
+            "ignore_tag_bits": 0,
+            "primary_joint_name": "",
+            "secondary_joint_name": "",
+            "primary_joint_name_hash": 2180083513,
+            "secondary_joint_name_hash": 2180083513
+          },
+          "data": {
+            "kind": "capsule",
+            "start": [
+              0.0,
+              0.0,
+              -0.5
+            ],
+            "end": [
+              0.0,
+              -1.7,
+              -4.2
+            ],
+            "radius": 1.6
+          }
+        },
+        {
+          "info": {
+            "guid": "0bde9f8d-d61f-4f32-aea4-58e055a19095",
+            "name": "",
+            "name_hash": 3216654396,
+            "status": 1,
+            "layer_index": 0,
+            "attribute": -1,
+            "skip_id_bits": 0,
+            "shape_type": 3,
+            "ignore_tag_bits": 0,
+            "primary_joint_name": "",
+            "secondary_joint_name": "",
+            "primary_joint_name_hash": 2180083513,
+            "secondary_joint_name_hash": 2180083513
+          },
+          "data": {
+            "kind": "capsule",
+            "start": [
+              0.0,
+              0.0,
+              -0.5
+            ],
+            "end": [
+              0.8,
+              -1.7,
+              -3.4
+            ],
+            "radius": 1.6
+          }
+        },
+        {
+          "info": {
+            "guid": "00560b31-9d7c-453b-a3c7-c948d0141caa",
+            "name": "",
+            "name_hash": 1109864215,
+            "status": 1,
+            "layer_index": 0,
+            "attribute": -1,
+            "skip_id_bits": 0,
+            "shape_type": 3,
+            "ignore_tag_bits": 0,
+            "primary_joint_name": "",
+            "secondary_joint_name": "",
+            "primary_joint_name_hash": 2180083513,
+            "secondary_joint_name_hash": 2180083513
+          },
+          "data": {
+            "kind": "capsule",
+            "start": [
+              0.0,
+              0.0,
+              -0.5
+            ],
+            "end": [
+              -0.8,
+              -1.7,
+              -3.4
+            ],
+            "radius": 1.6
+          }
+        }
+      ]
+    },
+    {
+      "info": {
+        "guid": "93157cd1-d5f1-466b-be47-47edf16587e4",
+        "name": "",
+        "name_hash": 4028712693,
+        "shape_count": 6,
+        "mirror_shape_count": 0,
+        "mask_guid_count": 7,
+        "shapes_offset": 4672,
+        "layer_index": 0,
+        "mask_bits": 0,
+        "mask_guid_offset": 11632,
+        "layer_guid": "8b712289-e894-4218-819b-180c19900de2",
+        "mask_guids": [
+          "21964e78-82d8-4b3a-b8bb-e20f1ffe1e40",
+          "de74ded7-3a39-4e95-a725-af017affbd19",
+          "03a14610-d9db-4dd2-b2d7-f8a51a4d2f3d",
+          "2c7c3a09-6534-4d7b-b527-acd7f92ee08b",
+          "38e47421-a268-4f32-86ca-b8b46dfa733a",
+          "3b9ee1bb-4ca8-46ce-8510-98a828f86098",
+          "2707e2d2-8402-430e-8d9e-a2a66297b36d"
+        ]
+      },
+      "shapes": [
+        {
+          "info": {
+            "guid": "8b7b81b4-7af7-41e9-bda2-79982d76c388",
+            "name": "",
+            "name_hash": 3492227698,
+            "status": 0,
+            "layer_index": 0,
+            "attribute": -1,
+            "skip_id_bits": 0,
+            "shape_type": 3,
+            "ignore_tag_bits": 0,
+            "primary_joint_name": "",
+            "secondary_joint_name": "",
+            "primary_joint_name_hash": 2180083513,
+            "secondary_joint_name_hash": 2180083513
+          },
+          "data": {
+            "kind": "capsule",
+            "start": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "end": [
+              0.0,
+              -0.6,
+              -5.5
+            ],
+            "radius": 2.0
+          }
+        },
+        {
+          "info": {
+            "guid": "9c7de55c-2ffe-4481-8a9f-79ad9795cb7c",
+            "name": "",
+            "name_hash": 2613522790,
+            "status": 0,
+            "layer_index": 0,
+            "attribute": -1,
+            "skip_id_bits": 0,
+            "shape_type": 3,
+            "ignore_tag_bits": 0,
+            "primary_joint_name": "",
+            "secondary_joint_name": "",
+            "primary_joint_name_hash": 2180083513,
+            "secondary_joint_name_hash": 2180083513
+          },
+          "data": {
+            "kind": "capsule",
+            "start": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "end": [
+              2.2,
+              -0.6,
+              -5.4
+            ],
+            "radius": 2.0
+          }
+        },
+        {
+          "info": {
+            "guid": "f0d1f796-f235-4511-8f63-4fcfae522a32",
+            "name": "",
+            "name_hash": 166785640,
+            "status": 0,
+            "layer_index": 0,
+            "attribute": -1,
+            "skip_id_bits": 0,
+            "shape_type": 3,
+            "ignore_tag_bits": 0,
+            "primary_joint_name": "",
+            "secondary_joint_name": "",
+            "primary_joint_name_hash": 2180083513,
+            "secondary_joint_name_hash": 2180083513
+          },
+          "data": {
+            "kind": "capsule",
+            "start": [
+              -1.0,
+              0.0,
+              0.0
+            ],
+            "end": [
+              -2.2,
+              -0.6,
+              -5.4
+            ],
+            "radius": 2.0
+          }
+        },
+        {
+          "info": {
+            "guid": "59a57e9a-7b8e-4b05-bdb8-40da730e2958",
+            "name": "",
+            "name_hash": 1563722849,
+            "status": 0,
+            "layer_index": 0,
+            "attribute": -1,
+            "skip_id_bits": 0,
+            "shape_type": 3,
+            "ignore_tag_bits": 0,
+            "primary_joint_name": "",
+            "secondary_joint_name": "",
+            "primary_joint_name_hash": 2180083513,
+            "secondary_joint_name_hash": 2180083513
+          },
+          "data": {
+            "kind": "capsule",
+            "start": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "end": [
+              0.0,
+              -2.6,
+              -5.5
+            ],
+            "radius": 2.0
+          }
+        },
+        {
+          "info": {
+            "guid": "cac6b1fd-a8d9-4f50-b13f-dad4c0ee5a54",
+            "name": "",
+            "name_hash": 3216654396,
+            "status": 0,
+            "layer_index": 0,
+            "attribute": -1,
+            "skip_id_bits": 0,
+            "shape_type": 3,
+            "ignore_tag_bits": 0,
+            "primary_joint_name": "",
+            "secondary_joint_name": "",
+            "primary_joint_name_hash": 2180083513,
+            "secondary_joint_name_hash": 2180083513
+          },
+          "data": {
+            "kind": "capsule",
+            "start": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "end": [
+              2.2,
+              -2.6,
+              -5.4
+            ],
+            "radius": 2.0
+          }
+        },
+        {
+          "info": {
+            "guid": "6e7ebc29-909f-4ec5-bc6b-ff6ebd19c8a1",
+            "name": "",
+            "name_hash": 1109864215,
+            "status": 0,
+            "layer_index": 0,
+            "attribute": -1,
+            "skip_id_bits": 0,
+            "shape_type": 3,
+            "ignore_tag_bits": 0,
+            "primary_joint_name": "",
+            "secondary_joint_name": "",
+            "primary_joint_name_hash": 2180083513,
+            "secondary_joint_name_hash": 2180083513
+          },
+          "data": {
+            "kind": "capsule",
+            "start": [
+              -1.0,
+              0.0,
+              0.0
+            ],
+            "end": [
+              -2.2,
+              -2.6,
+              -5.4
+            ],
+            "radius": 2.0
+          }
+        }
+      ],
+      "mirror_shapes": []
+    },
+    {
+      "info": {
+        "guid": "453350b2-bf83-4430-8c08-9f555da87525",
+        "name": "",
+        "name_hash": 1546567327,
+        "shape_count": 6,
+        "mirror_shape_count": 0,
+        "mask_guid_count": 7,
+        "shapes_offset": 5632,
+        "layer_index": 0,
+        "mask_bits": 0,
+        "mask_guid_offset": 11632,
+        "layer_guid": "8b712289-e894-4218-819b-180c19900de2",
+        "mask_guids": [
+          "21964e78-82d8-4b3a-b8bb-e20f1ffe1e40",
+          "de74ded7-3a39-4e95-a725-af017affbd19",
+          "03a14610-d9db-4dd2-b2d7-f8a51a4d2f3d",
+          "2c7c3a09-6534-4d7b-b527-acd7f92ee08b",
+          "38e47421-a268-4f32-86ca-b8b46dfa733a",
+          "3b9ee1bb-4ca8-46ce-8510-98a828f86098",
+          "2707e2d2-8402-430e-8d9e-a2a66297b36d"
+        ]
+      },
+      "shapes": [
+        {
+          "info": {
+            "guid": "e39138eb-3c32-4210-99a0-1cdcdec42842",
+            "name": "",
+            "name_hash": 3492227698,
+            "status": 0,
+            "layer_index": 0,
+            "attribute": -1,
+            "skip_id_bits": 0,
+            "shape_type": 3,
+            "ignore_tag_bits": 0,
+            "primary_joint_name": "",
+            "secondary_joint_name": "",
+            "primary_joint_name_hash": 2180083513,
+            "secondary_joint_name_hash": 2180083513
+          },
+          "data": {
+            "kind": "capsule",
+            "start": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "end": [
+              0.0,
+              -0.6,
+              -3.2
+            ],
+            "radius": 1.8
+          }
+        },
+        {
+          "info": {
+            "guid": "55ae9845-c2ed-40a4-bdd7-1808e4016f3b",
+            "name": "",
+            "name_hash": 2613522790,
+            "status": 0,
+            "layer_index": 0,
+            "attribute": -1,
+            "skip_id_bits": 0,
+            "shape_type": 3,
+            "ignore_tag_bits": 0,
+            "primary_joint_name": "",
+            "secondary_joint_name": "",
+            "primary_joint_name_hash": 2180083513,
+            "secondary_joint_name_hash": 2180083513
+          },
+          "data": {
+            "kind": "capsule",
+            "start": [
+              0.9,
+              0.0,
+              0.0
+            ],
+            "end": [
+              1.3,
+              -0.6,
+              -3.0
+            ],
+            "radius": 1.8
+          }
+        },
+        {
+          "info": {
+            "guid": "15cd30dc-42f2-46d4-8b73-3543b719e22a",
+            "name": "",
+            "name_hash": 166785640,
+            "status": 0,
+            "layer_index": 0,
+            "attribute": -1,
+            "skip_id_bits": 0,
+            "shape_type": 3,
+            "ignore_tag_bits": 0,
+            "primary_joint_name": "",
+            "secondary_joint_name": "",
+            "primary_joint_name_hash": 2180083513,
+            "secondary_joint_name_hash": 2180083513
+          },
+          "data": {
+            "kind": "capsule",
+            "start": [
+              -0.9,
+              0.0,
+              0.0
+            ],
+            "end": [
+              -1.3,
+              -0.6,
+              -3.0
+            ],
+            "radius": 1.8
+          }
+        },
+        {
+          "info": {
+            "guid": "d8d2d5e5-d659-4c5e-afb7-0e02c2ada6e6",
+            "name": "",
+            "name_hash": 1563722849,
+            "status": 0,
+            "layer_index": 0,
+            "attribute": -1,
+            "skip_id_bits": 0,
+            "shape_type": 3,
+            "ignore_tag_bits": 0,
+            "primary_joint_name": "",
+            "secondary_joint_name": "",
+            "primary_joint_name_hash": 2180083513,
+            "secondary_joint_name_hash": 2180083513
+          },
+          "data": {
+            "kind": "capsule",
+            "start": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "end": [
+              0.0,
+              -1.6,
+              -3.2
+            ],
+            "radius": 1.8
+          }
+        },
+        {
+          "info": {
+            "guid": "31291da2-308a-4617-84d9-9ff1620b4ef0",
+            "name": "",
+            "name_hash": 3216654396,
+            "status": 0,
+            "layer_index": 0,
+            "attribute": -1,
+            "skip_id_bits": 0,
+            "shape_type": 3,
+            "ignore_tag_bits": 0,
+            "primary_joint_name": "",
+            "secondary_joint_name": "",
+            "primary_joint_name_hash": 2180083513,
+            "secondary_joint_name_hash": 2180083513
+          },
+          "data": {
+            "kind": "capsule",
+            "start": [
+              0.9,
+              0.0,
+              0.0
+            ],
+            "end": [
+              1.3,
+              -1.6,
+              -3.0
+            ],
+            "radius": 1.8
+          }
+        },
+        {
+          "info": {
+            "guid": "9f64bb8b-5091-44b8-9bee-a98ebe90b07b",
+            "name": "",
+            "name_hash": 1109864215,
+            "status": 0,
+            "layer_index": 0,
+            "attribute": -1,
+            "skip_id_bits": 0,
+            "shape_type": 3,
+            "ignore_tag_bits": 0,
+            "primary_joint_name": "",
+            "secondary_joint_name": "",
+            "primary_joint_name_hash": 2180083513,
+            "secondary_joint_name_hash": 2180083513
+          },
+          "data": {
+            "kind": "capsule",
+            "start": [
+              -0.9,
+              0.0,
+              0.0
+            ],
+            "end": [
+              -1.3,
+              -1.6,
+              -3.0
+            ],
+            "radius": 1.8
+          }
+        }
+      ],
+      "mirror_shapes": []
+    },
+    {
+      "info": {
+        "guid": "e98772e1-4d05-4d35-a377-40d400f755bc",
+        "name": "",
+        "name_hash": 2725803977,
+        "shape_count": 1,
+        "mirror_shape_count": 0,
+        "mask_guid_count": 7,
+        "shapes_offset": 6592,
+        "layer_index": 0,
+        "mask_bits": 0,
+        "mask_guid_offset": 11632,
+        "layer_guid": "8b712289-e894-4218-819b-180c19900de2",
+        "mask_guids": [
+          "21964e78-82d8-4b3a-b8bb-e20f1ffe1e40",
+          "de74ded7-3a39-4e95-a725-af017affbd19",
+          "03a14610-d9db-4dd2-b2d7-f8a51a4d2f3d",
+          "2c7c3a09-6534-4d7b-b527-acd7f92ee08b",
+          "38e47421-a268-4f32-86ca-b8b46dfa733a",
+          "3b9ee1bb-4ca8-46ce-8510-98a828f86098",
+          "2707e2d2-8402-430e-8d9e-a2a66297b36d"
+        ]
+      },
+      "shapes": [
+        {
+          "info": {
+            "guid": "2c59bc97-ea67-485b-9c5b-bba15494af44",
+            "name": "",
+            "name_hash": 2180083513,
+            "status": 0,
+            "layer_index": 0,
+            "attribute": -1,
+            "skip_id_bits": 0,
+            "shape_type": 1,
+            "ignore_tag_bits": 0,
+            "primary_joint_name": "",
+            "secondary_joint_name": "",
+            "primary_joint_name_hash": 2180083513,
+            "secondary_joint_name_hash": 2180083513
+          },
+          "data": {
+            "kind": "sphere",
+            "center": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "radius": 4.4
+          }
+        }
+      ],
+      "mirror_shapes": []
+    },
+    {
+      "info": {
+        "guid": "3e171e4c-a829-4865-a3a8-1ebda3ab7351",
+        "name": "",
+        "name_hash": 393358448,
+        "shape_count": 1,
+        "mirror_shape_count": 0,
+        "mask_guid_count": 7,
+        "shapes_offset": 6752,
+        "layer_index": 0,
+        "mask_bits": 0,
+        "mask_guid_offset": 11632,
+        "layer_guid": "8b712289-e894-4218-819b-180c19900de2",
+        "mask_guids": [
+          "21964e78-82d8-4b3a-b8bb-e20f1ffe1e40",
+          "de74ded7-3a39-4e95-a725-af017affbd19",
+          "03a14610-d9db-4dd2-b2d7-f8a51a4d2f3d",
+          "2c7c3a09-6534-4d7b-b527-acd7f92ee08b",
+          "38e47421-a268-4f32-86ca-b8b46dfa733a",
+          "3b9ee1bb-4ca8-46ce-8510-98a828f86098",
+          "2707e2d2-8402-430e-8d9e-a2a66297b36d"
+        ]
+      },
+      "shapes": [
+        {
+          "info": {
+            "guid": "d8e3af41-37aa-49d8-a689-9116df41a044",
+            "name": "",
+            "name_hash": 2180083513,
+            "status": 0,
+            "layer_index": 0,
+            "attribute": -1,
+            "skip_id_bits": 0,
+            "shape_type": 1,
+            "ignore_tag_bits": 0,
+            "primary_joint_name": "",
+            "secondary_joint_name": "",
+            "primary_joint_name_hash": 2180083513,
+            "secondary_joint_name_hash": 2180083513
+          },
+          "data": {
+            "kind": "sphere",
+            "center": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "radius": 2.5
+          }
+        }
+      ],
+      "mirror_shapes": []
+    }
+  ],
+  "request_sets": [
+    {
+      "info": {
+        "id": 0,
+        "id_raw": 0,
+        "group_index": 0,
+        "request_set_user_data_index": 0,
+        "group_user_data_index_start": 1,
+        "request_set_index": 0,
+        "status": 0,
+        "name": "",
+        "name_hash": 3616497089,
+        "key_name": "",
+        "key_hash": 2180083513
+      },
+      "shape_guids": []
+    },
+    {
+      "info": {
+        "id": 1,
+        "id_raw": 1,
+        "group_index": 1,
+        "request_set_user_data_index": 2,
+        "group_user_data_index_start": 3,
+        "request_set_index": 1,
+        "status": 2,
+        "name": "",
+        "name_hash": 1867025400,
+        "key_name": "",
+        "key_hash": 2180083513
+      },
+      "shape_guids": []
+    },
+    {
+      "info": {
+        "id": 2,
+        "id_raw": 2,
+        "group_index": 2,
+        "request_set_user_data_index": 9,
+        "group_user_data_index_start": 10,
+        "request_set_index": 2,
+        "status": 2,
+        "name": "",
+        "name_hash": 546500258,
+        "key_name": "",
+        "key_hash": 2180083513
+      },
+      "shape_guids": []
+    },
+    {
+      "info": {
+        "id": 3,
+        "id_raw": 3,
+        "group_index": 3,
+        "request_set_user_data_index": 16,
+        "group_user_data_index_start": 17,
+        "request_set_index": 3,
+        "status": 0,
+        "name": "",
+        "name_hash": 4028712693,
+        "key_name": "",
+        "key_hash": 2180083513
+      },
+      "shape_guids": []
+    },
+    {
+      "info": {
+        "id": 4,
+        "id_raw": 4,
+        "group_index": 4,
+        "request_set_user_data_index": 23,
+        "group_user_data_index_start": 24,
+        "request_set_index": 4,
+        "status": 0,
+        "name": "",
+        "name_hash": 3387594921,
+        "key_name": "",
+        "key_hash": 2180083513
+      },
+      "shape_guids": []
+    },
+    {
+      "info": {
+        "id": 5,
+        "id_raw": 5,
+        "group_index": 5,
+        "request_set_user_data_index": 30,
+        "group_user_data_index_start": 31,
+        "request_set_index": 5,
+        "status": 0,
+        "name": "",
+        "name_hash": 2725803977,
+        "key_name": "",
+        "key_hash": 2180083513
+      },
+      "shape_guids": []
+    },
+    {
+      "info": {
+        "id": 6,
+        "id_raw": 6,
+        "group_index": 6,
+        "request_set_user_data_index": 32,
+        "group_user_data_index_start": 33,
+        "request_set_index": 6,
+        "status": 0,
+        "name": "",
+        "name_hash": 4158728443,
+        "key_name": "",
+        "key_hash": 2180083513
+      },
+      "shape_guids": []
+    }
+  ],
+  "ignore_tags": [],
+  "auto_generate_joints": [],
+  "resource_infos": [],
+  "rsz": [
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 0,
+      "_DamageTypeFixed": "EAR",
+      "_DamageTypeCustom": 1996289920,
+      "_DamageAngleFixed": "CENTER",
+      "_DamageAngleOffsetDeg": 0.0,
+      "_IsApplyMirrorDamageAngleOffsetDeg": false,
+      "_Attack": 0.0,
+      "_FixAttack": 0.0,
+      "_GuardType": "NORMAL",
+      "_VersusGuardPower": 50.0,
+      "_StageDamageTypeFixed": "AUTO",
+      "_StageDamageExIDFixed": "NONE",
+      "_AttackAttrFixed": "NONE",
+      "_AttrValue": 0.0,
+      "_AttackCond": 1220034176,
+      "_IsForceCond": false,
+      "_CondValue": 0.0,
+      "_IsUseCondDefaultSec": true,
+      "_CondCustomSec": 0.0,
+      "_StunDamage": 0.0,
+      "_FlagBit": "NONE",
+      "_MultiHitTimer": 0.0,
+      "_HealValue": 0.0,
+      "_PriorityFixed": "PRIO_8",
+      "_PriorityTypeFixed": "ATTACK_FIRST",
+      "_DisableContactPointAdjust": false,
+      "_IsContactPointAdjustIgnoreDamageAngle": false,
+      "_PorterDodgeFixed": "AUTO",
+      "_ForceBreakLimeStoneType": "NONE",
+      "_DamageLevel": 1,
+      "_ExtraGuardDamageAngles": [
+        "OWNER_CENTER"
+      ],
+      "_ToEmDamageRate": 1.0,
+      "_IsEnableMRRate": false,
+      "_ToEmDamageRateMR": 1.0,
+      "_BadConditionPresetGuid": "00000000-0000-0000-0000-000000000000",
+      "_FrenzyOutbreakPoint": 0.0,
+      "_AttackFilterType": "DEFAULT",
+      "_IsOverridePorterNoRideDamageType": false,
+      "_OverridePorterNoRideDamageType": "NONE",
+      "_IsParryFix": false,
+      "_IsParryStockOnly": false,
+      "_IsParryBreak": false,
+      "_IsTechGuardBreak": false,
+      "_IsBlockEnable": false,
+      "_IsNoWakeUpPl": false,
+      "_IsDropDamage": false,
+      "_IsAffectScarVital": false,
+      "_IsTearScarForce": false,
+      "_IsCoercionEnemyDamage": false,
+      "_IsKillable": false,
+      "_IsUseCondValueEm": false,
+      "_CondValueEm": 0.0,
+      "_IsForceCondEm": false,
+      "_IsUseStunDamageEm": false,
+      "_StunDamageEm": 0.0,
+      "_IsForceStunEm": false,
+      "_EmRateAttack": 0.0,
+      "_LaserContinueDamageRate": 1.0,
+      "_FriendHitType": "NONE",
+      "_EnemyDamageType": "AUTO",
+      "_IsEnergyAttack": false,
+      "_IsExFieldContsCancel": false,
+      "_MaxHealthDownValue": 0,
+      "_ForceKillType": "NONE",
+      "_IsTarDirtyAttack": false,
+      "_IsLastResortSuccessFinish": false,
+      "_IsFrozenAttack": false,
+      "_IceWallCrackTime": 0.0,
+      "_IsForceExplosionLimeStone": false,
+      "_IsExplodeEnergyCrystal": false,
+      "_IsForciblyExplosionEnergyCrystal": false,
+      "_ExplosionAttr": "NONE",
+      "_IsParryOnly": false,
+      "_BlockDir": "NONE",
+      "_IsParryDamageAngleOwnerCenter": false,
+      "_ParryLimitDistance": 0.0,
+      "_EarAttackParamPresetGuid_S": "00000000-0000-0000-0000-000000000000",
+      "_EarAttackParamPresetGuid_L": "00000000-0000-0000-0000-000000000000",
+      "_HitEffectTypeFixed": "NONE",
+      "_DisableHitEffect": {
+        "_Value": [],
+        "_MaxElement": 32
+      },
+      "_HitEffectAngleZ": 0.0,
+      "_HitEffectAngleX": 0.0
+    },
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 0,
+      "_IsCylinder": false,
+      "_AdjustRate": 0.0,
+      "_IsLimitAdjustDist": false,
+      "_IsAdjustContactPointGameObject": false,
+      "_AdjustRateGameObject": 0.0,
+      "_IsEnableOcclusionCheck": true,
+      "_EnableDynamicShape": false,
+      "_DynamicSphere": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "_DynamicCapsule": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "_DynamicBox": {
+        "center": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "half_extents": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "orientation": [
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "_DynamicShapeType": "Sphere",
+      "_DynamicInterpolationSec": 1.0,
+      "_EnableAngleLimit": false,
+      "_AngleLimitType": "PLANE",
+      "_AngleLimitJointRotation": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "_AngleLimit": 180.0
+    },
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 1,
+      "_DamageTypeFixed": "WIND",
+      "_DamageTypeCustom": 1996289920,
+      "_DamageAngleFixed": "BACK",
+      "_DamageAngleOffsetDeg": 0.0,
+      "_IsApplyMirrorDamageAngleOffsetDeg": false,
+      "_Attack": 0.0,
+      "_FixAttack": 0.0,
+      "_GuardType": "NORMAL",
+      "_VersusGuardPower": 30.0,
+      "_StageDamageTypeFixed": "AUTO",
+      "_StageDamageExIDFixed": "NONE",
+      "_AttackAttrFixed": "NONE",
+      "_AttrValue": 0.0,
+      "_AttackCond": 1220034176,
+      "_IsForceCond": false,
+      "_CondValue": 0.0,
+      "_IsUseCondDefaultSec": true,
+      "_CondCustomSec": 0.0,
+      "_StunDamage": 0.0,
+      "_FlagBit": "NONE",
+      "_MultiHitTimer": 0.0,
+      "_HealValue": 0.0,
+      "_PriorityFixed": "PRIO_8",
+      "_PriorityTypeFixed": "ATTACK_FIRST",
+      "_DisableContactPointAdjust": false,
+      "_IsContactPointAdjustIgnoreDamageAngle": false,
+      "_PorterDodgeFixed": "AUTO",
+      "_ForceBreakLimeStoneType": "NONE",
+      "_DamageLevel": 3,
+      "_ExtraGuardDamageAngles": [],
+      "_ToEmDamageRate": 1.0,
+      "_IsEnableMRRate": false,
+      "_ToEmDamageRateMR": 1.0,
+      "_BadConditionPresetGuid": "00000000-0000-0000-0000-000000000000",
+      "_FrenzyOutbreakPoint": 0.0,
+      "_AttackFilterType": "DEFAULT",
+      "_IsOverridePorterNoRideDamageType": false,
+      "_OverridePorterNoRideDamageType": "NONE",
+      "_IsParryFix": false,
+      "_IsParryStockOnly": false,
+      "_IsParryBreak": false,
+      "_IsTechGuardBreak": false,
+      "_IsBlockEnable": false,
+      "_IsNoWakeUpPl": false,
+      "_IsDropDamage": false,
+      "_IsAffectScarVital": false,
+      "_IsTearScarForce": false,
+      "_IsCoercionEnemyDamage": false,
+      "_IsKillable": false,
+      "_IsUseCondValueEm": false,
+      "_CondValueEm": 0.0,
+      "_IsForceCondEm": false,
+      "_IsUseStunDamageEm": false,
+      "_StunDamageEm": 0.0,
+      "_IsForceStunEm": false,
+      "_EmRateAttack": 0.0,
+      "_LaserContinueDamageRate": 1.0,
+      "_FriendHitType": "NONE",
+      "_EnemyDamageType": "AUTO",
+      "_IsEnergyAttack": false,
+      "_IsExFieldContsCancel": false,
+      "_MaxHealthDownValue": 0,
+      "_ForceKillType": "NONE",
+      "_IsTarDirtyAttack": false,
+      "_IsLastResortSuccessFinish": false,
+      "_IsFrozenAttack": false,
+      "_IceWallCrackTime": 0.0,
+      "_IsForceExplosionLimeStone": false,
+      "_IsExplodeEnergyCrystal": false,
+      "_IsForciblyExplosionEnergyCrystal": false,
+      "_ExplosionAttr": "NONE",
+      "_IsParryOnly": false,
+      "_BlockDir": "NONE",
+      "_IsParryDamageAngleOwnerCenter": false,
+      "_ParryLimitDistance": 0.0,
+      "_EarAttackParamPresetGuid_S": "00000000-0000-0000-0000-000000000000",
+      "_EarAttackParamPresetGuid_L": "00000000-0000-0000-0000-000000000000",
+      "_HitEffectTypeFixed": "NONE",
+      "_DisableHitEffect": {
+        "_Value": [],
+        "_MaxElement": 32
+      },
+      "_HitEffectAngleZ": 0.0,
+      "_HitEffectAngleX": 0.0
+    },
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 1
+    },
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 1
+    },
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 1
+    },
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 1
+    },
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 1
+    },
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 1
+    },
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 2,
+      "_DamageTypeFixed": "SMASH_SMALL",
+      "_DamageTypeCustom": 1996289920,
+      "_DamageAngleFixed": "BACK",
+      "_DamageAngleOffsetDeg": 0.0,
+      "_IsApplyMirrorDamageAngleOffsetDeg": false,
+      "_Attack": 35.0,
+      "_FixAttack": 0.0,
+      "_GuardType": "NORMAL",
+      "_VersusGuardPower": 30.0,
+      "_StageDamageTypeFixed": "AUTO",
+      "_StageDamageExIDFixed": "NONE",
+      "_AttackAttrFixed": "NONE",
+      "_AttrValue": 0.0,
+      "_AttackCond": 1220034176,
+      "_IsForceCond": false,
+      "_CondValue": 0.0,
+      "_IsUseCondDefaultSec": true,
+      "_CondCustomSec": 0.0,
+      "_StunDamage": 0.0,
+      "_FlagBit": "NONE",
+      "_MultiHitTimer": 0.0,
+      "_HealValue": 0.0,
+      "_PriorityFixed": "PRIO_10",
+      "_PriorityTypeFixed": "ATTACK_FIRST",
+      "_DisableContactPointAdjust": false,
+      "_IsContactPointAdjustIgnoreDamageAngle": false,
+      "_PorterDodgeFixed": "AUTO",
+      "_ForceBreakLimeStoneType": "NONE",
+      "_DamageLevel": 0,
+      "_ExtraGuardDamageAngles": [],
+      "_ToEmDamageRate": 1.0,
+      "_IsEnableMRRate": false,
+      "_ToEmDamageRateMR": 1.0,
+      "_BadConditionPresetGuid": "00000000-0000-0000-0000-000000000000",
+      "_FrenzyOutbreakPoint": 0.0,
+      "_AttackFilterType": "DEFAULT",
+      "_IsOverridePorterNoRideDamageType": false,
+      "_OverridePorterNoRideDamageType": "NONE",
+      "_IsParryFix": false,
+      "_IsParryStockOnly": false,
+      "_IsParryBreak": false,
+      "_IsTechGuardBreak": false,
+      "_IsBlockEnable": false,
+      "_IsNoWakeUpPl": false,
+      "_IsDropDamage": false,
+      "_IsAffectScarVital": false,
+      "_IsTearScarForce": false,
+      "_IsCoercionEnemyDamage": false,
+      "_IsKillable": false,
+      "_IsUseCondValueEm": false,
+      "_CondValueEm": 0.0,
+      "_IsForceCondEm": false,
+      "_IsUseStunDamageEm": false,
+      "_StunDamageEm": 0.0,
+      "_IsForceStunEm": false,
+      "_EmRateAttack": 0.0,
+      "_LaserContinueDamageRate": 1.0,
+      "_FriendHitType": "NONE",
+      "_EnemyDamageType": "AUTO",
+      "_IsEnergyAttack": false,
+      "_IsExFieldContsCancel": false,
+      "_MaxHealthDownValue": 0,
+      "_ForceKillType": "NONE",
+      "_IsTarDirtyAttack": false,
+      "_IsLastResortSuccessFinish": false,
+      "_IsFrozenAttack": false,
+      "_IceWallCrackTime": 0.0,
+      "_IsForceExplosionLimeStone": false,
+      "_IsExplodeEnergyCrystal": false,
+      "_IsForciblyExplosionEnergyCrystal": false,
+      "_ExplosionAttr": "NONE",
+      "_IsParryOnly": false,
+      "_BlockDir": "NONE",
+      "_IsParryDamageAngleOwnerCenter": false,
+      "_ParryLimitDistance": 0.0,
+      "_EarAttackParamPresetGuid_S": "00000000-0000-0000-0000-000000000000",
+      "_EarAttackParamPresetGuid_L": "00000000-0000-0000-0000-000000000000",
+      "_HitEffectTypeFixed": "NONE",
+      "_DisableHitEffect": {
+        "_Value": [],
+        "_MaxElement": 32
+      },
+      "_HitEffectAngleZ": 0.0,
+      "_HitEffectAngleX": 0.0
+    },
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 2
+    },
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 2
+    },
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 2
+    },
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 2
+    },
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 2
+    },
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 2
+    },
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 3,
+      "_DamageTypeFixed": "WIND",
+      "_DamageTypeCustom": 1996289920,
+      "_DamageAngleFixed": "BACK",
+      "_DamageAngleOffsetDeg": 0.0,
+      "_IsApplyMirrorDamageAngleOffsetDeg": false,
+      "_Attack": 0.0,
+      "_FixAttack": 0.0,
+      "_GuardType": "NORMAL",
+      "_VersusGuardPower": 50.0,
+      "_StageDamageTypeFixed": "AUTO",
+      "_StageDamageExIDFixed": "NONE",
+      "_AttackAttrFixed": "NONE",
+      "_AttrValue": 0.0,
+      "_AttackCond": 1220034176,
+      "_IsForceCond": false,
+      "_CondValue": 0.0,
+      "_IsUseCondDefaultSec": true,
+      "_CondCustomSec": 0.0,
+      "_StunDamage": 0.0,
+      "_FlagBit": "NONE",
+      "_MultiHitTimer": 0.0,
+      "_HealValue": 0.0,
+      "_PriorityFixed": "PRIO_8",
+      "_PriorityTypeFixed": "ATTACK_FIRST",
+      "_DisableContactPointAdjust": false,
+      "_IsContactPointAdjustIgnoreDamageAngle": false,
+      "_PorterDodgeFixed": "AUTO",
+      "_ForceBreakLimeStoneType": "NONE",
+      "_DamageLevel": 3,
+      "_ExtraGuardDamageAngles": [],
+      "_ToEmDamageRate": 1.0,
+      "_IsEnableMRRate": false,
+      "_ToEmDamageRateMR": 1.0,
+      "_BadConditionPresetGuid": "00000000-0000-0000-0000-000000000000",
+      "_FrenzyOutbreakPoint": 0.0,
+      "_AttackFilterType": "DEFAULT",
+      "_IsOverridePorterNoRideDamageType": false,
+      "_OverridePorterNoRideDamageType": "NONE",
+      "_IsParryFix": false,
+      "_IsParryStockOnly": false,
+      "_IsParryBreak": false,
+      "_IsTechGuardBreak": false,
+      "_IsBlockEnable": false,
+      "_IsNoWakeUpPl": false,
+      "_IsDropDamage": false,
+      "_IsAffectScarVital": false,
+      "_IsTearScarForce": false,
+      "_IsCoercionEnemyDamage": false,
+      "_IsKillable": false,
+      "_IsUseCondValueEm": false,
+      "_CondValueEm": 0.0,
+      "_IsForceCondEm": false,
+      "_IsUseStunDamageEm": false,
+      "_StunDamageEm": 0.0,
+      "_IsForceStunEm": false,
+      "_EmRateAttack": 0.0,
+      "_LaserContinueDamageRate": 1.0,
+      "_FriendHitType": "NONE",
+      "_EnemyDamageType": "AUTO",
+      "_IsEnergyAttack": false,
+      "_IsExFieldContsCancel": false,
+      "_MaxHealthDownValue": 0,
+      "_ForceKillType": "NONE",
+      "_IsTarDirtyAttack": false,
+      "_IsLastResortSuccessFinish": false,
+      "_IsFrozenAttack": false,
+      "_IceWallCrackTime": 0.0,
+      "_IsForceExplosionLimeStone": false,
+      "_IsExplodeEnergyCrystal": false,
+      "_IsForciblyExplosionEnergyCrystal": false,
+      "_ExplosionAttr": "NONE",
+      "_IsParryOnly": false,
+      "_BlockDir": "NONE",
+      "_IsParryDamageAngleOwnerCenter": false,
+      "_ParryLimitDistance": 0.0,
+      "_EarAttackParamPresetGuid_S": "00000000-0000-0000-0000-000000000000",
+      "_EarAttackParamPresetGuid_L": "00000000-0000-0000-0000-000000000000",
+      "_HitEffectTypeFixed": "NONE",
+      "_DisableHitEffect": {
+        "_Value": [],
+        "_MaxElement": 32
+      },
+      "_HitEffectAngleZ": 0.0,
+      "_HitEffectAngleX": 0.0
+    },
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 3
+    },
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 3
+    },
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 3
+    },
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 3
+    },
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 3
+    },
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 3
+    },
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 4,
+      "_DamageTypeFixed": "SMASH_SMALL",
+      "_DamageTypeCustom": 1996289920,
+      "_DamageAngleFixed": "BACK",
+      "_DamageAngleOffsetDeg": 0.0,
+      "_IsApplyMirrorDamageAngleOffsetDeg": false,
+      "_Attack": 30.0,
+      "_FixAttack": 0.0,
+      "_GuardType": "NORMAL",
+      "_VersusGuardPower": 40.0,
+      "_StageDamageTypeFixed": "AUTO",
+      "_StageDamageExIDFixed": "NONE",
+      "_AttackAttrFixed": "NONE",
+      "_AttrValue": 0.0,
+      "_AttackCond": 1220034176,
+      "_IsForceCond": false,
+      "_CondValue": 0.0,
+      "_IsUseCondDefaultSec": true,
+      "_CondCustomSec": 0.0,
+      "_StunDamage": 0.0,
+      "_FlagBit": "NONE",
+      "_MultiHitTimer": 0.0,
+      "_HealValue": 0.0,
+      "_PriorityFixed": "PRIO_10",
+      "_PriorityTypeFixed": "ATTACK_FIRST",
+      "_DisableContactPointAdjust": false,
+      "_IsContactPointAdjustIgnoreDamageAngle": false,
+      "_PorterDodgeFixed": "AUTO",
+      "_ForceBreakLimeStoneType": "NONE",
+      "_DamageLevel": 0,
+      "_ExtraGuardDamageAngles": [],
+      "_ToEmDamageRate": 1.0,
+      "_IsEnableMRRate": false,
+      "_ToEmDamageRateMR": 1.0,
+      "_BadConditionPresetGuid": "00000000-0000-0000-0000-000000000000",
+      "_FrenzyOutbreakPoint": 0.0,
+      "_AttackFilterType": "DEFAULT",
+      "_IsOverridePorterNoRideDamageType": false,
+      "_OverridePorterNoRideDamageType": "NONE",
+      "_IsParryFix": false,
+      "_IsParryStockOnly": false,
+      "_IsParryBreak": false,
+      "_IsTechGuardBreak": false,
+      "_IsBlockEnable": false,
+      "_IsNoWakeUpPl": false,
+      "_IsDropDamage": false,
+      "_IsAffectScarVital": false,
+      "_IsTearScarForce": false,
+      "_IsCoercionEnemyDamage": false,
+      "_IsKillable": false,
+      "_IsUseCondValueEm": false,
+      "_CondValueEm": 0.0,
+      "_IsForceCondEm": false,
+      "_IsUseStunDamageEm": false,
+      "_StunDamageEm": 0.0,
+      "_IsForceStunEm": false,
+      "_EmRateAttack": 0.0,
+      "_LaserContinueDamageRate": 1.0,
+      "_FriendHitType": "NONE",
+      "_EnemyDamageType": "AUTO",
+      "_IsEnergyAttack": false,
+      "_IsExFieldContsCancel": false,
+      "_MaxHealthDownValue": 0,
+      "_ForceKillType": "NONE",
+      "_IsTarDirtyAttack": false,
+      "_IsLastResortSuccessFinish": false,
+      "_IsFrozenAttack": false,
+      "_IceWallCrackTime": 0.0,
+      "_IsForceExplosionLimeStone": false,
+      "_IsExplodeEnergyCrystal": false,
+      "_IsForciblyExplosionEnergyCrystal": false,
+      "_ExplosionAttr": "NONE",
+      "_IsParryOnly": false,
+      "_BlockDir": "NONE",
+      "_IsParryDamageAngleOwnerCenter": false,
+      "_ParryLimitDistance": 0.0,
+      "_EarAttackParamPresetGuid_S": "00000000-0000-0000-0000-000000000000",
+      "_EarAttackParamPresetGuid_L": "00000000-0000-0000-0000-000000000000",
+      "_HitEffectTypeFixed": "NONE",
+      "_DisableHitEffect": {
+        "_Value": [],
+        "_MaxElement": 32
+      },
+      "_HitEffectAngleZ": 0.0,
+      "_HitEffectAngleX": 0.0
+    },
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 4
+    },
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 4
+    },
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 4
+    },
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 4
+    },
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 4
+    },
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 4
+    },
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 5,
+      "_DamageTypeFixed": "SMASH_HYPER",
+      "_DamageTypeCustom": 1996289920,
+      "_DamageAngleFixed": "FRONT",
+      "_DamageAngleOffsetDeg": 0.0,
+      "_IsApplyMirrorDamageAngleOffsetDeg": false,
+      "_Attack": 90.0,
+      "_FixAttack": 0.0,
+      "_GuardType": "ALL_RANGE",
+      "_VersusGuardPower": 75.0,
+      "_StageDamageTypeFixed": "AUTO",
+      "_StageDamageExIDFixed": "NONE",
+      "_AttackAttrFixed": "NONE",
+      "_AttrValue": 0.0,
+      "_AttackCond": 1220034176,
+      "_IsForceCond": false,
+      "_CondValue": 0.0,
+      "_IsUseCondDefaultSec": true,
+      "_CondCustomSec": 0.0,
+      "_StunDamage": 70.0,
+      "_FlagBit": "NONE",
+      "_MultiHitTimer": 0.0,
+      "_HealValue": 0.0,
+      "_PriorityFixed": "PRIO_8",
+      "_PriorityTypeFixed": "ATTACK_FIRST",
+      "_DisableContactPointAdjust": false,
+      "_IsContactPointAdjustIgnoreDamageAngle": false,
+      "_PorterDodgeFixed": "AUTO",
+      "_ForceBreakLimeStoneType": "NONE",
+      "_DamageLevel": 0,
+      "_ExtraGuardDamageAngles": [],
+      "_ToEmDamageRate": 1.0,
+      "_IsEnableMRRate": false,
+      "_ToEmDamageRateMR": 1.0,
+      "_BadConditionPresetGuid": "00000000-0000-0000-0000-000000000000",
+      "_FrenzyOutbreakPoint": 0.0,
+      "_AttackFilterType": "DEFAULT",
+      "_IsOverridePorterNoRideDamageType": false,
+      "_OverridePorterNoRideDamageType": "NONE",
+      "_IsParryFix": false,
+      "_IsParryStockOnly": false,
+      "_IsParryBreak": false,
+      "_IsTechGuardBreak": false,
+      "_IsBlockEnable": false,
+      "_IsNoWakeUpPl": false,
+      "_IsDropDamage": false,
+      "_IsAffectScarVital": false,
+      "_IsTearScarForce": false,
+      "_IsCoercionEnemyDamage": false,
+      "_IsKillable": false,
+      "_IsUseCondValueEm": false,
+      "_CondValueEm": 0.0,
+      "_IsForceCondEm": false,
+      "_IsUseStunDamageEm": false,
+      "_StunDamageEm": 0.0,
+      "_IsForceStunEm": false,
+      "_EmRateAttack": 0.0,
+      "_LaserContinueDamageRate": 1.0,
+      "_FriendHitType": "NONE",
+      "_EnemyDamageType": "AUTO",
+      "_IsEnergyAttack": false,
+      "_IsExFieldContsCancel": false,
+      "_MaxHealthDownValue": 0,
+      "_ForceKillType": "NONE",
+      "_IsTarDirtyAttack": false,
+      "_IsLastResortSuccessFinish": false,
+      "_IsFrozenAttack": false,
+      "_IceWallCrackTime": 0.0,
+      "_IsForceExplosionLimeStone": false,
+      "_IsExplodeEnergyCrystal": false,
+      "_IsForciblyExplosionEnergyCrystal": false,
+      "_ExplosionAttr": "NONE",
+      "_IsParryOnly": false,
+      "_BlockDir": "NONE",
+      "_IsParryDamageAngleOwnerCenter": false,
+      "_ParryLimitDistance": 0.0,
+      "_EarAttackParamPresetGuid_S": "00000000-0000-0000-0000-000000000000",
+      "_EarAttackParamPresetGuid_L": "00000000-0000-0000-0000-000000000000",
+      "_HitEffectTypeFixed": "NONE",
+      "_DisableHitEffect": {
+        "_Value": [],
+        "_MaxElement": 32
+      },
+      "_HitEffectAngleZ": 0.0,
+      "_HitEffectAngleX": 0.0
+    },
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 5
+    },
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 6,
+      "_DamageTypeFixed": "SMASH",
+      "_DamageTypeCustom": 1996289920,
+      "_DamageAngleFixed": "FRONT",
+      "_DamageAngleOffsetDeg": 0.0,
+      "_IsApplyMirrorDamageAngleOffsetDeg": false,
+      "_Attack": 75.0,
+      "_FixAttack": 0.0,
+      "_GuardType": "NORMAL",
+      "_VersusGuardPower": 60.0,
+      "_StageDamageTypeFixed": "AUTO",
+      "_StageDamageExIDFixed": "NONE",
+      "_AttackAttrFixed": "NONE",
+      "_AttrValue": 0.0,
+      "_AttackCond": 1220034176,
+      "_IsForceCond": false,
+      "_CondValue": 0.0,
+      "_IsUseCondDefaultSec": true,
+      "_CondCustomSec": 0.0,
+      "_StunDamage": 50.0,
+      "_FlagBit": "NONE",
+      "_MultiHitTimer": 0.0,
+      "_HealValue": 0.0,
+      "_PriorityFixed": "PRIO_8",
+      "_PriorityTypeFixed": "ATTACK_FIRST",
+      "_DisableContactPointAdjust": false,
+      "_IsContactPointAdjustIgnoreDamageAngle": false,
+      "_PorterDodgeFixed": "AUTO",
+      "_ForceBreakLimeStoneType": "NONE",
+      "_DamageLevel": 0,
+      "_ExtraGuardDamageAngles": [],
+      "_ToEmDamageRate": 1.0,
+      "_IsEnableMRRate": false,
+      "_ToEmDamageRateMR": 1.0,
+      "_BadConditionPresetGuid": "00000000-0000-0000-0000-000000000000",
+      "_FrenzyOutbreakPoint": 0.0,
+      "_AttackFilterType": "DEFAULT",
+      "_IsOverridePorterNoRideDamageType": false,
+      "_OverridePorterNoRideDamageType": "NONE",
+      "_IsParryFix": false,
+      "_IsParryStockOnly": false,
+      "_IsParryBreak": false,
+      "_IsTechGuardBreak": false,
+      "_IsBlockEnable": false,
+      "_IsNoWakeUpPl": false,
+      "_IsDropDamage": false,
+      "_IsAffectScarVital": false,
+      "_IsTearScarForce": false,
+      "_IsCoercionEnemyDamage": false,
+      "_IsKillable": false,
+      "_IsUseCondValueEm": false,
+      "_CondValueEm": 0.0,
+      "_IsForceCondEm": false,
+      "_IsUseStunDamageEm": false,
+      "_StunDamageEm": 0.0,
+      "_IsForceStunEm": false,
+      "_EmRateAttack": 0.0,
+      "_LaserContinueDamageRate": 1.0,
+      "_FriendHitType": "NONE",
+      "_EnemyDamageType": "AUTO",
+      "_IsEnergyAttack": false,
+      "_IsExFieldContsCancel": false,
+      "_MaxHealthDownValue": 0,
+      "_ForceKillType": "NONE",
+      "_IsTarDirtyAttack": false,
+      "_IsLastResortSuccessFinish": false,
+      "_IsFrozenAttack": false,
+      "_IceWallCrackTime": 0.0,
+      "_IsForceExplosionLimeStone": false,
+      "_IsExplodeEnergyCrystal": false,
+      "_IsForciblyExplosionEnergyCrystal": false,
+      "_ExplosionAttr": "NONE",
+      "_IsParryOnly": false,
+      "_BlockDir": "NONE",
+      "_IsParryDamageAngleOwnerCenter": false,
+      "_ParryLimitDistance": 0.0,
+      "_EarAttackParamPresetGuid_S": "00000000-0000-0000-0000-000000000000",
+      "_EarAttackParamPresetGuid_L": "00000000-0000-0000-0000-000000000000",
+      "_HitEffectTypeFixed": "NONE",
+      "_DisableHitEffect": {
+        "_Value": [],
+        "_MaxElement": 32
+      },
+      "_HitEffectAngleZ": 0.0,
+      "_HitEffectAngleX": 0.0
+    },
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 6
+    }
+  ]
+}

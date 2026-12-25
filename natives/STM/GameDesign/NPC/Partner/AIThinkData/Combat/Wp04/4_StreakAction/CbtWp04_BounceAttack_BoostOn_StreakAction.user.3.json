@@ -1,0 +1,84 @@
+{
+  "resource_names": [],
+  "children": [],
+  "rsz": [
+    {
+      "_TerminateType": "ACTION_EXECUTED",
+      "_ActionEffectParam": {
+        "_Param": {}
+      },
+      "_LStickEffectParam": {
+        "_Param": {}
+      },
+      "_AimEffectParam": {
+        "_Param": {
+          "_StartType": "NONE",
+          "_EndType": "NONE",
+          "_CanAimWpOff": false,
+          "_UseParabora": "NONE",
+          "_NoUseFlickAim": false,
+          "_TraceAimType": "DEFAULT",
+          "_StartActionSelector": {
+            "_Category": 773579456,
+            "_Action": 0
+          },
+          "_EndActionSelector": {
+            "_Category": 773579456,
+            "_Action": 0
+          },
+          "_IsOverwritePartsType": false,
+          "_OverwritePartsType": "DOWN_PARTS"
+        }
+      },
+      "_EvaluatorParams": [
+        {
+          "_Param": {},
+          "_Inverse": false
+        },
+        {
+          "_Param": {
+            "_AttackShape": [
+              0.0,
+              1.1,
+              0.0,
+              2.0
+            ]
+          },
+          "_Inverse": false
+        },
+        {
+          "_Param": {},
+          "_Inverse": false
+        },
+        {
+          "_Param": {
+            "_ActionSelector": {
+              "_Category": -1974898176,
+              "_Action": 40
+            }
+          },
+          "_Inverse": true
+        },
+        {
+          "_Param": {
+            "_ActionSelector": {
+              "_Category": -1974898176,
+              "_Action": 45
+            }
+          },
+          "_Inverse": true
+        },
+        {
+          "_Param": {
+            "_WhereNeedAvoid": false,
+            "_IgnoreDisabling": true,
+            "_IgnoreEffect": false,
+            "_CheckCanParry": false,
+            "_ReactType_Fixed": "COMMON_DODGE"
+          },
+          "_Inverse": true
+        }
+      ]
+    }
+  ]
+}

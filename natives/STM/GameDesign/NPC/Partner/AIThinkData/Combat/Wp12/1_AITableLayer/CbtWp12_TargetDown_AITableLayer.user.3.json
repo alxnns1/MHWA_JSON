@@ -1,0 +1,88 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 1778747021,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Combat/Wp12/2_AITableAction/CbtWp12_TargetDown_BoostAction_AITableAction.user"
+    },
+    {
+      "hash": 1778747021,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Combat/Wp12/2_AITableAction/CbtWp12_TargetDownENGR_AITableAction.user"
+    },
+    {
+      "hash": 1778747021,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Combat/Wp12/2_AITableAction/CbtWp12_TargetDownEN_AITableAction.user"
+    },
+    {
+      "hash": 1778747021,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Combat/Wp12/2_AITableAction/CbtWp12_TargetDown_AITableAction.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_ConditionParams": [
+        {
+          "_Param": {},
+          "_Inverse": false,
+          "_IsContinue": false
+        },
+        {
+          "_Param": {
+            "_CompareType": "GREATER_OR_EQUAL",
+            "_DownTime": 0.0
+          },
+          "_Inverse": false,
+          "_IsContinue": false
+        },
+        {
+          "_Param": {
+            "_IgnoreBreakableGimmick": true,
+            "_RayCastForTargetparts": false
+          },
+          "_Inverse": false,
+          "_IsContinue": false
+        }
+      ],
+      "_TableHolder": {
+        "_Setting": {
+          "_LayerType": "FROM_TOP",
+          "_DisableInterrupt": false
+        },
+        "_TableList": [
+          {
+            "_InstanceGuid": "62ddc95e-c9a7-4238-89a2-6bd92db538eb",
+            "_TableData": {
+              "index": 8,
+              "type": "app.user_data.NpcAITableActionData",
+              "path": "GameDesign/NPC/Partner/AIThinkData/Combat/Wp12/2_AITableAction/CbtWp12_TargetDown_BoostAction_AITableAction.user"
+            }
+          },
+          {
+            "_InstanceGuid": "b8601218-6ba4-4395-ad51-88b28ab4aa04",
+            "_TableData": {
+              "index": 10,
+              "type": "app.user_data.NpcAITableActionData",
+              "path": "GameDesign/NPC/Partner/AIThinkData/Combat/Wp12/2_AITableAction/CbtWp12_TargetDownENGR_AITableAction.user"
+            }
+          },
+          {
+            "_InstanceGuid": "ee55faf5-0cf5-4c5a-b381-b38ad31190cd",
+            "_TableData": {
+              "index": 12,
+              "type": "app.user_data.NpcAITableActionData",
+              "path": "GameDesign/NPC/Partner/AIThinkData/Combat/Wp12/2_AITableAction/CbtWp12_TargetDownEN_AITableAction.user"
+            }
+          },
+          {
+            "_InstanceGuid": "5b7bef86-9775-482f-9e4f-3e42390aea7f",
+            "_TableData": {
+              "index": 14,
+              "type": "app.user_data.NpcAITableActionData",
+              "path": "GameDesign/NPC/Partner/AIThinkData/Combat/Wp12/2_AITableAction/CbtWp12_TargetDown_AITableAction.user"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

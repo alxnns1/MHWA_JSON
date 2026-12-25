@@ -1,0 +1,82 @@
+{
+  "resource_names": [],
+  "children": [],
+  "rsz": [
+    {
+      "_LotteryTable": {
+        "_IsConfigureEachEnvironment": false,
+        "_IsConfigureEachTimeZone": true,
+        "_LotteryTables": [
+          {
+            "_EnvironmentType": "INVALID",
+            "_TimeZoneType": "MIDNIGHT",
+            "_Infos": [
+              {
+                "_Probability": 40,
+                "_PopNum": 3
+              },
+              {
+                "_Probability": 40,
+                "_PopNum": 4
+              },
+              {
+                "_Probability": 20,
+                "_PopNum": 5
+              }
+            ],
+            "STRUCT__OtherTableReferenceFixedId__HasValue": false,
+            "STRUCT__OtherTableReferenceFixedId__Value": 0
+          },
+          {
+            "_EnvironmentType": "INVALID",
+            "_TimeZoneType": "DAWN",
+            "_Infos": [
+              {
+                "_Probability": 40,
+                "_PopNum": 5
+              },
+              {
+                "_Probability": 40,
+                "_PopNum": 7
+              },
+              {
+                "_Probability": 20,
+                "_PopNum": 9
+              }
+            ],
+            "STRUCT__OtherTableReferenceFixedId__HasValue": false,
+            "STRUCT__OtherTableReferenceFixedId__Value": 0
+          },
+          {
+            "_EnvironmentType": "INVALID",
+            "_TimeZoneType": "MORNING",
+            "_Infos": [],
+            "STRUCT__OtherTableReferenceFixedId__HasValue": true,
+            "STRUCT__OtherTableReferenceFixedId__Value": 1
+          },
+          {
+            "_EnvironmentType": "INVALID",
+            "_TimeZoneType": "DAYTIME",
+            "_Infos": [],
+            "STRUCT__OtherTableReferenceFixedId__HasValue": true,
+            "STRUCT__OtherTableReferenceFixedId__Value": 1
+          },
+          {
+            "_EnvironmentType": "INVALID",
+            "_TimeZoneType": "EVENING",
+            "_Infos": [],
+            "STRUCT__OtherTableReferenceFixedId__HasValue": true,
+            "STRUCT__OtherTableReferenceFixedId__Value": 2
+          },
+          {
+            "_EnvironmentType": "INVALID",
+            "_TimeZoneType": "NIGHT",
+            "_Infos": [],
+            "STRUCT__OtherTableReferenceFixedId__HasValue": true,
+            "STRUCT__OtherTableReferenceFixedId__Value": 1
+          }
+        ]
+      }
+    }
+  ]
+}

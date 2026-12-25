@@ -1,0 +1,101 @@
+{
+  "resource_names": [],
+  "children": [],
+  "rsz": [
+    {
+      "_DefaultParam": {
+        "_CoolTime": {
+          "_Complete": {
+            "start": 10.0,
+            "end": 0.0
+          },
+          "_Cancel": {
+            "start": 10.0,
+            "end": 0.0
+          },
+          "_Group": {
+            "start": 10.0,
+            "end": 0.0
+          }
+        },
+        "_StartConditionParams": [
+          {
+            "_Param": {},
+            "_Inverse": false
+          }
+        ],
+        "_EndConditionParams": [],
+        "_ContinueConditionParams": []
+      },
+      "_OverwriteKindParams": [
+        {
+          "_Param": {
+            "_CoolTime": {
+              "_Complete": {
+                "start": 360.0,
+                "end": 120.0
+              },
+              "_Cancel": {
+                "start": 5.0,
+                "end": 5.0
+              },
+              "_Group": {
+                "start": 480.0,
+                "end": 60.0
+              }
+            },
+            "_StartConditionParams": [
+              {
+                "_Param": {
+                  "_ItemID": "ITEM_0153"
+                },
+                "_Inverse": false
+              },
+              {
+                "_Param": {
+                  "_QuestFlow": "QUEST_PLAYING"
+                },
+                "_Inverse": false
+              },
+              {
+                "_Param": {
+                  "_Range": {
+                    "start": 0.0,
+                    "end": 35.0
+                  }
+                },
+                "_Inverse": false
+              },
+              {
+                "_Param": {
+                  "_Range": {
+                    "start": 0.0,
+                    "end": 55.0
+                  }
+                },
+                "_Inverse": false
+              },
+              {
+                "_Param": {
+                  "_CheckHate": true
+                },
+                "_Inverse": true
+              }
+            ],
+            "_EndConditionParams": [
+              {
+                "_Param": {
+                  "_ItemID": "ITEM_0153"
+                },
+                "_Inverse": false
+              }
+            ],
+            "_ContinueConditionParams": []
+          },
+          "_KindType": "HEAL_ITEM",
+          "_KindLv": "LV2"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 1778747021,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Support/_Common/2_AITableAction/SptCmn_HideWait_AITableAction.user"
+    },
+    {
+      "hash": 1778747021,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Support/_Common/2_AITableAction/SptCmn_HideGimmickApproach_AITableAction.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_ConditionParams": [
+        {
+          "_Param": {
+            "_IsMasterPlayerOnly": true,
+            "_IsOnlyPerfectStealth": false,
+            "_IsOnlySimpleStealth": true
+          },
+          "_Inverse": false,
+          "_IsContinue": true
+        }
+      ],
+      "_TableHolder": {
+        "_Setting": {
+          "_LayerType": "FROM_TOP",
+          "_DisableInterrupt": false
+        },
+        "_TableList": [
+          {
+            "_InstanceGuid": "636a922d-ff39-4f27-b4b8-7bd01d22689f",
+            "_TableData": {
+              "index": 4,
+              "type": "app.user_data.NpcAITableActionData",
+              "path": "GameDesign/NPC/Partner/AIThinkData/Support/_Common/2_AITableAction/SptCmn_HideWait_AITableAction.user"
+            }
+          },
+          {
+            "_InstanceGuid": "b2d8cee7-c161-496a-a81b-26d2b2476523",
+            "_TableData": {
+              "index": 6,
+              "type": "app.user_data.NpcAITableActionData",
+              "path": "GameDesign/NPC/Partner/AIThinkData/Support/_Common/2_AITableAction/SptCmn_HideGimmickApproach_AITableAction.user"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

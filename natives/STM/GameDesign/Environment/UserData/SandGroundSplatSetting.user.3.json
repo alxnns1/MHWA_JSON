@@ -1,0 +1,44 @@
+{
+  "resource_names": [
+    "systems/rendering/NullWhite.tex",
+    "systems/develop/PaintBrush/landformDefaultPaintBrush.tex"
+  ],
+  "children": [
+    {
+      "hash": 710956696,
+      "name": "System/Ground/SplaAreaSetting_st101.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_AllSplatTexture": "systems/rendering/NullWhite.tex",
+      "_GroundSplatBaseSetting": {
+        "_SplatTexture": "systems/develop/PaintBrush/landformDefaultPaintBrush.tex",
+        "_GradiateCurve": [
+          {
+            "time": 0.0,
+            "val": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "time": 1.0,
+            "val": [
+              0.007812503,
+              2.3788e-41,
+              2.3788e-41
+            ]
+          }
+        ],
+        "_SplatAreaSetting": {
+          "index": 2,
+          "type": "app.user_data.SplatAreaSetting",
+          "path": "System/Ground/SplaAreaSetting_st101.user"
+        },
+        "_DefaultWeight": 0.8
+      }
+    }
+  ]
+}

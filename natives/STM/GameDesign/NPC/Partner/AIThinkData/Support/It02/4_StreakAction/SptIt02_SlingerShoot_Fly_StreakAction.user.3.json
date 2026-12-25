@@ -1,0 +1,64 @@
+{
+  "resource_names": [],
+  "children": [],
+  "rsz": [
+    {
+      "_TerminateType": "ACTION_EXECUTED",
+      "_ActionEffectParam": {
+        "_Param": {
+          "_NoCheckRange": true,
+          "_CanShotRange": {
+            "start": 3.0,
+            "end": 17.0
+          },
+          "_HightRange": {
+            "start": 1.0,
+            "end": 29.0
+          }
+        }
+      },
+      "_LStickEffectParam": {
+        "_Param": {}
+      },
+      "_AimEffectParam": {
+        "_Param": {
+          "_StartType": "NONE",
+          "_EndType": "SLINGER_SHOT",
+          "_CanAimWpOff": true,
+          "_UseParabora": "NONE",
+          "_NoUseFlickAim": false,
+          "_TraceAimType": "DEFAULT",
+          "_StartActionSelector": {
+            "_Category": 773579456,
+            "_Action": 0
+          },
+          "_EndActionSelector": {
+            "_Category": 773579456,
+            "_Action": 0
+          },
+          "_TargetJoint": "HEAD",
+          "_Offset": [
+            0.0,
+            -5.0,
+            12.0,
+            0.0
+          ]
+        }
+      },
+      "_EvaluatorParams": [
+        {
+          "_Param": {},
+          "_Inverse": false
+        },
+        {
+          "_Param": {},
+          "_Inverse": true
+        },
+        {
+          "_Param": {},
+          "_Inverse": false
+        }
+      ]
+    }
+  ]
+}

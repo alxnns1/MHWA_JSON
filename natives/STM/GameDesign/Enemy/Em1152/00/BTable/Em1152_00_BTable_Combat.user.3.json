@@ -1,0 +1,839 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 4621999,
+      "name": "GameDesign/Enemy/Em1152/00/BTable/Em1152_00_BTable_CommonAttack.user"
+    },
+    {
+      "hash": 4621999,
+      "name": "GameDesign/Enemy/Em1152/00/BTable/Em1152_00_BTable_AttackStay.user"
+    },
+    {
+      "hash": 3338310676,
+      "name": "GameDesign/Enemy/Em1152/00/BTable/Em1152_00_BTableOrderBank.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_Tables": {
+        "_DataArray": []
+      },
+      "_ImportBTableList": [
+        {
+          "index": 2,
+          "type": "ace.btable.user_data.BTable",
+          "path": "GameDesign/Enemy/Em1152/00/BTable/Em1152_00_BTable_CommonAttack.user"
+        },
+        {
+          "index": 3,
+          "type": "ace.btable.user_data.BTable",
+          "path": "GameDesign/Enemy/Em1152/00/BTable/Em1152_00_BTable_AttackStay.user"
+        }
+      ],
+      "_OrderBank": {
+        "index": 4,
+        "type": "ace.btable.user_data.BTableOrderBank",
+        "path": "GameDesign/Enemy/Em1152/00/BTable/Em1152_00_BTableOrderBank.user"
+      },
+      "_ThisGuid": "4b5167cc-ba72-4f4d-ad86-5f813af07476",
+      "_ExportBTableType": "app.Em1152_00_BTable_Combat_Export",
+      "_ExportTableName": "app.Em1152_00_BTable_Combat_Export",
+      "_CommandArgArray": [
+        {
+          "_EditCategory": {
+            "_Value": 5
+          },
+          "StandState": {
+            "_EditState": {
+              "STRUCT__Value_Type": "COMMON",
+              "STRUCT__Value_Value": 0
+            }
+          },
+          "BadConditions": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          },
+          "Status": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          },
+          "Health": {
+            "_EditHealthRate": {
+              "_Value": 100
+            }
+          },
+          "AIState": {
+            "_EditArg": {
+              "_Value": 5
+            }
+          },
+          "HolderType": {
+            "_EditHolderType": {
+              "_Value": 0
+            }
+          },
+          "DangerLevel": {
+            "_EditCheckType": {
+              "_Value": 0
+            }
+          },
+          "NPCJackSituation": {
+            "_EditSituation": {
+              "_Value": 0
+            }
+          },
+          "DownDir": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          },
+          "GroundMaterial": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          },
+          "Stage": {
+            "_CheckStage": {
+              "_Value": 0
+            },
+            "_IsCheckAreaNo": {
+              "_Value": true
+            },
+            "_CheckAreaNo": {
+              "_Value": 0
+            },
+            "_IsExcludeHalfCombatArea": {
+              "_Value": false
+            }
+          },
+          "AIStatePrev": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          }
+        },
+        {
+          "_EditType": {
+            "_Value": 0
+          }
+        },
+        {
+          "_EditType": {
+            "_Value": 1
+          }
+        },
+        {
+          "_EditType": {
+            "_Value": 0
+          }
+        },
+        {
+          "_EditType": {
+            "_Value": 1
+          }
+        },
+        {
+          "_BaseType": {
+            "_Value": 0
+          },
+          "_AngleWidth": {
+            "_Value": 90.0
+          },
+          "_Option": {
+            "_Value": 0
+          },
+          "_Option2": {
+            "_Value": 0
+          }
+        },
+        {
+          "_BaseType": {
+            "_Value": 3
+          },
+          "_AngleWidth": {
+            "_Value": 90.0
+          },
+          "_Option": {
+            "_Value": 0
+          },
+          "_Option2": {
+            "_Value": 0
+          }
+        },
+        {
+          "_EditCategory": {
+            "_Value": 2
+          },
+          "Enemy": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          },
+          "RoleID": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          },
+          "QuestRank": {
+            "_EditArg": {
+              "_Value": 1
+            }
+          },
+          "LegendaryID": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          },
+          "RewardRank": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          }
+        },
+        {
+          "_EditCategory": {
+            "_Value": 2
+          },
+          "Enemy": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          },
+          "RoleID": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          },
+          "QuestRank": {
+            "_EditArg": {
+              "_Value": 2
+            }
+          },
+          "LegendaryID": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          },
+          "RewardRank": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          }
+        },
+        {
+          "_EditCategory": {
+            "_Value": 2
+          },
+          "Enemy": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          },
+          "RoleID": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          },
+          "QuestRank": {
+            "_EditArg": {
+              "_Value": 3
+            }
+          },
+          "LegendaryID": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          },
+          "RewardRank": {
+            "_EditArg": {
+              "_Value": 0
+            }
+          }
+        },
+        {
+          "_Type": {
+            "_Value": 0
+          }
+        },
+        {
+          "_Type": {
+            "_Value": 2
+          }
+        },
+        {
+          "_EditAssetIndex": {
+            "_Value": 0
+          },
+          "_EditActionGuid": {
+            "_Value": "aa2386cd-d37c-47ae-8780-3ea9a71cc882"
+          },
+          "_EditBranchedParamGuid": {
+            "_Value": "00000000-0000-0000-0000-000000000000"
+          }
+        },
+        {
+          "_Distance": {
+            "_Value": 2.5
+          },
+          "_CheckType": {
+            "_Value": 0
+          },
+          "_CheckHeightType": {
+            "_Value": 0
+          },
+          "_AxisType": {
+            "_Value": 0
+          },
+          "_BaseType": {
+            "_Value": 0
+          }
+        },
+        {
+          "_Distance": {
+            "_Value": 5.0
+          },
+          "_CheckType": {
+            "_Value": 0
+          },
+          "_CheckHeightType": {
+            "_Value": 0
+          },
+          "_AxisType": {
+            "_Value": 0
+          },
+          "_BaseType": {
+            "_Value": 0
+          }
+        },
+        {
+          "_Distance": {
+            "_Value": 10.0
+          },
+          "_CheckType": {
+            "_Value": 0
+          },
+          "_CheckHeightType": {
+            "_Value": 0
+          },
+          "_AxisType": {
+            "_Value": 0
+          },
+          "_BaseType": {
+            "_Value": 0
+          }
+        },
+        {
+          "_Distance": {
+            "_Value": 20.0
+          },
+          "_CheckType": {
+            "_Value": 0
+          },
+          "_CheckHeightType": {
+            "_Value": 0
+          },
+          "_AxisType": {
+            "_Value": 0
+          },
+          "_BaseType": {
+            "_Value": 0
+          }
+        },
+        {
+          "_SkipActionTblList": {
+            "_Value": {
+              "_ImportTableIndexList": []
+            }
+          }
+        },
+        {
+          "_SkipActionTblList": {
+            "_Value": {
+              "_ImportTableIndexList": [
+                {
+                  "_EditImportBTableGuid": "2ddeb287-48fd-0b16-0b29-fbf08911444e|70119d1a-5f94-4f9e-9bdd-7130c3510e84"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "_SkipActionTblList": {
+            "_Value": {
+              "_ImportTableIndexList": []
+            }
+          }
+        },
+        {
+          "_SkipActionTblList": {
+            "_Value": {
+              "_ImportTableIndexList": []
+            }
+          }
+        },
+        {
+          "_SkipActionTblList": {
+            "_Value": {
+              "_ImportTableIndexList": [
+                {
+                  "_EditImportBTableGuid": "2ddeb287-48fd-0b16-0b29-fbf08911444e|70119d1a-5f94-4f9e-9bdd-7130c3510e84"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "_SkipActionTblList": {
+            "_Value": {
+              "_ImportTableIndexList": [
+                {
+                  "_EditImportBTableGuid": "2ddeb287-48fd-0b16-0b29-fbf08911444e|9fd690f3-8c33-4879-8ea5-562a0ab2027d"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "_SkipActionTblList": {
+            "_Value": {
+              "_ImportTableIndexList": [
+                {
+                  "_EditImportBTableGuid": "2ddeb287-48fd-0b16-0b29-fbf08911444e|9fd690f3-8c33-4879-8ea5-562a0ab2027d"
+                },
+                {
+                  "_EditImportBTableGuid": "2ddeb287-48fd-0b16-0b29-fbf08911444e|86d79522-158f-4e8e-ad6c-59d8a984ad82"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "_SkipActionTblList": {
+            "_Value": {
+              "_ImportTableIndexList": []
+            }
+          }
+        },
+        {
+          "_SkipActionTblList": {
+            "_Value": {
+              "_ImportTableIndexList": [
+                {
+                  "_EditImportBTableGuid": "2ddeb287-48fd-0b16-0b29-fbf08911444e|86d79522-158f-4e8e-ad6c-59d8a984ad82"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "_SkipActionTblList": {
+            "_Value": {
+              "_ImportTableIndexList": []
+            }
+          }
+        },
+        {
+          "_SkipActionTblList": {
+            "_Value": {
+              "_ImportTableIndexList": []
+            }
+          }
+        },
+        {
+          "_SkipActionTblList": {
+            "_Value": {
+              "_ImportTableIndexList": [
+                {
+                  "_EditImportBTableGuid": "2ddeb287-48fd-0b16-0b29-fbf08911444e|86d79522-158f-4e8e-ad6c-59d8a984ad82"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "_SkipActionTblList": {
+            "_Value": {
+              "_ImportTableIndexList": []
+            }
+          }
+        },
+        {
+          "_Distance": {
+            "_Value": 5.0
+          },
+          "_CheckType": {
+            "_Value": 0
+          },
+          "_CheckHeightType": {
+            "_Value": 0
+          },
+          "_AxisType": {
+            "_Value": 0
+          },
+          "_BaseType": {
+            "_Value": 0
+          }
+        },
+        {
+          "_Distance": {
+            "_Value": 10.0
+          },
+          "_CheckType": {
+            "_Value": 0
+          },
+          "_CheckHeightType": {
+            "_Value": 0
+          },
+          "_AxisType": {
+            "_Value": 0
+          },
+          "_BaseType": {
+            "_Value": 0
+          }
+        },
+        {
+          "_Distance": {
+            "_Value": 20.0
+          },
+          "_CheckType": {
+            "_Value": 0
+          },
+          "_CheckHeightType": {
+            "_Value": 0
+          },
+          "_AxisType": {
+            "_Value": 0
+          },
+          "_BaseType": {
+            "_Value": 0
+          }
+        },
+        {
+          "_Distance": {
+            "_Value": 40.0
+          },
+          "_CheckType": {
+            "_Value": 0
+          },
+          "_CheckHeightType": {
+            "_Value": 0
+          },
+          "_AxisType": {
+            "_Value": 0
+          },
+          "_BaseType": {
+            "_Value": 0
+          }
+        },
+        {
+          "_SkipActionTblList": {
+            "_Value": {
+              "_ImportTableIndexList": []
+            }
+          }
+        },
+        {
+          "_SkipActionTblList": {
+            "_Value": {
+              "_ImportTableIndexList": [
+                {
+                  "_EditImportBTableGuid": "2ddeb287-48fd-0b16-0b29-fbf08911444e|70119d1a-5f94-4f9e-9bdd-7130c3510e84"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "_SkipActionTblList": {
+            "_Value": {
+              "_ImportTableIndexList": []
+            }
+          }
+        },
+        {
+          "_SkipActionTblList": {
+            "_Value": {
+              "_ImportTableIndexList": []
+            }
+          }
+        },
+        {
+          "_SkipActionTblList": {
+            "_Value": {
+              "_ImportTableIndexList": [
+                {
+                  "_EditImportBTableGuid": "2ddeb287-48fd-0b16-0b29-fbf08911444e|70119d1a-5f94-4f9e-9bdd-7130c3510e84"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "_SkipActionTblList": {
+            "_Value": {
+              "_ImportTableIndexList": [
+                {
+                  "_EditImportBTableGuid": "2ddeb287-48fd-0b16-0b29-fbf08911444e|9fd690f3-8c33-4879-8ea5-562a0ab2027d"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "_SkipActionTblList": {
+            "_Value": {
+              "_ImportTableIndexList": [
+                {
+                  "_EditImportBTableGuid": "2ddeb287-48fd-0b16-0b29-fbf08911444e|9fd690f3-8c33-4879-8ea5-562a0ab2027d"
+                },
+                {
+                  "_EditImportBTableGuid": "2ddeb287-48fd-0b16-0b29-fbf08911444e|86d79522-158f-4e8e-ad6c-59d8a984ad82"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "_SkipActionTblList": {
+            "_Value": {
+              "_ImportTableIndexList": []
+            }
+          }
+        },
+        {
+          "_SkipActionTblList": {
+            "_Value": {
+              "_ImportTableIndexList": [
+                {
+                  "_EditImportBTableGuid": "2ddeb287-48fd-0b16-0b29-fbf08911444e|86d79522-158f-4e8e-ad6c-59d8a984ad82"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "_SkipActionTblList": {
+            "_Value": {
+              "_ImportTableIndexList": []
+            }
+          }
+        },
+        {
+          "_SkipActionTblList": {
+            "_Value": {
+              "_ImportTableIndexList": []
+            }
+          }
+        },
+        {
+          "_SkipActionTblList": {
+            "_Value": {
+              "_ImportTableIndexList": [
+                {
+                  "_EditImportBTableGuid": "2ddeb287-48fd-0b16-0b29-fbf08911444e|86d79522-158f-4e8e-ad6c-59d8a984ad82"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "_SkipActionTblList": {
+            "_Value": {
+              "_ImportTableIndexList": []
+            }
+          }
+        },
+        {
+          "_Distance": {
+            "_Value": 1.75
+          },
+          "_CheckType": {
+            "_Value": 0
+          },
+          "_CheckHeightType": {
+            "_Value": 0
+          },
+          "_AxisType": {
+            "_Value": 0
+          },
+          "_BaseType": {
+            "_Value": 0
+          }
+        },
+        {
+          "_Distance": {
+            "_Value": 3.5
+          },
+          "_CheckType": {
+            "_Value": 0
+          },
+          "_CheckHeightType": {
+            "_Value": 0
+          },
+          "_AxisType": {
+            "_Value": 0
+          },
+          "_BaseType": {
+            "_Value": 0
+          }
+        },
+        {
+          "_Distance": {
+            "_Value": 7.0
+          },
+          "_CheckType": {
+            "_Value": 0
+          },
+          "_CheckHeightType": {
+            "_Value": 0
+          },
+          "_AxisType": {
+            "_Value": 0
+          },
+          "_BaseType": {
+            "_Value": 0
+          }
+        },
+        {
+          "_Distance": {
+            "_Value": 14.0
+          },
+          "_CheckType": {
+            "_Value": 0
+          },
+          "_CheckHeightType": {
+            "_Value": 0
+          },
+          "_AxisType": {
+            "_Value": 0
+          },
+          "_BaseType": {
+            "_Value": 0
+          }
+        },
+        {
+          "_SkipActionTblList": {
+            "_Value": {
+              "_ImportTableIndexList": []
+            }
+          }
+        },
+        {
+          "_SkipActionTblList": {
+            "_Value": {
+              "_ImportTableIndexList": [
+                {
+                  "_EditImportBTableGuid": "2ddeb287-48fd-0b16-0b29-fbf08911444e|70119d1a-5f94-4f9e-9bdd-7130c3510e84"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "_SkipActionTblList": {
+            "_Value": {
+              "_ImportTableIndexList": []
+            }
+          }
+        },
+        {
+          "_SkipActionTblList": {
+            "_Value": {
+              "_ImportTableIndexList": []
+            }
+          }
+        },
+        {
+          "_SkipActionTblList": {
+            "_Value": {
+              "_ImportTableIndexList": [
+                {
+                  "_EditImportBTableGuid": "2ddeb287-48fd-0b16-0b29-fbf08911444e|70119d1a-5f94-4f9e-9bdd-7130c3510e84"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "_SkipActionTblList": {
+            "_Value": {
+              "_ImportTableIndexList": [
+                {
+                  "_EditImportBTableGuid": "2ddeb287-48fd-0b16-0b29-fbf08911444e|9fd690f3-8c33-4879-8ea5-562a0ab2027d"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "_SkipActionTblList": {
+            "_Value": {
+              "_ImportTableIndexList": [
+                {
+                  "_EditImportBTableGuid": "2ddeb287-48fd-0b16-0b29-fbf08911444e|9fd690f3-8c33-4879-8ea5-562a0ab2027d"
+                },
+                {
+                  "_EditImportBTableGuid": "2ddeb287-48fd-0b16-0b29-fbf08911444e|86d79522-158f-4e8e-ad6c-59d8a984ad82"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "_SkipActionTblList": {
+            "_Value": {
+              "_ImportTableIndexList": []
+            }
+          }
+        },
+        {
+          "_SkipActionTblList": {
+            "_Value": {
+              "_ImportTableIndexList": [
+                {
+                  "_EditImportBTableGuid": "2ddeb287-48fd-0b16-0b29-fbf08911444e|86d79522-158f-4e8e-ad6c-59d8a984ad82"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "_SkipActionTblList": {
+            "_Value": {
+              "_ImportTableIndexList": []
+            }
+          }
+        },
+        {
+          "_SkipActionTblList": {
+            "_Value": {
+              "_ImportTableIndexList": []
+            }
+          }
+        },
+        {
+          "_SkipActionTblList": {
+            "_Value": {
+              "_ImportTableIndexList": [
+                {
+                  "_EditImportBTableGuid": "2ddeb287-48fd-0b16-0b29-fbf08911444e|86d79522-158f-4e8e-ad6c-59d8a984ad82"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "_SkipActionTblList": {
+            "_Value": {
+              "_ImportTableIndexList": []
+            }
+          }
+        }
+      ],
+      "_UseExportArgData": true
+    }
+  ]
+}

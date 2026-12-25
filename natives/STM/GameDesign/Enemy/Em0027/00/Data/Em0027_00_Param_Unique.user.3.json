@@ -1,0 +1,62 @@
+{
+  "resource_names": [],
+  "children": [],
+  "rsz": [
+    {
+      "_GenusInfo": {},
+      "_SpeciesInfo": {
+        "InitialFlameModeProbability": 0.5,
+        "InitialBarrierLevel": 1,
+        "AngryBarrierLevel": 2,
+        "_BarrierModeMeats": {
+          "Meats": [
+            {
+              "Mode": "FLAME",
+              "Meats": [
+                "NORMAL",
+                "CUSTOM1",
+                "CUSTOM1"
+              ]
+            },
+            {
+              "Mode": "BLAST",
+              "Meats": [
+                "NORMAL",
+                "CUSTOM2",
+                "CUSTOM2"
+              ]
+            }
+          ]
+        },
+        "_BarrierMaxValues": {
+          "Values": [
+            50,
+            50,
+            -1
+          ]
+        },
+        "_MultiPartsCarryRate": [
+          {
+            "_DamagedRate": 30,
+            "_ResetRate": 30
+          }
+        ],
+        "_BarrierLevelZeroTimeMax": 10,
+        "_BarrierLevelZeroTimeMaxSuccessed": 45,
+        "_HeadBreakableRate": 30,
+        "_CheckAngryAddRate": 30,
+        "_CheckDpsAddRate": 20,
+        "_BarrierEndAddAngryTimer": 30,
+        "_BarrierEndAddDpsCheckValue": 10.0,
+        "_AngryTimerResetBorderSec": 20.0,
+        "_EatRockOffset": [
+          0.0,
+          0.75,
+          0.0,
+          0.0
+        ],
+        "_EatRockFallSpeed": 0.2
+      }
+    }
+  ]
+}

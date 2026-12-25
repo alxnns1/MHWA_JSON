@@ -1,0 +1,152 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 2804663564,
+      "name": "GameDesign/Enemy/Prop/0001_00/EmProp0001_00_ActionID.user"
+    },
+    {
+      "hash": 171102536,
+      "name": "GameDesign/Enemy/Prop/0001_00/EmProp0001_00_ActionParam.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_Info": {
+        "DecoParam": {
+          "RoutinePackList": [
+            {
+              "Comment": "通常",
+              "ActionLotteryTiming": {
+                "LeastPointNum": 2,
+                "Prob": 0.0
+              },
+              "_ActionPackList": {
+                "_ParamList": [
+                  {
+                    "EnumValue": "RUIN",
+                    "Enable": true,
+                    "ActionList": [
+                      {
+                        "ActionName": "地上キョロキョロ",
+                        "ActionGuid": "b5e8d28f-b7d0-4b2a-9aae-027396012c5b",
+                        "Prob": 40
+                      },
+                      {
+                        "ActionName": "毛繕い",
+                        "ActionGuid": "6b413190-9706-4112-860d-dfa66f507e0f",
+                        "Prob": 40
+                      },
+                      {
+                        "ActionName": "地上待機",
+                        "ActionGuid": "af193946-dcd9-4acd-9843-3570eb4c1688",
+                        "Prob": 20
+                      }
+                    ]
+                  },
+                  {
+                    "EnumValue": "ABNORMAL",
+                    "Enable": false,
+                    "ActionList": []
+                  },
+                  {
+                    "EnumValue": "FERTILITY",
+                    "Enable": true,
+                    "ActionList": [
+                      {
+                        "ActionName": "地上キョロキョロ",
+                        "ActionGuid": "b5e8d28f-b7d0-4b2a-9aae-027396012c5b",
+                        "Prob": 40
+                      },
+                      {
+                        "ActionName": "毛繕い",
+                        "ActionGuid": "6b413190-9706-4112-860d-dfa66f507e0f",
+                        "Prob": 50
+                      },
+                      {
+                        "ActionName": "地上待機",
+                        "ActionGuid": "af193946-dcd9-4acd-9843-3570eb4c1688",
+                        "Prob": 10
+                      }
+                    ]
+                  }
+                ]
+              }
+            },
+            {
+              "Comment": "通常_豊穣期",
+              "ActionLotteryTiming": {
+                "LeastPointNum": 2,
+                "Prob": 0.0
+              },
+              "_ActionPackList": {
+                "_ParamList": [
+                  {
+                    "EnumValue": "RUIN",
+                    "Enable": false,
+                    "ActionList": [
+                      {
+                        "ActionName": "地上キョロキョロ",
+                        "ActionGuid": "b5e8d28f-b7d0-4b2a-9aae-027396012c5b",
+                        "Prob": 40
+                      },
+                      {
+                        "ActionName": "毛繕い",
+                        "ActionGuid": "6b413190-9706-4112-860d-dfa66f507e0f",
+                        "Prob": 40
+                      },
+                      {
+                        "ActionName": "地上待機",
+                        "ActionGuid": "af193946-dcd9-4acd-9843-3570eb4c1688",
+                        "Prob": 20
+                      }
+                    ]
+                  },
+                  {
+                    "EnumValue": "ABNORMAL",
+                    "Enable": false,
+                    "ActionList": []
+                  },
+                  {
+                    "EnumValue": "FERTILITY",
+                    "Enable": true,
+                    "ActionList": [
+                      {
+                        "ActionName": "地上キョロキョロ",
+                        "ActionGuid": "b5e8d28f-b7d0-4b2a-9aae-027396012c5b",
+                        "Prob": 40
+                      },
+                      {
+                        "ActionName": "毛繕い",
+                        "ActionGuid": "6b413190-9706-4112-860d-dfa66f507e0f",
+                        "Prob": 50
+                      },
+                      {
+                        "ActionName": "地上待機",
+                        "ActionGuid": "af193946-dcd9-4acd-9843-3570eb4c1688",
+                        "Prob": 10
+                      }
+                    ]
+                  }
+                ]
+              }
+            }
+          ],
+          "ActionID": {
+            "_ActionID": {
+              "index": 15,
+              "type": "ace.user_data.ActionID",
+              "path": "GameDesign/Enemy/Prop/0001_00/EmProp0001_00_ActionID.user"
+            },
+            "_ExportGuid": "9ded2142-624e-4d9a-9046-6e649fd47f74"
+          },
+          "ActionParam": {
+            "index": 17,
+            "type": "ace.user_data.ActionParam",
+            "path": "GameDesign/Enemy/Prop/0001_00/EmProp0001_00_ActionParam.user"
+          }
+        }
+      }
+    }
+  ]
+}

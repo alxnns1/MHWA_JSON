@@ -1,0 +1,81 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 4191357875,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Hunting/Ride/4_StreakAction/HntRide_Damage_StreakAction.user"
+    },
+    {
+      "hash": 4191357875,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Hunting/Ride/4_StreakAction/HntRide_EndureShaking_StreakAction.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_ActionDataList": {
+        "_DataArray": [
+          {
+            "_InstanceGuid": "f1c5ceb2-0c7b-4358-b827-7782e7463db8",
+            "_ActionData": {
+              "index": 1,
+              "type": "app.user_data.NpcStreakActionData",
+              "path": "GameDesign/NPC/Partner/AIThinkData/Hunting/Ride/4_StreakAction/HntRide_Damage_StreakAction.user"
+            },
+            "_DerivedAction_Combo": {
+              "_DerivedActionParams": []
+            },
+            "_DerivedAction_Interrupt": {
+              "_DerivedActionParams": []
+            }
+          },
+          {
+            "_InstanceGuid": "8c50b0e8-feb5-4d49-a865-01ccae66e38b",
+            "_ActionData": {
+              "index": 4,
+              "type": "app.user_data.NpcStreakActionData",
+              "path": "GameDesign/NPC/Partner/AIThinkData/Hunting/Ride/4_StreakAction/HntRide_EndureShaking_StreakAction.user"
+            },
+            "_DerivedAction_Combo": {
+              "_DerivedActionParams": []
+            },
+            "_DerivedAction_Interrupt": {
+              "_DerivedActionParams": []
+            }
+          }
+        ]
+      },
+      "_DerivedAction_Activate": {
+        "_DerivedActionParams": [
+          {
+            "_ActionGuid": "8c50b0e8-feb5-4d49-a865-01ccae66e38b",
+            "_RandomWeight": -1
+          },
+          {
+            "_ActionGuid": "f1c5ceb2-0c7b-4358-b827-7782e7463db8",
+            "_RandomWeight": 50
+          }
+        ]
+      },
+      "_DerivedAction_Activate_WpOn": {
+        "_DerivedActionParams": [
+          {
+            "_ActionGuid": "8c50b0e8-feb5-4d49-a865-01ccae66e38b",
+            "_RandomWeight": -1
+          },
+          {
+            "_ActionGuid": "f1c5ceb2-0c7b-4358-b827-7782e7463db8",
+            "_RandomWeight": 50
+          }
+        ]
+      },
+      "_DerivedAction_Activate_Breaked": {
+        "_DerivedActionParams": []
+      },
+      "_DerivedAction_Always": {
+        "_DerivedActionParams": []
+      },
+      "_TargetType": "RIDING_ENEMY",
+      "_TargetPartsType": "ROOT"
+    }
+  ]
+}

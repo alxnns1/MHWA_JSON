@@ -1,0 +1,44 @@
+{
+  "resource_names": [
+    "Motion/Facial/DialogueResource/Basic/Talk_Face_U13015.motbank"
+  ],
+  "children": [
+    {
+      "hash": 4121874154,
+      "name": "Motion/Facial/DialogueResource/Basic/Talk_Face_U13015_meb.user"
+    },
+    {
+      "hash": 3607999196,
+      "name": "Motion/Facial/DialogueResource/Basic/Talk_Face_U13015_mcb.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_OverwriteMainPrefab": {
+        "Standby": true,
+        "Path": ""
+      },
+      "_OverwriteMainPrefabSub": {
+        "Standby": false,
+        "Path": ""
+      },
+      "_ParamPackOverwrite": {},
+      "_MotionBankAssetsList_Facial": [
+        {
+          "_MotionBank": "Motion/Facial/DialogueResource/Basic/Talk_Face_U13015.motbank",
+          "_MotionExtendBank": {
+            "index": 3,
+            "type": "ace.user_data.MotionExtendBank",
+            "path": "Motion/Facial/DialogueResource/Basic/Talk_Face_U13015_meb.user"
+          },
+          "_MotionConnectBank": {
+            "index": 4,
+            "type": "ace.user_data.MotionConnectBank",
+            "path": "Motion/Facial/DialogueResource/Basic/Talk_Face_U13015_mcb.user"
+          },
+          "_Order": 0
+        }
+      ]
+    }
+  ]
+}

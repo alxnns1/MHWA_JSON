@@ -1,0 +1,66 @@
+{
+  "resource_names": [],
+  "children": [],
+  "rsz": [
+    {
+      "_DefaultParam": {
+        "_CoolTime": {
+          "_Complete": {
+            "start": 5.0,
+            "end": 0.0
+          },
+          "_Cancel": {
+            "start": 5.0,
+            "end": 0.0
+          },
+          "_Group": {
+            "start": 0.0,
+            "end": 0.0
+          }
+        },
+        "_StartConditionParams": [
+          {
+            "_Param": {},
+            "_Inverse": true
+          },
+          {
+            "_Param": {},
+            "_Inverse": true
+          },
+          {
+            "_Param": {
+              "_IsEnableBoss": true,
+              "_IsEnableLostParts": true,
+              "_IsEnableCaptureBoss": false,
+              "_IsEnableZako": false,
+              "_IsEnablePopComplete": false,
+              "_IsOnlyQuestTarget": true
+            },
+            "_Inverse": false
+          },
+          {
+            "_Param": {
+              "_Range": {
+                "start": 0.0,
+                "end": 22.0
+              }
+            },
+            "_Inverse": true
+          },
+          {
+            "_Param": {},
+            "_Inverse": true
+          }
+        ],
+        "_EndConditionParams": [
+          {
+            "_Param": {},
+            "_Inverse": false
+          }
+        ],
+        "_ContinueConditionParams": []
+      },
+      "_OverwriteKindParams": []
+    }
+  ]
+}

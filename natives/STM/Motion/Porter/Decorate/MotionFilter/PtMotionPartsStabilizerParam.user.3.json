@@ -1,0 +1,128 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 1959574914,
+      "name": "Motion/Porter/Decorate/MotionFilter/PtPartsReductionPartId.user"
+    },
+    {
+      "hash": 1959574914,
+      "name": "Motion/Porter/Decorate/MotionFilter/PtMotionPartsStabilizerGroupId.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_PartIdDefinition": {
+        "index": 1,
+        "type": "ace.user_data.EnumMaker",
+        "path": "Motion/Porter/Decorate/MotionFilter/PtPartsReductionPartId.user"
+      },
+      "_GroupIdDefinition": {
+        "index": 2,
+        "type": "ace.user_data.EnumMaker",
+        "path": "Motion/Porter/Decorate/MotionFilter/PtMotionPartsStabilizerGroupId.user"
+      },
+      "_Groups": [
+        {
+          "_GroupIdFixed": 118875496,
+          "_DampingParam": {
+            "_Damping": 0.7,
+            "_TimeScale": 1.0
+          },
+          "_Reductions": [
+            {
+              "_PartIdFixed": 1479241216,
+              "_MaxReductionRate": 0.1
+            }
+          ],
+          "_Overwrites": [
+            {
+              "_JointHash": {
+                "_Hash": 2139424314
+              },
+              "_Coord": "WORLD",
+              "_Criteria": "ABSOLUTE",
+              "_Rotation": [
+                0.08715575,
+                0.0,
+                0.0,
+                0.9961947
+              ],
+              "_BlendRate": 0.2
+            },
+            {
+              "_JointHash": {
+                "_Hash": 2890959283
+              },
+              "_Coord": "WORLD",
+              "_Criteria": "ABSOLUTE",
+              "_Rotation": [
+                -0.08715575,
+                0.0,
+                0.0,
+                0.9961947
+              ],
+              "_BlendRate": 0.29
+            },
+            {
+              "_JointHash": {
+                "_Hash": 3156905843
+              },
+              "_Coord": "WORLD",
+              "_Criteria": "ABSOLUTE",
+              "_Rotation": [
+                -0.1045285,
+                0.0,
+                0.0,
+                0.9945219
+              ],
+              "_BlendRate": 0.37
+            },
+            {
+              "_JointHash": {
+                "_Hash": 152489342
+              },
+              "_Coord": "WORLD",
+              "_Criteria": "ABSOLUTE",
+              "_Rotation": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ],
+              "_BlendRate": 0.4
+            },
+            {
+              "_JointHash": {
+                "_Hash": 1936325518
+              },
+              "_Coord": "WORLD",
+              "_Criteria": "ABSOLUTE",
+              "_Rotation": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ],
+              "_BlendRate": 0.39
+            },
+            {
+              "_JointHash": {
+                "_Hash": 2536768673
+              },
+              "_Coord": "WORLD",
+              "_Criteria": "ABSOLUTE",
+              "_Rotation": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ],
+              "_BlendRate": 0.4
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

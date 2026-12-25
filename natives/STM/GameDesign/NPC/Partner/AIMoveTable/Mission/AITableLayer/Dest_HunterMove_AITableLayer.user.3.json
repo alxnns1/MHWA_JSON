@@ -1,0 +1,86 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 2297270106,
+      "name": "GameDesign/NPC/Partner/AIMoveTable/Mission/AITableLayer/Cmn_HunterStop_AITableLayer.user"
+    },
+    {
+      "hash": 2297270106,
+      "name": "GameDesign/NPC/Partner/AIMoveTable/Mission/AITableLayer/Route_HunterWalk_AITableLayer.user"
+    },
+    {
+      "hash": 2297270106,
+      "name": "GameDesign/NPC/Partner/AIMoveTable/Mission/AITableLayer/Route_HunterRun_AITableLayer.user"
+    },
+    {
+      "hash": 2297270106,
+      "name": "GameDesign/NPC/Partner/AIMoveTable/Mission/AITableLayer/Route_HunterDash_AITableLayer.user"
+    },
+    {
+      "hash": 2297270106,
+      "name": "GameDesign/NPC/Partner/AIMoveTable/Mission/AITableLayer/Route_HunterTop_AITableLayer.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_ConditionParams": [
+        {
+          "_Param": {
+            "_Kind": "HUNTER"
+          },
+          "_Inverse": false,
+          "_IsContinue": false
+        }
+      ],
+      "_TableHolder": {
+        "_Setting": {
+          "_LayerType": "FROM_TOP",
+          "_DisableInterrupt": false
+        },
+        "_TableList": [
+          {
+            "_InstanceGuid": "657fcfa0-defa-47e1-94c3-e93f51c77d9b",
+            "_TableData": {
+              "index": 4,
+              "type": "app.user_data.NpcAITableLayerData",
+              "path": "GameDesign/NPC/Partner/AIMoveTable/Mission/AITableLayer/Cmn_HunterStop_AITableLayer.user"
+            }
+          },
+          {
+            "_InstanceGuid": "ed08f47c-0bd3-4aaf-9500-bd8f9f236784",
+            "_TableData": {
+              "index": 6,
+              "type": "app.user_data.NpcAITableLayerData",
+              "path": "GameDesign/NPC/Partner/AIMoveTable/Mission/AITableLayer/Route_HunterWalk_AITableLayer.user"
+            }
+          },
+          {
+            "_InstanceGuid": "0c87f9e5-916c-4f98-bc6f-5f7022ac203d",
+            "_TableData": {
+              "index": 8,
+              "type": "app.user_data.NpcAITableLayerData",
+              "path": "GameDesign/NPC/Partner/AIMoveTable/Mission/AITableLayer/Route_HunterRun_AITableLayer.user"
+            }
+          },
+          {
+            "_InstanceGuid": "31a8ead1-3ded-43ac-b770-a53b021c74ea",
+            "_TableData": {
+              "index": 10,
+              "type": "app.user_data.NpcAITableLayerData",
+              "path": "GameDesign/NPC/Partner/AIMoveTable/Mission/AITableLayer/Route_HunterDash_AITableLayer.user"
+            }
+          },
+          {
+            "_InstanceGuid": "2e8a46cd-a1cc-4376-9fa3-5e5f03da1240",
+            "_TableData": {
+              "index": 12,
+              "type": "app.user_data.NpcAITableLayerData",
+              "path": "GameDesign/NPC/Partner/AIMoveTable/Mission/AITableLayer/Route_HunterTop_AITableLayer.user"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

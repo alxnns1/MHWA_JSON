@@ -1,0 +1,1034 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 3268622125,
+      "name": "GameDesign/Enemy/Em0152/00/Data/Em0152_00_MeshConstraintData.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_CategoryDataArray": [
+        {
+          "_FixedID": "Ride",
+          "_ConstraintLimit": -1,
+          "_ConstraintInfoArray": [
+            {
+              "_InstanceGuid": "ba87c728-4cf4-467f-812d-06c98d1cea17",
+              "_ConstraintType": "JOINT",
+              "_MeshConstraintIndex": 0,
+              "_SkeletonHash": 2431391139,
+              "_TagBitsValue": 0,
+              "_ExtendData": {
+                "_OffsetPosition": [
+                  0.0,
+                  0.5,
+                  0.0,
+                  0.0
+                ],
+                "_OffsetRotation": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  1.0
+                ],
+                "_MeshOffsetPosition": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "_LinkPartsGuid": {
+                  "Value": "c9fc0c9d-455f-473d-8ee1-8dcedd7e0378"
+                },
+                "_ConnectPartsGuidList": [
+                  {
+                    "Value": "fc98d61a-c77d-4988-b309-bbd885069098"
+                  },
+                  {
+                    "Value": "770017bc-0ea4-431a-b85c-7f848c8ab279"
+                  }
+                ],
+                "_NormalScarVital": 30.0,
+                "_TearScarVital": 10.0,
+                "_RawScarVital": 100.0,
+                "_NextScarVitals": [
+                  {
+                    "_Normal": 50.0,
+                    "_Tear": 10.0,
+                    "_Raw": 100.0
+                  },
+                  {
+                    "_Normal": 70.0,
+                    "_Tear": 10.0,
+                    "_Raw": 100.0
+                  }
+                ]
+              }
+            },
+            {
+              "_InstanceGuid": "4e7d3448-c826-4658-915e-0a0ac6a474d0",
+              "_ConstraintType": "JOINT",
+              "_MeshConstraintIndex": 0,
+              "_SkeletonHash": 1549972489,
+              "_TagBitsValue": 0,
+              "_ExtendData": {
+                "_OffsetPosition": [
+                  0.0,
+                  0.7,
+                  0.0,
+                  0.0
+                ],
+                "_OffsetRotation": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  1.0
+                ],
+                "_MeshOffsetPosition": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "_LinkPartsGuid": {
+                  "Value": "68485b15-a592-4927-a194-281cdf5ae724"
+                },
+                "_ConnectPartsGuidList": [
+                  {
+                    "Value": "12d5b8fd-e3c6-4251-9a23-90f59c150e4c"
+                  },
+                  {
+                    "Value": "c2959590-ec0c-470a-bf14-c48ed37ce328"
+                  },
+                  {
+                    "Value": "b21899ea-f63b-4981-91cd-b498e2421620"
+                  }
+                ],
+                "_NormalScarVital": 30.0,
+                "_TearScarVital": 10.0,
+                "_RawScarVital": 100.0,
+                "_NextScarVitals": [
+                  {
+                    "_Normal": 50.0,
+                    "_Tear": 10.0,
+                    "_Raw": 100.0
+                  },
+                  {
+                    "_Normal": 70.0,
+                    "_Tear": 10.0,
+                    "_Raw": 100.0
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "_FixedID": "Block",
+          "_ConstraintLimit": -1,
+          "_ConstraintInfoArray": [
+            {
+              "_InstanceGuid": "b0783625-2c9a-40f0-a7c4-e9f09a952889",
+              "_ConstraintType": "JOINT",
+              "_MeshConstraintIndex": 0,
+              "_SkeletonHash": 935285574,
+              "_TagBitsValue": 0,
+              "_ExtendData": {
+                "_OffsetPosition": [
+                  0.0,
+                  0.0,
+                  1.2,
+                  0.0
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "_FixedID": "Em5201",
+          "_ConstraintLimit": -1,
+          "_ConstraintInfoArray": []
+        },
+        {
+          "_FixedID": "Em5226",
+          "_ConstraintLimit": -1,
+          "_ConstraintInfoArray": []
+        },
+        {
+          "_FixedID": "Predation",
+          "_ConstraintLimit": 3,
+          "_ConstraintInfoArray": [
+            {
+              "_InstanceGuid": "19a04f6e-672d-4228-af50-459fe9a1a2fc",
+              "_ConstraintType": "JOINT",
+              "_MeshConstraintIndex": 0,
+              "_SkeletonHash": 495939446,
+              "_TagBitsValue": 0,
+              "_ExtendData": {}
+            }
+          ]
+        },
+        {
+          "_FixedID": "Scar",
+          "_ConstraintLimit": -1,
+          "_ConstraintInfoArray": [
+            {
+              "_InstanceGuid": "e70ddc3d-b3fc-4203-b1f6-2edad39419df",
+              "_ConstraintType": "JOINT",
+              "_MeshConstraintIndex": 0,
+              "_SkeletonHash": 905373885,
+              "_TagBitsValue": 0,
+              "_ExtendData": {
+                "_LinkPartsGuid": {
+                  "Value": "fc98d61a-c77d-4988-b309-bbd885069098"
+                },
+                "_OffsetPosition": [
+                  0.0,
+                  0.4,
+                  0.2,
+                  0.0
+                ],
+                "_IsCanNotReuse": true
+              }
+            }
+          ]
+        },
+        {
+          "_FixedID": "Grapple",
+          "_ConstraintLimit": -1,
+          "_ConstraintInfoArray": []
+        },
+        {
+          "_FixedID": "WeakPoint",
+          "_ConstraintLimit": -1,
+          "_ConstraintInfoArray": [
+            {
+              "_InstanceGuid": "5fc39b48-55d7-49ab-aacf-8d8c7b1973f9",
+              "_ConstraintType": "MESH",
+              "_MeshConstraintIndex": 5,
+              "_SkeletonHash": 0,
+              "_TagBitsValue": 0,
+              "_ExtendData": {
+                "_LinkWeakPointsGuid": {
+                  "Value": "c88fcb06-d993-47f5-b063-b2896857178f"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "_FixedID": "SlashAxe",
+          "_ConstraintLimit": -1,
+          "_ConstraintInfoArray": [
+            {
+              "_InstanceGuid": "fda3ba71-df1b-44c4-b25c-ab74f83079ee",
+              "_ConstraintType": "MESH",
+              "_MeshConstraintIndex": 1880647072,
+              "_SkeletonHash": 0,
+              "_TagBitsValue": 0,
+              "_ExtendData": {
+                "_Down": "NONE",
+                "_Unique_1": "NONE",
+                "_Unique_2": "NONE",
+                "_Unique_3": "NONE",
+                "STRUCT__CamRotationDegree__HasValue": true,
+                "STRUCT__CamRotationDegree__Value": [
+                  -12.0,
+                  -140.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            {
+              "_InstanceGuid": "674bfa07-bb4f-49e7-9b39-c9f3e78c4c55",
+              "_ConstraintType": "MESH",
+              "_MeshConstraintIndex": 1,
+              "_SkeletonHash": 0,
+              "_TagBitsValue": 0,
+              "_ExtendData": {}
+            },
+            {
+              "_InstanceGuid": "b3ef9087-07b2-4cd0-ab60-c68067446bbd",
+              "_ConstraintType": "MESH",
+              "_MeshConstraintIndex": 341722278,
+              "_SkeletonHash": 0,
+              "_TagBitsValue": 0,
+              "_ExtendData": {}
+            },
+            {
+              "_InstanceGuid": "e66602d9-09bc-4a33-aeff-4e365d7eb181",
+              "_ConstraintType": "MESH",
+              "_MeshConstraintIndex": 3,
+              "_SkeletonHash": 0,
+              "_TagBitsValue": 0,
+              "_ExtendData": {
+                "_Down": "NONE",
+                "_Unique_1": "NONE",
+                "_Unique_2": "NONE",
+                "_Unique_3": "NONE",
+                "STRUCT__CamRotationDegree__HasValue": true,
+                "STRUCT__CamRotationDegree__Value": [
+                  -10.0,
+                  40.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            {
+              "_InstanceGuid": "a99a5820-3434-4728-90e9-f76326a3e5ed",
+              "_ConstraintType": "MESH",
+              "_MeshConstraintIndex": 579272592,
+              "_SkeletonHash": 0,
+              "_TagBitsValue": 0,
+              "_ExtendData": {
+                "_Down": "NONE",
+                "_Unique_1": "NONE",
+                "_Unique_2": "NONE",
+                "_Unique_3": "NONE",
+                "STRUCT__CamRotationDegree__HasValue": true,
+                "STRUCT__CamRotationDegree__Value": [
+                  -10.0,
+                  -40.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "_FixedID": "LegendaryScar",
+          "_ConstraintLimit": -1,
+          "_ConstraintInfoArray": [
+            {
+              "_InstanceGuid": "99704b59-bff8-4484-a4f3-ac06ab682d6f",
+              "_ConstraintType": "MESH",
+              "_MeshConstraintIndex": 313146709,
+              "_SkeletonHash": 0,
+              "_TagBitsValue": 0,
+              "_ExtendData": {
+                "_ParentJointName": "Neck1",
+                "_Group": "A",
+                "_LinkPartsGuid_1": {
+                  "Value": "c9fc0c9d-455f-473d-8ee1-8dcedd7e0378"
+                },
+                "_LinkMeatGuid_1": {
+                  "Value": "3b0bfdd3-365a-47df-8a97-a48715b0c8e6"
+                },
+                "_LinkPartsGuid_2": {
+                  "Value": "68485b15-a592-4927-a194-281cdf5ae724"
+                },
+                "_LinkMeatGuid_2": {
+                  "Value": "b6616049-8207-47cb-8479-d1efca664cae"
+                },
+                "_Parts1Num": 1,
+                "_Width": 1.5,
+                "_Rot": 25.0,
+                "_ColNum": 5,
+                "_ColRadius": 0.7,
+                "_StampSizeRate": 1.0,
+                "_StampRot": 90.0,
+                "_NormalScarVital": 0.0,
+                "_TearScarVital": 250.0,
+                "_RawScarVital": 130.0,
+                "_NormalScarVital_MR": -1.0,
+                "_TearScarVital_MR": 420.0,
+                "_RawScarVital_MR": -1.0,
+                "_TearMeatSoftRate": 5,
+                "_TearMeatElemSoftRate": 3,
+                "_SubMeshIntersectionResultList": [
+                  {
+                    "_IsValid": true,
+                    "_JointElements": [
+                      327926,
+                      1507337,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    "_LocalPosition": [
+                      -0.3743887,
+                      2.4260075,
+                      2.9626327,
+                      0.0
+                    ],
+                    "_LocalNormal": [
+                      -0.59482974,
+                      0.7642927,
+                      0.24906664,
+                      0.0
+                    ]
+                  },
+                  {
+                    "_IsValid": true,
+                    "_JointElements": [
+                      327935,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    "_LocalPosition": [
+                      -0.42655757,
+                      2.4542239,
+                      2.5753355,
+                      0.0
+                    ],
+                    "_LocalNormal": [
+                      -0.17421238,
+                      0.95664203,
+                      -0.23342262,
+                      0.0
+                    ]
+                  },
+                  {
+                    "_IsValid": true,
+                    "_JointElements": [
+                      262239,
+                      327760,
+                      196651,
+                      3932197,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    "_LocalPosition": [
+                      -0.39234108,
+                      2.3020287,
+                      2.2227771,
+                      0.0
+                    ],
+                    "_LocalNormal": [
+                      -0.47785446,
+                      0.8697586,
+                      -0.12318731,
+                      0.0
+                    ]
+                  },
+                  {
+                    "_IsValid": true,
+                    "_JointElements": [
+                      3932367,
+                      196653,
+                      131075,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    "_LocalPosition": [
+                      -0.43558383,
+                      2.311604,
+                      1.8390691,
+                      0.0
+                    ],
+                    "_LocalNormal": [
+                      -0.06115251,
+                      0.7849992,
+                      0.61647105,
+                      0.0
+                    ]
+                  },
+                  {
+                    "_IsValid": true,
+                    "_JointElements": [
+                      3932385,
+                      131102,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    "_LocalPosition": [
+                      -0.584691,
+                      2.542274,
+                      1.4127879,
+                      0.0
+                    ],
+                    "_LocalNormal": [
+                      0.034276742,
+                      0.9757426,
+                      0.21622124,
+                      0.0
+                    ]
+                  }
+                ]
+              }
+            },
+            {
+              "_InstanceGuid": "6c7855a4-d90f-4413-a3b9-f3b3f461f541",
+              "_ConstraintType": "MESH",
+              "_MeshConstraintIndex": 1123136478,
+              "_SkeletonHash": 0,
+              "_TagBitsValue": 0,
+              "_ExtendData": {
+                "_ParentJointName": "L_LegU11_HJ_00",
+                "_Group": "A",
+                "_LinkPartsGuid_1": {
+                  "Value": "68485b15-a592-4927-a194-281cdf5ae724"
+                },
+                "_LinkMeatGuid_1": {
+                  "Value": "b6616049-8207-47cb-8479-d1efca664cae"
+                },
+                "_LinkPartsGuid_2": {
+                  "Value": "12d5b8fd-e3c6-4251-9a23-90f59c150e4c"
+                },
+                "_LinkMeatGuid_2": {
+                  "Value": "b6616049-8207-47cb-8479-d1efca664cae"
+                },
+                "_Parts1Num": 1,
+                "_Width": 1.5,
+                "_Rot": 134.0,
+                "_ColNum": 3,
+                "_ColRadius": 0.7,
+                "_StampSizeRate": 1.0,
+                "_StampRot": 0.0,
+                "_NormalScarVital": 0.0,
+                "_TearScarVital": 250.0,
+                "_RawScarVital": 130.0,
+                "_NormalScarVital_MR": -1.0,
+                "_TearScarVital_MR": 300.0,
+                "_RawScarVital_MR": -1.0,
+                "_TearMeatSoftRate": 5,
+                "_TearMeatElemSoftRate": 3,
+                "_SubMeshIntersectionResultList": [
+                  {
+                    "_IsValid": true,
+                    "_JointElements": [
+                      119,
+                      65640,
+                      5767194,
+                      131078,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    "_LocalPosition": [
+                      0.7113544,
+                      2.2031703,
+                      0.09130018,
+                      0.0
+                    ],
+                    "_LocalNormal": [
+                      0.8988051,
+                      0.41936097,
+                      -0.12761566,
+                      0.0
+                    ]
+                  },
+                  {
+                    "_IsValid": true,
+                    "_JointElements": [
+                      6946965,
+                      5767271,
+                      3,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    "_LocalPosition": [
+                      0.93174726,
+                      1.6756914,
+                      -0.38100564,
+                      0.0
+                    ],
+                    "_LocalNormal": [
+                      0.8844691,
+                      0.11861702,
+                      0.45126972,
+                      0.0
+                    ]
+                  },
+                  {
+                    "_IsValid": true,
+                    "_JointElements": [
+                      6947028,
+                      5767211,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    "_LocalPosition": [
+                      1.1025,
+                      1.1276226,
+                      -0.87818444,
+                      0.0
+                    ],
+                    "_LocalNormal": [
+                      0.83464205,
+                      -0.2588416,
+                      0.48618266,
+                      0.0
+                    ]
+                  }
+                ]
+              }
+            },
+            {
+              "_InstanceGuid": "2851390b-5e59-404c-9a7b-022d85d2f17a",
+              "_ConstraintType": "MESH",
+              "_MeshConstraintIndex": 739629229,
+              "_SkeletonHash": 0,
+              "_TagBitsValue": 0,
+              "_ExtendData": {
+                "_ParentJointName": "L_ArmL0",
+                "_Group": "B",
+                "_LinkPartsGuid_1": {
+                  "Value": "fc98d61a-c77d-4988-b309-bbd885069098"
+                },
+                "_LinkMeatGuid_1": {
+                  "Value": "b6616049-8207-47cb-8479-d1efca664cae"
+                },
+                "_LinkPartsGuid_2": {
+                  "Value": "00000000-0000-0000-0000-000000000000"
+                },
+                "_LinkMeatGuid_2": {
+                  "Value": "00000000-0000-0000-0000-000000000000"
+                },
+                "_Parts1Num": 1,
+                "_Width": 1.0,
+                "_Rot": 0.0,
+                "_ColNum": 1,
+                "_ColRadius": 0.7,
+                "_StampSizeRate": 1.0,
+                "_StampRot": 0.0,
+                "_NormalScarVital": 0.0,
+                "_TearScarVital": 250.0,
+                "_RawScarVital": 130.0,
+                "_NormalScarVital_MR": -1.0,
+                "_TearScarVital_MR": 330.0,
+                "_RawScarVital_MR": -1.0,
+                "_TearMeatSoftRate": 5,
+                "_TearMeatElemSoftRate": 3,
+                "_SubMeshIntersectionResultList": []
+              }
+            },
+            {
+              "_InstanceGuid": "1957db02-f3b9-4a19-8fe1-fdadb8d1809c",
+              "_ConstraintType": "MESH",
+              "_MeshConstraintIndex": 1807646770,
+              "_SkeletonHash": 0,
+              "_TagBitsValue": 0,
+              "_ExtendData": {
+                "_ParentJointName": "R_ArmL0",
+                "_Group": "B",
+                "_LinkPartsGuid_1": {
+                  "Value": "770017bc-0ea4-431a-b85c-7f848c8ab279"
+                },
+                "_LinkMeatGuid_1": {
+                  "Value": "b6616049-8207-47cb-8479-d1efca664cae"
+                },
+                "_LinkPartsGuid_2": {
+                  "Value": "00000000-0000-0000-0000-000000000000"
+                },
+                "_LinkMeatGuid_2": {
+                  "Value": "00000000-0000-0000-0000-000000000000"
+                },
+                "_Parts1Num": 1,
+                "_Width": 1.0,
+                "_Rot": 0.0,
+                "_ColNum": 1,
+                "_ColRadius": 0.7,
+                "_StampSizeRate": 1.0,
+                "_StampRot": 0.0,
+                "_NormalScarVital": 0.0,
+                "_TearScarVital": 250.0,
+                "_RawScarVital": 130.0,
+                "_NormalScarVital_MR": -1.0,
+                "_TearScarVital_MR": 330.0,
+                "_RawScarVital_MR": -1.0,
+                "_TearMeatSoftRate": 5,
+                "_TearMeatElemSoftRate": 3,
+                "_SubMeshIntersectionResultList": []
+              }
+            },
+            {
+              "_InstanceGuid": "61e00180-b09c-4fa0-b6b9-3075a9a6a6fb",
+              "_ConstraintType": "MESH",
+              "_MeshConstraintIndex": 2142678442,
+              "_SkeletonHash": 0,
+              "_TagBitsValue": 0,
+              "_ExtendData": {
+                "_ParentJointName": "R_LegU0",
+                "_Group": "B",
+                "_LinkPartsGuid_1": {
+                  "Value": "c2959590-ec0c-470a-bf14-c48ed37ce328"
+                },
+                "_LinkMeatGuid_1": {
+                  "Value": "b6616049-8207-47cb-8479-d1efca664cae"
+                },
+                "_LinkPartsGuid_2": {
+                  "Value": "00000000-0000-0000-0000-000000000000"
+                },
+                "_LinkMeatGuid_2": {
+                  "Value": "00000000-0000-0000-0000-000000000000"
+                },
+                "_Parts1Num": 1,
+                "_Width": 1.0,
+                "_Rot": 0.0,
+                "_ColNum": 1,
+                "_ColRadius": 0.7,
+                "_StampSizeRate": 1.0,
+                "_StampRot": 0.0,
+                "_NormalScarVital": 0.0,
+                "_TearScarVital": 250.0,
+                "_RawScarVital": 130.0,
+                "_NormalScarVital_MR": -1.0,
+                "_TearScarVital_MR": 300.0,
+                "_RawScarVital_MR": -1.0,
+                "_TearMeatSoftRate": 5,
+                "_TearMeatElemSoftRate": 3,
+                "_SubMeshIntersectionResultList": []
+              }
+            }
+          ]
+        },
+        {
+          "_FixedID": "DualBlades",
+          "_ConstraintLimit": -1,
+          "_ConstraintInfoArray": [
+            {
+              "_InstanceGuid": "faf20daa-e576-4fa1-9585-4b9d00907a30",
+              "_ConstraintType": "MESH",
+              "_MeshConstraintIndex": 614225038,
+              "_SkeletonHash": 0,
+              "_TagBitsValue": 0,
+              "_ExtendData": {}
+            },
+            {
+              "_InstanceGuid": "d5f89969-3eb8-4dfe-881d-c7aea09ca77f",
+              "_ConstraintType": "MESH",
+              "_MeshConstraintIndex": 1974606743,
+              "_SkeletonHash": 0,
+              "_TagBitsValue": 0,
+              "_ExtendData": {}
+            },
+            {
+              "_InstanceGuid": "cd2e70ef-46f4-4ea2-8d21-232f454ae185",
+              "_ConstraintType": "MESH",
+              "_MeshConstraintIndex": 1800844355,
+              "_SkeletonHash": 0,
+              "_TagBitsValue": 0,
+              "_ExtendData": {}
+            },
+            {
+              "_InstanceGuid": "38da939b-5441-4537-b00c-0233b84b15e6",
+              "_ConstraintType": "MESH",
+              "_MeshConstraintIndex": 435226211,
+              "_SkeletonHash": 0,
+              "_TagBitsValue": 0,
+              "_ExtendData": {}
+            }
+          ]
+        },
+        {
+          "_FixedID": "Em1153",
+          "_ConstraintLimit": -1,
+          "_ConstraintInfoArray": [
+            {
+              "_InstanceGuid": "1d46f171-0b04-44be-975b-119d0e69dfae",
+              "_ConstraintType": "MESH",
+              "_MeshConstraintIndex": 1880647072,
+              "_SkeletonHash": 0,
+              "_TagBitsValue": 0,
+              "_ExtendData": {}
+            },
+            {
+              "_InstanceGuid": "3338bb0a-b68e-4145-aed9-2862a16062e2",
+              "_ConstraintType": "MESH",
+              "_MeshConstraintIndex": 1,
+              "_SkeletonHash": 0,
+              "_TagBitsValue": 0,
+              "_ExtendData": {}
+            },
+            {
+              "_InstanceGuid": "6b254b08-e785-4db3-901f-b069cf0ef1a5",
+              "_ConstraintType": "MESH",
+              "_MeshConstraintIndex": 341722278,
+              "_SkeletonHash": 0,
+              "_TagBitsValue": 0,
+              "_ExtendData": {}
+            },
+            {
+              "_InstanceGuid": "a2437daa-866c-46b8-a0ef-7816aef85a6d",
+              "_ConstraintType": "MESH",
+              "_MeshConstraintIndex": 3,
+              "_SkeletonHash": 0,
+              "_TagBitsValue": 0,
+              "_ExtendData": {}
+            },
+            {
+              "_InstanceGuid": "f8db790e-a77b-45eb-a44d-5b5863beb512",
+              "_ConstraintType": "MESH",
+              "_MeshConstraintIndex": 579272592,
+              "_SkeletonHash": 0,
+              "_TagBitsValue": 0,
+              "_ExtendData": {}
+            }
+          ]
+        },
+        {
+          "_FixedID": "Em1158",
+          "_ConstraintLimit": -1,
+          "_ConstraintInfoArray": [
+            {
+              "_InstanceGuid": "426a051d-9b21-4617-ad3a-cd1dd4dcf5b2",
+              "_ConstraintType": "MESH",
+              "_MeshConstraintIndex": 1880647072,
+              "_SkeletonHash": 0,
+              "_TagBitsValue": 0,
+              "_ExtendData": {}
+            }
+          ]
+        },
+        {
+          "_FixedID": "ZakoCling",
+          "_ConstraintLimit": -1,
+          "_ConstraintInfoArray": [
+            {
+              "_InstanceGuid": "6cda1159-ee2c-02b2-27cf-874abcd4188b",
+              "_ConstraintType": "MESH",
+              "_MeshConstraintIndex": 1880647072,
+              "_SkeletonHash": 0,
+              "_TagBitsValue": 0,
+              "_ExtendData": {}
+            },
+            {
+              "_InstanceGuid": "4ca9bfed-52eb-0ee1-07bf-34d1dc6b1e2b",
+              "_ConstraintType": "MESH",
+              "_MeshConstraintIndex": 1,
+              "_SkeletonHash": 0,
+              "_TagBitsValue": 0,
+              "_ExtendData": {}
+            },
+            {
+              "_InstanceGuid": "67b68573-781a-0aab-3534-f3bca4e1cea6",
+              "_ConstraintType": "MESH",
+              "_MeshConstraintIndex": 341722278,
+              "_SkeletonHash": 0,
+              "_TagBitsValue": 0,
+              "_ExtendData": {}
+            },
+            {
+              "_InstanceGuid": "e037bd19-d33b-0c77-2a32-48bcfeebab5e",
+              "_ConstraintType": "MESH",
+              "_MeshConstraintIndex": 3,
+              "_SkeletonHash": 0,
+              "_TagBitsValue": 0,
+              "_ExtendData": {}
+            },
+            {
+              "_InstanceGuid": "cf10c0af-43ff-057a-234f-1b2a2164e231",
+              "_ConstraintType": "MESH",
+              "_MeshConstraintIndex": 579272592,
+              "_SkeletonHash": 0,
+              "_TagBitsValue": 0,
+              "_ExtendData": {}
+            }
+          ]
+        },
+        {
+          "_FixedID": "Ex",
+          "_ConstraintLimit": -1,
+          "_ConstraintInfoArray": [
+            {
+              "_InstanceGuid": "0c77ca14-f9cf-4477-b07f-843001f2b829",
+              "_ConstraintType": "MESH",
+              "_MeshConstraintIndex": 1792117258,
+              "_SkeletonHash": 0,
+              "_TagBitsValue": 0,
+              "_ExtendData": {}
+            }
+          ]
+        },
+        {
+          "_FixedID": "Prop0051",
+          "_ConstraintLimit": -1,
+          "_ConstraintInfoArray": []
+        },
+        {
+          "_FixedID": "Prop0052",
+          "_ConstraintLimit": -1,
+          "_ConstraintInfoArray": []
+        },
+        {
+          "_FixedID": "Restraint",
+          "_ConstraintLimit": -1,
+          "_ConstraintInfoArray": []
+        },
+        {
+          "_FixedID": "RideOtomo",
+          "_ConstraintLimit": -1,
+          "_ConstraintInfoArray": [
+            {
+              "_InstanceGuid": "4bd3558e-032a-4c79-a9df-d8a7e1ea216b",
+              "_ConstraintType": "JOINT",
+              "_MeshConstraintIndex": 0,
+              "_SkeletonHash": 183564532,
+              "_TagBitsValue": 0,
+              "_ExtendData": {
+                "_OffsetPosition": [
+                  0.0,
+                  0.2,
+                  0.5,
+                  0.0
+                ],
+                "_OffsetRotation": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  1.0
+                ],
+                "_MeshOffsetPosition": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "_PLRideConstraintDataIndex": 0
+              }
+            }
+          ]
+        },
+        {
+          "_FixedID": "ChestnutBurr",
+          "_ConstraintLimit": -1,
+          "_ConstraintInfoArray": [
+            {
+              "_InstanceGuid": "09d2b28a-6352-4168-aece-bc07ddbdf3f1",
+              "_ConstraintType": "MESH",
+              "_MeshConstraintIndex": 1880647072,
+              "_SkeletonHash": 0,
+              "_TagBitsValue": 0,
+              "_ExtendData": {}
+            },
+            {
+              "_InstanceGuid": "60e5d025-849b-49f4-8d16-ce6fbd3669a5",
+              "_ConstraintType": "MESH",
+              "_MeshConstraintIndex": 1,
+              "_SkeletonHash": 0,
+              "_TagBitsValue": 0,
+              "_ExtendData": {}
+            },
+            {
+              "_InstanceGuid": "5be997d3-328c-4892-8faa-7b0ea1dde2ec",
+              "_ConstraintType": "MESH",
+              "_MeshConstraintIndex": 341722278,
+              "_SkeletonHash": 0,
+              "_TagBitsValue": 0,
+              "_ExtendData": {}
+            },
+            {
+              "_InstanceGuid": "f910ca9b-2d7a-4f97-a8d8-320f15e5bba0",
+              "_ConstraintType": "MESH",
+              "_MeshConstraintIndex": 3,
+              "_SkeletonHash": 0,
+              "_TagBitsValue": 0,
+              "_ExtendData": {}
+            },
+            {
+              "_InstanceGuid": "d7d31ee8-3079-4751-b68b-de7af4fda2f1",
+              "_ConstraintType": "MESH",
+              "_MeshConstraintIndex": 579272592,
+              "_SkeletonHash": 0,
+              "_TagBitsValue": 0,
+              "_ExtendData": {}
+            }
+          ]
+        },
+        {
+          "_FixedID": "Em0012_weak",
+          "_ConstraintLimit": -1,
+          "_ConstraintInfoArray": []
+        },
+        {
+          "_FixedID": "Em0012_Zipline",
+          "_ConstraintLimit": -1,
+          "_ConstraintInfoArray": []
+        },
+        {
+          "_FixedID": "C0001",
+          "_ConstraintLimit": -1,
+          "_ConstraintInfoArray": []
+        },
+        {
+          "_FixedID": "OtomoParry",
+          "_ConstraintLimit": -1,
+          "_ConstraintInfoArray": [
+            {
+              "_InstanceGuid": "934c0679-e774-4794-92be-60b65228ff44",
+              "_ConstraintType": "JOINT",
+              "_MeshConstraintIndex": 0,
+              "_SkeletonHash": 935285574,
+              "_TagBitsValue": 0,
+              "_ExtendData": {
+                "_OffsetPosition": [
+                  0.0,
+                  0.3,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "_MeshConstraintData": {
+        "index": 102,
+        "type": "app.user_data.MeshConstraintUserData",
+        "path": "GameDesign/Enemy/Em0152/00/Data/Em0152_00_MeshConstraintData.user"
+      }
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 77626988,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Hunting/_Common/3_StreakPlan/HntCmn_WeaponOff_StreakPlan.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_ConditionParams": [
+        {
+          "_Param": {},
+          "_Inverse": false,
+          "_IsContinue": false
+        },
+        {
+          "_Param": {
+            "_CombatRange": "WEAPON_OFF"
+          },
+          "_Inverse": false,
+          "_IsContinue": false
+        },
+        {
+          "_Param": {
+            "_Range": {
+              "start": 0.0,
+              "end": 15.0
+            },
+            "_Deg": 30.0
+          },
+          "_Inverse": true,
+          "_IsContinue": false
+        },
+        {
+          "_Param": {
+            "_IgnoreSoftCC": true,
+            "_IgnoreHardCC": true
+          },
+          "_Inverse": true,
+          "_IsContinue": false
+        }
+      ],
+      "_ActionSetting": {
+        "_ForceInterrupt": false,
+        "_TableEnd": false
+      },
+      "_Param": {
+        "_Param": {
+          "_StreakPlanData": {
+            "index": 10,
+            "type": "app.user_data.NpcStreakPlanData",
+            "path": "GameDesign/NPC/Partner/AIThinkData/Hunting/_Common/3_StreakPlan/HntCmn_WeaponOff_StreakPlan.user"
+          }
+        }
+      }
+    }
+  ]
+}

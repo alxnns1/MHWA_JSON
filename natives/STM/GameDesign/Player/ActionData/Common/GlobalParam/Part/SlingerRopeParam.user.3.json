@@ -1,0 +1,584 @@
+{
+  "resource_names": [],
+  "children": [],
+  "rsz": [
+    {
+      "_Pathes": [
+        {
+          "_PathType": "DEFAULT",
+          "_MaxDistance": 40.0,
+          "_RaechTime": {
+            "_FindType": "LERP",
+            "_DataList": [
+              {
+                "_Param": {
+                  "_Time": 0.2,
+                  "_EaseType": "Linear"
+                },
+                "_Distance": 0.0
+              },
+              {
+                "_Param": {
+                  "_Time": 0.55,
+                  "_EaseType": "Linear"
+                },
+                "_Distance": 40.0
+              }
+            ]
+          },
+          "_ReturnTime": {
+            "_FindType": "UP",
+            "_DataList": [
+              {
+                "_Param": {
+                  "_Time": 0.2,
+                  "_EaseType": "Linear"
+                },
+                "_Distance": 0.0
+              },
+              {
+                "_Param": {
+                  "_Time": 0.3,
+                  "_EaseType": "Linear"
+                },
+                "_Distance": 8.0
+              },
+              {
+                "_Param": {
+                  "_Time": 0.4,
+                  "_EaseType": "Linear"
+                },
+                "_Distance": 10.0
+              },
+              {
+                "_Param": {
+                  "_Time": 0.55,
+                  "_EaseType": "Linear"
+                },
+                "_Distance": 40.0
+              }
+            ]
+          },
+          "_ReturnRopeDelayTimeRate": 1.1,
+          "_BezierDivideNum": 50,
+          "_ShootingParam": {
+            "_First": {
+              "_WayCtrlRate": 0.2
+            },
+            "_Last": {
+              "_WayCtrlRate": 0.2
+            },
+            "_Relays": [
+              {
+                "_LineRate": 0.5,
+                "_Distance": 0.8,
+                "_RollDeg": 0.0,
+                "_WayDegree": 0.0,
+                "_WayCtrlRate": 0.4
+              },
+              {
+                "_LineRate": 1.0,
+                "_Distance": 0.0,
+                "_RollDeg": 0.0,
+                "_WayDegree": 0.0,
+                "_WayCtrlRate": 0.4
+              }
+            ]
+          },
+          "_ShootingPositioningCurve": [
+            {
+              "time": 0.0,
+              "val": [
+                4e-45,
+                2.196e-41,
+                2.196e-41
+              ]
+            },
+            {
+              "time": 1.0,
+              "val": [
+                0.007812501,
+                2.0806e-41,
+                0.0
+              ]
+            }
+          ],
+          "_ShootingPositioningApplyCurve": [
+            {
+              "time": 0.0,
+              "val": [
+                1e-45,
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "time": 1.0,
+              "val": [
+                34359742000.0,
+                0.0,
+                0.0
+              ]
+            }
+          ],
+          "_ReturnParam": {
+            "_First": {
+              "_WayCtrlRate": 0.2
+            },
+            "_Last": {
+              "_WayCtrlRate": 0.2
+            },
+            "_Relays": [
+              {
+                "_LineRate": 0.0,
+                "_Distance": 0.0,
+                "_RollDeg": 0.0,
+                "_WayDegree": 0.0,
+                "_WayCtrlRate": 0.4
+              },
+              {
+                "_LineRate": 0.3,
+                "_Distance": 1.7,
+                "_RollDeg": 20.0,
+                "_WayDegree": 0.0,
+                "_WayCtrlRate": 0.4
+              },
+              {
+                "_LineRate": 1.0,
+                "_Distance": 0.0,
+                "_RollDeg": 0.0,
+                "_WayDegree": 0.0,
+                "_WayCtrlRate": 0.4
+              }
+            ]
+          },
+          "_ReturnPositioningCurve": [
+            {
+              "time": 0.006369427,
+              "val": [
+                4e-45,
+                1.9643e-41,
+                1.9643e-41
+              ]
+            },
+            {
+              "time": 0.3267773,
+              "val": [
+                4.544855e-7,
+                1.8514e-41,
+                1.8514e-41
+              ]
+            },
+            {
+              "time": 1.0,
+              "val": [
+                0.007812501,
+                0.0052869027,
+                0.0
+              ]
+            }
+          ],
+          "_ReturnPositioningApplyCurve": [
+            {
+              "time": 0.0,
+              "val": [
+                1e-45,
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "time": 1.0,
+              "val": [
+                34359742000.0,
+                0.0,
+                0.0
+              ]
+            }
+          ]
+        },
+        {
+          "_PathType": "EX_FIELD",
+          "_MaxDistance": 10.0,
+          "_RaechTime": {
+            "_FindType": "LERP",
+            "_DataList": [
+              {
+                "_Param": {
+                  "_Time": 0.02,
+                  "_EaseType": "Linear"
+                },
+                "_Distance": 0.0
+              },
+              {
+                "_Param": {
+                  "_Time": 0.25,
+                  "_EaseType": "Linear"
+                },
+                "_Distance": 10.0
+              }
+            ]
+          },
+          "_ReturnTime": {
+            "_FindType": "LERP",
+            "_DataList": [
+              {
+                "_Param": {
+                  "_Time": 0.1,
+                  "_EaseType": "Linear"
+                },
+                "_Distance": 0.0
+              },
+              {
+                "_Param": {
+                  "_Time": 0.2,
+                  "_EaseType": "Linear"
+                },
+                "_Distance": 5.0
+              },
+              {
+                "_Param": {
+                  "_Time": 0.3,
+                  "_EaseType": "Linear"
+                },
+                "_Distance": 10.0
+              }
+            ]
+          },
+          "_ReturnRopeDelayTimeRate": 1.1,
+          "_BezierDivideNum": 10,
+          "_ShootingParam": {
+            "_First": {
+              "_WayCtrlRate": 0.2
+            },
+            "_Last": {
+              "_WayCtrlRate": 0.2
+            },
+            "_Relays": [
+              {
+                "_LineRate": 0.5,
+                "_Distance": 0.0,
+                "_RollDeg": 0.0,
+                "_WayDegree": 0.0,
+                "_WayCtrlRate": 0.4
+              },
+              {
+                "_LineRate": 1.0,
+                "_Distance": 0.0,
+                "_RollDeg": 0.0,
+                "_WayDegree": 0.0,
+                "_WayCtrlRate": 0.4
+              }
+            ]
+          },
+          "_ShootingPositioningCurve": [
+            {
+              "time": 0.0,
+              "val": [
+                4e-45,
+                2.196e-41,
+                2.196e-41
+              ]
+            },
+            {
+              "time": 1.0,
+              "val": [
+                0.007812501,
+                2.0806e-41,
+                0.0
+              ]
+            }
+          ],
+          "_ShootingPositioningApplyCurve": [
+            {
+              "time": 0.0,
+              "val": [
+                1e-45,
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "time": 1.0,
+              "val": [
+                34359742000.0,
+                0.0,
+                0.0
+              ]
+            }
+          ],
+          "_ReturnParam": {
+            "_First": {
+              "_WayCtrlRate": 0.2
+            },
+            "_Last": {
+              "_WayCtrlRate": 0.2
+            },
+            "_Relays": [
+              {
+                "_LineRate": 0.0,
+                "_Distance": 0.0,
+                "_RollDeg": 0.0,
+                "_WayDegree": 0.0,
+                "_WayCtrlRate": 0.4
+              },
+              {
+                "_LineRate": 0.3,
+                "_Distance": 0.2,
+                "_RollDeg": 20.0,
+                "_WayDegree": 0.0,
+                "_WayCtrlRate": 0.4
+              },
+              {
+                "_LineRate": 1.0,
+                "_Distance": 0.0,
+                "_RollDeg": 0.0,
+                "_WayDegree": 0.0,
+                "_WayCtrlRate": 0.4
+              }
+            ]
+          },
+          "_ReturnPositioningCurve": [
+            {
+              "time": 0.006369427,
+              "val": [
+                4e-45,
+                1.9643e-41,
+                1.9643e-41
+              ]
+            },
+            {
+              "time": 0.3267773,
+              "val": [
+                4.544855e-7,
+                1.8514e-41,
+                1.8514e-41
+              ]
+            },
+            {
+              "time": 1.0,
+              "val": [
+                0.007812501,
+                0.0052869027,
+                0.0
+              ]
+            }
+          ],
+          "_ReturnPositioningApplyCurve": [
+            {
+              "time": 0.0,
+              "val": [
+                1e-45,
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "time": 1.0,
+              "val": [
+                34359742000.0,
+                0.0,
+                0.0
+              ]
+            }
+          ]
+        }
+      ],
+      "_InfoByBehaves": [
+        {
+          "_BehaveType": "CATCHER",
+          "_PathType": "DEFAULT",
+          "_OnWindForces": [
+            {
+              "_NodeIdx": 18,
+              "_Force": [
+                0.0,
+                2000.0,
+                0.0,
+                0.0
+              ]
+            }
+          ]
+        },
+        {
+          "_BehaveType": "CATCHER_MISS",
+          "_PathType": "DEFAULT",
+          "_OnWindForces": [
+            {
+              "_NodeIdx": 18,
+              "_Force": [
+                0.0,
+                2000.0,
+                0.0,
+                0.0
+              ]
+            }
+          ]
+        },
+        {
+          "_BehaveType": "HOOK",
+          "_PathType": "DEFAULT",
+          "_OnWindForces": []
+        },
+        {
+          "_BehaveType": "CAPTURE_NET",
+          "_PathType": "DEFAULT",
+          "_OnWindForces": []
+        },
+        {
+          "_BehaveType": "CAPTURE_NET_MISS",
+          "_PathType": "DEFAULT",
+          "_OnWindForces": []
+        },
+        {
+          "_BehaveType": "EX_FIELD",
+          "_PathType": "EX_FIELD",
+          "_OnWindForces": []
+        }
+      ],
+      "_ThrowSlackenCurve": [
+        {
+          "time": -0.1700635,
+          "val": [
+            4e-45,
+            1.7825e-41,
+            1.7825e-41
+          ]
+        },
+        {
+          "time": -0.003821649,
+          "val": [
+            3.427268e-7,
+            1.6874e-41,
+            1.6874e-41
+          ]
+        },
+        {
+          "time": 0.006688103,
+          "val": [
+            0.00005531312,
+            6.2792e-41,
+            6.2792e-41
+          ]
+        },
+        {
+          "time": -0.1057325,
+          "val": [
+            0.007812503,
+            6.285e-41,
+            6.285e-41
+          ]
+        }
+      ],
+      "_WindSlackenCurve": [
+        {
+          "time": 0.05891711,
+          "val": [
+            1e-45,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "time": 0.01592355,
+          "val": [
+            0.000047445308,
+            6.3906e-41,
+            6.3906e-41
+          ]
+        },
+        {
+          "time": -0.1767516,
+          "val": [
+            0.007812501,
+            6.2945e-41,
+            6.2945e-41
+          ]
+        }
+      ],
+      "_DistanceBasedMultiplier": [
+        {
+          "time": 0.2993632,
+          "val": [
+            4e-45,
+            2.1001e-41,
+            2.1001e-41
+          ]
+        },
+        {
+          "time": 1.0,
+          "val": [
+            34359750000.0,
+            1.7504e-41,
+            1.7504e-41
+          ]
+        }
+      ],
+      "_ThrowTipRampageCurve": [
+        {
+          "time": 0.09872612,
+          "val": [
+            1e-45,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "time": 0.0955414,
+          "val": [
+            0.0078125,
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "_WindTipRampageCurve": [
+        {
+          "time": 0.0,
+          "val": [
+            1e-45,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "time": 0.1305733,
+          "val": [
+            0.000037193302,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "time": 0.0,
+          "val": [
+            0.0078125,
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "_CaptureNetInfo": {
+        "_ReturnScaleCurve": [
+          {
+            "time": 1.0,
+            "val": [
+              4e-45,
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "time": 0.0,
+            "val": [
+              0.007812503,
+              0.0,
+              0.0
+            ]
+          }
+        ],
+        "_MinScale": 0.3
+      }
+    }
+  ]
+}

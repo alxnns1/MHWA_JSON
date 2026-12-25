@@ -1,0 +1,55 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 1778747021,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Support/It02/2_AITableAction/SptIt02_SlingerSonicAttractEm_AITableAction.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_ConditionParams": [
+        {
+          "_Param": {
+            "_WeaponTypeArray": [
+              "SHORT_SWORD",
+              "HAMMER",
+              "WHISTLE",
+              "LIGHT_BOWGUN"
+            ]
+          },
+          "_Inverse": false,
+          "_IsContinue": false
+        },
+        {
+          "_Param": {
+            "_DesireFixedID": "INVALID|HEAL_ITEM_AREA|HEAL_ITEM_AREA_BADCONDITION|SLINGER_ATTR"
+          },
+          "_Inverse": false,
+          "_IsContinue": false
+        },
+        {
+          "_Param": {},
+          "_Inverse": false,
+          "_IsContinue": false
+        }
+      ],
+      "_TableHolder": {
+        "_Setting": {
+          "_LayerType": "FROM_TOP",
+          "_DisableInterrupt": true
+        },
+        "_TableList": [
+          {
+            "_InstanceGuid": "23db477f-8186-42e4-b546-b52697f1e8c1",
+            "_TableData": {
+              "index": 12,
+              "type": "app.user_data.NpcAITableActionData",
+              "path": "GameDesign/NPC/Partner/AIThinkData/Support/It02/2_AITableAction/SptIt02_SlingerSonicAttractEm_AITableAction.user"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

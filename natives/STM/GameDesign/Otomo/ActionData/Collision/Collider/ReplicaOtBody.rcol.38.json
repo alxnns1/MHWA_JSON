@@ -1,0 +1,115 @@
+{
+  "version": 38,
+  "header": {
+    "magic": [
+      82,
+      67,
+      79,
+      76
+    ],
+    "group_count": 1,
+    "user_data_count": 1,
+    "unknown_count": 1,
+    "request_set_count": 1,
+    "max_request_set_id": 0,
+    "ignore_tag_count": 0,
+    "auto_generate_joint_count": 0,
+    "user_data_size": 116,
+    "status": 0,
+    "resource_info_count": 0,
+    "user_data_info_count": 0,
+    "groups_offset": 112,
+    "data_offset": 352,
+    "request_set_offset": 480,
+    "ignore_tag_offset": 528,
+    "auto_generate_joint_offset": 528,
+    "resource_info_table": 528,
+    "user_data_info_table": 528
+  },
+  "groups": [
+    {
+      "info": {
+        "guid": "74e12b8b-7758-4c35-843d-c82fe21bb3c1",
+        "name": "",
+        "name_hash": 2053796569,
+        "shape_count": 1,
+        "mirror_shape_count": 0,
+        "mask_guid_count": 0,
+        "shapes_offset": 192,
+        "layer_index": 0,
+        "mask_bits": 0,
+        "mask_guid_offset": 528,
+        "layer_guid": "a8f3d3a0-74c3-4326-88f7-cdaf1bd3781e",
+        "mask_guids": []
+      },
+      "shapes": [
+        {
+          "info": {
+            "guid": "5158311a-aee8-4dca-b6c3-4afc90bf85ae",
+            "name": "",
+            "name_hash": 2180083513,
+            "status": 0,
+            "layer_index": 0,
+            "attribute": -1,
+            "skip_id_bits": 0,
+            "shape_type": 3,
+            "ignore_tag_bits": 0,
+            "primary_joint_name": "",
+            "secondary_joint_name": "",
+            "primary_joint_name_hash": 2180083513,
+            "secondary_joint_name_hash": 2180083513
+          },
+          "data": {
+            "kind": "capsule",
+            "start": [
+              0.0,
+              0.2,
+              0.0
+            ],
+            "end": [
+              0.0,
+              0.8,
+              0.0
+            ],
+            "radius": 0.25
+          }
+        }
+      ],
+      "mirror_shapes": []
+    }
+  ],
+  "request_sets": [
+    {
+      "info": {
+        "id": 0,
+        "id_raw": 0,
+        "group_index": 0,
+        "request_set_user_data_index": 0,
+        "group_user_data_index_start": 1,
+        "request_set_index": 0,
+        "status": 1,
+        "name": "",
+        "name_hash": 2053796569,
+        "key_name": "Press",
+        "key_hash": 3016357314
+      },
+      "shape_guids": []
+    }
+  ],
+  "ignore_tags": [],
+  "auto_generate_joints": [],
+  "resource_infos": [],
+  "rsz": [
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 0,
+      "_PressLevel": "OTOMO"
+    },
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 0
+    }
+  ]
+}

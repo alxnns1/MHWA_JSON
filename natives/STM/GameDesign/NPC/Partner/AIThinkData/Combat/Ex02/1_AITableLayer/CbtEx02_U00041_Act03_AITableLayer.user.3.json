@@ -1,0 +1,64 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 1778747021,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Combat/Ex02/2_AITableAction/CbtEx02_U00041_Act03_01_AITableAction.user"
+    },
+    {
+      "hash": 1778747021,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Combat/Ex02/2_AITableAction/CbtEx02_U00041_Act03_02_AITableAction.user"
+    },
+    {
+      "hash": 1778747021,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Combat/_Common/2_AITableAction/CbtCmn_Default_AITableAction.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_ConditionParams": [
+        {
+          "_Param": {
+            "_NpcFixedID": "NPC101_00_006",
+            "_IgnoreSoftCC": false,
+            "_IgnoreHardCC": true
+          },
+          "_Inverse": false,
+          "_IsContinue": true
+        }
+      ],
+      "_TableHolder": {
+        "_Setting": {
+          "_LayerType": "FROM_TOP",
+          "_DisableInterrupt": false
+        },
+        "_TableList": [
+          {
+            "_InstanceGuid": "ef5fb52a-63cb-4c07-95c8-8faa97d8cc46",
+            "_TableData": {
+              "index": 4,
+              "type": "app.user_data.NpcAITableActionData",
+              "path": "GameDesign/NPC/Partner/AIThinkData/Combat/Ex02/2_AITableAction/CbtEx02_U00041_Act03_01_AITableAction.user"
+            }
+          },
+          {
+            "_InstanceGuid": "b5bdc67e-10fc-445c-82f4-77845fbe7e30",
+            "_TableData": {
+              "index": 6,
+              "type": "app.user_data.NpcAITableActionData",
+              "path": "GameDesign/NPC/Partner/AIThinkData/Combat/Ex02/2_AITableAction/CbtEx02_U00041_Act03_02_AITableAction.user"
+            }
+          },
+          {
+            "_InstanceGuid": "f7ec880b-d58a-47a6-acb7-94dd6bbe1a5c",
+            "_TableData": {
+              "index": 8,
+              "type": "app.user_data.NpcAITableActionData",
+              "path": "GameDesign/NPC/Partner/AIThinkData/Combat/_Common/2_AITableAction/CbtCmn_Default_AITableAction.user"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

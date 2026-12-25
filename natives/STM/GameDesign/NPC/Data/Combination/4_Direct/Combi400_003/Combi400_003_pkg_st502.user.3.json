@@ -1,0 +1,113 @@
+{
+  "resource_names": [
+    "GameDesign/NPC/Data/Combination/4_Direct/Combi400_003/Combi400_003_fsm_st502.fsmv2"
+  ],
+  "children": [],
+  "rsz": [
+    {
+      "_ParamHolder": {
+        "_Value": {
+          "_Fsm": "GameDesign/NPC/Data/Combination/4_Direct/Combi400_003/Combi400_003_fsm_st502.fsmv2",
+          "_DisableTalk": true,
+          "_CanInterrupt": true,
+          "_IsInterruptEnd": true,
+          "_InterruptEndTime": {
+            "start": 2.0,
+            "end": 3.0
+          },
+          "_DisableUpstreamSkip": false,
+          "_CenterData": {
+            "_Pos": [
+              50.476784,
+              -0.06377077,
+              -122.97654,
+              0.0
+            ],
+            "_DegY": 80
+          },
+          "_Range": -1.0,
+          "_DestType": "PACKAGE_OFFSET",
+          "_CombiType": "INVALID",
+          "_ForceBind": false,
+          "_Situations": [
+            {
+              "_Character": {
+                "_DestData": {
+                  "_Pos": [
+                    -0.39316,
+                    0.0,
+                    0.53613,
+                    0.0
+                  ],
+                  "_DegY": 0
+                },
+                "_VisualChecker": {
+                  "_SkeletonType": "INVALID",
+                  "_Gender": "NOTHING",
+                  "_ParamPackOwCategory": "INVALID",
+                  "_VisualType": {
+                    "_Species": 0,
+                    "_ModelKindFixedID": 1897164032
+                  },
+                  "_ID": "NPC101_02_001"
+                },
+                "_IsTerminateAction": false,
+                "_MotionPack_Base": {},
+                "_MotionPack_Sub": {},
+                "_IsMotionPackFullLoad": false,
+                "_Accessories": {
+                  "_AccessoryTypes": [
+                    11876,
+                    65535,
+                    65535
+                  ]
+                }
+              }
+            },
+            {
+              "_Character": {
+                "_DestData": {
+                  "_Pos": [
+                    0.31273,
+                    0.0,
+                    0.53613,
+                    0.0
+                  ],
+                  "_DegY": 0
+                },
+                "_VisualChecker": {
+                  "_SkeletonType": "INVALID",
+                  "_Gender": "NOTHING",
+                  "_ParamPackOwCategory": "INVALID",
+                  "_VisualType": {
+                    "_Species": 0,
+                    "_ModelKindFixedID": 1897164032
+                  },
+                  "_ID": "NPC320_12_016"
+                },
+                "_IsTerminateAction": false,
+                "_MotionPack_Base": {},
+                "_MotionPack_Sub": {},
+                "_IsMotionPackFullLoad": false,
+                "_Accessories": {
+                  "_AccessoryTypes": [
+                    11876,
+                    65535,
+                    65535
+                  ]
+                }
+              }
+            }
+          ],
+          "_LookAtDestinations": [],
+          "_IsBind": true,
+          "_DialogueID": "Dia_NpcGossip_AllStage_MR005_300",
+          "_DialogueID_Sub": "INVALID",
+          "_StartDist": 5.0,
+          "_CoolTime": -1.0,
+          "_CheckRayCast": true
+        }
+      }
+    }
+  ]
+}

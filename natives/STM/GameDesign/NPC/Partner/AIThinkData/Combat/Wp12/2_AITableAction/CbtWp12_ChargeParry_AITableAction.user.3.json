@@ -1,0 +1,129 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 77626988,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Combat/Wp12/3_StreakPlan/CbtWp12_ChargeParry_StreakPlan.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_ConditionParams": [
+        {
+          "_Param": {
+            "_Category": 0,
+            "_ID": 23
+          },
+          "_Inverse": false,
+          "_IsContinue": false
+        },
+        {
+          "_Param": {},
+          "_Inverse": false,
+          "_IsContinue": false
+        },
+        {
+          "_Param": {
+            "_BulletType": "ESP_000"
+          },
+          "_Inverse": false,
+          "_IsContinue": false
+        },
+        {
+          "_Param": {
+            "_EnergyBulletType": "POWER",
+            "_CheckMaxCharge": true,
+            "_CheckEnergyRate": false,
+            "_CompareEnergyRate": 50
+          },
+          "_Inverse": false,
+          "_IsContinue": false
+        },
+        {
+          "_Param": {
+            "_DesireFixedID": "CHARGE_PARRY"
+          },
+          "_Inverse": false,
+          "_IsContinue": false
+        },
+        {
+          "_Param": {
+            "_Category": 0,
+            "_ID": 22
+          },
+          "_Inverse": false,
+          "_IsContinue": false
+        },
+        {
+          "_Param": {
+            "_HitRemainFrameRange": {
+              "start": 0.0,
+              "end": 100.0
+            },
+            "_IgnoreDisabling": true,
+            "_IgnoreEffect": false,
+            "_CheckCanGuard": false,
+            "_CheckCanParry": false,
+            "_IsUseWpOffFrameRange": false,
+            "_WpOffFrameRange": {
+              "start": 30.0,
+              "end": 30.0
+            },
+            "_IgnoreArea": false
+          },
+          "_Inverse": true,
+          "_IsContinue": false
+        },
+        {
+          "_Param": {
+            "_HitRemainFrameRange": {
+              "start": 100.0,
+              "end": 100.0
+            },
+            "_IgnoreDisabling": true,
+            "_IgnoreEffect": false,
+            "_CheckCanGuard": false,
+            "_CheckCanParry": true,
+            "_IsUseWpOffFrameRange": false,
+            "_WpOffFrameRange": {
+              "start": 30.0,
+              "end": 30.0
+            },
+            "_IgnoreArea": true
+          },
+          "_Inverse": false,
+          "_IsContinue": false
+        },
+        {
+          "_Param": {
+            "_IgnoreSoftCC": true,
+            "_IgnoreHardCC": true
+          },
+          "_Inverse": false,
+          "_IsContinue": false
+        },
+        {
+          "_Param": {
+            "_HealthThreshold": 75.0,
+            "_CompareType": "GREATER_OR_EQUAL"
+          },
+          "_Inverse": false,
+          "_IsContinue": false
+        }
+      ],
+      "_ActionSetting": {
+        "_ForceInterrupt": false,
+        "_TableEnd": false
+      },
+      "_Param": {
+        "_Param": {
+          "_StreakPlanData": {
+            "index": 22,
+            "type": "app.user_data.NpcStreakPlanData",
+            "path": "GameDesign/NPC/Partner/AIThinkData/Combat/Wp12/3_StreakPlan/CbtWp12_ChargeParry_StreakPlan.user"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,209 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 4191357875,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Hunting/Ride/4_StreakAction/HntRide_MoveToNoScarRandom_StreakAction.user"
+    },
+    {
+      "hash": 4191357875,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Hunting/Ride/4_StreakAction/HntRide_WaitForDamage_StreakAction.user"
+    },
+    {
+      "hash": 4191357875,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Hunting/Ride/4_StreakAction/HntRide_AttackLow_StreakAction.user"
+    },
+    {
+      "hash": 4191357875,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Hunting/Ride/4_StreakAction/HntRide_AttackLow_2_StreakAction.user"
+    },
+    {
+      "hash": 4191357875,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Hunting/Ride/4_StreakAction/HntRide_AttackLow_3_StreakAction.user"
+    },
+    {
+      "hash": 4191357875,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Hunting/Ride/4_StreakAction/HntRide_MoveToNoScarRandom_Immediate_StreakAction.user"
+    },
+    {
+      "hash": 4191357875,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Hunting/Ride/4_StreakAction/HntRide_Move_Repeat_StreakAction.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_ActionDataList": {
+        "_DataArray": [
+          {
+            "_InstanceGuid": "f747f1b8-78d9-4a31-ac90-830c80d5d4e7",
+            "_ActionData": {
+              "index": 1,
+              "type": "app.user_data.NpcStreakActionData",
+              "path": "GameDesign/NPC/Partner/AIThinkData/Hunting/Ride/4_StreakAction/HntRide_MoveToNoScarRandom_StreakAction.user"
+            },
+            "_DerivedAction_Combo": {
+              "_DerivedActionParams": []
+            },
+            "_DerivedAction_Interrupt": {
+              "_DerivedActionParams": []
+            }
+          },
+          {
+            "_InstanceGuid": "4283b126-d49d-4f52-8e07-742cafc2b22d",
+            "_ActionData": {
+              "index": 4,
+              "type": "app.user_data.NpcStreakActionData",
+              "path": "GameDesign/NPC/Partner/AIThinkData/Hunting/Ride/4_StreakAction/HntRide_WaitForDamage_StreakAction.user"
+            },
+            "_DerivedAction_Combo": {
+              "_DerivedActionParams": []
+            },
+            "_DerivedAction_Interrupt": {
+              "_DerivedActionParams": [
+                {
+                  "_ActionGuid": "ec5689bd-c133-4600-a48f-d64c6315b85d",
+                  "_RandomWeight": -1
+                }
+              ]
+            }
+          },
+          {
+            "_InstanceGuid": "854b2c91-194c-4691-952b-7f3295bd141e",
+            "_ActionData": {
+              "index": 8,
+              "type": "app.user_data.NpcStreakActionData",
+              "path": "GameDesign/NPC/Partner/AIThinkData/Hunting/Ride/4_StreakAction/HntRide_AttackLow_StreakAction.user"
+            },
+            "_DerivedAction_Combo": {
+              "_DerivedActionParams": [
+                {
+                  "_ActionGuid": "35145e1e-e3a4-45a4-9bf6-2d94bfd92b6b",
+                  "_RandomWeight": 50
+                }
+              ]
+            },
+            "_DerivedAction_Interrupt": {
+              "_DerivedActionParams": [
+                {
+                  "_ActionGuid": "ec5689bd-c133-4600-a48f-d64c6315b85d",
+                  "_RandomWeight": 50
+                }
+              ]
+            }
+          },
+          {
+            "_InstanceGuid": "35145e1e-e3a4-45a4-9bf6-2d94bfd92b6b",
+            "_ActionData": {
+              "index": 14,
+              "type": "app.user_data.NpcStreakActionData",
+              "path": "GameDesign/NPC/Partner/AIThinkData/Hunting/Ride/4_StreakAction/HntRide_AttackLow_2_StreakAction.user"
+            },
+            "_DerivedAction_Combo": {
+              "_DerivedActionParams": [
+                {
+                  "_ActionGuid": "e4b1810b-ae57-4722-b723-d70788fec5b6",
+                  "_RandomWeight": 50
+                }
+              ]
+            },
+            "_DerivedAction_Interrupt": {
+              "_DerivedActionParams": [
+                {
+                  "_ActionGuid": "ec5689bd-c133-4600-a48f-d64c6315b85d",
+                  "_RandomWeight": 50
+                }
+              ]
+            }
+          },
+          {
+            "_InstanceGuid": "e4b1810b-ae57-4722-b723-d70788fec5b6",
+            "_ActionData": {
+              "index": 18,
+              "type": "app.user_data.NpcStreakActionData",
+              "path": "GameDesign/NPC/Partner/AIThinkData/Hunting/Ride/4_StreakAction/HntRide_AttackLow_3_StreakAction.user"
+            },
+            "_DerivedAction_Combo": {
+              "_DerivedActionParams": []
+            },
+            "_DerivedAction_Interrupt": {
+              "_DerivedActionParams": [
+                {
+                  "_ActionGuid": "ec5689bd-c133-4600-a48f-d64c6315b85d",
+                  "_RandomWeight": 50
+                }
+              ]
+            }
+          },
+          {
+            "_InstanceGuid": "ec5689bd-c133-4600-a48f-d64c6315b85d",
+            "_ActionData": {
+              "index": 20,
+              "type": "app.user_data.NpcStreakActionData",
+              "path": "GameDesign/NPC/Partner/AIThinkData/Hunting/Ride/4_StreakAction/HntRide_MoveToNoScarRandom_Immediate_StreakAction.user"
+            },
+            "_DerivedAction_Combo": {
+              "_DerivedActionParams": []
+            },
+            "_DerivedAction_Interrupt": {
+              "_DerivedActionParams": []
+            }
+          },
+          {
+            "_InstanceGuid": "37d42782-1370-49d5-83c6-5308fefbd2f5",
+            "_ActionData": {
+              "index": 22,
+              "type": "app.user_data.NpcStreakActionData",
+              "path": "GameDesign/NPC/Partner/AIThinkData/Hunting/Ride/4_StreakAction/HntRide_Move_Repeat_StreakAction.user"
+            },
+            "_DerivedAction_Combo": {
+              "_DerivedActionParams": []
+            },
+            "_DerivedAction_Interrupt": {
+              "_DerivedActionParams": []
+            }
+          }
+        ]
+      },
+      "_DerivedAction_Activate": {
+        "_DerivedActionParams": [
+          {
+            "_ActionGuid": "37d42782-1370-49d5-83c6-5308fefbd2f5",
+            "_RandomWeight": -1
+          },
+          {
+            "_ActionGuid": "854b2c91-194c-4691-952b-7f3295bd141e",
+            "_RandomWeight": -1
+          },
+          {
+            "_ActionGuid": "f747f1b8-78d9-4a31-ac90-830c80d5d4e7",
+            "_RandomWeight": -1
+          }
+        ]
+      },
+      "_DerivedAction_Activate_WpOn": {
+        "_DerivedActionParams": [
+          {
+            "_ActionGuid": "37d42782-1370-49d5-83c6-5308fefbd2f5",
+            "_RandomWeight": -1
+          },
+          {
+            "_ActionGuid": "854b2c91-194c-4691-952b-7f3295bd141e",
+            "_RandomWeight": -1
+          },
+          {
+            "_ActionGuid": "f747f1b8-78d9-4a31-ac90-830c80d5d4e7",
+            "_RandomWeight": -1
+          }
+        ]
+      },
+      "_DerivedAction_Activate_Breaked": {
+        "_DerivedActionParams": []
+      },
+      "_DerivedAction_Always": {
+        "_DerivedActionParams": []
+      },
+      "_TargetType": "RIDING_ENEMY",
+      "_TargetPartsType": "NEAR_PARTS"
+    }
+  ]
+}

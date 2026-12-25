@@ -1,0 +1,195 @@
+{
+  "resource_names": [
+    "GameDesign/NPC/CommonData/Collision/Npc_ColliderBank_Ex02C01.ccbk"
+  ],
+  "children": [
+    {
+      "hash": 1793435899,
+      "name": "GameDesign/Otomo/SolverParam/OtomoSolverParam_Climb.user"
+    },
+    {
+      "hash": 2697177817,
+      "name": "GameDesign/NPC/CommonData/Animation/NpcJointCtrlSetup.user"
+    },
+    {
+      "hash": 3083631360,
+      "name": "GameDesign/NPC/CommonData/Animation/NpcIkCtrlSetup_AmlPug.user"
+    },
+    {
+      "hash": 1409813978,
+      "name": "Motion/NPC/Decorate/AnimationLOD/NpcAnimationLod_JyuAml.user"
+    },
+    {
+      "hash": 4168540834,
+      "name": "GameDesign/NPC/CommonData/Navi/NpcDefault_NaviParam.user"
+    },
+    {
+      "hash": 4149541840,
+      "name": "Motion/NPC/Decorate/IkLimbContactAdjust/NPCIkLimbContactAdjustParam.user"
+    },
+    {
+      "hash": 3048319408,
+      "name": "Motion/NPC/Decorate/IkLeg/NpcIkLeg_DefaultParam.user"
+    },
+    {
+      "hash": 3616168387,
+      "name": "Motion/NPC/Decorate/AnimationLOD/NpcCullingAnimLodParam.user"
+    },
+    {
+      "hash": 63661650,
+      "name": "GameDesign/Camera/OverlapTransparency/CameraOverlapTransparencyCondition_NPC_EX02C01.user"
+    },
+    {
+      "hash": 11629932,
+      "name": "GameDesign/Camera/OverlapTransparency/CameraOverlapTransparencyParam.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_ActionDataSetHolder": [
+        {
+          "_DataSet": [
+            {
+              "_Param": {},
+              "_ID": {
+                "_ActionID": {},
+                "_ExportGuid": "00000000-0000-0000-0000-000000000000"
+              }
+            },
+            {
+              "_Param": {},
+              "_ID": {
+                "_ActionID": {},
+                "_ExportGuid": "00000000-0000-0000-0000-000000000000"
+              }
+            },
+            {
+              "_Param": {},
+              "_ID": {
+                "_ActionID": {},
+                "_ExportGuid": "00000000-0000-0000-0000-000000000000"
+              }
+            },
+            {
+              "_Param": {},
+              "_ID": {
+                "_ActionID": {},
+                "_ExportGuid": "00000000-0000-0000-0000-000000000000"
+              }
+            }
+          ]
+        },
+        {
+          "_DataSet": [
+            {
+              "_Param": {},
+              "_ID": {
+                "_ActionID": {},
+                "_ExportGuid": "00000000-0000-0000-0000-000000000000"
+              }
+            },
+            {
+              "_Param": {},
+              "_ID": {
+                "_ActionID": {},
+                "_ExportGuid": "00000000-0000-0000-0000-000000000000"
+              }
+            },
+            {
+              "_Param": {},
+              "_ID": {
+                "_ActionID": {},
+                "_ExportGuid": "00000000-0000-0000-0000-000000000000"
+              }
+            },
+            {
+              "_Param": {},
+              "_ID": {
+                "_ActionID": {},
+                "_ExportGuid": "00000000-0000-0000-0000-000000000000"
+              }
+            }
+          ]
+        }
+      ],
+      "_MotionBankAssetsList": [],
+      "_JointGroup": {},
+      "_CharacterClimbParam": [
+        {
+          "_IsAutoControl": true,
+          "_ClimbParamUserData": {
+            "index": 4,
+            "type": "app.user_data.SolverParamClimb",
+            "path": "GameDesign/Otomo/SolverParam/OtomoSolverParam_Climb.user"
+          }
+        }
+      ],
+      "_CharacterClimbLandMoveParam": [],
+      "_JointControllerSetupParam": {
+        "index": 6,
+        "type": "ace.user_data.JointCtrlSetupParam",
+        "path": "GameDesign/NPC/CommonData/Animation/NpcJointCtrlSetup.user"
+      },
+      "_IkControllerSetupParam": {
+        "index": 7,
+        "type": "ace.user_data.IkCtrlSetupParam",
+        "path": "GameDesign/NPC/CommonData/Animation/NpcIkCtrlSetup_AmlPug.user"
+      },
+      "_AnimationLodParam": {
+        "index": 8,
+        "type": "app.user_data.CharacterAnimationLodParameter",
+        "path": "Motion/NPC/Decorate/AnimationLOD/NpcAnimationLod_JyuAml.user"
+      },
+      "_KeepOffsetFilter": {},
+      "_CommonShellList": {},
+      "_LobbyReplicaCommonShellList": {},
+      "_AccessoryList": {},
+      "_ActionAgentPrefab": {
+        "Standby": true,
+        "Path": ""
+      },
+      "_ReplicaAnimationLodParam": {},
+      "_Retarget": {},
+      "_PartsReduction": {},
+      "_InertiaFbik": {},
+      "_LyingBodyCorrection": {},
+      "_Hanging": {},
+      "_NpcColliderBank": "GameDesign/NPC/CommonData/Collision/Npc_ColliderBank_Ex02C01.ccbk",
+      "_AINavigationParam": {
+        "index": 10,
+        "type": "app.user_data.NpcAINavigationParam",
+        "path": "GameDesign/NPC/CommonData/Navi/NpcDefault_NaviParam.user"
+      },
+      "_IkLimbContactAdjustParam": {
+        "index": 11,
+        "type": "app.user_data.IkLimbContactAdjustParam",
+        "path": "Motion/NPC/Decorate/IkLimbContactAdjust/NPCIkLimbContactAdjustParam.user"
+      },
+      "_SeatingCorrectionParameter": {},
+      "_IkCaneData": {},
+      "_IkLegCtrlDefaultParam": {
+        "index": 12,
+        "type": "ace.user_data.IkLegCtrlDefaultParam",
+        "path": "Motion/NPC/Decorate/IkLeg/NpcIkLeg_DefaultParam.user"
+      },
+      "_FsmActionPackages_Acting": {},
+      "_GeneralGestureReactionPackages": {},
+      "_DynamicFeaturePackages": {},
+      "_CullingAnimationLodParam": {
+        "index": 13,
+        "type": "app.user_data.NpcCullingAnimLodParam",
+        "path": "Motion/NPC/Decorate/AnimationLOD/NpcCullingAnimLodParam.user"
+      },
+      "_CameraOverlapTransparencyCondition": {
+        "index": 14,
+        "type": "app.user_data.CameraOverlapTransparencyCondition",
+        "path": "GameDesign/Camera/OverlapTransparency/CameraOverlapTransparencyCondition_NPC_EX02C01.user"
+      },
+      "_CameraOverlapTransparencyParam": {
+        "index": 15,
+        "type": "app.user_data.CameraOverlapTransparencyParam",
+        "path": "GameDesign/Camera/OverlapTransparency/CameraOverlapTransparencyParam.user"
+      }
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "resource_names": [],
+  "children": [],
+  "rsz": [
+    {
+      "_TerminateType": "LSTICK_EXECUTED",
+      "_ActionEffectParam": {
+        "_Param": {}
+      },
+      "_LStickEffectParam": {
+        "_Param": {
+          "_Reach": 1.5,
+          "_ContinueMove": false,
+          "_StopWhenReached": false,
+          "_MoveType": "COMBAT_HUNTER",
+          "_UseAIMoveEnd": false,
+          "_FixedSpeedLv": "INVALID",
+          "_IsMoveStopTurn": false,
+          "_StopTurnDir": "PL_AXIS_Z",
+          "_DegRange": {
+            "start": 0.0,
+            "end": 180.0
+          },
+          "_ActPoints": [
+            "U00041_A01_01",
+            "U00041_A01_02",
+            "U00041_A01_03"
+          ]
+        }
+      },
+      "_AimEffectParam": {
+        "_Param": {}
+      },
+      "_EvaluatorParams": [
+        {
+          "_Param": {
+            "_ActPoints": [
+              "U00041_A01_01",
+              "U00041_A01_02",
+              "U00041_A01_03"
+            ],
+            "_Dist": 1.5,
+            "_CompareType": "GREATER_OR_EQUAL",
+            "_CompareArray": "ANY"
+          },
+          "_Inverse": false
+        }
+      ]
+    }
+  ]
+}

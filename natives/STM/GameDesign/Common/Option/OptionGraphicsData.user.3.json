@@ -1,0 +1,767 @@
+{
+  "resource_names": [],
+  "children": [],
+  "rsz": [
+    {
+      "_AntiAliasing": {
+        "_Items": [
+          {
+            "_Option": "FXAA_TAA",
+            "_Value": "FXAA_TAA"
+          },
+          {
+            "_Option": "TAA",
+            "_Value": "TAA"
+          },
+          {
+            "_Option": "NONE",
+            "_Value": "NONE"
+          }
+        ]
+      },
+      "_RayTracing": {
+        "_Items": [
+          {
+            "_Option": "HIGH",
+            "_Enable": true,
+            "_Quality": "HIGH",
+            "_RayTracingResRatio": 0.75
+          },
+          {
+            "_Option": "STANDARD",
+            "_Enable": true,
+            "_Quality": "STANDARD",
+            "_RayTracingResRatio": 0.5
+          },
+          {
+            "_Option": "LOW",
+            "_Enable": true,
+            "_Quality": "LOW",
+            "_RayTracingResRatio": 0.25
+          },
+          {
+            "_Option": "OFF",
+            "_Enable": false,
+            "_Quality": "NONE",
+            "_RayTracingResRatio": 1.0
+          }
+        ]
+      },
+      "_TextureQuality": {
+        "_Items": [
+          {
+            "_Option": "HIGHEST",
+            "_StreamingTextureQuality": "HIGHEST",
+            "_ValueNoDlc": -1,
+            "_ValueDlcAvailable": 0
+          },
+          {
+            "_Option": "HIGH",
+            "_StreamingTextureQuality": "HIGH",
+            "_ValueNoDlc": 0,
+            "_ValueDlcAvailable": 1
+          },
+          {
+            "_Option": "STANDARD",
+            "_StreamingTextureQuality": "MIDDLE",
+            "_ValueNoDlc": 1,
+            "_ValueDlcAvailable": 2
+          },
+          {
+            "_Option": "LOW",
+            "_StreamingTextureQuality": "LOW",
+            "_ValueNoDlc": 2,
+            "_ValueDlcAvailable": 3
+          },
+          {
+            "_Option": "LOWEST",
+            "_StreamingTextureQuality": "LOWEST",
+            "_ValueNoDlc": 3,
+            "_ValueDlcAvailable": 4
+          }
+        ]
+      },
+      "_TextureFiltering": {
+        "_Items": [
+          {
+            "_Option": "ANISOTROPIC16",
+            "_Value": "Anisotropic16"
+          },
+          {
+            "_Option": "ANISOTROPIC8",
+            "_Value": "Anisotropic8"
+          },
+          {
+            "_Option": "ANISOTROPIC4",
+            "_Value": "Anisotropic4"
+          },
+          {
+            "_Option": "ANISOTROPIC2",
+            "_Value": "Anisotropic2"
+          },
+          {
+            "_Option": "TRILINEAR",
+            "_Value": "Trilinear"
+          },
+          {
+            "_Option": "BILINEAR",
+            "_Value": "Bilinear"
+          }
+        ]
+      },
+      "_MeshQuality": {
+        "_Items": [
+          {
+            "_Option": "HIGHEST",
+            "_StreamingMeshMinimumLOD": 0,
+            "_LODResolutionScale": 0.67
+          },
+          {
+            "_Option": "HIGH",
+            "_StreamingMeshMinimumLOD": 1,
+            "_LODResolutionScale": 1.0
+          },
+          {
+            "_Option": "STANDARD",
+            "_StreamingMeshMinimumLOD": 2,
+            "_LODResolutionScale": 1.5
+          }
+        ]
+      },
+      "_SkyCloudQuality": {
+        "_Items": [
+          {
+            "_Option": "HIGHEST",
+            "_MainRaymarchResolution": "Quarter",
+            "_IBLRaymarchResolution": "Half",
+            "_IBLRaymarchScale": 1.0,
+            "_IBLPartialDrawFrame": 4,
+            "_MainRaymarchNum": 128,
+            "_ShadowRaymarchNum": 7,
+            "_ResourceOption": "High",
+            "_UpscaleBoundaryBlendAdjuster": 0.0
+          },
+          {
+            "_Option": "HIGH",
+            "_MainRaymarchResolution": "Quarter",
+            "_IBLRaymarchResolution": "Half",
+            "_IBLRaymarchScale": 1.0,
+            "_IBLPartialDrawFrame": 8,
+            "_MainRaymarchNum": 128,
+            "_ShadowRaymarchNum": 7,
+            "_ResourceOption": "High",
+            "_UpscaleBoundaryBlendAdjuster": 0.0
+          },
+          {
+            "_Option": "STANDARD",
+            "_MainRaymarchResolution": "Quarter",
+            "_IBLRaymarchResolution": "OneThird",
+            "_IBLRaymarchScale": 1.0,
+            "_IBLPartialDrawFrame": 8,
+            "_MainRaymarchNum": 128,
+            "_ShadowRaymarchNum": 7,
+            "_ResourceOption": "High",
+            "_UpscaleBoundaryBlendAdjuster": 0.0
+          },
+          {
+            "_Option": "LOW",
+            "_MainRaymarchResolution": "OneFifth",
+            "_IBLRaymarchResolution": "OneThird",
+            "_IBLRaymarchScale": 0.75,
+            "_IBLPartialDrawFrame": 10,
+            "_MainRaymarchNum": 128,
+            "_ShadowRaymarchNum": 7,
+            "_ResourceOption": "High",
+            "_UpscaleBoundaryBlendAdjuster": 0.0
+          },
+          {
+            "_Option": "LOWEST",
+            "_MainRaymarchResolution": "OneEighth",
+            "_IBLRaymarchResolution": "OneThird",
+            "_IBLRaymarchScale": 0.625,
+            "_IBLPartialDrawFrame": 12,
+            "_MainRaymarchNum": 128,
+            "_ShadowRaymarchNum": 7,
+            "_ResourceOption": "High",
+            "_UpscaleBoundaryBlendAdjuster": 0.0
+          },
+          {
+            "_Option": "SIMPLIFIED",
+            "_MainRaymarchResolution": "OneEighth",
+            "_IBLRaymarchResolution": "OneThird",
+            "_IBLRaymarchScale": 0.25,
+            "_IBLPartialDrawFrame": 8,
+            "_MainRaymarchNum": 64,
+            "_ShadowRaymarchNum": 5,
+            "_ResourceOption": "SuperLow",
+            "_UpscaleBoundaryBlendAdjuster": 1.0
+          }
+        ]
+      },
+      "_PlantQuality": {
+        "_Items": [
+          {
+            "_Option": "HIGH",
+            "_Value": 0
+          },
+          {
+            "_Option": "STANDARD",
+            "_Value": 1
+          },
+          {
+            "_Option": "LOW",
+            "_Value": 2
+          }
+        ]
+      },
+      "_PlantShaking": {
+        "_Items": [
+          {
+            "_Option": "FAR",
+            "_Leaf": 75.0,
+            "_Branch": 150.0,
+            "_Global": 300.0,
+            "_Lod": true
+          },
+          {
+            "_Option": "NEAR",
+            "_Leaf": 25.0,
+            "_Branch": 75.0,
+            "_Global": 150.0,
+            "_Lod": true
+          },
+          {
+            "_Option": "OFF",
+            "_Leaf": 0.0,
+            "_Branch": 0.0,
+            "_Global": 0.0,
+            "_Lod": true
+          }
+        ]
+      },
+      "_PlantDensity": {
+        "_Items": [
+          {
+            "_Option": "HIGH",
+            "_Value": "FAR"
+          },
+          {
+            "_Option": "MIDDLE",
+            "_Value": "MIDDLE"
+          },
+          {
+            "_Option": "LOW",
+            "_Value": "NEAR"
+          },
+          {
+            "_Option": "LOWEST",
+            "_Value": "NEAREST"
+          }
+        ]
+      },
+      "_PlantCollision": {
+        "_Items": [
+          {
+            "_Option": "ON",
+            "_Value": 0
+          },
+          {
+            "_Option": "OFF",
+            "_Value": 1
+          }
+        ]
+      },
+      "_SandSnowWaterQuality": {
+        "_Items": [
+          {
+            "_Option": "HIGHEST",
+            "_MaxTessellationLevel": 4,
+            "_MaxShadowTessellationLevel": 4,
+            "_EnableGroundSwtichLodPerPatch": false,
+            "_GroundSwitchLodDistanceArray": [
+              {
+                "_StageID_Fixed": 1044114240,
+                "_LOD0": 180.0,
+                "_LOD1": 128.0
+              },
+              {
+                "_StageID_Fixed": -1226157568,
+                "_LOD0": 180.0,
+                "_LOD1": 128.0
+              },
+              {
+                "_StageID_Fixed": -859829056,
+                "_LOD0": 180.0,
+                "_LOD1": 128.0
+              },
+              {
+                "_StageID_Fixed": -1251081216,
+                "_LOD0": 180.0,
+                "_LOD1": 128.0
+              },
+              {
+                "_StageID_Fixed": 1182228864,
+                "_LOD0": 180.0,
+                "_LOD1": 128.0
+              },
+              {
+                "_StageID_Fixed": 327401792,
+                "_LOD0": 180.0,
+                "_LOD1": 128.0
+              }
+            ],
+            "_SwitchDistanceScaleAfterLod2": 2.0,
+            "_ShaderSwitchDistance": 500.0,
+            "_ShaderTransitionDistance": 60.0,
+            "_BlendTightenFactor": 0.3,
+            "_MaxClipmapSizeInMeters": 1024,
+            "_TextureBombingEnabled": true
+          },
+          {
+            "_Option": "HIGH",
+            "_MaxTessellationLevel": 3,
+            "_MaxShadowTessellationLevel": 3,
+            "_EnableGroundSwtichLodPerPatch": false,
+            "_GroundSwitchLodDistanceArray": [
+              {
+                "_StageID_Fixed": 1044114240,
+                "_LOD0": 180.0,
+                "_LOD1": 128.0
+              },
+              {
+                "_StageID_Fixed": -1226157568,
+                "_LOD0": 180.0,
+                "_LOD1": 128.0
+              },
+              {
+                "_StageID_Fixed": -859829056,
+                "_LOD0": 180.0,
+                "_LOD1": 128.0
+              },
+              {
+                "_StageID_Fixed": -1251081216,
+                "_LOD0": 180.0,
+                "_LOD1": 128.0
+              },
+              {
+                "_StageID_Fixed": 1182228864,
+                "_LOD0": 180.0,
+                "_LOD1": 128.0
+              },
+              {
+                "_StageID_Fixed": 327401792,
+                "_LOD0": 180.0,
+                "_LOD1": 128.0
+              }
+            ],
+            "_SwitchDistanceScaleAfterLod2": 2.0,
+            "_ShaderSwitchDistance": 500.0,
+            "_ShaderTransitionDistance": 60.0,
+            "_BlendTightenFactor": 0.3,
+            "_MaxClipmapSizeInMeters": 1024,
+            "_TextureBombingEnabled": true
+          },
+          {
+            "_Option": "STANDARD",
+            "_MaxTessellationLevel": 2,
+            "_MaxShadowTessellationLevel": 2,
+            "_EnableGroundSwtichLodPerPatch": true,
+            "_GroundSwitchLodDistanceArray": [
+              {
+                "_StageID_Fixed": 1044114240,
+                "_LOD0": 180.0,
+                "_LOD1": 128.0
+              },
+              {
+                "_StageID_Fixed": -1226157568,
+                "_LOD0": 180.0,
+                "_LOD1": 210.0
+              },
+              {
+                "_StageID_Fixed": -859829056,
+                "_LOD0": 180.0,
+                "_LOD1": 128.0
+              },
+              {
+                "_StageID_Fixed": -1251081216,
+                "_LOD0": 180.0,
+                "_LOD1": 128.0
+              },
+              {
+                "_StageID_Fixed": 1182228864,
+                "_LOD0": 180.0,
+                "_LOD1": 128.0
+              },
+              {
+                "_StageID_Fixed": 327401792,
+                "_LOD0": 180.0,
+                "_LOD1": 128.0
+              }
+            ],
+            "_SwitchDistanceScaleAfterLod2": 2.0,
+            "_ShaderSwitchDistance": 400.0,
+            "_ShaderTransitionDistance": 50.0,
+            "_BlendTightenFactor": 0.3,
+            "_MaxClipmapSizeInMeters": 512,
+            "_TextureBombingEnabled": true
+          },
+          {
+            "_Option": "LOW",
+            "_MaxTessellationLevel": 1,
+            "_MaxShadowTessellationLevel": 1,
+            "_EnableGroundSwtichLodPerPatch": true,
+            "_GroundSwitchLodDistanceArray": [
+              {
+                "_StageID_Fixed": 1044114240,
+                "_LOD0": 180.0,
+                "_LOD1": 128.0
+              },
+              {
+                "_StageID_Fixed": -1226157568,
+                "_LOD0": 180.0,
+                "_LOD1": 210.0
+              },
+              {
+                "_StageID_Fixed": -859829056,
+                "_LOD0": 180.0,
+                "_LOD1": 128.0
+              },
+              {
+                "_StageID_Fixed": -1251081216,
+                "_LOD0": 180.0,
+                "_LOD1": 128.0
+              },
+              {
+                "_StageID_Fixed": 1182228864,
+                "_LOD0": 180.0,
+                "_LOD1": 128.0
+              },
+              {
+                "_StageID_Fixed": 327401792,
+                "_LOD0": 180.0,
+                "_LOD1": 128.0
+              }
+            ],
+            "_SwitchDistanceScaleAfterLod2": 2.0,
+            "_ShaderSwitchDistance": 300.0,
+            "_ShaderTransitionDistance": 40.0,
+            "_BlendTightenFactor": 0.3,
+            "_MaxClipmapSizeInMeters": 512,
+            "_TextureBombingEnabled": true
+          },
+          {
+            "_Option": "LOWEST",
+            "_MaxTessellationLevel": 0,
+            "_MaxShadowTessellationLevel": 0,
+            "_EnableGroundSwtichLodPerPatch": true,
+            "_GroundSwitchLodDistanceArray": [
+              {
+                "_StageID_Fixed": 1044114240,
+                "_LOD0": 180.0,
+                "_LOD1": 128.0
+              },
+              {
+                "_StageID_Fixed": -1226157568,
+                "_LOD0": 180.0,
+                "_LOD1": 210.0
+              },
+              {
+                "_StageID_Fixed": -859829056,
+                "_LOD0": 180.0,
+                "_LOD1": 128.0
+              },
+              {
+                "_StageID_Fixed": -1251081216,
+                "_LOD0": 180.0,
+                "_LOD1": 128.0
+              },
+              {
+                "_StageID_Fixed": 1182228864,
+                "_LOD0": 180.0,
+                "_LOD1": 128.0
+              },
+              {
+                "_StageID_Fixed": 327401792,
+                "_LOD0": 180.0,
+                "_LOD1": 128.0
+              }
+            ],
+            "_SwitchDistanceScaleAfterLod2": 2.0,
+            "_ShaderSwitchDistance": 250.0,
+            "_ShaderTransitionDistance": 30.0,
+            "_BlendTightenFactor": 0.3,
+            "_MaxClipmapSizeInMeters": 512,
+            "_TextureBombingEnabled": true
+          }
+        ]
+      },
+      "_ShadowQuality": {
+        "_Items": [
+          {
+            "_Option": "HIGHEST",
+            "_Value": "HIGHEST"
+          },
+          {
+            "_Option": "HIGH",
+            "_Value": "HIGH"
+          },
+          {
+            "_Option": "STANDARD",
+            "_Value": "STANDARD"
+          },
+          {
+            "_Option": "LOW",
+            "_Value": "LOW"
+          },
+          {
+            "_Option": "LOWEST",
+            "_Value": "LOWEST"
+          }
+        ]
+      },
+      "_ContactShadow": {
+        "_Items": [
+          {
+            "_Option": "ON",
+            "_Value": "CUSTOM"
+          },
+          {
+            "_Option": "OFF",
+            "_Value": "OFF"
+          }
+        ]
+      },
+      "_AmbientOcclusion": {
+        "_Items": [
+          {
+            "_Option": "HIGH",
+            "_AOSetting": "LOW",
+            "_SSAO_HalfResolution": false
+          },
+          {
+            "_Option": "STANDARD",
+            "_AOSetting": "LOW",
+            "_SSAO_HalfResolution": true
+          },
+          {
+            "_Option": "OFF",
+            "_AOSetting": "LOWEST",
+            "_SSAO_HalfResolution": false
+          }
+        ]
+      },
+      "_Bloom": {
+        "_Items": [
+          {
+            "_Option": "HIGH",
+            "_Enable": true,
+            "_ReductionLevel": 5
+          },
+          {
+            "_Option": "LOW",
+            "_Enable": true,
+            "_ReductionLevel": 2
+          },
+          {
+            "_Option": "OFF",
+            "_Enable": false,
+            "_ReductionLevel": 2
+          }
+        ]
+      },
+      "_VignetteEffect": {
+        "_Items": [
+          {
+            "_Option": "ON",
+            "_Value": "AnamorphicKerarePlus"
+          },
+          {
+            "_Option": "OFF",
+            "_Value": "Disable"
+          }
+        ]
+      },
+      "_VolumeFogQuality": {
+        "_Items": [
+          {
+            "_Option": "HIGHEST",
+            "_Value": "W160xH90xD128",
+            "_ShadowCullingBlendFactorScale": 0.0,
+            "_CustomMaterialImproveNoise": true
+          },
+          {
+            "_Option": "HIGH",
+            "_Value": "W160xH90xD64",
+            "_ShadowCullingBlendFactorScale": 0.0,
+            "_CustomMaterialImproveNoise": true
+          },
+          {
+            "_Option": "STANDARD",
+            "_Value": "W96xH54xD64",
+            "_ShadowCullingBlendFactorScale": 0.0,
+            "_CustomMaterialImproveNoise": true
+          },
+          {
+            "_Option": "LOW",
+            "_Value": "W54xH30xD64",
+            "_ShadowCullingBlendFactorScale": 0.0,
+            "_CustomMaterialImproveNoise": true
+          },
+          {
+            "_Option": "LOWEST",
+            "_Value": "W54xH30xD32",
+            "_ShadowCullingBlendFactorScale": 1.0,
+            "_CustomMaterialImproveNoise": false
+          }
+        ]
+      },
+      "_VariableRateShading": {
+        "_Items": [
+          {
+            "_Option": "OFF",
+            "_Value": "Off"
+          },
+          {
+            "_Option": "BALANCED",
+            "_Value": "Balanced"
+          },
+          {
+            "_Option": "PERFORMANCE",
+            "_Value": "Performance"
+          }
+        ]
+      },
+      "_FurQuality": {
+        "_Items": [
+          {
+            "_Option": "HIGH",
+            "_Value": false
+          },
+          {
+            "_Option": "LOW",
+            "_Value": true
+          }
+        ]
+      },
+      "_WindFluidSimulation": {
+        "_Items": [
+          {
+            "_Option": "HIGH",
+            "_Value": "HIGH"
+          },
+          {
+            "_Option": "LOW",
+            "_Value": "LOW"
+          },
+          {
+            "_Option": "OFF",
+            "_Value": "OFF"
+          }
+        ]
+      },
+      "_GroundQuality": {
+        "_Items": [
+          {
+            "_Option": "HIGH",
+            "_Value": "HIGH"
+          },
+          {
+            "_Option": "STANDARD",
+            "_Value": "MIDDLE"
+          },
+          {
+            "_Option": "LOW",
+            "_Value": "LOW"
+          },
+          {
+            "_Option": "LOWEST",
+            "_Value": "LOWEST"
+          }
+        ]
+      },
+      "_WaterFluidEffect": {
+        "_Items": [
+          {
+            "_Option": "ENABLE",
+            "_Value": false
+          },
+          {
+            "_Option": "DISABLE",
+            "_Value": true
+          }
+        ]
+      },
+      "_DistantShadow": {
+        "_Items": [
+          {
+            "_Option": "HIGH",
+            "_Value": false
+          },
+          {
+            "_Option": "LOW",
+            "_Value": true
+          }
+        ]
+      },
+      "_ShadowCastDistance": {
+        "_Items": [
+          {
+            "_Option": "FAR",
+            "_ShadowCastDistanceType": "FAR",
+            "_SDFShadowTarget": "OutsideShadowMap",
+            "_GlobalSDFCullingScale": 1.0,
+            "_GlobalSDFMaximumCullingSize": 4.0,
+            "_GlobalSDFMinimumInstanceSize": 1.0,
+            "_GlobalSDFShadowLoopMax": 32,
+            "_DelayGlobalSDFScrollUpdate": false,
+            "_ShadowCasterCulling": true,
+            "_EnhancedShadowCasterCulling": true,
+            "_LowQualitySDFShadow": false
+          },
+          {
+            "_Option": "MIDDLE",
+            "_ShadowCastDistanceType": "MIDDLE",
+            "_SDFShadowTarget": "OutsideShadowMap",
+            "_GlobalSDFCullingScale": 1.0,
+            "_GlobalSDFMaximumCullingSize": 4.0,
+            "_GlobalSDFMinimumInstanceSize": 1.0,
+            "_GlobalSDFShadowLoopMax": 32,
+            "_DelayGlobalSDFScrollUpdate": false,
+            "_ShadowCasterCulling": true,
+            "_EnhancedShadowCasterCulling": true,
+            "_LowQualitySDFShadow": false
+          },
+          {
+            "_Option": "NEAR",
+            "_ShadowCastDistanceType": "NEAR",
+            "_SDFShadowTarget": "AllStaticObject",
+            "_GlobalSDFCullingScale": 4.0,
+            "_GlobalSDFMaximumCullingSize": 16.0,
+            "_GlobalSDFMinimumInstanceSize": 2.5,
+            "_GlobalSDFShadowLoopMax": 64,
+            "_DelayGlobalSDFScrollUpdate": true,
+            "_ShadowCasterCulling": false,
+            "_EnhancedShadowCasterCulling": false,
+            "_LowQualitySDFShadow": true
+          }
+        ]
+      },
+      "_AmbientLight": {
+        "_Items": [
+          {
+            "_Option": "HIGH",
+            "_Value": "HIGH"
+          },
+          {
+            "_Option": "MIDDLE",
+            "_Value": "MIDDLE"
+          },
+          {
+            "_Option": "LOW",
+            "_Value": "LOW"
+          }
+        ]
+      }
+    }
+  ]
+}

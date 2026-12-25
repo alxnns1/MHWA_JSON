@@ -1,0 +1,78 @@
+{
+  "resource_names": [],
+  "children": [],
+  "rsz": [
+    {
+      "_OneFrameInstantiateLimit": 1,
+      "_OneFrameInstantiateLimitMicroSeconds": 2000000.0,
+      "_OneFrameInstantiateLimitOnLoad": 200,
+      "_OneFrameInstantiateLimitOnLoadMicroSeconds": 200000000.0,
+      "_SortInterval": 10,
+      "_CategorySortCoef": 10,
+      "_CategorySortOrders": [
+        {
+          "_Category": "ENEMY",
+          "_Order": 10
+        },
+        {
+          "_Category": "PLAYER",
+          "_Order": 9
+        },
+        {
+          "_Category": "NPC",
+          "_Order": 8
+        },
+        {
+          "_Category": "GIMMICK",
+          "_Order": 7
+        },
+        {
+          "_Category": "UI",
+          "_Order": 6
+        },
+        {
+          "_Category": "ANIMAL",
+          "_Order": 5
+        }
+      ],
+      "_DistanceSortCoef": 1,
+      "_DistanceSortOrders": [
+        {
+          "_DistanceRange": {
+            "start": 0.0,
+            "end": 20.0
+          },
+          "_Order": 10
+        },
+        {
+          "_DistanceRange": {
+            "start": 20.0,
+            "end": 20.0
+          },
+          "_Order": 8
+        },
+        {
+          "_DistanceRange": {
+            "start": 40.0,
+            "end": 20.0
+          },
+          "_Order": 6
+        },
+        {
+          "_DistanceRange": {
+            "start": 60.0,
+            "end": 20.0
+          },
+          "_Order": 4
+        },
+        {
+          "_DistanceRange": {
+            "start": 80.0,
+            "end": 20.0
+          },
+          "_Order": 2
+        }
+      ]
+    }
+  ]
+}

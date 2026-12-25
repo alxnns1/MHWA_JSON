@@ -1,0 +1,71 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 77626988,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Combat/Ex00/3_StreakPlan/CbtEx00_Sign_StreakPlan.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_ConditionParams": [
+        {
+          "_Param": {
+            "_IsCheckIgnore": true,
+            "_IsUseMargin": true,
+            "_IsUseReactionNotify": false,
+            "_IsUseReactionNotifySelf": true,
+            "_IsUseEx00": true,
+            "_MarginTimeRange": {
+              "start": 0.5,
+              "end": 3.0
+            }
+          },
+          "_Inverse": false,
+          "_IsContinue": true
+        },
+        {
+          "_Param": {},
+          "_Inverse": true,
+          "_IsContinue": false
+        },
+        {
+          "_Param": {
+            "_HealthThreshold": 75.0,
+            "_CompareType": "GREATER_OR_EQUAL"
+          },
+          "_Inverse": false,
+          "_IsContinue": false
+        },
+        {
+          "_Param": {},
+          "_Inverse": true,
+          "_IsContinue": true
+        },
+        {
+          "_Param": {},
+          "_Inverse": false,
+          "_IsContinue": true
+        },
+        {
+          "_Param": {},
+          "_Inverse": true,
+          "_IsContinue": true
+        }
+      ],
+      "_ActionSetting": {
+        "_ForceInterrupt": false,
+        "_TableEnd": false
+      },
+      "_Param": {
+        "_Param": {
+          "_StreakPlanData": {
+            "index": 14,
+            "type": "app.user_data.NpcStreakPlanData",
+            "path": "GameDesign/NPC/Partner/AIThinkData/Combat/Ex00/3_StreakPlan/CbtEx00_Sign_StreakPlan.user"
+          }
+        }
+      }
+    }
+  ]
+}

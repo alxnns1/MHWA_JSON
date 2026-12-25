@@ -1,0 +1,161 @@
+{
+  "version": 38,
+  "header": {
+    "magic": [
+      82,
+      67,
+      79,
+      76
+    ],
+    "group_count": 1,
+    "user_data_count": 1,
+    "unknown_count": 1,
+    "request_set_count": 1,
+    "max_request_set_id": 0,
+    "ignore_tag_count": 0,
+    "auto_generate_joint_count": 0,
+    "user_data_size": 412,
+    "status": 0,
+    "resource_info_count": 0,
+    "user_data_info_count": 0,
+    "groups_offset": 112,
+    "data_offset": 352,
+    "request_set_offset": 768,
+    "ignore_tag_offset": 864,
+    "auto_generate_joint_offset": 864,
+    "resource_info_table": 864,
+    "user_data_info_table": 864
+  },
+  "groups": [
+    {
+      "info": {
+        "guid": "9734b0a8-6b6d-4041-bd77-ecd9022d43b5",
+        "name": "",
+        "name_hash": 348257091,
+        "shape_count": 1,
+        "mirror_shape_count": 0,
+        "mask_guid_count": 3,
+        "shapes_offset": 192,
+        "layer_index": 0,
+        "mask_bits": 0,
+        "mask_guid_offset": 816,
+        "layer_guid": "8b712289-e894-4218-819b-180c19900de2",
+        "mask_guids": [
+          "de74ded7-3a39-4e95-a725-af017affbd19",
+          "58107451-ff67-4a8b-8ddf-aebf4db168b6",
+          "3b9ee1bb-4ca8-46ce-8510-98a828f86098"
+        ]
+      },
+      "shapes": [
+        {
+          "info": {
+            "guid": "95d2203b-69e4-449f-bf45-9e0f0e9dc835",
+            "name": "",
+            "name_hash": 1518458055,
+            "status": 0,
+            "layer_index": 0,
+            "attribute": -1,
+            "skip_id_bits": 0,
+            "shape_type": 1,
+            "ignore_tag_bits": 0,
+            "primary_joint_name": "",
+            "secondary_joint_name": "",
+            "primary_joint_name_hash": 2180083513,
+            "secondary_joint_name_hash": 2180083513
+          },
+          "data": {
+            "kind": "sphere",
+            "center": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "radius": 2.5
+          }
+        }
+      ],
+      "mirror_shapes": []
+    }
+  ],
+  "request_sets": [
+    {
+      "info": {
+        "id": 0,
+        "id_raw": 0,
+        "group_index": 0,
+        "request_set_user_data_index": 0,
+        "group_user_data_index_start": 1,
+        "request_set_index": 0,
+        "status": 0,
+        "name": "",
+        "name_hash": 396617406,
+        "key_name": "",
+        "key_hash": 348257091
+      },
+      "shape_guids": []
+    }
+  ],
+  "ignore_tags": [],
+  "auto_generate_joints": [],
+  "resource_infos": [],
+  "rsz": [
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 0,
+      "_DamageTypeFixed": "SMASH_SMALL",
+      "_DamageTypeCustom": -956543104,
+      "_DamageAngleFixed": "COLLIDER_CENTER",
+      "_DamageAngleOffsetDeg": 0.0,
+      "_IsApplyMirrorDamageAngleOffsetDeg": false,
+      "_Attack": 0.0,
+      "_FixAttack": 0.0,
+      "_GuardType": "ALL_RANGE",
+      "_VersusGuardPower": 0.0,
+      "_StageDamageTypeFixed": "NONE",
+      "_StageDamageExIDFixed": "NONE",
+      "_AttackAttrFixed": "DRAGON",
+      "_AttrValue": 0.0,
+      "_AttackCond": 1220034176,
+      "_IsForceCond": false,
+      "_CondValue": 0.0,
+      "_IsUseCondDefaultSec": true,
+      "_CondCustomSec": 0.0,
+      "_StunDamage": 0.0,
+      "_FlagBit": "NONE",
+      "_MultiHitTimer": 0.0,
+      "_HealValue": 0.0,
+      "_PriorityFixed": "PRIO_8",
+      "_PriorityTypeFixed": "ATTACK_FIRST",
+      "_DisableContactPointAdjust": false,
+      "_IsContactPointAdjustIgnoreDamageAngle": false,
+      "_PorterDodgeFixed": "AUTO",
+      "_ForceBreakLimeStoneType": "NONE",
+      "_IsEnterCombatMode": false,
+      "STRUCT__EmBlowVec__HasValue": false,
+      "STRUCT__EmBlowVec__Value": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "_EmRateAttack": 0.0,
+      "_EmZakoRateAttack": 0.0,
+      "_EmMinAttack": 0.0,
+      "STRUCT__OtomoFixAttack__HasValue": false,
+      "STRUCT__OtomoFixAttack__Value": 0.0,
+      "_IsKillableEnemy": false,
+      "_IsKillableEnemyZako": false,
+      "_EmAttackAttrFixed": "DRAGON",
+      "_EmAttackAttrRate": 100.0,
+      "_EmAttackSleepRate": 1.5,
+      "_BarrierSealedDamage": 0.0,
+      "_ActionType": "NONE"
+    },
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 0
+    }
+  ]
+}

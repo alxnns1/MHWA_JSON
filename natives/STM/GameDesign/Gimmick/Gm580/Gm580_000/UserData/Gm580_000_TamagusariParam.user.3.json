@@ -1,0 +1,58 @@
+{
+  "resource_names": [],
+  "children": [],
+  "rsz": [
+    {
+      "_BasicSettings": {
+        "_UpdateTiming": "LATE_UPDATE",
+        "_UpdateType": "FIXED",
+        "_SkipRemainderFrames": false,
+        "_ExecRemainderFrames": false,
+        "_DisableFunctions": "NONE",
+        "_RootScale": 1.0,
+        "_LengthLimitThreshold": 0.1,
+        "_Elasticity": 0.1,
+        "_Tension": 0.0,
+        "_NoiseAmount": 0.0
+      },
+      "_DynamicsSettings": {
+        "_GainGravity": 40.0,
+        "_GainSpeed": 0.71,
+        "_StaticFriction": 0.8,
+        "_DynamicFriction": 0.3,
+        "_FrictionSwitchRange": {
+          "start": 0.3,
+          "end": 0.5
+        }
+      },
+      "_ConstraintSettings": {
+        "_Iteration": 10,
+        "_WallConstraintRatio": 0.1,
+        "_LeadInfluence": 0.0,
+        "_Mode": "SUBSTEP_XPBD",
+        "_Correction": 0.5,
+        "_StretchCompliance": 1e-8,
+        "_BendCompliance": 0.000037037037037037037
+      },
+      "_CollisionSettings": {
+        "_CollisionDetectionType": "HISTORY|LINK_LINE|NONE",
+        "_HistoryRayCastType": "EFFECT_CHARACTER",
+        "_MinWallDegree": 60.0,
+        "_MaxTransition": 1.0,
+        "_TransitionDecelSpeed": 2.0,
+        "_TransitionAccelSpeed": 10.0,
+        "_LinkLineRayCastType": "TERRAIN_CHARACTER",
+        "_IsAsync": true,
+        "_MarginScale": [
+          1.0,
+          1.0,
+          1.0,
+          0.0
+        ],
+        "_MarginLength": 0.1,
+        "_Thickness": 0.3
+      },
+      "_MRSetting": {}
+    }
+  ]
+}

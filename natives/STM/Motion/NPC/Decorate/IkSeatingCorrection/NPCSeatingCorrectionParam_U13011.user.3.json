@@ -1,0 +1,107 @@
+{
+  "resource_names": [],
+  "children": [],
+  "rsz": [
+    {
+      "_DampingParam": {
+        "_Damping": 0.96,
+        "_TimeScale": 1.0
+      },
+      "_FadeInSetting": {
+        "_Duration": 1.0,
+        "_EaseType": "InOutSine"
+      },
+      "_FadeOutSetting": {
+        "_Duration": 1.5,
+        "_EaseType": "InOutSine"
+      },
+      "_CogJointHash": {
+        "_Hash": 3425867754
+      },
+      "_ThighRadius": 0.27,
+      "_RatioX": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "_RatioY": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "_RatioZ": [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "_DisableUpAdjust": true,
+      "_DisableCenterAdjustRate": true,
+      "_CollisionFilter": "EFFECT_CHARACTER",
+      "_RayBasis": "TRANSFORM",
+      "_RayOffsetFrom": [
+        0.0,
+        0.4,
+        -0.36,
+        0.0
+      ],
+      "_RayOffsetTo": [
+        0.0,
+        0.4,
+        -0.5,
+        0.0
+      ],
+      "_RayCastAttempts": 4,
+      "_RayRange": {
+        "start": -0.05,
+        "end": 0.36
+      },
+      "_LimbCorrectionRange": {
+        "start": 0.1,
+        "end": 0.1
+      },
+      "_LimbsInfo": [
+        {
+          "_LimbIdx": "L_ARM",
+          "_EndJointHash": {
+            "_Hash": 682134405
+          },
+          "_DampingParam": {
+            "_Damping": 0.98,
+            "_TimeScale": 1.0
+          }
+        },
+        {
+          "_LimbIdx": "R_ARM",
+          "_EndJointHash": {
+            "_Hash": 315581468
+          },
+          "_DampingParam": {
+            "_Damping": 0.98,
+            "_TimeScale": 1.0
+          }
+        }
+      ],
+      "_BasisInfo": [
+        {
+          "_FromJointHash": {
+            "_Hash": 71627664
+          },
+          "_ToJointHash": {
+            "_Hash": 316196982
+          }
+        },
+        {
+          "_FromJointHash": {
+            "_Hash": 2743772797
+          },
+          "_ToJointHash": {
+            "_Hash": 2172515899
+          }
+        }
+      ]
+    }
+  ]
+}

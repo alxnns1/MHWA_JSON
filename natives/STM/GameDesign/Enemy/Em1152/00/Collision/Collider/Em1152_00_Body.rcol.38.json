@@ -1,0 +1,779 @@
+{
+  "version": 38,
+  "header": {
+    "magic": [
+      82,
+      67,
+      79,
+      76
+    ],
+    "group_count": 7,
+    "user_data_count": 9,
+    "unknown_count": 5,
+    "request_set_count": 7,
+    "max_request_set_id": 100,
+    "ignore_tag_count": 0,
+    "auto_generate_joint_count": 0,
+    "user_data_size": 948,
+    "status": 0,
+    "resource_info_count": 0,
+    "user_data_info_count": 1,
+    "groups_offset": 112,
+    "data_offset": 2112,
+    "request_set_offset": 3072,
+    "ignore_tag_offset": 3472,
+    "auto_generate_joint_offset": 3472,
+    "resource_info_table": 3472,
+    "user_data_info_table": 3472
+  },
+  "groups": [
+    {
+      "info": {
+        "guid": "39e77ab5-71d6-05e5-0e09-2d7aa7d74da7",
+        "name": "",
+        "name_hash": 4254496559,
+        "shape_count": 1,
+        "mirror_shape_count": 0,
+        "mask_guid_count": 1,
+        "shapes_offset": 672,
+        "layer_index": 0,
+        "mask_bits": 0,
+        "mask_guid_offset": 3408,
+        "layer_guid": "f26ddf73-ea95-4cc4-9f5e-d297b199ed89",
+        "mask_guids": [
+          "c36e5baf-bc5d-4b50-a27c-0fe96d24bbb6"
+        ]
+      },
+      "shapes": [
+        {
+          "info": {
+            "guid": "85f8764d-e773-4a38-bbb9-8a84e62b2e2b",
+            "name": "",
+            "name_hash": 2180083513,
+            "status": 0,
+            "layer_index": 0,
+            "attribute": -1,
+            "skip_id_bits": 0,
+            "shape_type": 1,
+            "ignore_tag_bits": 0,
+            "primary_joint_name": "Hip",
+            "secondary_joint_name": "",
+            "primary_joint_name_hash": 1549972489,
+            "secondary_joint_name_hash": 2180083513
+          },
+          "data": {
+            "kind": "sphere",
+            "center": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "radius": 2.0
+          }
+        }
+      ],
+      "mirror_shapes": []
+    },
+    {
+      "info": {
+        "guid": "ec9dd252-fa40-4cdc-bddb-97e4647ca663",
+        "name": "",
+        "name_hash": 3449427464,
+        "shape_count": 1,
+        "mirror_shape_count": 0,
+        "mask_guid_count": 0,
+        "shapes_offset": 832,
+        "layer_index": 0,
+        "mask_bits": 0,
+        "mask_guid_offset": 3424,
+        "layer_guid": "9e8f7679-6a4a-42ef-9274-e760dd328405",
+        "mask_guids": []
+      },
+      "shapes": [
+        {
+          "info": {
+            "guid": "585335a0-9bd1-4161-b32e-27bfe5bf6d38",
+            "name": "",
+            "name_hash": 2180083513,
+            "status": 0,
+            "layer_index": 0,
+            "attribute": -1,
+            "skip_id_bits": 0,
+            "shape_type": 3,
+            "ignore_tag_bits": 0,
+            "primary_joint_name": "Neck0",
+            "secondary_joint_name": "Neck0",
+            "primary_joint_name_hash": 1601026730,
+            "secondary_joint_name_hash": 1601026730
+          },
+          "data": {
+            "kind": "capsule",
+            "start": [
+              0.0,
+              -0.05,
+              -0.05
+            ],
+            "end": [
+              0.0,
+              0.0,
+              -0.3
+            ],
+            "radius": 0.35
+          }
+        }
+      ],
+      "mirror_shapes": []
+    },
+    {
+      "info": {
+        "guid": "4aae278c-62dd-4181-80fb-bb4ef90a4ae3",
+        "name": "",
+        "name_hash": 729264182,
+        "shape_count": 1,
+        "mirror_shape_count": 0,
+        "mask_guid_count": 0,
+        "shapes_offset": 992,
+        "layer_index": 0,
+        "mask_bits": 0,
+        "mask_guid_offset": 3424,
+        "layer_guid": "9e8f7679-6a4a-42ef-9274-e760dd328405",
+        "mask_guids": []
+      },
+      "shapes": [
+        {
+          "info": {
+            "guid": "b5af7379-843f-434a-8be2-f0b2969824dc",
+            "name": "",
+            "name_hash": 2180083513,
+            "status": 0,
+            "layer_index": 0,
+            "attribute": -1,
+            "skip_id_bits": 0,
+            "shape_type": 3,
+            "ignore_tag_bits": 0,
+            "primary_joint_name": "Tail1",
+            "secondary_joint_name": "Tail6",
+            "primary_joint_name_hash": 3156905843,
+            "secondary_joint_name_hash": 353018275
+          },
+          "data": {
+            "kind": "capsule",
+            "start": [
+              0.0,
+              0.0,
+              -0.1
+            ],
+            "end": [
+              0.0,
+              0.0,
+              0.1
+            ],
+            "radius": 0.4
+          }
+        }
+      ],
+      "mirror_shapes": []
+    },
+    {
+      "info": {
+        "guid": "79b6cc03-1c60-4569-9ff7-7221f69b9c26",
+        "name": "",
+        "name_hash": 642741696,
+        "shape_count": 1,
+        "mirror_shape_count": 0,
+        "mask_guid_count": 1,
+        "shapes_offset": 1152,
+        "layer_index": 0,
+        "mask_bits": 0,
+        "mask_guid_offset": 3424,
+        "layer_guid": "f26ddf73-ea95-4cc4-9f5e-d297b199ed89",
+        "mask_guids": [
+          "de74ded7-3a39-4e95-a725-af017affbd19"
+        ]
+      },
+      "shapes": [
+        {
+          "info": {
+            "guid": "df24fea0-228a-48b1-8666-500b0d8a5623",
+            "name": "",
+            "name_hash": 2180083513,
+            "status": 0,
+            "layer_index": 0,
+            "attribute": -1,
+            "skip_id_bits": 0,
+            "shape_type": 3,
+            "ignore_tag_bits": 0,
+            "primary_joint_name": "Neck0",
+            "secondary_joint_name": "Neck0",
+            "primary_joint_name_hash": 1601026730,
+            "secondary_joint_name_hash": 1601026730
+          },
+          "data": {
+            "kind": "capsule",
+            "start": [
+              -5.960464e-8,
+              0.0,
+              -0.1
+            ],
+            "end": [
+              0.0,
+              0.0,
+              -0.2
+            ],
+            "radius": 0.5
+          }
+        }
+      ],
+      "mirror_shapes": []
+    },
+    {
+      "info": {
+        "guid": "549e8470-e9bf-41c7-a271-2c4c9ac6ebe3",
+        "name": "",
+        "name_hash": 1817117551,
+        "shape_count": 1,
+        "mirror_shape_count": 0,
+        "mask_guid_count": 1,
+        "shapes_offset": 1312,
+        "layer_index": 0,
+        "mask_bits": 0,
+        "mask_guid_offset": 3424,
+        "layer_guid": "f26ddf73-ea95-4cc4-9f5e-d297b199ed89",
+        "mask_guids": [
+          "de74ded7-3a39-4e95-a725-af017affbd19"
+        ]
+      },
+      "shapes": [
+        {
+          "info": {
+            "guid": "cb769035-b2ca-4873-9870-d07677f74927",
+            "name": "",
+            "name_hash": 2180083513,
+            "status": 0,
+            "layer_index": 0,
+            "attribute": -1,
+            "skip_id_bits": 0,
+            "shape_type": 3,
+            "ignore_tag_bits": 0,
+            "primary_joint_name": "Tail1",
+            "secondary_joint_name": "Tail5",
+            "primary_joint_name_hash": 3156905843,
+            "secondary_joint_name_hash": 1698192161
+          },
+          "data": {
+            "kind": "capsule",
+            "start": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "end": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "radius": 0.5
+          }
+        }
+      ],
+      "mirror_shapes": []
+    },
+    {
+      "info": {
+        "guid": "a8e71289-457d-4cb1-8703-7d2facca8012",
+        "name": "",
+        "name_hash": 4187449853,
+        "shape_count": 1,
+        "mirror_shape_count": 0,
+        "mask_guid_count": 0,
+        "shapes_offset": 1472,
+        "layer_index": 0,
+        "mask_bits": 0,
+        "mask_guid_offset": 3456,
+        "layer_guid": "a24714ee-a659-4161-a0ab-45d02d7bc76f",
+        "mask_guids": []
+      },
+      "shapes": [
+        {
+          "info": {
+            "guid": "b7a88b80-2136-4127-8078-83ffef474cb2",
+            "name": "",
+            "name_hash": 2180083513,
+            "status": 0,
+            "layer_index": 0,
+            "attribute": -1,
+            "skip_id_bits": 0,
+            "shape_type": 1,
+            "ignore_tag_bits": 0,
+            "primary_joint_name": "Spine0",
+            "secondary_joint_name": "",
+            "primary_joint_name_hash": 3220447360,
+            "secondary_joint_name_hash": 2180083513
+          },
+          "data": {
+            "kind": "sphere",
+            "center": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "radius": 0.7
+          }
+        }
+      ],
+      "mirror_shapes": []
+    },
+    {
+      "info": {
+        "guid": "105327e3-5cfe-4ace-a722-df8109fc416c",
+        "name": "",
+        "name_hash": 3907275059,
+        "shape_count": 3,
+        "mirror_shape_count": 0,
+        "mask_guid_count": 1,
+        "shapes_offset": 1632,
+        "layer_index": 0,
+        "mask_bits": 0,
+        "mask_guid_offset": 3424,
+        "layer_guid": "f26ddf73-ea95-4cc4-9f5e-d297b199ed89",
+        "mask_guids": [
+          "de74ded7-3a39-4e95-a725-af017affbd19"
+        ]
+      },
+      "shapes": [
+        {
+          "info": {
+            "guid": "d85fac48-5ed9-4d8a-be04-ac06242c9292",
+            "name": "",
+            "name_hash": 3417342870,
+            "status": 0,
+            "layer_index": 0,
+            "attribute": -1,
+            "skip_id_bits": 0,
+            "shape_type": 3,
+            "ignore_tag_bits": 0,
+            "primary_joint_name": "R_Multi1_Leg2",
+            "secondary_joint_name": "L_Multi1_Leg2",
+            "primary_joint_name_hash": 1606205219,
+            "secondary_joint_name_hash": 2382119027
+          },
+          "data": {
+            "kind": "capsule",
+            "start": [
+              -0.3,
+              -0.1,
+              0.0
+            ],
+            "end": [
+              0.3,
+              -0.1,
+              0.0
+            ],
+            "radius": 0.8
+          }
+        },
+        {
+          "info": {
+            "guid": "f8845fdc-cf9a-48f7-8e16-f7ca1a227914",
+            "name": "",
+            "name_hash": 3421477275,
+            "status": 0,
+            "layer_index": 0,
+            "attribute": -1,
+            "skip_id_bits": 0,
+            "shape_type": 3,
+            "ignore_tag_bits": 0,
+            "primary_joint_name": "L_Multi0_Leg5",
+            "secondary_joint_name": "Spine0",
+            "primary_joint_name_hash": 3338606430,
+            "secondary_joint_name_hash": 3220447360
+          },
+          "data": {
+            "kind": "capsule",
+            "start": [
+              0.2,
+              0.1,
+              -0.2
+            ],
+            "end": [
+              0.4,
+              0.0,
+              0.0
+            ],
+            "radius": 0.4
+          }
+        },
+        {
+          "info": {
+            "guid": "0d602568-5e9b-4345-a2da-4ad0e5d144a8",
+            "name": "",
+            "name_hash": 21473217,
+            "status": 0,
+            "layer_index": 0,
+            "attribute": -1,
+            "skip_id_bits": 0,
+            "shape_type": 3,
+            "ignore_tag_bits": 0,
+            "primary_joint_name": "R_Multi0_Leg5",
+            "secondary_joint_name": "Spine0",
+            "primary_joint_name_hash": 3793931737,
+            "secondary_joint_name_hash": 3220447360
+          },
+          "data": {
+            "kind": "capsule",
+            "start": [
+              -0.19999999,
+              0.100000024,
+              -0.19999996
+            ],
+            "end": [
+              -0.4,
+              0.0,
+              0.0
+            ],
+            "radius": 0.4
+          }
+        }
+      ],
+      "mirror_shapes": []
+    }
+  ],
+  "request_sets": [
+    {
+      "info": {
+        "id": 0,
+        "id_raw": 100,
+        "group_index": 0,
+        "request_set_user_data_index": 0,
+        "group_user_data_index_start": 1,
+        "request_set_index": 0,
+        "status": 1,
+        "name": "",
+        "name_hash": 2073655050,
+        "key_name": "SoundReaction",
+        "key_hash": 3616120126
+      },
+      "shape_guids": []
+    },
+    {
+      "info": {
+        "id": 1,
+        "id_raw": 0,
+        "group_index": 1,
+        "request_set_user_data_index": 2,
+        "group_user_data_index_start": 3,
+        "request_set_index": 1,
+        "status": 1,
+        "name": "",
+        "name_hash": 522257138,
+        "key_name": "Push_Head",
+        "key_hash": 2481174280
+      },
+      "shape_guids": []
+    },
+    {
+      "info": {
+        "id": 2,
+        "id_raw": 1,
+        "group_index": 2,
+        "request_set_user_data_index": 4,
+        "group_user_data_index_start": 5,
+        "request_set_index": 2,
+        "status": 1,
+        "name": "",
+        "name_hash": 311795939,
+        "key_name": "Push_Body",
+        "key_hash": 4027343701
+      },
+      "shape_guids": []
+    },
+    {
+      "info": {
+        "id": 3,
+        "id_raw": 2,
+        "group_index": 3,
+        "request_set_user_data_index": 6,
+        "group_user_data_index_start": 7,
+        "request_set_index": 3,
+        "status": 1,
+        "name": "",
+        "name_hash": 642741696,
+        "key_name": "Head",
+        "key_hash": 935285574
+      },
+      "shape_guids": []
+    },
+    {
+      "info": {
+        "id": 4,
+        "id_raw": 3,
+        "group_index": 4,
+        "request_set_user_data_index": 8,
+        "group_user_data_index_start": 9,
+        "request_set_index": 4,
+        "status": 1,
+        "name": "",
+        "name_hash": 1817117551,
+        "key_name": "Body",
+        "key_hash": 1048105261
+      },
+      "shape_guids": []
+    },
+    {
+      "info": {
+        "id": 5,
+        "id_raw": 4,
+        "group_index": 5,
+        "request_set_user_data_index": 10,
+        "group_user_data_index_start": 11,
+        "request_set_index": 5,
+        "status": 1,
+        "name": "",
+        "name_hash": 2029727050,
+        "key_name": "Push_Enemy",
+        "key_hash": 507646586
+      },
+      "shape_guids": []
+    },
+    {
+      "info": {
+        "id": 6,
+        "id_raw": 5,
+        "group_index": 6,
+        "request_set_user_data_index": 12,
+        "group_user_data_index_start": 13,
+        "request_set_index": 6,
+        "status": 0,
+        "name": "",
+        "name_hash": 3907275059,
+        "key_name": "Body_SP",
+        "key_hash": 3392916379
+      },
+      "shape_guids": []
+    }
+  ],
+  "ignore_tags": [],
+  "auto_generate_joints": [],
+  "resource_infos": [],
+  "rsz": [
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 0,
+      "_PriorityFixed": "PRIO_8",
+      "_IsSensorCollision": false,
+      "_IsArrowFlipCollision": false,
+      "_Parts": {
+        "_Category": "PARTS",
+        "_PartsDataGuid": "00000000-0000-0000-0000-000000000000"
+      }
+    },
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 0
+    },
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 1,
+      "_PressLevel": "ENEMY_ZAKO"
+    },
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 1
+    },
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 2,
+      "_PressLevel": "ENEMY_ZAKO"
+    },
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 2
+    },
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 3,
+      "_PriorityFixed": "PRIO_15",
+      "_IsSensorCollision": false,
+      "_IsArrowFlipCollision": false,
+      "_Parts": {
+        "_Category": "PARTS",
+        "_PartsDataGuid": "e7f9d997-95bb-4351-9be2-99257eba5f2e"
+      }
+    },
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 3,
+      "_IsCylinder": false,
+      "_AdjustRate": 0.5,
+      "_IsLimitAdjustDist": false,
+      "_IsAdjustContactPointGameObject": false,
+      "_AdjustRateGameObject": 0.0,
+      "_IsEnableOcclusionCheck": false,
+      "_EnableDynamicShape": false,
+      "_DynamicSphere": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "_DynamicCapsule": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "_DynamicBox": {
+        "center": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "half_extents": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "orientation": [
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "_DynamicShapeType": "Sphere",
+      "_DynamicInterpolationSec": 1.0,
+      "_EnableAngleLimit": false,
+      "_AngleLimitType": "PLANE",
+      "_AngleLimitJointRotation": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "_AngleLimit": 180.0
+    },
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 4,
+      "_PriorityFixed": "PRIO_1",
+      "_IsSensorCollision": false,
+      "_IsArrowFlipCollision": false,
+      "_Parts": {
+        "_Category": "PARTS",
+        "_PartsDataGuid": "9cdfc000-347c-411b-935c-1448686073a6"
+      }
+    },
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 4
+    },
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 5,
+      "_PressLevel": "ENEMY_ZAKO"
+    },
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 5
+    },
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 6,
+      "_PriorityFixed": "PRIO_1",
+      "_IsSensorCollision": false,
+      "_IsArrowFlipCollision": false,
+      "_Parts": {
+        "_Category": "PARTS",
+        "_PartsDataGuid": "9cdfc000-347c-411b-935c-1448686073a6"
+      }
+    },
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 6
+    },
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 6
+    },
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 6
+    }
+  ]
+}

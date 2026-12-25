@@ -1,0 +1,43 @@
+{
+  "resource_names": [
+    "GameDesign/NPC/Data/FsmLikeAction/Human_Sub/Accent/AmlCmnSub_Accent_Action.fsmv2"
+  ],
+  "children": [
+    {
+      "hash": 3573756684,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Human_Sub/Accent/AmlCmnSub_Accent_MotionPack.user"
+    },
+    {
+      "hash": 1959574914,
+      "name": "GameDesign/NPC/EnumMaker/NpcFsmLikeAction_Animal_Sub.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_DataList": [
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Human_Sub/Accent/AmlCmnSub_Accent_Action.fsmv2",
+          "_TalkFsm": "",
+          "_MotionPack": {
+            "index": 1,
+            "type": "app.user_data.NpcMotionPack_Sub",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Human_Sub/Accent/AmlCmnSub_Accent_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": false,
+          "_IsFacialAlwaysEnable": false,
+          "_MoveBlendRateBias": 0.0,
+          "_ActionAttr": 0,
+          "_AccessoryTypes": [
+            65535
+          ]
+        }
+      ],
+      "_ActionEnum": {
+        "index": 4,
+        "type": "ace.user_data.EnumMaker",
+        "path": "GameDesign/NPC/EnumMaker/NpcFsmLikeAction_Animal_Sub.user"
+      }
+    }
+  ]
+}

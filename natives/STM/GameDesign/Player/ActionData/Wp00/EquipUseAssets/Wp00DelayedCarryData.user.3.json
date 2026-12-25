@@ -1,0 +1,244 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 2882560658,
+      "name": "GameDesign/Player/ActionData/Common/GlobalParam/Part/HunterDelayedCarryHandL.user"
+    },
+    {
+      "hash": 2882560658,
+      "name": "GameDesign/Player/ActionData/Common/GlobalParam/Part/HunterDelayedCarryHandR.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_ActionJointHash": 2580786953,
+      "_ActionJointLocalOffset": [
+        0.0,
+        0.0,
+        -0.25,
+        0.0
+      ],
+      "_DefaultBlendRate": 0.0,
+      "_BlendRateDampSpring": 4.0,
+      "_ItemAxis": "Z",
+      "_PositionConstMode": "TRANSFORM",
+      "_PosLerpRate": 1.0,
+      "_ApplyNYMoveImmediate": true,
+      "_RotationConstMode": "TRANSFORM",
+      "_RotLerpCurve": [
+        {
+          "time": 0.1202959,
+          "val": [
+            4e-45,
+            1.0727e-41,
+            1.0727e-41
+          ]
+        },
+        {
+          "time": 0.1141649,
+          "val": [
+            1095216860000.0,
+            6.0952e-41,
+            6.0952e-41
+          ]
+        },
+        {
+          "time": 0.0,
+          "val": [
+            5.629501e+15,
+            5.808e-41,
+            5.808e-41
+          ]
+        }
+      ],
+      "_RotLerpDampSpring": 10.0,
+      "_RotAxisBlendRate": [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "_RotAxisBlendRateApplyMode": "PRE_ADD",
+      "_RotateRadDiffLimit": [
+        0.1745329,
+        0.1745329,
+        0.0,
+        0.0
+      ],
+      "_RotSignalDelayDuration": 0.0,
+      "_PositionAddDampSpring": 1.0,
+      "_VelocityAddPositionApplier": {
+        "_XAbsolute": false,
+        "_XRatio": [
+          0.0,
+          0.2,
+          0.0,
+          0.0
+        ],
+        "_XLimit": {
+          "start": -0.1,
+          "end": 0.15
+        },
+        "_YAbsolute": true,
+        "_YRatio": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "_YLimit": {
+          "start": 0.0,
+          "end": 0.0
+        },
+        "_ZAbsolute": false,
+        "_ZRatio": [
+          0.0,
+          0.1,
+          0.0,
+          0.0
+        ],
+        "_ZLimit": {
+          "start": -0.1,
+          "end": 0.1
+        }
+      },
+      "_AccelAddPositionApplier": {
+        "_XAbsolute": false,
+        "_XRatio": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "_XLimit": {
+          "start": 0.0,
+          "end": 0.0
+        },
+        "_YAbsolute": false,
+        "_YRatio": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "_YLimit": {
+          "start": 0.0,
+          "end": 0.0
+        },
+        "_ZAbsolute": false,
+        "_ZRatio": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "_ZLimit": {
+          "start": 0.0,
+          "end": 0.0
+        }
+      },
+      "_RotationAddDampSpring": 4.0,
+      "_VelocityAddRotationApplier": {
+        "_XAbsolute": false,
+        "_XRatio": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "_XLimit": {
+          "start": 0.0,
+          "end": 0.0
+        },
+        "_YAbsolute": false,
+        "_YRatio": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "_YLimit": {
+          "start": 0.0,
+          "end": 0.0
+        },
+        "_ZAbsolute": false,
+        "_ZRatio": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "_ZLimit": {
+          "start": 0.0,
+          "end": 0.0
+        }
+      },
+      "_AccelAddRotationApplier": {
+        "_XAbsolute": false,
+        "_XRatio": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "_XLimit": {
+          "start": 0.0,
+          "end": 0.0
+        },
+        "_YAbsolute": false,
+        "_YRatio": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "_YLimit": {
+          "start": 0.0,
+          "end": 0.0
+        },
+        "_ZAbsolute": false,
+        "_ZRatio": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "_ZLimit": {
+          "start": 0.0,
+          "end": 0.0
+        }
+      },
+      "_AddRotationOrder": "ZXY",
+      "_StabilizerDampSpring": 8.0,
+      "_StabilizeDuration": 1.5,
+      "_StabilizeRange": {
+        "start": 1.0,
+        "end": 2.0
+      },
+      "_LimbConstDampSpring": 8.0,
+      "_LimbsConstInfo": [
+        {
+          "_ItemBasisJointHash": 4294967295,
+          "_LimbConstMode": 1949168256,
+          "_HandData": {
+            "index": 5,
+            "type": "app.user_data.DelayedCarryHandData",
+            "path": "GameDesign/Player/ActionData/Common/GlobalParam/Part/HunterDelayedCarryHandL.user"
+          },
+          "_EnableFingerIk": false
+        },
+        {
+          "_ItemBasisJointHash": 4294967295,
+          "_LimbConstMode": 1949168256,
+          "_HandData": {
+            "index": 7,
+            "type": "app.user_data.DelayedCarryHandData",
+            "path": "GameDesign/Player/ActionData/Common/GlobalParam/Part/HunterDelayedCarryHandR.user"
+          },
+          "_EnableFingerIk": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,248 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 3955274629,
+      "name": "GameDesign/NPC/Data/Casting/st502/Wyverians_Village/RyuNml_st502_Wyverians_Village_Carry_Fruits.user"
+    },
+    {
+      "hash": 3955274629,
+      "name": "GameDesign/NPC/Data/Casting/st502/Wyverians_Village/RyuNml_st502_Wyverians_Village_Rest_View_Point.user"
+    },
+    {
+      "hash": 3955274629,
+      "name": "GameDesign/NPC/Data/Casting/st502/Wyverians_Village/RyuNml_st502_Wyverians_Village_Visit_Round_Table_2.user"
+    },
+    {
+      "hash": 2982144844,
+      "name": "GameDesign/NPC/Data/Combination/3_Direct/Combi301_012/Combi301_012_pkg.user"
+    },
+    {
+      "hash": 2982144844,
+      "name": "GameDesign/NPC/Data/Combination/3_Direct/Combi301_013/Combi301_013_pkg.user"
+    },
+    {
+      "hash": 3955274629,
+      "name": "GameDesign/NPC/Data/Casting/st502/Wyverians_Village/RyuSml_st502_Wyverians_Village_Rest_Sit_Stage.user"
+    },
+    {
+      "hash": 3955274629,
+      "name": "GameDesign/NPC/Data/Casting/st502/Wyverians_Village/RyuSml_st502_Wyverians_Village_Rest_Sit_Pond.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_DataList": [
+        {
+          "_IsTaskAsset": true,
+          "_TaskAsset": {
+            "index": 1,
+            "type": "app.user_data.NpcTaskData",
+            "path": "GameDesign/NPC/Data/Casting/st502/Wyverians_Village/RyuNml_st502_Wyverians_Village_Carry_Fruits.user"
+          },
+          "_CombiAsset": {},
+          "_TargetFixed": {
+            "_FixedID": -1
+          },
+          "_EnvironmentBit": {
+            "_Ruin": true,
+            "_BeforeAbnormal": true,
+            "_Abnormal": true,
+            "_AfterAbnormal": true,
+            "_Fertility": true
+          },
+          "_Schedule": "NONE",
+          "_RandomWeight": 50,
+          "_ActionTime": {
+            "start": 0.0,
+            "end": 0.0
+          },
+          "_IsOnceDay": false,
+          "_MediatorKey_Place": "INVALID"
+        },
+        {
+          "_IsTaskAsset": true,
+          "_TaskAsset": {
+            "index": 7,
+            "type": "app.user_data.NpcTaskData",
+            "path": "GameDesign/NPC/Data/Casting/st502/Wyverians_Village/RyuNml_st502_Wyverians_Village_Rest_View_Point.user"
+          },
+          "_CombiAsset": {},
+          "_TargetFixed": {
+            "_FixedID": -1
+          },
+          "_EnvironmentBit": {
+            "_Ruin": true,
+            "_BeforeAbnormal": true,
+            "_Abnormal": true,
+            "_AfterAbnormal": true,
+            "_Fertility": true
+          },
+          "_Schedule": "NONE",
+          "_RandomWeight": 50,
+          "_ActionTime": {
+            "start": 30.0,
+            "end": 90.0
+          },
+          "_IsOnceDay": false,
+          "_MediatorKey_Place": "INVALID"
+        },
+        {
+          "_IsTaskAsset": true,
+          "_TaskAsset": {
+            "index": 9,
+            "type": "app.user_data.NpcTaskData",
+            "path": "GameDesign/NPC/Data/Casting/st502/Wyverians_Village/RyuNml_st502_Wyverians_Village_Visit_Round_Table_2.user"
+          },
+          "_CombiAsset": {},
+          "_TargetFixed": {
+            "_FixedID": -1
+          },
+          "_EnvironmentBit": {
+            "_Ruin": true,
+            "_BeforeAbnormal": true,
+            "_Abnormal": true,
+            "_AfterAbnormal": true,
+            "_Fertility": true
+          },
+          "_Schedule": "NONE",
+          "_RandomWeight": 50,
+          "_ActionTime": {
+            "start": 10.0,
+            "end": 50.0
+          },
+          "_IsOnceDay": false,
+          "_MediatorKey_Place": "INVALID"
+        },
+        {
+          "_IsTaskAsset": false,
+          "_TaskAsset": {},
+          "_CombiAsset": {
+            "index": 11,
+            "type": "app.user_data.NpcCombinationPackage",
+            "path": "GameDesign/NPC/Data/Combination/3_Direct/Combi301_012/Combi301_012_pkg.user"
+          },
+          "_TargetFixed": {
+            "_FixedID": -1
+          },
+          "_EnvironmentBit": {
+            "_Ruin": true,
+            "_BeforeAbnormal": true,
+            "_Abnormal": true,
+            "_AfterAbnormal": true,
+            "_Fertility": true
+          },
+          "_Schedule": "DAYTIME",
+          "_RandomWeight": 50,
+          "_ActionTime": {
+            "start": 100.0,
+            "end": 0.0
+          },
+          "_IsOnceDay": false,
+          "_MediatorKey_Place": "INVALID"
+        },
+        {
+          "_IsTaskAsset": false,
+          "_TaskAsset": {},
+          "_CombiAsset": {
+            "index": 14,
+            "type": "app.user_data.NpcCombinationPackage",
+            "path": "GameDesign/NPC/Data/Combination/3_Direct/Combi301_013/Combi301_013_pkg.user"
+          },
+          "_TargetFixed": {
+            "_FixedID": -1
+          },
+          "_EnvironmentBit": {
+            "_Ruin": true,
+            "_BeforeAbnormal": true,
+            "_Abnormal": true,
+            "_AfterAbnormal": true,
+            "_Fertility": true
+          },
+          "_Schedule": "NIGHT",
+          "_RandomWeight": 50,
+          "_ActionTime": {
+            "start": 100.0,
+            "end": 0.0
+          },
+          "_IsOnceDay": false,
+          "_MediatorKey_Place": "INVALID"
+        },
+        {
+          "_IsTaskAsset": true,
+          "_TaskAsset": {
+            "index": 17,
+            "type": "app.user_data.NpcTaskData",
+            "path": "GameDesign/NPC/Data/Casting/st502/Wyverians_Village/RyuSml_st502_Wyverians_Village_Rest_Sit_Stage.user"
+          },
+          "_CombiAsset": {},
+          "_TargetFixed": {
+            "_FixedID": -1
+          },
+          "_EnvironmentBit": {
+            "_Ruin": true,
+            "_BeforeAbnormal": true,
+            "_Abnormal": true,
+            "_AfterAbnormal": true,
+            "_Fertility": true
+          },
+          "_Schedule": "NONE",
+          "_RandomWeight": 50,
+          "_ActionTime": {
+            "start": 200.0,
+            "end": 0.0
+          },
+          "_IsOnceDay": false,
+          "_MediatorKey_Place": "INVALID"
+        },
+        {
+          "_IsTaskAsset": true,
+          "_TaskAsset": {
+            "index": 19,
+            "type": "app.user_data.NpcTaskData",
+            "path": "GameDesign/NPC/Data/Casting/st502/Wyverians_Village/RyuSml_st502_Wyverians_Village_Rest_Sit_Pond.user"
+          },
+          "_CombiAsset": {},
+          "_TargetFixed": {
+            "_FixedID": -1
+          },
+          "_EnvironmentBit": {
+            "_Ruin": true,
+            "_BeforeAbnormal": true,
+            "_Abnormal": true,
+            "_AfterAbnormal": true,
+            "_Fertility": true
+          },
+          "_Schedule": "NONE",
+          "_RandomWeight": 50,
+          "_ActionTime": {
+            "start": 200.0,
+            "end": 0.0
+          },
+          "_IsOnceDay": false,
+          "_MediatorKey_Place": "INVALID"
+        }
+      ],
+      "_SettingData": {
+        "_TargetList": [
+          {
+            "_FixedID": 15348
+          },
+          {
+            "_FixedID": 21120
+          },
+          {
+            "_FixedID": 29833
+          },
+          {
+            "_FixedID": 9710
+          },
+          {
+            "_FixedID": 18574
+          }
+        ],
+        "_Priority": -1
+      }
+    }
+  ]
+}

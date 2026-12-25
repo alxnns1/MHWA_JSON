@@ -1,0 +1,50 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 1778747021,
+      "name": "GameDesign/NPC/Partner/AIMoveTable/Mission/AITableAction/Cmn_NpcStop_AITableAction.user"
+    },
+    {
+      "hash": 1778747021,
+      "name": "GameDesign/NPC/Partner/AIMoveTable/Mission/AITableAction/Cmn_HunterStop_AITableAction.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_ConditionParams": [
+        {
+          "_Param": {
+            "_SpeedLv": "STOP"
+          },
+          "_Inverse": false,
+          "_IsContinue": true
+        }
+      ],
+      "_TableHolder": {
+        "_Setting": {
+          "_LayerType": "FROM_TOP",
+          "_DisableInterrupt": false
+        },
+        "_TableList": [
+          {
+            "_InstanceGuid": "03e83104-f393-4b70-8105-c58415a5cc7f",
+            "_TableData": {
+              "index": 4,
+              "type": "app.user_data.NpcAITableActionData",
+              "path": "GameDesign/NPC/Partner/AIMoveTable/Mission/AITableAction/Cmn_NpcStop_AITableAction.user"
+            }
+          },
+          {
+            "_InstanceGuid": "081f13f0-f818-498c-b120-26dbf3009973",
+            "_TableData": {
+              "index": 6,
+              "type": "app.user_data.NpcAITableActionData",
+              "path": "GameDesign/NPC/Partner/AIMoveTable/Mission/AITableAction/Cmn_HunterStop_AITableAction.user"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

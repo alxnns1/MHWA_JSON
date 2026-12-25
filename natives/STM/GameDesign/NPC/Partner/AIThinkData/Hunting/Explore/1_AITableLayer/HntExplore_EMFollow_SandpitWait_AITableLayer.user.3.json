@@ -1,0 +1,67 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 1778747021,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Hunting/Damage/2_AITableAction/HntDamage_Sandpit_Wait_AITableAction.user"
+    },
+    {
+      "hash": 1778747021,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Hunting/Damage/2_AITableAction/HntDamage_Sandpit_PorterWait_AITableAction.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_ConditionParams": [
+        {
+          "_Param": {},
+          "_Inverse": false,
+          "_IsContinue": true
+        },
+        {
+          "_Param": {
+            "_CheckTimer": false
+          },
+          "_Inverse": true,
+          "_IsContinue": true
+        },
+        {
+          "_Param": {
+            "_TargetEnum": "ENEMY"
+          },
+          "_Inverse": false,
+          "_IsContinue": true
+        },
+        {
+          "_Param": {},
+          "_Inverse": false,
+          "_IsContinue": true
+        }
+      ],
+      "_TableHolder": {
+        "_Setting": {
+          "_LayerType": "FROM_TOP",
+          "_DisableInterrupt": false
+        },
+        "_TableList": [
+          {
+            "_InstanceGuid": "774624c6-ac00-0b4b-11fb-ac14431e3fb1",
+            "_TableData": {
+              "index": 10,
+              "type": "app.user_data.NpcAITableActionData",
+              "path": "GameDesign/NPC/Partner/AIThinkData/Hunting/Damage/2_AITableAction/HntDamage_Sandpit_Wait_AITableAction.user"
+            }
+          },
+          {
+            "_InstanceGuid": "fb8b4b28-5868-0d11-26f9-edd04a6791c5",
+            "_TableData": {
+              "index": 12,
+              "type": "app.user_data.NpcAITableActionData",
+              "path": "GameDesign/NPC/Partner/AIThinkData/Hunting/Damage/2_AITableAction/HntDamage_Sandpit_PorterWait_AITableAction.user"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "resource_names": [],
+  "children": [],
+  "rsz": [
+    {
+      "_FieldInfos": [
+        {
+          "_Name": "_WaitTime",
+          "_IsInherited": false
+        },
+        {
+          "_Name": "_SitDownTime",
+          "_IsInherited": false
+        },
+        {
+          "_Name": "_SleepTime",
+          "_IsInherited": false
+        },
+        {
+          "_Name": "_ScaredTime",
+          "_IsInherited": false
+        },
+        {
+          "_Name": "_Gm112Probability",
+          "_IsInherited": false
+        },
+        {
+          "_Name": "_Gm112ScaredProbability",
+          "_IsInherited": false
+        },
+        {
+          "_Name": "_RareSurpriseProbability",
+          "_IsInherited": false
+        },
+        {
+          "_Name": "_Em5226SurpriseProbability",
+          "_IsInherited": false
+        },
+        {
+          "_Name": "_Em5219SurpriseProbability",
+          "_IsInherited": false
+        },
+        {
+          "_Name": "_RaptorSitDownSurpriseProbability",
+          "_IsInherited": false
+        }
+      ],
+      "_WaitTime": [
+        20.0,
+        120.0,
+        0.0,
+        0.0
+      ],
+      "_SitDownTime": [
+        23.0,
+        48.0,
+        0.0,
+        0.0
+      ],
+      "_SleepTime": [
+        10.0,
+        30.0,
+        0.0,
+        0.0
+      ],
+      "_ScaredTime": [
+        4.0,
+        100.0,
+        0.0,
+        0.0
+      ],
+      "_Gm112Probability": {
+        "_SitDown": 20,
+        "_Sleep": 20,
+        "_LookAround": 20,
+        "_Grooming": 15,
+        "_PeckGround": 10
+      },
+      "_Gm112ScaredProbability": {
+        "_SitDown": 5,
+        "_Sleep": 5,
+        "_LookAround": 10,
+        "_Grooming": 2,
+        "_PeckGround": 2,
+        "_Scared": 50
+      },
+      "_RaptorSitDownSurpriseProbability": 20,
+      "_Em5226SurpriseProbability": 25,
+      "_Em5219SurpriseProbability": 15
+    }
+  ]
+}

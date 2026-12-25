@@ -1,0 +1,205 @@
+{
+  "resource_names": [],
+  "children": [],
+  "rsz": [
+    {
+      "_FieldInfos": [
+        {
+          "_Name": "_FireEffectFadeTime",
+          "_IsInherited": false
+        },
+        {
+          "_Name": "_StartAbnormalElapsedRate",
+          "_IsInherited": false
+        },
+        {
+          "_Name": "_StreamFrame",
+          "_IsInherited": false
+        },
+        {
+          "_Name": "_WaterFrame",
+          "_IsInherited": false
+        },
+        {
+          "_Name": "_CoolingFrame",
+          "_IsInherited": true
+        },
+        {
+          "_Name": "_WaterModelMoveTime",
+          "_IsInherited": true
+        },
+        {
+          "_Name": "_NpcReactionTime_WaterModelMove",
+          "_IsInherited": false
+        },
+        {
+          "_Name": "_WaterModelHeightOffset",
+          "_IsInherited": false
+        },
+        {
+          "_Name": "_ModelFadeSpeed",
+          "_IsInherited": false
+        },
+        {
+          "_Name": "_DischaegeStartTime",
+          "_IsInherited": false
+        },
+        {
+          "_Name": "_ForceMoveRadius",
+          "_IsInherited": false
+        },
+        {
+          "_Name": "_ForceMoveParams",
+          "_IsInherited": false
+        },
+        {
+          "_Name": "_ForceMoveArriveDist",
+          "_IsInherited": false
+        },
+        {
+          "_Name": "_ForceMoveType",
+          "_IsInherited": false
+        },
+        {
+          "_Name": "_Camera",
+          "_IsInherited": false
+        },
+        {
+          "_Name": "_FireEffectAbnormalElapsedRate",
+          "_IsInherited": false
+        },
+        {
+          "_Name": "_IgnitionFireEffect_AbnormalElapsedRate",
+          "_IsInherited": false
+        },
+        {
+          "_Name": "_ExtinguishingFireEffect_FertilityElapsedRate",
+          "_IsInherited": false
+        },
+        {
+          "_Name": "_FadeOutModel_FertilityElapsedRate",
+          "_IsInherited": false
+        },
+        {
+          "_Name": "_FadeOutModel2_FertilityElapsedRate",
+          "_IsInherited": false
+        },
+        {
+          "_Name": "_EmissiveLimit",
+          "_IsInherited": false
+        },
+        {
+          "_Name": "_EmissiveFadeTime",
+          "_IsInherited": false
+        },
+        {
+          "_Name": "_WaterModelMoveDelayTime",
+          "_IsInherited": true
+        },
+        {
+          "_Name": "_WaterModelMoveParam_Up",
+          "_IsInherited": false
+        },
+        {
+          "_Name": "_WaterModelMoveParam_Down",
+          "_IsInherited": false
+        },
+        {
+          "_Name": "_NpcReactionTiming",
+          "_IsInherited": false
+        },
+        {
+          "_Name": "_ModelDispTiming",
+          "_IsInherited": true
+        },
+        {
+          "_Name": "_ModelDispFrame",
+          "_IsInherited": true
+        },
+        {
+          "_Name": "_Discharge_AbnormalElapsedRate",
+          "_IsInherited": true
+        }
+      ],
+      "_IgnitionFireEffect_AbnormalElapsedRate": {
+        "start": 30.0,
+        "end": 15.0
+      },
+      "_ExtinguishingFireEffect_FertilityElapsedRate": {
+        "start": 0.0,
+        "end": 1.0
+      },
+      "_StartAbnormalElapsedRate": 70,
+      "_StreamFrame": 280,
+      "_ModelDispFrame": 3050.0,
+      "_WaterFrame": 3000,
+      "_CoolingFrame": 3050,
+      "_WaterModelMoveDelayTime": 10.0,
+      "_WaterModelMoveParam_Up": {
+        "_Time": 10.0,
+        "_EaseType": "Linear"
+      },
+      "_WaterModelMoveParam_Down": {
+        "_Time": 30.0,
+        "_EaseType": "Linear"
+      },
+      "_NpcReactionTiming": 0.4,
+      "_WaterModelHeightOffset": 1.0,
+      "_ModelFadeSpeed": 1.0,
+      "_EmissiveLimit": 10.0,
+      "_EmissiveFadeTime": 20.0,
+      "_FadeOutModel_FertilityElapsedRate": 10,
+      "_FadeOutModel2_FertilityElapsedRate": 29,
+      "_Discharge_AbnormalElapsedRate": 80.0,
+      "_ForceMoveRadius": 7.5,
+      "_ForceMoveArriveDist": 1.0,
+      "_ForceMoveType": "RUN",
+      "_ForceMoveParams": [
+        {
+          "_Pos": [
+            1162.4767,
+            -85.120094,
+            -157.6835,
+            0.0
+          ]
+        },
+        {
+          "_Pos": [
+            1145.2572,
+            -84.65149,
+            -166.53598,
+            0.0
+          ]
+        },
+        {
+          "_Pos": [
+            1135.5131,
+            -84.75867,
+            -155.70284,
+            0.0
+          ]
+        },
+        {
+          "_Pos": [
+            1140.9948,
+            -84.71039,
+            -140.5016,
+            0.0
+          ]
+        }
+      ],
+      "_Camera": {
+        "_Enabled": true,
+        "_LookPos": [
+          1170.1411,
+          -76.41432,
+          -127.61105,
+          0.0
+        ],
+        "_Duration": 2.5,
+        "_InterpolationTime": 0.8,
+        "_InterpolationEase": "OutQuad"
+      }
+    }
+  ]
+}

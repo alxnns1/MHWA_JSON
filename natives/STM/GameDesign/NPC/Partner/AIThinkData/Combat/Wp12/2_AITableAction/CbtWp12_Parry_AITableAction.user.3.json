@@ -1,0 +1,76 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 77626988,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Combat/Wp12/3_StreakPlan/CbtWp12_Parry_StreakPlan.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_ConditionParams": [
+        {
+          "_Param": {
+            "_BulletType": "ESP_000"
+          },
+          "_Inverse": false,
+          "_IsContinue": false
+        },
+        {
+          "_Param": {},
+          "_Inverse": false,
+          "_IsContinue": false
+        },
+        {
+          "_Param": {
+            "_EnergyBulletType": "POWER",
+            "_CheckMaxCharge": false,
+            "_CheckEnergyRate": true,
+            "_CompareEnergyRate": 50
+          },
+          "_Inverse": false,
+          "_IsContinue": false
+        },
+        {
+          "_Param": {
+            "_ReactType_Fixed": "WP12_PARRY",
+            "_CheckCancelDerived": true,
+            "_IsNoHit": false,
+            "_CheckCanGuard": false
+          },
+          "_Inverse": false,
+          "_IsContinue": false
+        },
+        {
+          "_Param": {
+            "_IgnoreSoftCC": true,
+            "_IgnoreHardCC": true
+          },
+          "_Inverse": false,
+          "_IsContinue": false
+        },
+        {
+          "_Param": {
+            "_HealthThreshold": 75.0,
+            "_CompareType": "GREATER_OR_EQUAL"
+          },
+          "_Inverse": false,
+          "_IsContinue": false
+        }
+      ],
+      "_ActionSetting": {
+        "_ForceInterrupt": false,
+        "_TableEnd": false
+      },
+      "_Param": {
+        "_Param": {
+          "_StreakPlanData": {
+            "index": 14,
+            "type": "app.user_data.NpcStreakPlanData",
+            "path": "GameDesign/NPC/Partner/AIThinkData/Combat/Wp12/3_StreakPlan/CbtWp12_Parry_StreakPlan.user"
+          }
+        }
+      }
+    }
+  ]
+}

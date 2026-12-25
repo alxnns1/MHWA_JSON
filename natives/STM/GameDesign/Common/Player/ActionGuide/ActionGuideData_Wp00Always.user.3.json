@@ -1,0 +1,850 @@
+{
+  "resource_names": [],
+  "children": [],
+  "rsz": [
+    {
+      "_Values": [
+        {
+          "_Index": 0,
+          "_TransitionAction": "WP00_VERTICAL_SLASH",
+          "_SimpleControlIndex": "NONE",
+          "_IsProgramCall": false,
+          "_IsBeforeCharge": false,
+          "_BeforeChargeAction": "INVALID",
+          "_ViewType": "NONE",
+          "_Input": [
+            "ATTACK_00",
+            "INVALID",
+            "INVALID"
+          ],
+          "_InputType": [
+            "LAGGED",
+            "LAGGED",
+            "LAGGED"
+          ],
+          "_LStickInput": "INVALID",
+          "_RStickInput": "INVALID",
+          "_MkbInput": [
+            "INVALID",
+            "INVALID",
+            "INVALID"
+          ],
+          "_MkbInputType": [
+            "LAGGED",
+            "LAGGED",
+            "LAGGED"
+          ],
+          "_UIInputType": [
+            "DECIDE",
+            "DECIDE",
+            "DECIDE"
+          ],
+          "_UIMkbInputType": [
+            "DECIDE",
+            "DECIDE",
+            "DECIDE"
+          ],
+          "_MultiInputType": "AND"
+        },
+        {
+          "_Index": 1,
+          "_TransitionAction": "WP00_CHARGE_VERTICAL_SLASH",
+          "_SimpleControlIndex": "NONE",
+          "_IsProgramCall": false,
+          "_IsBeforeCharge": true,
+          "_BeforeChargeAction": "WP00_CHARGE",
+          "_ViewType": "NONE",
+          "_Input": [
+            "ATTACK_00",
+            "INVALID",
+            "INVALID"
+          ],
+          "_InputType": [
+            "ON",
+            "LAGGED",
+            "LAGGED"
+          ],
+          "_LStickInput": "INVALID",
+          "_RStickInput": "INVALID",
+          "_MkbInput": [
+            "INVALID",
+            "INVALID",
+            "INVALID"
+          ],
+          "_MkbInputType": [
+            "LAGGED",
+            "LAGGED",
+            "LAGGED"
+          ],
+          "_UIInputType": [
+            "DECIDE",
+            "DECIDE",
+            "DECIDE"
+          ],
+          "_UIMkbInputType": [
+            "DECIDE",
+            "DECIDE",
+            "DECIDE"
+          ],
+          "_MultiInputType": "AND"
+        },
+        {
+          "_Index": 2,
+          "_TransitionAction": "WP00_GUARD",
+          "_SimpleControlIndex": "NONE",
+          "_IsProgramCall": false,
+          "_IsBeforeCharge": false,
+          "_BeforeChargeAction": "INVALID",
+          "_ViewType": "NONE",
+          "_Input": [
+            "ATTACK_SP",
+            "INVALID",
+            "INVALID"
+          ],
+          "_InputType": [
+            "LAGGED",
+            "LAGGED",
+            "LAGGED"
+          ],
+          "_LStickInput": "INVALID",
+          "_RStickInput": "INVALID",
+          "_MkbInput": [
+            "INVALID",
+            "INVALID",
+            "INVALID"
+          ],
+          "_MkbInputType": [
+            "LAGGED",
+            "LAGGED",
+            "LAGGED"
+          ],
+          "_UIInputType": [
+            "DECIDE",
+            "DECIDE",
+            "DECIDE"
+          ],
+          "_UIMkbInputType": [
+            "DECIDE",
+            "DECIDE",
+            "DECIDE"
+          ],
+          "_MultiInputType": "AND"
+        },
+        {
+          "_Index": 3,
+          "_TransitionAction": "WP00_PENETRATE_SLASH",
+          "_SimpleControlIndex": "NONE",
+          "_IsProgramCall": false,
+          "_IsBeforeCharge": false,
+          "_BeforeChargeAction": "INVALID",
+          "_ViewType": "NONE",
+          "_Input": [
+            "AIM",
+            "ATTACK_SP_B",
+            "INVALID"
+          ],
+          "_InputType": [
+            "LAGGED",
+            "LAGGED",
+            "LAGGED"
+          ],
+          "_LStickInput": "INVALID",
+          "_RStickInput": "INVALID",
+          "_MkbInput": [
+            "INVALID",
+            "INVALID",
+            "INVALID"
+          ],
+          "_MkbInputType": [
+            "LAGGED",
+            "LAGGED",
+            "LAGGED"
+          ],
+          "_UIInputType": [
+            "DECIDE",
+            "DECIDE",
+            "DECIDE"
+          ],
+          "_UIMkbInputType": [
+            "DECIDE",
+            "DECIDE",
+            "DECIDE"
+          ],
+          "_MultiInputType": "AND"
+        },
+        {
+          "_Index": 4,
+          "_TransitionAction": "WP00_JUMP_CHARGE_VERTICAL_SLASH",
+          "_SimpleControlIndex": "NONE",
+          "_IsProgramCall": false,
+          "_IsBeforeCharge": false,
+          "_BeforeChargeAction": "INVALID",
+          "_ViewType": "NONE",
+          "_Input": [
+            "ATTACK_00",
+            "INVALID",
+            "INVALID"
+          ],
+          "_InputType": [
+            "ON",
+            "LAGGED",
+            "LAGGED"
+          ],
+          "_LStickInput": "INVALID",
+          "_RStickInput": "INVALID",
+          "_MkbInput": [
+            "INVALID",
+            "INVALID",
+            "INVALID"
+          ],
+          "_MkbInputType": [
+            "LAGGED",
+            "LAGGED",
+            "LAGGED"
+          ],
+          "_UIInputType": [
+            "DECIDE",
+            "DECIDE",
+            "DECIDE"
+          ],
+          "_UIMkbInputType": [
+            "DECIDE",
+            "DECIDE",
+            "DECIDE"
+          ],
+          "_MultiInputType": "AND"
+        },
+        {
+          "_Index": 5,
+          "_TransitionAction": "WP00_FALL_STAB",
+          "_SimpleControlIndex": "NONE",
+          "_IsProgramCall": false,
+          "_IsBeforeCharge": false,
+          "_BeforeChargeAction": "INVALID",
+          "_ViewType": "NONE",
+          "_Input": [
+            "WEAPON_SP_ON",
+            "INVALID",
+            "INVALID"
+          ],
+          "_InputType": [
+            "LAGGED",
+            "LAGGED",
+            "LAGGED"
+          ],
+          "_LStickInput": "INVALID",
+          "_RStickInput": "INVALID",
+          "_MkbInput": [
+            "INVALID",
+            "INVALID",
+            "INVALID"
+          ],
+          "_MkbInputType": [
+            "LAGGED",
+            "LAGGED",
+            "LAGGED"
+          ],
+          "_UIInputType": [
+            "DECIDE",
+            "DECIDE",
+            "DECIDE"
+          ],
+          "_UIMkbInputType": [
+            "DECIDE",
+            "DECIDE",
+            "DECIDE"
+          ],
+          "_MultiInputType": "AND"
+        },
+        {
+          "_Index": 6,
+          "_TransitionAction": "WP00_CHARGE",
+          "_SimpleControlIndex": "NONE",
+          "_IsProgramCall": false,
+          "_IsBeforeCharge": false,
+          "_BeforeChargeAction": "INVALID",
+          "_ViewType": "NONE",
+          "_Input": [
+            "ATTACK_00",
+            "INVALID",
+            "INVALID"
+          ],
+          "_InputType": [
+            "ON",
+            "LAGGED",
+            "LAGGED"
+          ],
+          "_LStickInput": "INVALID",
+          "_RStickInput": "INVALID",
+          "_MkbInput": [
+            "INVALID",
+            "INVALID",
+            "INVALID"
+          ],
+          "_MkbInputType": [
+            "LAGGED",
+            "LAGGED",
+            "LAGGED"
+          ],
+          "_UIInputType": [
+            "DECIDE",
+            "DECIDE",
+            "DECIDE"
+          ],
+          "_UIMkbInputType": [
+            "DECIDE",
+            "DECIDE",
+            "DECIDE"
+          ],
+          "_MultiInputType": "AND"
+        },
+        {
+          "_Index": 7,
+          "_TransitionAction": "WP00_STORNG_CHARGE",
+          "_SimpleControlIndex": "NONE",
+          "_IsProgramCall": false,
+          "_IsBeforeCharge": false,
+          "_BeforeChargeAction": "INVALID",
+          "_ViewType": "NONE",
+          "_Input": [
+            "ATTACK_00",
+            "INVALID",
+            "INVALID"
+          ],
+          "_InputType": [
+            "ON",
+            "LAGGED",
+            "LAGGED"
+          ],
+          "_LStickInput": "INVALID",
+          "_RStickInput": "INVALID",
+          "_MkbInput": [
+            "INVALID",
+            "INVALID",
+            "INVALID"
+          ],
+          "_MkbInputType": [
+            "LAGGED",
+            "LAGGED",
+            "LAGGED"
+          ],
+          "_UIInputType": [
+            "DECIDE",
+            "DECIDE",
+            "DECIDE"
+          ],
+          "_UIMkbInputType": [
+            "DECIDE",
+            "DECIDE",
+            "DECIDE"
+          ],
+          "_MultiInputType": "AND"
+        },
+        {
+          "_Index": 8,
+          "_TransitionAction": "WP00_STRONG_SIDE_SLASH",
+          "_SimpleControlIndex": "NONE",
+          "_IsProgramCall": false,
+          "_IsBeforeCharge": false,
+          "_BeforeChargeAction": "INVALID",
+          "_ViewType": "NONE",
+          "_Input": [
+            "ATTACK_01",
+            "INVALID",
+            "INVALID"
+          ],
+          "_InputType": [
+            "LAGGED",
+            "LAGGED",
+            "LAGGED"
+          ],
+          "_LStickInput": "INVALID",
+          "_RStickInput": "INVALID",
+          "_MkbInput": [
+            "INVALID",
+            "INVALID",
+            "INVALID"
+          ],
+          "_MkbInputType": [
+            "LAGGED",
+            "LAGGED",
+            "LAGGED"
+          ],
+          "_UIInputType": [
+            "DECIDE",
+            "DECIDE",
+            "DECIDE"
+          ],
+          "_UIMkbInputType": [
+            "DECIDE",
+            "DECIDE",
+            "DECIDE"
+          ],
+          "_MultiInputType": "AND"
+        },
+        {
+          "_Index": 9,
+          "_TransitionAction": "WP00_PARRY_CHARGE",
+          "_SimpleControlIndex": "NONE",
+          "_IsProgramCall": false,
+          "_IsBeforeCharge": false,
+          "_BeforeChargeAction": "INVALID",
+          "_ViewType": "NONE",
+          "_Input": [
+            "ATTACK_00",
+            "ATTACK_01",
+            "INVALID"
+          ],
+          "_InputType": [
+            "ON",
+            "ON",
+            "LAGGED"
+          ],
+          "_LStickInput": "INVALID",
+          "_RStickInput": "INVALID",
+          "_MkbInput": [
+            "INVALID",
+            "INVALID",
+            "INVALID"
+          ],
+          "_MkbInputType": [
+            "LAGGED",
+            "LAGGED",
+            "LAGGED"
+          ],
+          "_UIInputType": [
+            "DECIDE",
+            "DECIDE",
+            "DECIDE"
+          ],
+          "_UIMkbInputType": [
+            "DECIDE",
+            "DECIDE",
+            "DECIDE"
+          ],
+          "_MultiInputType": "AND"
+        },
+        {
+          "_Index": 10,
+          "_TransitionAction": "WP00_PENETRATE_SLASH_AIR",
+          "_SimpleControlIndex": "NONE",
+          "_IsProgramCall": false,
+          "_IsBeforeCharge": false,
+          "_BeforeChargeAction": "INVALID",
+          "_ViewType": "NONE",
+          "_Input": [
+            "AIM",
+            "ATTACK_SP_B",
+            "INVALID"
+          ],
+          "_InputType": [
+            "LAGGED",
+            "LAGGED",
+            "LAGGED"
+          ],
+          "_LStickInput": "INVALID",
+          "_RStickInput": "INVALID",
+          "_MkbInput": [
+            "INVALID",
+            "INVALID",
+            "INVALID"
+          ],
+          "_MkbInputType": [
+            "LAGGED",
+            "LAGGED",
+            "LAGGED"
+          ],
+          "_UIInputType": [
+            "DECIDE",
+            "DECIDE",
+            "DECIDE"
+          ],
+          "_UIMkbInputType": [
+            "DECIDE",
+            "DECIDE",
+            "DECIDE"
+          ],
+          "_MultiInputType": "AND"
+        },
+        {
+          "_Index": 11,
+          "_TransitionAction": "WP00_SIDE_SLASH",
+          "_SimpleControlIndex": "NONE",
+          "_IsProgramCall": false,
+          "_IsBeforeCharge": false,
+          "_BeforeChargeAction": "INVALID",
+          "_ViewType": "NONE",
+          "_Input": [
+            "ATTACK_01",
+            "INVALID",
+            "INVALID"
+          ],
+          "_InputType": [
+            "LAGGED",
+            "LAGGED",
+            "LAGGED"
+          ],
+          "_LStickInput": "INVALID",
+          "_RStickInput": "INVALID",
+          "_MkbInput": [
+            "INVALID",
+            "INVALID",
+            "INVALID"
+          ],
+          "_MkbInputType": [
+            "LAGGED",
+            "LAGGED",
+            "LAGGED"
+          ],
+          "_UIInputType": [
+            "DECIDE",
+            "DECIDE",
+            "DECIDE"
+          ],
+          "_UIMkbInputType": [
+            "DECIDE",
+            "DECIDE",
+            "DECIDE"
+          ],
+          "_MultiInputType": "AND"
+        },
+        {
+          "_Index": 12,
+          "_TransitionAction": "WP00_UP_SLASH",
+          "_SimpleControlIndex": "NONE",
+          "_IsProgramCall": false,
+          "_IsBeforeCharge": false,
+          "_BeforeChargeAction": "INVALID",
+          "_ViewType": "NONE",
+          "_Input": [
+            "ATTACK_00",
+            "ATTACK_01",
+            "INVALID"
+          ],
+          "_InputType": [
+            "LAGGED",
+            "LAGGED",
+            "LAGGED"
+          ],
+          "_LStickInput": "INVALID",
+          "_RStickInput": "INVALID",
+          "_MkbInput": [
+            "INVALID",
+            "INVALID",
+            "INVALID"
+          ],
+          "_MkbInputType": [
+            "LAGGED",
+            "LAGGED",
+            "LAGGED"
+          ],
+          "_UIInputType": [
+            "DECIDE",
+            "DECIDE",
+            "DECIDE"
+          ],
+          "_UIMkbInputType": [
+            "DECIDE",
+            "DECIDE",
+            "DECIDE"
+          ],
+          "_MultiInputType": "AND"
+        },
+        {
+          "_Index": 13,
+          "_TransitionAction": "WP00_JUST_GUARD",
+          "_SimpleControlIndex": "NONE",
+          "_IsProgramCall": false,
+          "_IsBeforeCharge": false,
+          "_BeforeChargeAction": "INVALID",
+          "_ViewType": "NONE",
+          "_Input": [
+            "INVALID",
+            "INVALID",
+            "INVALID"
+          ],
+          "_InputType": [
+            "LAGGED",
+            "LAGGED",
+            "LAGGED"
+          ],
+          "_LStickInput": "INVALID",
+          "_RStickInput": "INVALID",
+          "_MkbInput": [
+            "INVALID",
+            "INVALID",
+            "INVALID"
+          ],
+          "_MkbInputType": [
+            "LAGGED",
+            "LAGGED",
+            "LAGGED"
+          ],
+          "_UIInputType": [
+            "DECIDE",
+            "DECIDE",
+            "DECIDE"
+          ],
+          "_UIMkbInputType": [
+            "DECIDE",
+            "DECIDE",
+            "DECIDE"
+          ],
+          "_MultiInputType": "AND"
+        },
+        {
+          "_Index": 14,
+          "_TransitionAction": "WP00_CATCH_BLOCK",
+          "_SimpleControlIndex": "NONE",
+          "_IsProgramCall": false,
+          "_IsBeforeCharge": false,
+          "_BeforeChargeAction": "INVALID",
+          "_ViewType": "NONE",
+          "_Input": [
+            "INVALID",
+            "INVALID",
+            "INVALID"
+          ],
+          "_InputType": [
+            "LAGGED",
+            "LAGGED",
+            "LAGGED"
+          ],
+          "_LStickInput": "INVALID",
+          "_RStickInput": "INVALID",
+          "_MkbInput": [
+            "INVALID",
+            "INVALID",
+            "INVALID"
+          ],
+          "_MkbInputType": [
+            "LAGGED",
+            "LAGGED",
+            "LAGGED"
+          ],
+          "_UIInputType": [
+            "DECIDE",
+            "DECIDE",
+            "DECIDE"
+          ],
+          "_UIMkbInputType": [
+            "DECIDE",
+            "DECIDE",
+            "DECIDE"
+          ],
+          "_MultiInputType": "AND"
+        },
+        {
+          "_Index": 15,
+          "_TransitionAction": "WP00_LASER_GUARD",
+          "_SimpleControlIndex": "NONE",
+          "_IsProgramCall": false,
+          "_IsBeforeCharge": false,
+          "_BeforeChargeAction": "INVALID",
+          "_ViewType": "NONE",
+          "_Input": [
+            "INVALID",
+            "INVALID",
+            "INVALID"
+          ],
+          "_InputType": [
+            "LAGGED",
+            "LAGGED",
+            "LAGGED"
+          ],
+          "_LStickInput": "INVALID",
+          "_RStickInput": "INVALID",
+          "_MkbInput": [
+            "INVALID",
+            "INVALID",
+            "INVALID"
+          ],
+          "_MkbInputType": [
+            "LAGGED",
+            "LAGGED",
+            "LAGGED"
+          ],
+          "_UIInputType": [
+            "DECIDE",
+            "DECIDE",
+            "DECIDE"
+          ],
+          "_UIMkbInputType": [
+            "DECIDE",
+            "DECIDE",
+            "DECIDE"
+          ],
+          "_MultiInputType": "AND"
+        },
+        {
+          "_Index": 16,
+          "_TransitionAction": "WP00_SPIRIT_SIDE_SLASH",
+          "_SimpleControlIndex": "NONE",
+          "_IsProgramCall": false,
+          "_IsBeforeCharge": false,
+          "_BeforeChargeAction": "INVALID",
+          "_ViewType": "NONE",
+          "_Input": [
+            "ATTACK_01",
+            "INVALID",
+            "INVALID"
+          ],
+          "_InputType": [
+            "LAGGED",
+            "LAGGED",
+            "LAGGED"
+          ],
+          "_LStickInput": "INVALID",
+          "_RStickInput": "INVALID",
+          "_MkbInput": [
+            "INVALID",
+            "INVALID",
+            "INVALID"
+          ],
+          "_MkbInputType": [
+            "LAGGED",
+            "LAGGED",
+            "LAGGED"
+          ],
+          "_UIInputType": [
+            "DECIDE",
+            "DECIDE",
+            "DECIDE"
+          ],
+          "_UIMkbInputType": [
+            "DECIDE",
+            "DECIDE",
+            "DECIDE"
+          ],
+          "_MultiInputType": "AND"
+        },
+        {
+          "_Index": 17,
+          "_TransitionAction": "WP00_SIDE_SLASH_FROM_STRONG",
+          "_SimpleControlIndex": "NONE",
+          "_IsProgramCall": false,
+          "_IsBeforeCharge": false,
+          "_BeforeChargeAction": "INVALID",
+          "_ViewType": "NONE",
+          "_Input": [
+            "ATTACK_01",
+            "INVALID",
+            "INVALID"
+          ],
+          "_InputType": [
+            "LAGGED",
+            "LAGGED",
+            "LAGGED"
+          ],
+          "_LStickInput": "INVALID",
+          "_RStickInput": "INVALID",
+          "_MkbInput": [
+            "INVALID",
+            "INVALID",
+            "INVALID"
+          ],
+          "_MkbInputType": [
+            "LAGGED",
+            "LAGGED",
+            "LAGGED"
+          ],
+          "_UIInputType": [
+            "DECIDE",
+            "DECIDE",
+            "DECIDE"
+          ],
+          "_UIMkbInputType": [
+            "DECIDE",
+            "DECIDE",
+            "DECIDE"
+          ],
+          "_MultiInputType": "AND"
+        },
+        {
+          "_Index": 18,
+          "_TransitionAction": "WP00_KICK",
+          "_SimpleControlIndex": "NONE",
+          "_IsProgramCall": false,
+          "_IsBeforeCharge": false,
+          "_BeforeChargeAction": "INVALID",
+          "_ViewType": "NONE",
+          "_Input": [
+            "ATTACK_SP",
+            "ATTACK_00",
+            "INVALID"
+          ],
+          "_InputType": [
+            "LAGGED",
+            "LAGGED",
+            "LAGGED"
+          ],
+          "_LStickInput": "INVALID",
+          "_RStickInput": "INVALID",
+          "_MkbInput": [
+            "INVALID",
+            "INVALID",
+            "INVALID"
+          ],
+          "_MkbInputType": [
+            "LAGGED",
+            "LAGGED",
+            "LAGGED"
+          ],
+          "_UIInputType": [
+            "DECIDE",
+            "DECIDE",
+            "DECIDE"
+          ],
+          "_UIMkbInputType": [
+            "DECIDE",
+            "DECIDE",
+            "DECIDE"
+          ],
+          "_MultiInputType": "AND"
+        },
+        {
+          "_Index": 19,
+          "_TransitionAction": "WP00_SPIRIT_CHARGE",
+          "_SimpleControlIndex": "NONE",
+          "_IsProgramCall": false,
+          "_IsBeforeCharge": false,
+          "_BeforeChargeAction": "INVALID",
+          "_ViewType": "NONE",
+          "_Input": [
+            "ATTACK_00",
+            "INVALID",
+            "INVALID"
+          ],
+          "_InputType": [
+            "ON",
+            "LAGGED",
+            "LAGGED"
+          ],
+          "_LStickInput": "INVALID",
+          "_RStickInput": "INVALID",
+          "_MkbInput": [
+            "INVALID",
+            "INVALID",
+            "INVALID"
+          ],
+          "_MkbInputType": [
+            "LAGGED",
+            "LAGGED",
+            "LAGGED"
+          ],
+          "_UIInputType": [
+            "DECIDE",
+            "DECIDE",
+            "DECIDE"
+          ],
+          "_UIMkbInputType": [
+            "DECIDE",
+            "DECIDE",
+            "DECIDE"
+          ],
+          "_MultiInputType": "AND"
+        }
+      ]
+    }
+  ]
+}

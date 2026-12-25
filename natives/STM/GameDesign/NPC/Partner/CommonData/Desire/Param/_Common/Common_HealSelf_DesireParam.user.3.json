@@ -1,0 +1,54 @@
+{
+  "resource_names": [],
+  "children": [],
+  "rsz": [
+    {
+      "_DefaultParam": {
+        "_CoolTime": {
+          "_Complete": {
+            "start": 10.0,
+            "end": 5.0
+          },
+          "_Cancel": {
+            "start": 5.0,
+            "end": 5.0
+          },
+          "_Group": {
+            "start": 0.0,
+            "end": 0.0
+          }
+        },
+        "_StartConditionParams": [
+          {
+            "_Param": {
+              "_HealthThreshold": 85
+            },
+            "_Inverse": false
+          },
+          {
+            "_Param": {
+              "_CheckHate": true
+            },
+            "_Inverse": true
+          }
+        ],
+        "_EndConditionParams": [
+          {
+            "_Param": {
+              "_ItemCategory": "SELF_HEAL"
+            },
+            "_Inverse": false
+          },
+          {
+            "_Param": {
+              "_HealthThreshold": 90
+            },
+            "_Inverse": false
+          }
+        ],
+        "_ContinueConditionParams": []
+      },
+      "_OverwriteKindParams": []
+    }
+  ]
+}

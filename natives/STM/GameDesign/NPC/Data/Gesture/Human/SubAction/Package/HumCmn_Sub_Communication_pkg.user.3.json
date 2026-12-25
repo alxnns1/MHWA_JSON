@@ -1,0 +1,64 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 4621999,
+      "name": "GameDesign/NPC/Data/Gesture/_BTable/SubAction/NpcBTable_Cmn_Sub_Communication.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_Type": {
+        "_Param": {
+          "_UseMultiAction": true,
+          "_UseReactionPackagesAction": false,
+          "_IsTerminateByUpdateEnd": false,
+          "_SubActionSelector": {
+            "_Category": 0,
+            "_ActionID": 575816832,
+            "_UseVariation": false,
+            "_Variation": "VARI_0"
+          },
+          "_SubActionSelector_Multi": [
+            {
+              "_Category": 0,
+              "_ActionID": 575816832,
+              "_UseVariation": false,
+              "_Variation": "VARI_0"
+            },
+            {
+              "_Category": 0,
+              "_ActionID": -1460358912,
+              "_UseVariation": false,
+              "_Variation": "VARI_0"
+            }
+          ]
+        }
+      },
+      "_Common": {
+        "_BTable": {
+          "index": 5,
+          "type": "ace.btable.user_data.BTable",
+          "path": "GameDesign/NPC/Data/Gesture/_BTable/SubAction/NpcBTable_Cmn_Sub_Communication.user"
+        },
+        "_CoolTime": {
+          "start": 1.25,
+          "end": 1.75
+        },
+        "_Probability": 50,
+        "_Category": "COMMUNICATION",
+        "_TagBit": "GREETING"
+      },
+      "_Meta": {
+        "STRUCT__MaxNum__HasValue": true,
+        "STRUCT__MaxNum__Value": 2,
+        "_ValidRange": 5.0,
+        "_ValidTime": {
+          "start": 0.25,
+          "end": 0.25
+        }
+      },
+      "_Hash": -1729679775
+    }
+  ]
+}

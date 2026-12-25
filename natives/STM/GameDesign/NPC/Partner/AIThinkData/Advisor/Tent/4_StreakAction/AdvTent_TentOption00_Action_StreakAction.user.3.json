@@ -1,0 +1,49 @@
+{
+  "resource_names": [],
+  "children": [],
+  "rsz": [
+    {
+      "_TerminateType": "ACTION_EXECUTED",
+      "_ActionEffectParam": {
+        "_Param": {
+          "STRUCT__ActionTime__HasValue": true,
+          "STRUCT__ActionTime__Value": 300.0,
+          "_ImmediateActionSet": false,
+          "_UseVariation": true,
+          "_VariIntervalTime": {
+            "start": 5.0,
+            "end": 5.0
+          },
+          "_VariProbability": {
+            "start": 80.0,
+            "end": 20.0
+          },
+          "_ActionSelector": {
+            "_Category": 3,
+            "_ActionID": -103043200,
+            "_UseVariation": false,
+            "_Variation": -663541696
+          },
+          "_VariData": [
+            {
+              "_ActionSelector": {
+                "_Category": 3,
+                "_ActionID": 1842151936,
+                "_UseVariation": false,
+                "_Variation": -663541696
+              },
+              "_RandomWeight": 50
+            }
+          ]
+        }
+      },
+      "_LStickEffectParam": {
+        "_Param": {}
+      },
+      "_AimEffectParam": {
+        "_Param": {}
+      },
+      "_EvaluatorParams": []
+    }
+  ]
+}

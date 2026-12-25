@@ -1,0 +1,518 @@
+{
+  "resource_names": [
+    "GameDesign/NPC/Data/FieldUnit/ut502_01/NpcFieldUnit_ut502_01.fsmv2"
+  ],
+  "children": [
+    {
+      "hash": 570898789,
+      "name": "GameDesign/NPC/Data/Casting/_PackageList/NpcCastingPackageList_ut502_01.user"
+    },
+    {
+      "hash": 318229359,
+      "name": "GameDesign/NPC/Data/FieldUnit/_CommonData/GoaTree/NpcCmn_utCmn_UpdateCasting.user"
+    },
+    {
+      "hash": 318229359,
+      "name": "GameDesign/NPC/Data/FieldUnit/_CommonData/GoaTree/NpcCmn_utCmn_PackageTask.user"
+    },
+    {
+      "hash": 3955274629,
+      "name": "GameDesign/NPC/Data/FieldUnit/ut502_01/Task/RyuNml_ut502_01_Return_A.user"
+    },
+    {
+      "hash": 3955274629,
+      "name": "GameDesign/NPC/Data/FieldUnit/ut502_01/Task/RyuNml_ut502_01_Return_B.user"
+    },
+    {
+      "hash": 3955274629,
+      "name": "GameDesign/NPC/Data/FieldUnit/ut502_01/Task/RyuNml_ut502_01_Return_C.user"
+    },
+    {
+      "hash": 3955274629,
+      "name": "GameDesign/NPC/Data/FieldUnit/ut502_01/Task/RyuNml_ut502_01_Return_D.user"
+    },
+    {
+      "hash": 3955274629,
+      "name": "GameDesign/NPC/Data/FieldUnit/ut502_01/Task/RyuSml_ut502_01_Return_E.user"
+    },
+    {
+      "hash": 1959574914,
+      "name": "GameDesign/NPC/EnumMaker/NpcFieldUnitPhase_ut502_01.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_BasicInfo": {
+        "_Fsm": "GameDesign/NPC/Data/FieldUnit/ut502_01/NpcFieldUnit_ut502_01.fsmv2",
+        "_ScheduleData": {},
+        "_DesireGroupPackages": {},
+        "_EventData": {},
+        "_MemberList": [
+          {
+            "_MemberHash": {
+              "_Hash": 3154512218
+            },
+            "_SelectorHolder": {
+              "_Value": {
+                "_NpcID": "NPC211_14_009"
+              }
+            },
+            "_FormationParam": {
+              "_FrontOffset": 0.0,
+              "_SideOffset": 0.0,
+              "_ValidFinalDestination": false,
+              "_FinalDestinationData": {
+                "_Pos": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "_DegY": 0
+              }
+            },
+            "_IsUseStreet": true,
+            "_MemberEffectData": {}
+          },
+          {
+            "_MemberHash": {
+              "_Hash": 3535532357
+            },
+            "_SelectorHolder": {
+              "_Value": {
+                "_NpcID": "NPC211_14_010"
+              }
+            },
+            "_FormationParam": {
+              "_FrontOffset": 0.0,
+              "_SideOffset": 0.0,
+              "_ValidFinalDestination": false,
+              "_FinalDestinationData": {
+                "_Pos": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "_DegY": 0
+              }
+            },
+            "_IsUseStreet": true,
+            "_MemberEffectData": {}
+          },
+          {
+            "_MemberHash": {
+              "_Hash": 1914892197
+            },
+            "_SelectorHolder": {
+              "_Value": {
+                "_NpcID": "NPC212_14_019"
+              }
+            },
+            "_FormationParam": {
+              "_FrontOffset": 0.0,
+              "_SideOffset": 0.0,
+              "_ValidFinalDestination": false,
+              "_FinalDestinationData": {
+                "_Pos": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "_DegY": 0
+              }
+            },
+            "_IsUseStreet": true,
+            "_MemberEffectData": {}
+          },
+          {
+            "_MemberHash": {
+              "_Hash": 2401245048
+            },
+            "_SelectorHolder": {
+              "_Value": {
+                "_NpcID": "NPC212_14_020"
+              }
+            },
+            "_FormationParam": {
+              "_FrontOffset": 0.0,
+              "_SideOffset": 0.0,
+              "_ValidFinalDestination": false,
+              "_FinalDestinationData": {
+                "_Pos": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "_DegY": 0
+              }
+            },
+            "_IsUseStreet": true,
+            "_MemberEffectData": {}
+          },
+          {
+            "_MemberHash": {
+              "_Hash": 1803313869
+            },
+            "_SelectorHolder": {
+              "_Value": {
+                "_NpcID": "NPC222_14_027"
+              }
+            },
+            "_FormationParam": {
+              "_FrontOffset": 0.0,
+              "_SideOffset": 0.0,
+              "_ValidFinalDestination": false,
+              "_FinalDestinationData": {
+                "_Pos": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "_DegY": 0
+              }
+            },
+            "_IsUseStreet": true,
+            "_MemberEffectData": {}
+          }
+        ],
+        "_Formation": {
+          "_PresetList": []
+        },
+        "_CenterMemberHash": {
+          "_Hash": 0
+        },
+        "_LeaderMemberHash": {
+          "_Hash": 2921139824
+        },
+        "_ScoutMemberHash": {
+          "_Hash": 0
+        },
+        "_ValidDefaultPhase": false,
+        "_DefaultPhaseSelector": {
+          "_Category": 14,
+          "_Phase": 1
+        },
+        "_DisableActivateSection": "INVALID",
+        "_InverseDisableActivateSection": true,
+        "_DisableActivateSection_Sub": "INVALID",
+        "_InverseDisableActivateSection_Sub": false,
+        "_IsEnableWhileEnvironmentStop": false,
+        "_InstantiateRange": -1.0,
+        "STRUCT__InstantiateRange_NSW2__HasValue": false,
+        "STRUCT__InstantiateRange_NSW2__Value": 0.0,
+        "_NearSafeAreaCenterPos": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "_NearSafeAreaCenterRange": -1.0
+      },
+      "_PhaseList": [
+        {
+          "_CastingPackageList": {
+            "index": 34,
+            "type": "app.user_data.NpcCastingPackageList",
+            "path": "GameDesign/NPC/Data/Casting/_PackageList/NpcCastingPackageList_ut502_01.user"
+          },
+          "_CastingPackageList_MR": {},
+          "_RouteID": "INVALID",
+          "_FormationPresetHash": {
+            "_Hash": 0
+          },
+          "_IsCheckPoint": true,
+          "_Time": -1,
+          "_IsValidRestartPos": false,
+          "_RestartDestData": {
+            "_Pos": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "_DegY": 0
+          },
+          "_GmTargetID": "INVALID",
+          "_Operations": [
+            {
+              "_MemberHash": {
+                "_Hash": 3154512218
+              },
+              "_DestType": "NONE",
+              "_DestData": {
+                "_Pos": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "_DegY": 0
+              },
+              "_GoalAsset": {
+                "index": 36,
+                "type": "goatree.user_data.GoalDefinition",
+                "path": "GameDesign/NPC/Data/FieldUnit/_CommonData/GoaTree/NpcCmn_utCmn_UpdateCasting.user"
+              },
+              "_TaskAsset": {},
+              "_MemberEffectData": {}
+            },
+            {
+              "_MemberHash": {
+                "_Hash": 3535532357
+              },
+              "_DestType": "NONE",
+              "_DestData": {
+                "_Pos": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "_DegY": 0
+              },
+              "_GoalAsset": {
+                "index": 36,
+                "type": "goatree.user_data.GoalDefinition",
+                "path": "GameDesign/NPC/Data/FieldUnit/_CommonData/GoaTree/NpcCmn_utCmn_UpdateCasting.user"
+              },
+              "_TaskAsset": {},
+              "_MemberEffectData": {}
+            },
+            {
+              "_MemberHash": {
+                "_Hash": 1914892197
+              },
+              "_DestType": "NONE",
+              "_DestData": {
+                "_Pos": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "_DegY": 0
+              },
+              "_GoalAsset": {
+                "index": 36,
+                "type": "goatree.user_data.GoalDefinition",
+                "path": "GameDesign/NPC/Data/FieldUnit/_CommonData/GoaTree/NpcCmn_utCmn_UpdateCasting.user"
+              },
+              "_TaskAsset": {},
+              "_MemberEffectData": {}
+            },
+            {
+              "_MemberHash": {
+                "_Hash": 2401245048
+              },
+              "_DestType": "NONE",
+              "_DestData": {
+                "_Pos": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "_DegY": 0
+              },
+              "_GoalAsset": {
+                "index": 36,
+                "type": "goatree.user_data.GoalDefinition",
+                "path": "GameDesign/NPC/Data/FieldUnit/_CommonData/GoaTree/NpcCmn_utCmn_UpdateCasting.user"
+              },
+              "_TaskAsset": {},
+              "_MemberEffectData": {}
+            },
+            {
+              "_MemberHash": {
+                "_Hash": 1803313869
+              },
+              "_DestType": "NONE",
+              "_DestData": {
+                "_Pos": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "_DegY": 0
+              },
+              "_GoalAsset": {
+                "index": 36,
+                "type": "goatree.user_data.GoalDefinition",
+                "path": "GameDesign/NPC/Data/FieldUnit/_CommonData/GoaTree/NpcCmn_utCmn_UpdateCasting.user"
+              },
+              "_TaskAsset": {},
+              "_MemberEffectData": {}
+            }
+          ],
+          "_EnumFixedID": 1
+        },
+        {
+          "_CastingPackageList": {},
+          "_CastingPackageList_MR": {},
+          "_RouteID": "INVALID",
+          "_FormationPresetHash": {
+            "_Hash": 0
+          },
+          "_IsCheckPoint": false,
+          "_Time": -1,
+          "_IsValidRestartPos": true,
+          "_RestartDestData": {
+            "_Pos": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "_DegY": 0
+          },
+          "_GmTargetID": "INVALID",
+          "_Operations": [
+            {
+              "_MemberHash": {
+                "_Hash": 3154512218
+              },
+              "_DestType": "NONE",
+              "_DestData": {
+                "_Pos": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "_DegY": 0
+              },
+              "_GoalAsset": {
+                "index": 43,
+                "type": "goatree.user_data.GoalDefinition",
+                "path": "GameDesign/NPC/Data/FieldUnit/_CommonData/GoaTree/NpcCmn_utCmn_PackageTask.user"
+              },
+              "_TaskAsset": {
+                "index": 44,
+                "type": "app.user_data.NpcTaskData",
+                "path": "GameDesign/NPC/Data/FieldUnit/ut502_01/Task/RyuNml_ut502_01_Return_A.user"
+              },
+              "_MemberEffectData": {}
+            },
+            {
+              "_MemberHash": {
+                "_Hash": 3535532357
+              },
+              "_DestType": "NONE",
+              "_DestData": {
+                "_Pos": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "_DegY": 0
+              },
+              "_GoalAsset": {
+                "index": 43,
+                "type": "goatree.user_data.GoalDefinition",
+                "path": "GameDesign/NPC/Data/FieldUnit/_CommonData/GoaTree/NpcCmn_utCmn_PackageTask.user"
+              },
+              "_TaskAsset": {
+                "index": 46,
+                "type": "app.user_data.NpcTaskData",
+                "path": "GameDesign/NPC/Data/FieldUnit/ut502_01/Task/RyuNml_ut502_01_Return_B.user"
+              },
+              "_MemberEffectData": {}
+            },
+            {
+              "_MemberHash": {
+                "_Hash": 1914892197
+              },
+              "_DestType": "NONE",
+              "_DestData": {
+                "_Pos": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "_DegY": 0
+              },
+              "_GoalAsset": {
+                "index": 43,
+                "type": "goatree.user_data.GoalDefinition",
+                "path": "GameDesign/NPC/Data/FieldUnit/_CommonData/GoaTree/NpcCmn_utCmn_PackageTask.user"
+              },
+              "_TaskAsset": {
+                "index": 48,
+                "type": "app.user_data.NpcTaskData",
+                "path": "GameDesign/NPC/Data/FieldUnit/ut502_01/Task/RyuNml_ut502_01_Return_C.user"
+              },
+              "_MemberEffectData": {}
+            },
+            {
+              "_MemberHash": {
+                "_Hash": 2401245048
+              },
+              "_DestType": "NONE",
+              "_DestData": {
+                "_Pos": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "_DegY": 0
+              },
+              "_GoalAsset": {
+                "index": 43,
+                "type": "goatree.user_data.GoalDefinition",
+                "path": "GameDesign/NPC/Data/FieldUnit/_CommonData/GoaTree/NpcCmn_utCmn_PackageTask.user"
+              },
+              "_TaskAsset": {
+                "index": 50,
+                "type": "app.user_data.NpcTaskData",
+                "path": "GameDesign/NPC/Data/FieldUnit/ut502_01/Task/RyuNml_ut502_01_Return_D.user"
+              },
+              "_MemberEffectData": {}
+            },
+            {
+              "_MemberHash": {
+                "_Hash": 1803313869
+              },
+              "_DestType": "NONE",
+              "_DestData": {
+                "_Pos": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "_DegY": 0
+              },
+              "_GoalAsset": {
+                "index": 43,
+                "type": "goatree.user_data.GoalDefinition",
+                "path": "GameDesign/NPC/Data/FieldUnit/_CommonData/GoaTree/NpcCmn_utCmn_PackageTask.user"
+              },
+              "_TaskAsset": {
+                "index": 52,
+                "type": "app.user_data.NpcTaskData",
+                "path": "GameDesign/NPC/Data/FieldUnit/ut502_01/Task/RyuSml_ut502_01_Return_E.user"
+              },
+              "_MemberEffectData": {}
+            }
+          ],
+          "_EnumFixedID": 2
+        }
+      ],
+      "_TriggerList": [],
+      "_PhaseEnum": {
+        "index": 55,
+        "type": "ace.user_data.EnumMaker",
+        "path": "GameDesign/NPC/EnumMaker/NpcFieldUnitPhase_ut502_01.user"
+      },
+      "_TriggerEnum": {}
+    }
+  ]
+}

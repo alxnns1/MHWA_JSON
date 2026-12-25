@@ -1,0 +1,64 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 227243622,
+      "name": "Sound/UserData/01_IR/EarlyRefrection/EarlyRefrection_WallDirectionAuxSendsListData.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_WallDirectionAuxSendsListData": {
+        "index": 1,
+        "type": "app.snd_user_data.SoundWallDirectionAuxSendsListData",
+        "path": "Sound/UserData/01_IR/EarlyRefrection/EarlyRefrection_WallDirectionAuxSendsListData.user"
+      },
+      "_CloseThresholdDistance": 35.0,
+      "_EarlyRefrectionBusSendVolumeCurve": {
+        "XMin": 0.0,
+        "XMax": 35.0,
+        "YMin": 0.0,
+        "YMax": 1.0,
+        "YValueType": "FloatValue",
+        "YValueDbType": "Linear0to1",
+        "Points": [
+          {
+            "X": 0.0,
+            "Y": 1.0,
+            "CurveType": "Linear"
+          },
+          {
+            "X": 4.2387543,
+            "Y": 1.0,
+            "CurveType": "SineFadeIn"
+          },
+          {
+            "X": 16.809689,
+            "Y": 0.13651878,
+            "CurveType": "Linear"
+          },
+          {
+            "X": 29.92447,
+            "Y": 0.0,
+            "CurveType": "Linear"
+          },
+          {
+            "X": 35.0,
+            "Y": 0.0,
+            "CurveType": "Linear"
+          }
+        ],
+        "Invalid": false,
+        "Name": "",
+        "XLabel": "Distance",
+        "YLabel": "SendVolume",
+        "Color": [
+          128,
+          128,
+          128,
+          255
+        ]
+      }
+    }
+  ]
+}

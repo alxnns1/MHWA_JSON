@@ -1,0 +1,101 @@
+{
+  "resource_names": [],
+  "children": [],
+  "rsz": [
+    {
+      "_DefaultParam": {
+        "_CoolTime": {
+          "_Complete": {
+            "start": 300.0,
+            "end": 150.0
+          },
+          "_Cancel": {
+            "start": 30.0,
+            "end": 30.0
+          },
+          "_Group": {
+            "start": 0.0,
+            "end": 0.0
+          }
+        },
+        "_StartConditionParams": [
+          {
+            "_Param": {
+              "_WeaponTypeArray": [
+                "LIGHT_BOWGUN"
+              ]
+            },
+            "_Inverse": false
+          },
+          {
+            "_Param": {
+              "_GunnerType": "BASIC"
+            },
+            "_Inverse": false
+          },
+          {
+            "_Param": {
+              "_IsDown": false,
+              "_IsPinch": false,
+              "_IsTired": true,
+              "_IsUniqueDown": false,
+              "_ActionIDList": []
+            },
+            "_Inverse": false
+          },
+          {
+            "_Param": {},
+            "_Inverse": true
+          },
+          {
+            "_Param": {},
+            "_Inverse": false
+          },
+          {
+            "_Param": {},
+            "_Inverse": false
+          },
+          {
+            "_Param": {},
+            "_Inverse": false
+          },
+          {
+            "_Param": {
+              "_Sleep": true,
+              "_Paralyse": true,
+              "_Poison": true
+            },
+            "_Inverse": false
+          },
+          {
+            "_Param": {},
+            "_Inverse": true
+          },
+          {
+            "_Param": {
+              "_Range": {
+                "start": 0.0,
+                "end": 35.0
+              }
+            },
+            "_Inverse": false
+          },
+          {
+            "_Param": {},
+            "_Inverse": true
+          }
+        ],
+        "_EndConditionParams": [
+          {
+            "_Param": {
+              "_ItemCategory": "SET_TRAP_MEAT"
+            },
+            "_Inverse": false
+          }
+        ],
+        "_ContinueConditionParams": []
+      },
+      "_OverwriteKindParams": []
+    }
+  ]
+}

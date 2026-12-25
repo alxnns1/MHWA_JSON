@@ -1,0 +1,66 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 1375765233,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Combat/Ex02/5_MiniDesire/CbtEx02_CarryingHelpExBullet_MiniDesire.user"
+    },
+    {
+      "hash": 77626988,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Combat/Ex02/3_StreakPlan/CbtEx02_RailgunCableFollow_ExBullet_StreakPlan.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_ConditionParams": [
+        {
+          "_Param": {
+            "_ActionType": "EX02_23"
+          },
+          "_Inverse": false,
+          "_IsContinue": false
+        },
+        {
+          "_Param": {
+            "_ElapsedTimeSec": 1.5,
+            "_CompareType": "GREATER_OR_EQUAL"
+          },
+          "_Inverse": false,
+          "_IsContinue": false
+        },
+        {
+          "_Param": {
+            "_ElapsedTimeSec": 3.0,
+            "_CompareType": "LESS_OR_EQUAL"
+          },
+          "_Inverse": false,
+          "_IsContinue": false
+        },
+        {
+          "_Param": {
+            "_DesireParam": {
+              "index": 7,
+              "type": "app.user_data.NpcDesireParam",
+              "path": "GameDesign/NPC/Partner/AIThinkData/Combat/Ex02/5_MiniDesire/CbtEx02_CarryingHelpExBullet_MiniDesire.user"
+            }
+          },
+          "_Inverse": false,
+          "_IsContinue": false
+        }
+      ],
+      "_ActionSetting": {
+        "_ForceInterrupt": false,
+        "_TableEnd": false
+      },
+      "_Param": {
+        "_Param": {
+          "_StreakPlanData": {
+            "index": 11,
+            "type": "app.user_data.NpcStreakPlanData",
+            "path": "GameDesign/NPC/Partner/AIThinkData/Combat/Ex02/3_StreakPlan/CbtEx02_RailgunCableFollow_ExBullet_StreakPlan.user"
+          }
+        }
+      }
+    }
+  ]
+}

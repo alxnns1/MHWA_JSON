@@ -1,0 +1,290 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 3314998623,
+      "name": "GameDesign/Otomo/DataParam/PointQuery/Normal/OtomoPQSScoringData_Normal_FollowPL.user"
+    },
+    {
+      "hash": 3667756143,
+      "name": "GameDesign/Otomo/DataParam/PointQuery/Normal/OtomoPQSRelayingData_Normal_FollowPL.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_ScoringData": {
+        "index": 1,
+        "type": "app.user_data.NpcPQSScoringData",
+        "path": "GameDesign/Otomo/DataParam/PointQuery/Normal/OtomoPQSScoringData_Normal_FollowPL.user"
+      },
+      "_RelayingData": {
+        "index": 2,
+        "type": "app.user_data.NpcPQSRelayingData",
+        "path": "GameDesign/Otomo/DataParam/PointQuery/Normal/OtomoPQSRelayingData_Normal_FollowPL.user"
+      },
+      "_MoveSpeedWalk": {
+        "_Min": 0.012195,
+        "_Max": 0.046341002,
+        "_BaseSpd": 0.02439
+      },
+      "_MoveSpeedRun": {
+        "_Min": 0.033716,
+        "_Max": 0.126435,
+        "_BaseSpd": 0.08429
+      },
+      "_MoveSpeedDash": {
+        "_Min": 0.112539,
+        "_Max": 0.1848855,
+        "_BaseSpd": 0.16077
+      },
+      "_MoveSpeedRaft": {
+        "_Min": 0.025,
+        "_Max": 0.15,
+        "_BaseSpd": 0.05
+      },
+      "_TargetPointListData": {
+        "_TargetPointDataList": [
+          {
+            "_Point": [
+              2.0,
+              8.0,
+              0.0,
+              0.0
+            ],
+            "_Weight": 2
+          },
+          {
+            "_Point": [
+              5.0,
+              8.0,
+              0.0,
+              0.0
+            ],
+            "_Weight": 2
+          },
+          {
+            "_Point": [
+              -2.0,
+              8.0,
+              0.0,
+              0.0
+            ],
+            "_Weight": 2
+          },
+          {
+            "_Point": [
+              -5.0,
+              8.0,
+              0.0,
+              0.0
+            ],
+            "_Weight": 2
+          },
+          {
+            "_Point": [
+              3.0,
+              4.0,
+              0.0,
+              0.0
+            ],
+            "_Weight": 2
+          },
+          {
+            "_Point": [
+              6.0,
+              4.0,
+              0.0,
+              0.0
+            ],
+            "_Weight": 2
+          },
+          {
+            "_Point": [
+              -3.0,
+              4.0,
+              0.0,
+              0.0
+            ],
+            "_Weight": 2
+          },
+          {
+            "_Point": [
+              -6.0,
+              4.0,
+              0.0,
+              0.0
+            ],
+            "_Weight": 2
+          },
+          {
+            "_Point": [
+              3.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            "_Weight": 1
+          },
+          {
+            "_Point": [
+              6.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            "_Weight": 1
+          },
+          {
+            "_Point": [
+              -3.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            "_Weight": 1
+          },
+          {
+            "_Point": [
+              -6.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            "_Weight": 1
+          },
+          {
+            "_Point": [
+              2.0,
+              -2.0,
+              0.0,
+              0.0
+            ],
+            "_Weight": 2
+          },
+          {
+            "_Point": [
+              4.0,
+              -2.0,
+              0.0,
+              0.0
+            ],
+            "_Weight": 2
+          },
+          {
+            "_Point": [
+              -2.0,
+              -2.0,
+              0.0,
+              0.0
+            ],
+            "_Weight": 2
+          },
+          {
+            "_Point": [
+              -4.0,
+              -2.0,
+              0.0,
+              0.0
+            ],
+            "_Weight": 2
+          }
+        ],
+        "_IgnoreSelectPointDistance": 3.0,
+        "_IgnoreSelectPointDistanceSq": 9.0,
+        "_DirectMoveAngle": 45.0,
+        "_TargetOffsetZ_Max": 15.0,
+        "selectPointList": [
+          {
+            "_Point": [
+              2.0,
+              8.0,
+              0.0,
+              0.0
+            ],
+            "_Weight": 2
+          },
+          {
+            "_Point": [
+              5.0,
+              8.0,
+              0.0,
+              0.0
+            ],
+            "_Weight": 2
+          },
+          {
+            "_Point": [
+              3.0,
+              4.0,
+              0.0,
+              0.0
+            ],
+            "_Weight": 2
+          },
+          {
+            "_Point": [
+              6.0,
+              4.0,
+              0.0,
+              0.0
+            ],
+            "_Weight": 2
+          },
+          {
+            "_Point": [
+              3.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            "_Weight": 1
+          },
+          {
+            "_Point": [
+              2.0,
+              -2.0,
+              0.0,
+              0.0
+            ],
+            "_Weight": 2
+          },
+          {
+            "_Point": [
+              4.0,
+              -2.0,
+              0.0,
+              0.0
+            ],
+            "_Weight": 2
+          }
+        ]
+      },
+      "_RunAfterDist": {
+        "_HorizontalRange": 10.0,
+        "_VerticalRange": 5.0
+      },
+      "_RunAfterDist_Side": {
+        "_HorizontalRange": 10.0,
+        "_VerticalRange": 5.0
+      },
+      "_MaxMoveTypeLockTime": 2.0,
+      "_MinMoveTypeLockTime": 1.0,
+      "_AddSpeedOffset": 0.15,
+      "_SubSpeedOffset": 0.1,
+      "_AddRaftSpeedOffset": 0.2,
+      "_SubRaftSpeedOffset": 0.1,
+      "_DivNum": 10,
+      "_MaxMoveSpeedOffsetTime": 15.0,
+      "_MinMoveSpeedOffsetTime": 5.0,
+      "_PositionAdjustTime": 3.0,
+      "_EqualizationNaviDirectionCount": 30,
+      "_MoveStopTimeData": {
+        "_MaxValue": 5.0,
+        "_MinValue": 2.0,
+        "_SeparateValue": 0.1
+      },
+      "_PlayerMoveSpeedListAverageNum": 50,
+      "_PlayerRotListAverageNum": 60
+    }
+  ]
+}

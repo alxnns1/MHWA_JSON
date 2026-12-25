@@ -1,0 +1,1079 @@
+{
+  "version": 38,
+  "header": {
+    "magic": [
+      82,
+      67,
+      79,
+      76
+    ],
+    "group_count": 4,
+    "user_data_count": 22,
+    "unknown_count": 2,
+    "request_set_count": 4,
+    "max_request_set_id": 201,
+    "ignore_tag_count": 1,
+    "auto_generate_joint_count": 0,
+    "user_data_size": 840,
+    "status": 0,
+    "resource_info_count": 0,
+    "user_data_info_count": 3,
+    "groups_offset": 112,
+    "data_offset": 4112,
+    "request_set_offset": 4960,
+    "ignore_tag_offset": 5216,
+    "auto_generate_joint_offset": 5232,
+    "resource_info_table": 5232,
+    "user_data_info_table": 5232
+  },
+  "groups": [
+    {
+      "info": {
+        "guid": "0bd1f69d-371e-04b7-3f8a-5138a40f348b",
+        "name": "",
+        "name_hash": 3046868390,
+        "shape_count": 16,
+        "mirror_shape_count": 0,
+        "mask_guid_count": 1,
+        "shapes_offset": 432,
+        "layer_index": 0,
+        "mask_bits": 0,
+        "mask_guid_offset": 5152,
+        "layer_guid": "123410c1-64cd-43db-8eb2-805eae619318",
+        "mask_guids": [
+          "db1ae534-4b20-4ebd-aa18-1dabb357ad33"
+        ]
+      },
+      "shapes": [
+        {
+          "info": {
+            "guid": "2a39264e-b2c5-410b-8cee-61ede2cf84b3",
+            "name": "",
+            "name_hash": 4256409979,
+            "status": 0,
+            "layer_index": 0,
+            "attribute": -1,
+            "skip_id_bits": 0,
+            "shape_type": 3,
+            "ignore_tag_bits": 0,
+            "primary_joint_name": "Head",
+            "secondary_joint_name": "Head",
+            "primary_joint_name_hash": 935285574,
+            "secondary_joint_name_hash": 935285574
+          },
+          "data": {
+            "kind": "capsule",
+            "start": [
+              0.0,
+              0.1,
+              0.0
+            ],
+            "end": [
+              0.0,
+              -0.1,
+              0.0
+            ],
+            "radius": 1.7
+          }
+        },
+        {
+          "info": {
+            "guid": "c1f6a501-4bd3-433c-8e14-02819b9026f6",
+            "name": "",
+            "name_hash": 1293139417,
+            "status": 0,
+            "layer_index": 0,
+            "attribute": -1,
+            "skip_id_bits": 0,
+            "shape_type": 3,
+            "ignore_tag_bits": 0,
+            "primary_joint_name": "Neck1",
+            "secondary_joint_name": "Neck0",
+            "primary_joint_name_hash": 2431391139,
+            "secondary_joint_name_hash": 1601026730
+          },
+          "data": {
+            "kind": "capsule",
+            "start": [
+              0.0,
+              -0.2,
+              0.7
+            ],
+            "end": [
+              -0.1,
+              0.3,
+              -0.3
+            ],
+            "radius": 1.8
+          }
+        },
+        {
+          "info": {
+            "guid": "4b9d94b8-af73-469e-a3c6-f535727aa766",
+            "name": "",
+            "name_hash": 1558576524,
+            "status": 0,
+            "layer_index": 0,
+            "attribute": -1,
+            "skip_id_bits": 0,
+            "shape_type": 3,
+            "ignore_tag_bits": 0,
+            "primary_joint_name": "Spine0",
+            "secondary_joint_name": "Hip",
+            "primary_joint_name_hash": 3220447360,
+            "secondary_joint_name_hash": 1549972489
+          },
+          "data": {
+            "kind": "capsule",
+            "start": [
+              0.0,
+              0.3,
+              1.9
+            ],
+            "end": [
+              0.0,
+              0.4,
+              -2.1
+            ],
+            "radius": 2.0
+          }
+        },
+        {
+          "info": {
+            "guid": "2be09d5c-c4d6-4cad-b0c6-8b167c0e96ee",
+            "name": "",
+            "name_hash": 894741852,
+            "status": 0,
+            "layer_index": 0,
+            "attribute": -1,
+            "skip_id_bits": 0,
+            "shape_type": 3,
+            "ignore_tag_bits": 0,
+            "primary_joint_name": "Tail1",
+            "secondary_joint_name": "Tail2",
+            "primary_joint_name_hash": 3156905843,
+            "secondary_joint_name_hash": 152489342
+          },
+          "data": {
+            "kind": "capsule",
+            "start": [
+              0.0,
+              0.5,
+              0.0
+            ],
+            "end": [
+              0.0,
+              0.3,
+              0.0
+            ],
+            "radius": 1.2
+          }
+        },
+        {
+          "info": {
+            "guid": "d635a4f5-4d08-4c1d-b42e-b5e9df9c6c61",
+            "name": "",
+            "name_hash": 1495775806,
+            "status": 0,
+            "layer_index": 0,
+            "attribute": -1,
+            "skip_id_bits": 0,
+            "shape_type": 3,
+            "ignore_tag_bits": 0,
+            "primary_joint_name": "Tail2",
+            "secondary_joint_name": "Tail3",
+            "primary_joint_name_hash": 152489342,
+            "secondary_joint_name_hash": 1936325518
+          },
+          "data": {
+            "kind": "capsule",
+            "start": [
+              0.0,
+              0.25,
+              0.0
+            ],
+            "end": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "radius": 0.8
+          }
+        },
+        {
+          "info": {
+            "guid": "dd0bdcb0-1a4e-4785-9462-d0fef051c630",
+            "name": "",
+            "name_hash": 280162196,
+            "status": 0,
+            "layer_index": 0,
+            "attribute": -1,
+            "skip_id_bits": 0,
+            "shape_type": 3,
+            "ignore_tag_bits": 0,
+            "primary_joint_name": "Tail3",
+            "secondary_joint_name": "Tail4",
+            "primary_joint_name_hash": 1936325518,
+            "secondary_joint_name_hash": 2536768673
+          },
+          "data": {
+            "kind": "capsule",
+            "start": [
+              0.0,
+              -0.1,
+              0.0
+            ],
+            "end": [
+              0.0,
+              0.1,
+              0.0
+            ],
+            "radius": 0.8
+          }
+        },
+        {
+          "info": {
+            "guid": "81a35958-71ee-4f74-88c0-5764b29e017a",
+            "name": "",
+            "name_hash": 611527577,
+            "status": 0,
+            "layer_index": 0,
+            "attribute": -1,
+            "skip_id_bits": 0,
+            "shape_type": 3,
+            "ignore_tag_bits": 0,
+            "primary_joint_name": "Tail4",
+            "secondary_joint_name": "Tail5",
+            "primary_joint_name_hash": 2536768673,
+            "secondary_joint_name_hash": 1698192161
+          },
+          "data": {
+            "kind": "capsule",
+            "start": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "end": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "radius": 0.6
+          }
+        },
+        {
+          "info": {
+            "guid": "25f18833-af90-410c-9406-ad292e590f10",
+            "name": "",
+            "name_hash": 3162284664,
+            "status": 0,
+            "layer_index": 0,
+            "attribute": -1,
+            "skip_id_bits": 0,
+            "shape_type": 3,
+            "ignore_tag_bits": 0,
+            "primary_joint_name": "L_LegU0",
+            "secondary_joint_name": "L_LegU0",
+            "primary_joint_name_hash": 3891850945,
+            "secondary_joint_name_hash": 3891850945
+          },
+          "data": {
+            "kind": "capsule",
+            "start": [
+              0.1,
+              0.0,
+              0.0
+            ],
+            "end": [
+              -0.05,
+              -1.7,
+              0.2
+            ],
+            "radius": 0.8
+          }
+        },
+        {
+          "info": {
+            "guid": "e7e3dd28-4b2f-4922-a657-15ddec2acdef",
+            "name": "",
+            "name_hash": 4235845512,
+            "status": 0,
+            "layer_index": 0,
+            "attribute": -1,
+            "skip_id_bits": 0,
+            "shape_type": 3,
+            "ignore_tag_bits": 0,
+            "primary_joint_name": "L_LegL0",
+            "secondary_joint_name": "L_Foot0",
+            "primary_joint_name_hash": 891141272,
+            "secondary_joint_name_hash": 372544946
+          },
+          "data": {
+            "kind": "capsule",
+            "start": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "end": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "radius": 0.7
+          }
+        },
+        {
+          "info": {
+            "guid": "a31e3268-c56e-4f2c-86fb-b69858d43be0",
+            "name": "",
+            "name_hash": 2807791277,
+            "status": 0,
+            "layer_index": 0,
+            "attribute": -1,
+            "skip_id_bits": 0,
+            "shape_type": 3,
+            "ignore_tag_bits": 0,
+            "primary_joint_name": "R_LegU0",
+            "secondary_joint_name": "R_LegU0",
+            "primary_joint_name_hash": 1487816882,
+            "secondary_joint_name_hash": 1487816882
+          },
+          "data": {
+            "kind": "capsule",
+            "start": [
+              -0.1,
+              0.0,
+              0.0
+            ],
+            "end": [
+              0.05,
+              -1.7,
+              0.1999998
+            ],
+            "radius": 0.8
+          }
+        },
+        {
+          "info": {
+            "guid": "a65b424c-6f54-452b-9ea4-a9f94e03daa9",
+            "name": "",
+            "name_hash": 277800793,
+            "status": 0,
+            "layer_index": 0,
+            "attribute": -1,
+            "skip_id_bits": 0,
+            "shape_type": 3,
+            "ignore_tag_bits": 0,
+            "primary_joint_name": "R_LegL0",
+            "secondary_joint_name": "R_Foot0",
+            "primary_joint_name_hash": 3475106063,
+            "secondary_joint_name_hash": 3733685096
+          },
+          "data": {
+            "kind": "capsule",
+            "start": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "end": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "radius": 0.7
+          }
+        },
+        {
+          "info": {
+            "guid": "0941e551-3e64-4125-becd-379fadcc9869",
+            "name": "",
+            "name_hash": 3512675627,
+            "status": 0,
+            "layer_index": 0,
+            "attribute": -1,
+            "skip_id_bits": 0,
+            "shape_type": 3,
+            "ignore_tag_bits": 0,
+            "primary_joint_name": "Chest",
+            "secondary_joint_name": "R_AddW1_2",
+            "primary_joint_name_hash": 3471977595,
+            "secondary_joint_name_hash": 1109542103
+          },
+          "data": {
+            "kind": "capsule",
+            "start": [
+              0.0,
+              0.5,
+              -0.5
+            ],
+            "end": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "radius": 3.0
+          }
+        },
+        {
+          "info": {
+            "guid": "966da4ee-4d09-4698-b3b4-8a65e757b2df",
+            "name": "",
+            "name_hash": 4236768111,
+            "status": 0,
+            "layer_index": 0,
+            "attribute": -1,
+            "skip_id_bits": 0,
+            "shape_type": 3,
+            "ignore_tag_bits": 0,
+            "primary_joint_name": "Chest",
+            "secondary_joint_name": "L_AddW1_2",
+            "primary_joint_name_hash": 3471977595,
+            "secondary_joint_name_hash": 2230867432
+          },
+          "data": {
+            "kind": "capsule",
+            "start": [
+              0.0,
+              0.5,
+              -0.5
+            ],
+            "end": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "radius": 3.0
+          }
+        },
+        {
+          "info": {
+            "guid": "4058aaaa-0905-4679-a6e9-b37a14f7d39c",
+            "name": "",
+            "name_hash": 4166652822,
+            "status": 0,
+            "layer_index": 0,
+            "attribute": -1,
+            "skip_id_bits": 0,
+            "shape_type": 3,
+            "ignore_tag_bits": 0,
+            "primary_joint_name": "Chest",
+            "secondary_joint_name": "L_AddW0_1",
+            "primary_joint_name_hash": 3471977595,
+            "secondary_joint_name_hash": 1701778437
+          },
+          "data": {
+            "kind": "capsule",
+            "start": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "end": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "radius": 1.5
+          }
+        },
+        {
+          "info": {
+            "guid": "8d8cf5ec-8444-44b0-9780-212f768d56ca",
+            "name": "",
+            "name_hash": 1989175652,
+            "status": 0,
+            "layer_index": 0,
+            "attribute": -1,
+            "skip_id_bits": 0,
+            "shape_type": 3,
+            "ignore_tag_bits": 0,
+            "primary_joint_name": "Chest",
+            "secondary_joint_name": "R_AddW0_1",
+            "primary_joint_name_hash": 3471977595,
+            "secondary_joint_name_hash": 467028225
+          },
+          "data": {
+            "kind": "capsule",
+            "start": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "end": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "radius": 1.5
+          }
+        },
+        {
+          "info": {
+            "guid": "d60bf7c7-95bd-4f59-aae1-633cc0b33152",
+            "name": "",
+            "name_hash": 4289571637,
+            "status": 0,
+            "layer_index": 0,
+            "attribute": -1,
+            "skip_id_bits": 0,
+            "shape_type": 3,
+            "ignore_tag_bits": 1,
+            "primary_joint_name": "Tail5",
+            "secondary_joint_name": "Tail8",
+            "primary_joint_name_hash": 1698192161,
+            "secondary_joint_name_hash": 871709893
+          },
+          "data": {
+            "kind": "capsule",
+            "start": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "end": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "radius": 0.7
+          }
+        }
+      ],
+      "mirror_shapes": []
+    },
+    {
+      "info": {
+        "guid": "74e4b51a-9b5f-084a-190b-81a0228b29fb",
+        "name": "",
+        "name_hash": 1975351074,
+        "shape_count": 1,
+        "mirror_shape_count": 1,
+        "mask_guid_count": 1,
+        "shapes_offset": 2992,
+        "layer_index": 0,
+        "mask_bits": 0,
+        "mask_guid_offset": 5168,
+        "layer_guid": "123410c1-64cd-43db-8eb2-805eae619318",
+        "mask_guids": [
+          "5d637fff-4c9b-4bfd-aa9b-96c8bca7c6fb"
+        ]
+      },
+      "shapes": [
+        {
+          "info": {
+            "guid": "36ad0ac6-4c54-44b8-be96-98be52fa6e22",
+            "name": "",
+            "name_hash": 2180083513,
+            "status": 0,
+            "layer_index": 0,
+            "attribute": -1,
+            "skip_id_bits": 0,
+            "shape_type": 5,
+            "ignore_tag_bits": 0,
+            "primary_joint_name": "",
+            "secondary_joint_name": "",
+            "primary_joint_name_hash": 2180083513,
+            "secondary_joint_name_hash": 2180083513
+          },
+          "data": {
+            "kind": "box",
+            "matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.36204767,
+                1.1,
+                -0.2195406,
+                1.0
+              ]
+            ],
+            "extent": [
+              11.7298565,
+              2.2,
+              8.125518
+            ]
+          }
+        }
+      ],
+      "mirror_shapes": [
+        {
+          "info": {
+            "guid": "36ad0ac6-4c54-44b8-be96-98be52fa6e22",
+            "name": "",
+            "name_hash": 2180083513,
+            "status": 1,
+            "layer_index": 0,
+            "attribute": -1,
+            "skip_id_bits": 0,
+            "shape_type": 5,
+            "ignore_tag_bits": 0,
+            "primary_joint_name": "",
+            "secondary_joint_name": "",
+            "primary_joint_name_hash": 2180083513,
+            "secondary_joint_name_hash": 2180083513
+          },
+          "data": {
+            "kind": "box",
+            "matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.36204767,
+                1.1,
+                -0.2195406,
+                1.0
+              ]
+            ],
+            "extent": [
+              11.7298565,
+              2.2,
+              8.125518
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "info": {
+        "guid": "7a4e27d5-35bd-0b02-339f-c7972000e9dc",
+        "name": "",
+        "name_hash": 4076401732,
+        "shape_count": 3,
+        "mirror_shape_count": 0,
+        "mask_guid_count": 1,
+        "shapes_offset": 3312,
+        "layer_index": 0,
+        "mask_bits": 0,
+        "mask_guid_offset": 5184,
+        "layer_guid": "a5ba1ce4-aa17-4c00-97c4-1bf0e61c35e6",
+        "mask_guids": [
+          "8626915e-aee1-42d0-a562-7bd612b97bdd"
+        ]
+      },
+      "shapes": [
+        {
+          "info": {
+            "guid": "a549e316-dfeb-04ec-05c3-0cfe239f14eb",
+            "name": "",
+            "name_hash": 2180083513,
+            "status": 0,
+            "layer_index": 0,
+            "attribute": -1,
+            "skip_id_bits": 0,
+            "shape_type": 1,
+            "ignore_tag_bits": 0,
+            "primary_joint_name": "",
+            "secondary_joint_name": "",
+            "primary_joint_name_hash": 2180083513,
+            "secondary_joint_name_hash": 2180083513
+          },
+          "data": {
+            "kind": "sphere",
+            "center": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "radius": 1.0
+          }
+        },
+        {
+          "info": {
+            "guid": "1e3d3938-2901-4e44-a0b6-22f2576c59e8",
+            "name": "",
+            "name_hash": 3705568640,
+            "status": 0,
+            "layer_index": 0,
+            "attribute": -1,
+            "skip_id_bits": 0,
+            "shape_type": 3,
+            "ignore_tag_bits": 0,
+            "primary_joint_name": "Neck1",
+            "secondary_joint_name": "Neck0",
+            "primary_joint_name_hash": 2431391139,
+            "secondary_joint_name_hash": 1601026730
+          },
+          "data": {
+            "kind": "capsule",
+            "start": [
+              0.0,
+              -0.2,
+              0.7
+            ],
+            "end": [
+              -0.1,
+              0.3,
+              -0.3
+            ],
+            "radius": 1.8
+          }
+        },
+        {
+          "info": {
+            "guid": "0da97959-0dd6-4759-a8f7-3015f544d831",
+            "name": "",
+            "name_hash": 1040959534,
+            "status": 0,
+            "layer_index": 0,
+            "attribute": -1,
+            "skip_id_bits": 0,
+            "shape_type": 3,
+            "ignore_tag_bits": 0,
+            "primary_joint_name": "Spine0",
+            "secondary_joint_name": "Hip",
+            "primary_joint_name_hash": 3220447360,
+            "secondary_joint_name_hash": 1549972489
+          },
+          "data": {
+            "kind": "capsule",
+            "start": [
+              0.0,
+              0.3,
+              1.9
+            ],
+            "end": [
+              0.0,
+              0.4,
+              -2.1
+            ],
+            "radius": 2.0
+          }
+        }
+      ],
+      "mirror_shapes": []
+    },
+    {
+      "info": {
+        "guid": "5497aa52-f699-40ad-940e-bd35e2a4758c",
+        "name": "",
+        "name_hash": 2535685056,
+        "shape_count": 2,
+        "mirror_shape_count": 0,
+        "mask_guid_count": 1,
+        "shapes_offset": 3792,
+        "layer_index": 0,
+        "mask_bits": 0,
+        "mask_guid_offset": 5200,
+        "layer_guid": "123410c1-64cd-43db-8eb2-805eae619318",
+        "mask_guids": [
+          "3264c678-be1c-41ed-9349-4d9430e82afd"
+        ]
+      },
+      "shapes": [
+        {
+          "info": {
+            "guid": "7522e7b5-2371-4360-b9f3-d5e335e15c05",
+            "name": "",
+            "name_hash": 3705568640,
+            "status": 0,
+            "layer_index": 0,
+            "attribute": -1,
+            "skip_id_bits": 0,
+            "shape_type": 3,
+            "ignore_tag_bits": 0,
+            "primary_joint_name": "Neck1",
+            "secondary_joint_name": "Neck0",
+            "primary_joint_name_hash": 2431391139,
+            "secondary_joint_name_hash": 1601026730
+          },
+          "data": {
+            "kind": "capsule",
+            "start": [
+              0.0,
+              -0.2,
+              0.7
+            ],
+            "end": [
+              -0.1,
+              0.3,
+              -0.3
+            ],
+            "radius": 1.5
+          }
+        },
+        {
+          "info": {
+            "guid": "d52601ee-45c4-4384-ac62-4b641dffaa50",
+            "name": "",
+            "name_hash": 1040959534,
+            "status": 0,
+            "layer_index": 0,
+            "attribute": -1,
+            "skip_id_bits": 0,
+            "shape_type": 3,
+            "ignore_tag_bits": 0,
+            "primary_joint_name": "Spine0",
+            "secondary_joint_name": "Hip",
+            "primary_joint_name_hash": 3220447360,
+            "secondary_joint_name_hash": 1549972489
+          },
+          "data": {
+            "kind": "capsule",
+            "start": [
+              0.0,
+              0.3,
+              1.9
+            ],
+            "end": [
+              0.0,
+              0.4,
+              -2.1
+            ],
+            "radius": 1.8
+          }
+        }
+      ],
+      "mirror_shapes": []
+    }
+  ],
+  "request_sets": [
+    {
+      "info": {
+        "id": 0,
+        "id_raw": 100,
+        "group_index": 0,
+        "request_set_user_data_index": 0,
+        "group_user_data_index_start": 1,
+        "request_set_index": 0,
+        "status": 0,
+        "name": "",
+        "name_hash": 2772973265,
+        "key_name": "Hagitori",
+        "key_hash": 2824171595
+      },
+      "shape_guids": []
+    },
+    {
+      "info": {
+        "id": 1,
+        "id_raw": 200,
+        "group_index": 1,
+        "request_set_user_data_index": 17,
+        "group_user_data_index_start": 18,
+        "request_set_index": 1,
+        "status": 2,
+        "name": "",
+        "name_hash": 483317014,
+        "key_name": "DownSensorPLPut",
+        "key_hash": 757139940
+      },
+      "shape_guids": []
+    },
+    {
+      "info": {
+        "id": 2,
+        "id_raw": 101,
+        "group_index": 2,
+        "request_set_user_data_index": 19,
+        "group_user_data_index_start": 20,
+        "request_set_index": 2,
+        "status": 1,
+        "name": "",
+        "name_hash": 4286995858,
+        "key_name": "SensorReceiver",
+        "key_hash": 1613301400
+      },
+      "shape_guids": []
+    },
+    {
+      "info": {
+        "id": 3,
+        "id_raw": 201,
+        "group_index": 3,
+        "request_set_user_data_index": 23,
+        "group_user_data_index_start": 24,
+        "request_set_index": 3,
+        "status": 1,
+        "name": "",
+        "name_hash": 2535685056,
+        "key_name": "CameraAdjust",
+        "key_hash": 1876155501
+      },
+      "shape_guids": []
+    }
+  ],
+  "ignore_tags": [
+    {
+      "tag": "尻尾欠損",
+      "hash": 729589523
+    }
+  ],
+  "auto_generate_joints": [],
+  "resource_infos": [],
+  "rsz": [
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 0,
+      "_HitType": "POS_ONLY",
+      "_OwnRangeDegree": 0.0,
+      "STRUCT__OwnRangeDegreeRiding__HasValue": false,
+      "STRUCT__OwnRangeDegreeRiding__Value": 0.0,
+      "_TargetRangeDegree": 0.0,
+      "_UniqueIndex": "PARTS_01",
+      "_FreeInt": 0,
+      "_FreeFloat": 0.0
+    },
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 0
+    },
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 0
+    },
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 0
+    },
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 0
+    },
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 0
+    },
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 0
+    },
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 0
+    },
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 0
+    },
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 0
+    },
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 0
+    },
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 0
+    },
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 0
+    },
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 0
+    },
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 0
+    },
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 0
+    },
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 0
+    },
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 1,
+      "_Type": "CLIBMABLE_DIE"
+    },
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 1
+    },
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 2
+    },
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 2
+    },
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 2
+    },
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 2
+    },
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 3
+    },
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 3
+    },
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 3
+    }
+  ]
+}

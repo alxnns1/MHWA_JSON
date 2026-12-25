@@ -1,0 +1,514 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 2804663564,
+      "name": "GameDesign/Enemy/Prop/0000_00/EmProp0000_00_ActionID.user"
+    },
+    {
+      "hash": 171102536,
+      "name": "GameDesign/Enemy/Prop/0000_00/EmProp0000_00_ActionParam.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_Info": {
+        "DecoParam": {
+          "RoutinePackList": [
+            {
+              "Comment": "通常",
+              "ActionLotteryTiming": {
+                "LeastPointNum": 2,
+                "Prob": 0.0
+              },
+              "_ActionPackList": {
+                "_ParamList": [
+                  {
+                    "EnumValue": "RUIN",
+                    "Enable": true,
+                    "ActionList": [
+                      {
+                        "ActionName": "非表示待機",
+                        "ActionGuid": "08aba169-3080-4406-a67e-23dfadc5dfe0",
+                        "Prob": 0
+                      },
+                      {
+                        "ActionName": "待機",
+                        "ActionGuid": "5ebd2988-3287-4873-aa56-47f5f2b38d56",
+                        "Prob": 10
+                      },
+                      {
+                        "ActionName": "移動",
+                        "ActionGuid": "04c9af0e-b8f5-41f9-8c6c-1ad67f53105f",
+                        "Prob": 60
+                      },
+                      {
+                        "ActionName": "食事",
+                        "ActionGuid": "8be0b19c-6342-4386-9b50-0228ae3895d5",
+                        "Prob": 10
+                      },
+                      {
+                        "ActionName": "避雷体制（メス）",
+                        "ActionGuid": "0b0e0b92-5bca-4ef6-80fe-2c3ffa6cb12e",
+                        "Prob": 20
+                      }
+                    ]
+                  },
+                  {
+                    "EnumValue": "ABNORMAL",
+                    "Enable": false,
+                    "ActionList": [
+                      {
+                        "ActionName": "避雷体制（メス）",
+                        "ActionGuid": "0b0e0b92-5bca-4ef6-80fe-2c3ffa6cb12e",
+                        "Prob": 100
+                      }
+                    ]
+                  },
+                  {
+                    "EnumValue": "FERTILITY",
+                    "Enable": true,
+                    "ActionList": [
+                      {
+                        "ActionName": "非表示待機",
+                        "ActionGuid": "08aba169-3080-4406-a67e-23dfadc5dfe0",
+                        "Prob": 0
+                      },
+                      {
+                        "ActionName": "待機",
+                        "ActionGuid": "5ebd2988-3287-4873-aa56-47f5f2b38d56",
+                        "Prob": 5
+                      },
+                      {
+                        "ActionName": "移動",
+                        "ActionGuid": "04c9af0e-b8f5-41f9-8c6c-1ad67f53105f",
+                        "Prob": 60
+                      },
+                      {
+                        "ActionName": "食事",
+                        "ActionGuid": "8be0b19c-6342-4386-9b50-0228ae3895d5",
+                        "Prob": 25
+                      },
+                      {
+                        "ActionName": "避雷体制（メス）",
+                        "ActionGuid": "0b0e0b92-5bca-4ef6-80fe-2c3ffa6cb12e",
+                        "Prob": 10
+                      }
+                    ]
+                  }
+                ]
+              }
+            },
+            {
+              "Comment": "食いしん坊",
+              "ActionLotteryTiming": {
+                "LeastPointNum": 2,
+                "Prob": 0.0
+              },
+              "_ActionPackList": {
+                "_ParamList": [
+                  {
+                    "EnumValue": "RUIN",
+                    "Enable": true,
+                    "ActionList": [
+                      {
+                        "ActionName": "待機",
+                        "ActionGuid": "5ebd2988-3287-4873-aa56-47f5f2b38d56",
+                        "Prob": 10
+                      },
+                      {
+                        "ActionName": "移動",
+                        "ActionGuid": "04c9af0e-b8f5-41f9-8c6c-1ad67f53105f",
+                        "Prob": 20
+                      },
+                      {
+                        "ActionName": "食事",
+                        "ActionGuid": "8be0b19c-6342-4386-9b50-0228ae3895d5",
+                        "Prob": 60
+                      },
+                      {
+                        "ActionName": "避雷体制（メス）",
+                        "ActionGuid": "0b0e0b92-5bca-4ef6-80fe-2c3ffa6cb12e",
+                        "Prob": 10
+                      }
+                    ]
+                  },
+                  {
+                    "EnumValue": "ABNORMAL",
+                    "Enable": false,
+                    "ActionList": [
+                      {
+                        "ActionName": "避雷体制（メス）",
+                        "ActionGuid": "0b0e0b92-5bca-4ef6-80fe-2c3ffa6cb12e",
+                        "Prob": 100
+                      }
+                    ]
+                  },
+                  {
+                    "EnumValue": "FERTILITY",
+                    "Enable": true,
+                    "ActionList": [
+                      {
+                        "ActionName": "待機",
+                        "ActionGuid": "5ebd2988-3287-4873-aa56-47f5f2b38d56",
+                        "Prob": 5
+                      },
+                      {
+                        "ActionName": "移動",
+                        "ActionGuid": "04c9af0e-b8f5-41f9-8c6c-1ad67f53105f",
+                        "Prob": 30
+                      },
+                      {
+                        "ActionName": "食事",
+                        "ActionGuid": "8be0b19c-6342-4386-9b50-0228ae3895d5",
+                        "Prob": 60
+                      },
+                      {
+                        "ActionName": "避雷体制（メス）",
+                        "ActionGuid": "0b0e0b92-5bca-4ef6-80fe-2c3ffa6cb12e",
+                        "Prob": 5
+                      }
+                    ]
+                  }
+                ]
+              }
+            },
+            {
+              "Comment": "走り屋",
+              "ActionLotteryTiming": {
+                "LeastPointNum": 2,
+                "Prob": 0.0
+              },
+              "_ActionPackList": {
+                "_ParamList": [
+                  {
+                    "EnumValue": "RUIN",
+                    "Enable": true,
+                    "ActionList": [
+                      {
+                        "ActionName": "待機",
+                        "ActionGuid": "5ebd2988-3287-4873-aa56-47f5f2b38d56",
+                        "Prob": 10
+                      },
+                      {
+                        "ActionName": "移動",
+                        "ActionGuid": "04c9af0e-b8f5-41f9-8c6c-1ad67f53105f",
+                        "Prob": 90
+                      }
+                    ]
+                  },
+                  {
+                    "EnumValue": "ABNORMAL",
+                    "Enable": false,
+                    "ActionList": [
+                      {
+                        "ActionName": "避雷体制（メス）",
+                        "ActionGuid": "0b0e0b92-5bca-4ef6-80fe-2c3ffa6cb12e",
+                        "Prob": 100
+                      }
+                    ]
+                  },
+                  {
+                    "EnumValue": "FERTILITY",
+                    "Enable": true,
+                    "ActionList": [
+                      {
+                        "ActionName": "食事",
+                        "ActionGuid": "8be0b19c-6342-4386-9b50-0228ae3895d5",
+                        "Prob": 10
+                      },
+                      {
+                        "ActionName": "移動",
+                        "ActionGuid": "04c9af0e-b8f5-41f9-8c6c-1ad67f53105f",
+                        "Prob": 90
+                      }
+                    ]
+                  }
+                ]
+              }
+            },
+            {
+              "Comment": "通常_豊穣期のみ",
+              "ActionLotteryTiming": {
+                "LeastPointNum": 2,
+                "Prob": 0.0
+              },
+              "_ActionPackList": {
+                "_ParamList": [
+                  {
+                    "EnumValue": "RUIN",
+                    "Enable": false,
+                    "ActionList": [
+                      {
+                        "ActionName": "非表示待機",
+                        "ActionGuid": "08aba169-3080-4406-a67e-23dfadc5dfe0",
+                        "Prob": 0
+                      },
+                      {
+                        "ActionName": "待機",
+                        "ActionGuid": "5ebd2988-3287-4873-aa56-47f5f2b38d56",
+                        "Prob": 30
+                      },
+                      {
+                        "ActionName": "移動",
+                        "ActionGuid": "04c9af0e-b8f5-41f9-8c6c-1ad67f53105f",
+                        "Prob": 60
+                      },
+                      {
+                        "ActionName": "食事",
+                        "ActionGuid": "8be0b19c-6342-4386-9b50-0228ae3895d5",
+                        "Prob": 10
+                      }
+                    ]
+                  },
+                  {
+                    "EnumValue": "ABNORMAL",
+                    "Enable": false,
+                    "ActionList": [
+                      {
+                        "ActionName": "避雷体制（メス）",
+                        "ActionGuid": "0b0e0b92-5bca-4ef6-80fe-2c3ffa6cb12e",
+                        "Prob": 100
+                      }
+                    ]
+                  },
+                  {
+                    "EnumValue": "FERTILITY",
+                    "Enable": true,
+                    "ActionList": [
+                      {
+                        "ActionName": "非表示待機",
+                        "ActionGuid": "08aba169-3080-4406-a67e-23dfadc5dfe0",
+                        "Prob": 0
+                      },
+                      {
+                        "ActionName": "待機",
+                        "ActionGuid": "5ebd2988-3287-4873-aa56-47f5f2b38d56",
+                        "Prob": 5
+                      },
+                      {
+                        "ActionName": "移動",
+                        "ActionGuid": "04c9af0e-b8f5-41f9-8c6c-1ad67f53105f",
+                        "Prob": 60
+                      },
+                      {
+                        "ActionName": "食事",
+                        "ActionGuid": "8be0b19c-6342-4386-9b50-0228ae3895d5",
+                        "Prob": 25
+                      },
+                      {
+                        "ActionName": "避雷体制（メス）",
+                        "ActionGuid": "0b0e0b92-5bca-4ef6-80fe-2c3ffa6cb12e",
+                        "Prob": 10
+                      }
+                    ]
+                  }
+                ]
+              }
+            },
+            {
+              "Comment": "食いしん坊_豊穣期のみ",
+              "ActionLotteryTiming": {
+                "LeastPointNum": 2,
+                "Prob": 0.0
+              },
+              "_ActionPackList": {
+                "_ParamList": [
+                  {
+                    "EnumValue": "RUIN",
+                    "Enable": false,
+                    "ActionList": [
+                      {
+                        "ActionName": "待機",
+                        "ActionGuid": "5ebd2988-3287-4873-aa56-47f5f2b38d56",
+                        "Prob": 20
+                      },
+                      {
+                        "ActionName": "移動",
+                        "ActionGuid": "04c9af0e-b8f5-41f9-8c6c-1ad67f53105f",
+                        "Prob": 20
+                      },
+                      {
+                        "ActionName": "食事",
+                        "ActionGuid": "8be0b19c-6342-4386-9b50-0228ae3895d5",
+                        "Prob": 60
+                      }
+                    ]
+                  },
+                  {
+                    "EnumValue": "ABNORMAL",
+                    "Enable": false,
+                    "ActionList": [
+                      {
+                        "ActionName": "避雷体制（メス）",
+                        "ActionGuid": "0b0e0b92-5bca-4ef6-80fe-2c3ffa6cb12e",
+                        "Prob": 100
+                      }
+                    ]
+                  },
+                  {
+                    "EnumValue": "FERTILITY",
+                    "Enable": true,
+                    "ActionList": [
+                      {
+                        "ActionName": "待機",
+                        "ActionGuid": "5ebd2988-3287-4873-aa56-47f5f2b38d56",
+                        "Prob": 5
+                      },
+                      {
+                        "ActionName": "移動",
+                        "ActionGuid": "04c9af0e-b8f5-41f9-8c6c-1ad67f53105f",
+                        "Prob": 30
+                      },
+                      {
+                        "ActionName": "食事",
+                        "ActionGuid": "8be0b19c-6342-4386-9b50-0228ae3895d5",
+                        "Prob": 60
+                      },
+                      {
+                        "ActionName": "避雷体制（メス）",
+                        "ActionGuid": "0b0e0b92-5bca-4ef6-80fe-2c3ffa6cb12e",
+                        "Prob": 5
+                      }
+                    ]
+                  }
+                ]
+              }
+            },
+            {
+              "Comment": "走り屋_豊穣期のみ",
+              "ActionLotteryTiming": {
+                "LeastPointNum": 2,
+                "Prob": 0.0
+              },
+              "_ActionPackList": {
+                "_ParamList": [
+                  {
+                    "EnumValue": "RUIN",
+                    "Enable": false,
+                    "ActionList": [
+                      {
+                        "ActionName": "待機",
+                        "ActionGuid": "5ebd2988-3287-4873-aa56-47f5f2b38d56",
+                        "Prob": 10
+                      },
+                      {
+                        "ActionName": "移動",
+                        "ActionGuid": "04c9af0e-b8f5-41f9-8c6c-1ad67f53105f",
+                        "Prob": 90
+                      }
+                    ]
+                  },
+                  {
+                    "EnumValue": "ABNORMAL",
+                    "Enable": false,
+                    "ActionList": [
+                      {
+                        "ActionName": "避雷体制（メス）",
+                        "ActionGuid": "0b0e0b92-5bca-4ef6-80fe-2c3ffa6cb12e",
+                        "Prob": 100
+                      }
+                    ]
+                  },
+                  {
+                    "EnumValue": "FERTILITY",
+                    "Enable": true,
+                    "ActionList": [
+                      {
+                        "ActionName": "食事",
+                        "ActionGuid": "8be0b19c-6342-4386-9b50-0228ae3895d5",
+                        "Prob": 10
+                      },
+                      {
+                        "ActionName": "移動",
+                        "ActionGuid": "04c9af0e-b8f5-41f9-8c6c-1ad67f53105f",
+                        "Prob": 90
+                      }
+                    ]
+                  }
+                ]
+              }
+            },
+            {
+              "Comment": "居眠りさん",
+              "ActionLotteryTiming": {
+                "LeastPointNum": 2,
+                "Prob": 0.0
+              },
+              "_ActionPackList": {
+                "_ParamList": [
+                  {
+                    "EnumValue": "RUIN",
+                    "Enable": true,
+                    "ActionList": [
+                      {
+                        "ActionName": "避雷体制（メス）",
+                        "ActionGuid": "0b0e0b92-5bca-4ef6-80fe-2c3ffa6cb12e",
+                        "Prob": 90
+                      },
+                      {
+                        "ActionName": "待機",
+                        "ActionGuid": "5ebd2988-3287-4873-aa56-47f5f2b38d56",
+                        "Prob": 5
+                      },
+                      {
+                        "ActionName": "移動",
+                        "ActionGuid": "04c9af0e-b8f5-41f9-8c6c-1ad67f53105f",
+                        "Prob": 5
+                      }
+                    ]
+                  },
+                  {
+                    "EnumValue": "ABNORMAL",
+                    "Enable": false,
+                    "ActionList": [
+                      {
+                        "ActionName": "避雷体制（メス）",
+                        "ActionGuid": "0b0e0b92-5bca-4ef6-80fe-2c3ffa6cb12e",
+                        "Prob": 100
+                      }
+                    ]
+                  },
+                  {
+                    "EnumValue": "FERTILITY",
+                    "Enable": true,
+                    "ActionList": [
+                      {
+                        "ActionName": "食事",
+                        "ActionGuid": "8be0b19c-6342-4386-9b50-0228ae3895d5",
+                        "Prob": 5
+                      },
+                      {
+                        "ActionName": "避雷体制（メス）",
+                        "ActionGuid": "0b0e0b92-5bca-4ef6-80fe-2c3ffa6cb12e",
+                        "Prob": 80
+                      },
+                      {
+                        "ActionName": "移動",
+                        "ActionGuid": "04c9af0e-b8f5-41f9-8c6c-1ad67f53105f",
+                        "Prob": 15
+                      }
+                    ]
+                  }
+                ]
+              }
+            }
+          ],
+          "ActionID": {
+            "_ActionID": {
+              "index": 49,
+              "type": "ace.user_data.ActionID",
+              "path": "GameDesign/Enemy/Prop/0000_00/EmProp0000_00_ActionID.user"
+            },
+            "_ExportGuid": "6842dd9a-68a9-4f0f-ab81-259c7b30b962"
+          },
+          "ActionParam": {
+            "index": 51,
+            "type": "ace.user_data.ActionParam",
+            "path": "GameDesign/Enemy/Prop/0000_00/EmProp0000_00_ActionParam.user"
+          }
+        }
+      }
+    }
+  ]
+}

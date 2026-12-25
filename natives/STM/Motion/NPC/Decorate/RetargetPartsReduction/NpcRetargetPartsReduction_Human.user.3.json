@@ -1,0 +1,58 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 1959574914,
+      "name": "GameDesign/NPC/EnumMaker/NpcPartsReductionPartsId.user"
+    },
+    {
+      "hash": 1959574914,
+      "name": "Motion/NPC/Decorate/RetargetRig/_DynamicFeatureID/NpcDynamicFeature_Human.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_PartIdDefinition": {
+        "index": 1,
+        "type": "ace.user_data.EnumMaker",
+        "path": "GameDesign/NPC/EnumMaker/NpcPartsReductionPartsId.user"
+      },
+      "_PartInfo": [
+        {
+          "_FixedPartId": 0,
+          "_JointUnit": {
+            "_Sections": [],
+            "_Tips": [],
+            "_UniqueJoints": [
+              {
+                "_TargetJoint": {
+                  "_Hash": 682134405
+                },
+                "_IsExtra": false,
+                "_IsSymmetry": false
+              }
+            ]
+          }
+        }
+      ],
+      "_DynamicFeatureDefinition": {
+        "index": 6,
+        "type": "ace.user_data.EnumMaker",
+        "path": "Motion/NPC/Decorate/RetargetRig/_DynamicFeatureID/NpcDynamicFeature_Human.user"
+      },
+      "_RetargetRelations": [
+        {
+          "_RelativeDynamicFeatureFixed": -601074816,
+          "_PartRelations": [
+            {
+              "_PartIdFixed": -172506000,
+              "_ReductionRateN0": 1.0,
+              "_ReductionRate0": 0.0,
+              "_ReductionRate1": 0.0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

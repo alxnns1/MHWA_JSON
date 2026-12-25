@@ -1,0 +1,70 @@
+{
+  "resource_names": [],
+  "children": [],
+  "rsz": [
+    {
+      "_TerminateType": "AIM_EXECUTED",
+      "_ActionEffectParam": {
+        "_Param": {
+          "STRUCT__ActionTime__HasValue": false,
+          "STRUCT__ActionTime__Value": 0.0,
+          "_ImmediateActionSet": false,
+          "_UseVariation": false,
+          "_VariIntervalTime": {
+            "start": 20.0,
+            "end": 20.0
+          },
+          "_VariProbability": {
+            "start": 50.0,
+            "end": 0.0
+          },
+          "_IsContinue": true,
+          "_DisableGesture": true,
+          "_DisableIdleStanceChange": true
+        }
+      },
+      "_LStickEffectParam": {
+        "_Param": {}
+      },
+      "_AimEffectParam": {
+        "_Param": {
+          "_ImmediateActionSet": false,
+          "_IsWaitPreAction": false,
+          "_SubActionData": [
+            {
+              "_ActionSelector": {
+                "_Category": 0,
+                "_ActionID": 1268650496,
+                "_UseVariation": false,
+                "_Variation": "VARI_0"
+              },
+              "_Weight": 100,
+              "_ActionLoopTime": 10.0
+            },
+            {
+              "_ActionSelector": {
+                "_Category": 0,
+                "_ActionID": -162122416,
+                "_UseVariation": false,
+                "_Variation": "VARI_0"
+              },
+              "_Weight": 100,
+              "_ActionLoopTime": 18.0
+            },
+            {
+              "_ActionSelector": {
+                "_Category": 0,
+                "_ActionID": -69359560,
+                "_UseVariation": false,
+                "_Variation": "VARI_0"
+              },
+              "_Weight": 50,
+              "_ActionLoopTime": 30.0
+            }
+          ]
+        }
+      },
+      "_EvaluatorParams": []
+    }
+  ]
+}

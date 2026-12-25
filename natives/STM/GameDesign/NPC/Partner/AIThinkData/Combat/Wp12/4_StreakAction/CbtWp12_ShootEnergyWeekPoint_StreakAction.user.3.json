@@ -1,0 +1,60 @@
+{
+  "resource_names": [],
+  "children": [],
+  "rsz": [
+    {
+      "_TerminateType": "ACTION_EXECUTED",
+      "_ActionEffectParam": {
+        "_Param": {
+          "_EnergyBulletType": "WEAK_POINT"
+        }
+      },
+      "_LStickEffectParam": {
+        "_Param": {}
+      },
+      "_AimEffectParam": {
+        "_Param": {
+          "_StartType": "NONE",
+          "_EndType": "NONE",
+          "_CanAimWpOff": false,
+          "_UseParabora": "NONE",
+          "_NoUseFlickAim": false,
+          "_TraceAimType": "DEFAULT",
+          "_StartActionSelector": {
+            "_Category": 773579456,
+            "_Action": 0
+          },
+          "_EndActionSelector": {
+            "_Category": 773579456,
+            "_Action": 0
+          },
+          "_AdjustType": "UNADJUSTED"
+        }
+      },
+      "_EvaluatorParams": [
+        {
+          "_Param": {
+            "_DesireFixedID": "WEAK"
+          },
+          "_Inverse": false
+        },
+        {
+          "_Param": {
+            "_EnergyBulletType": "WEAK_POINT"
+          },
+          "_Inverse": false
+        },
+        {
+          "_Param": {
+            "_IsBladeMaster": false,
+            "_CheckDistXZ": 1.5,
+            "_IsCheckY": false,
+            "_CheckDistY": 3.0,
+            "_IgnoreDown": false
+          },
+          "_Inverse": false
+        }
+      ]
+    }
+  ]
+}

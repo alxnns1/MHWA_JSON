@@ -1,0 +1,4375 @@
+{
+  "resource_names": [
+    "GameDesign/Player/ActionData/Common/Shell/_Prefab/Slinger/SlingerShellCommon.pfb",
+    "GameDesign/Player/ActionData/Common/Shell/_Prefab/Slinger/SlingerShellThornConst.pfb",
+    "GameDesign/Player/ActionData/Common/Shell/_Prefab/Slinger/SlingerShellThorn.pfb",
+    "GameDesign/Player/ActionData/Common/Shell/_Prefab/Slinger/SlingerShellScatter.pfb",
+    "GameDesign/Player/ActionData/Common/Shell/_Prefab/Slinger/SlingerShellFlash.pfb",
+    "GameDesign/Player/ActionData/Common/Shell/_Prefab/Slinger/SlingerShellSonic.pfb",
+    "GameDesign/Player/ActionData/Common/Shell/_Prefab/Slinger/SlingerShellSoundReact.pfb",
+    "GameDesign/Player/ActionData/Common/Shell/_Prefab/Slinger/SlingerShellWater.pfb",
+    "GameDesign/Player/ActionData/Common/Shell/_Prefab/Slinger/SlingerShellIce.pfb",
+    "GameDesign/Player/ActionData/Common/Shell/_Prefab/Slinger/SlingerShellElec.pfb",
+    "GameDesign/Player/ActionData/Common/Shell/_Prefab/Slinger/SlingerShellDragon.pfb",
+    "GameDesign/Player/ActionData/Common/Shell/_Prefab/Slinger/SlingerShellFire.pfb",
+    "GameDesign/Player/ActionData/Common/Shell/_Prefab/Slinger/SlingerShellLightPlant.pfb",
+    "GameDesign/Player/ActionData/Common/Shell/_Prefab/Slinger/SlingerShellLightPlantConst.pfb",
+    "GameDesign/Player/ActionData/Common/Shell/_Prefab/Slinger/SlingerShellLightning.pfb",
+    "GameDesign/Player/ActionData/Common/Shell/_Prefab/PlShellConstHitDetect.pfb",
+    "GameDesign/Player/ActionData/Common/Shell/_Prefab/Slinger/SlingerShellBomb.pfb",
+    "GameDesign/Player/ActionData/Common/Shell/_Prefab/Slinger/SlingerShellCaptureNet.pfb",
+    "GameDesign/Player/ActionData/Common/Shell/_Prefab/PlShellConstNoHit.pfb",
+    "GameDesign/Player/ActionData/Common/Shell/_Prefab/PlShellNoHit.pfb",
+    "GameDesign/Player/ActionData/Common/Shell/_Prefab/PlShellSmoke.pfb",
+    "GameDesign/Player/ActionData/Common/Shell/_Prefab/Slinger/SlingerShellStrong.pfb",
+    "GameDesign/Player/ActionData/Common/Shell/_Prefab/Slinger/SlingerShellStrongSlashConst.pfb",
+    "GameDesign/Player/ActionData/Common/Shell/_Prefab/PlShellHitDetect.pfb",
+    "GameDesign/Player/ActionData/Common/Shell/_Prefab/Slinger/SlingerShellDung.pfb",
+    "GameDesign/Player/ActionData/Common/Shell/_Prefab/JustDodgeShellBase.pfb",
+    "GameDesign/Player/ActionData/Common/Shell/_Prefab/GestureShellCommon.pfb",
+    "GameDesign/Player/ActionData/Common/Shell/_Prefab/GestureShellBase.pfb",
+    "GameDesign/Player/ActionData/Common/Shell/_Prefab/ExEmote00ShellBase.pfb",
+    "GameDesign/Player/ActionData/Common/Shell/_Prefab/SlingerShellExField.pfb",
+    "GameDesign/Player/ActionData/Common/Shell/_Prefab/Slinger/SlingerShellExThornConst.pfb",
+    "GameDesign/Player/ActionData/Common/Shell/_Prefab/Slinger/SlingerShellExThorn.pfb",
+    "GameDesign/Player/ActionData/Common/Shell/_Prefab/ExEmote01ShellBase.pfb",
+    "GameDesign/Player/ActionData/Common/Shell/_Prefab/Slinger/SlingerShellCollab01.pfb",
+    "GameDesign/Player/ActionData/Common/Shell/_Prefab/ExEmote0300ShellBase.pfb",
+    "GameDesign/Player/ActionData/Common/Shell/_Prefab/ExEmote0301ShellBase.pfb",
+    "GameDesign/Player/ActionData/Common/Shell/_Prefab/PlShellGuardSafetySpace.pfb",
+    "GameDesign/Player/ActionData/Common/Shell/_Prefab/Slinger/SlingerShellExCharge.pfb",
+    "GameDesign/Player/ActionData/Common/Shell/_Prefab/Slinger/SlingerShellEm5013.pfb",
+    "GameDesign/Player/ActionData/Common/Shell/_Prefab/Slinger/SlingerShellEm5013Bite.pfb",
+    "GameDesign/Player/ActionData/Common/Shell/_Prefab/ExLobby512GunShell.pfb",
+    "GameDesign/Player/ActionData/Common/Shell/_Prefab/Slinger/SlingerShellExCrystal.pfb",
+    "GameDesign/Player/ActionData/Common/Shell/_Prefab/PlPileBunkerShell.pfb",
+    "GameDesign/Player/ActionData/Common/Shell/_Prefab/PlActiveSkill007Shell.pfb",
+    "GameDesign/Player/ActionData/Common/Shell/_Prefab/PlSkill278Shell.pfb",
+    "GameDesign/Player/ActionData/Common/Shell/_Prefab/PlCommonShellConstBase.pfb"
+  ],
+  "children": [
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerStone_MainParam.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerStone_EffectParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerThorn_MainParam.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerThorn_EffectParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerThornAttach_MainParam.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerThornAttach_EffectParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerThornBlast_MainParam.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerThornBlast_EffectParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerScatterGeneral_MainParam.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerScatterGeneral_EffectParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerScatterGeneralBlast_MainParam.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerScatterGeneralBlast_EffectParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerScatter_MainParam.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerScatter_EffectParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerScatterBlast_MainParam.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerScatterBlast_EffectParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerScatterIce_MainParam.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerScatterIce_EffectParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerScatterIceBlast_MainParam.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerScatterIceBlast_EffectParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerFlash_MainParam.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerFlash_EffectParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerFlashBlast_MainParam.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerFlashBlast_EffectParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerCaptureNet_MainParam.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerCaptureNet_EffectParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerCaptureNetHit_MainParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerSonic_MainParam.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerSonic_EffectParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerSonicBlast_MainParam.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerSonicBlast_EffectParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerSonicSmall_MainParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerDung_MainParam.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerDung_EffectParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerScarBreak_MainParam.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerScarBreak_EffectParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerSoundReact_MainParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerWater_MainParam.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerWater_EffectParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerWaterHit_MainParam.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerWaterHit_EffectParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerWaterBlast_MainParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerIce_MainParam.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerIce_EffectParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerIceHit_MainParam.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerIceHit_EffectParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerThunder_MainParam.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerThunder_EffectParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerThunderHit_MainParam.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerThunderHit_EffectParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerDragon_MainParam.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerDragon_EffectParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerDragonHit_MainParam.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerDragonHit_EffectParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerFire_MainParam.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerFire_EffectParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerFireAttach_MainParam.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerFireAttach_EffectParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerFireHit_MainParam.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerFireHit_EffectParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerLightPlant_MainParam.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerLightPlant_EffectParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerLightPlantAttach_MainParam.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/Common/Shell/EffectParam/Slinger_LightPlantAttach_EffectParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerLightPlantHit_MainParam.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/Common/Shell/EffectParam/Slinger_LightPlantHit_EffectParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerLightning_MainParam.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerLightning_EffectParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerLightningBlast_MainParam.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerLightningBlast_EffectParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerPenetrate_MainParam.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerPenetrate_EffectParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerBomb_MainParam.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerBomb_EffectParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerBombHit_MainParam.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerBombHit_EffectParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerBombBlast_MainParam.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerBombBlast_EffectParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerCondition_MainParam.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerParalysis_EffectParam.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerSleep_EffectParam.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerPoison_EffectParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/Common/Shell/MainParam/CaptureNet_Intimidation.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerLead_MainParam.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerLead_EffectParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerLeadHit_MainParam.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerLeadHit_EffectParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerPaint_MainParam.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerPaint_EffectParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerPaintAttach_MainParam.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerPaintHitEnemy_EffectParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerPaintHit_MainParam.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerPaintWallHit_EffectParam.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerPaintGroundHit_EffectParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerPaintGimmickHit_MainParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerPaintWaterHit_MainParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerKnife_MainParam.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerKnife_EffectParam.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerKnife_Poison_EffectParam.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerKnife_Sleep_EffectParam.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerKnife_Paralyze_EffectParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/Common/Shell/MainParam/ItemThrow_Smoke.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/Common/Shell/EffectParam/ItemThrow_Ball_EffectParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/Common/Shell/MainParam/ItemThrow_SmokeBlast.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/Common/Shell/EffectParam/ItemThrow_Smoke_EffectParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/Common/Shell/MainParam/ItemThrow_PoisonSmoke.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/Common/Shell/MainParam/ItemThrow_PoisonSmokeBlast.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/Common/Shell/EffectParam/ItemThrow_PoisonSmoke_EffectParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/Common/Shell/MainParam/ItemThrow_CaptureSmoke.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/Common/Shell/MainParam/ItemThrow_CaptureSmokeBlast.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/Common/Shell/EffectParam/ItemThrow_CaptureSmoke_EffectParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/Common/Shell/MainParam/ItemThrow_CleanSmoke.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/Common/Shell/MainParam/ItemThrow_CleanSmokeBlast.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/Common/Shell/EffectParam/ItemThrow_CleanSmoke_EffectParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/Common/Shell/MainParam/ItemThrow_Modoridama.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/Common/Shell/MainParam/ItemThrow_ModoridamaBlast.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/Common/Shell/EffectParam/ItemThrow_Modoridama_EffectParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerMayday_MainParam.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerMayday_EffectParam.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerKnife_Capture_EffectParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerStrongPenetrate_MainParam.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerStrongPenetrate_EffectParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerStrongStun_MainParam.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerStrongStun_EffectParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerStrongStunBlast_MainParam.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerStrongStunBlast_EffectParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerStrongSlash_MainParam.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerStrongSlash_EffectParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerStrongSlashBlast_MainParam.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerStrongSlashBlast_EffectParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerStrongBomb_MainParam.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerStrongBomb_EffectParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerStrongBombChild_MainParam.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerStrongBombChild_EffectParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerStrongBombBlast_MainParam.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerStrongBombBlast_EffectParam.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerStrongBombBlastWall_EffectParam.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerStrongBombGroundBlast.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerStrongRangeDung.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerStrongRangeDung_EffectParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerStrongRangeDungHit.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerStrongRangeDungEnemyHit_EffectParam.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerStrongRangeDungWallHit_EffectParam.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerStrongRangeDungGroundHit_EffectParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/Common/Shell/MainParam/ActiveSkill004_MainParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/Common/Shell/MainParam/Skill115_MainParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/Common/Shell/MainParam/GestureFireWorkLaunch_MainParam.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/Common/Shell/EffectParam/GestureFireWorkLaunch_EffectParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/Common/Shell/MainParam/GestureFireWork_01_MainParam.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/Common/Shell/EffectParam/GestureFireWork_01_EffectParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/Common/Shell/MainParam/GestureFireWork_Ceiling_01_MainParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/Common/Shell/MainParam/ExEmote00_10_01_ShellMainParam.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/Common/Shell/EffectParam/ExEmote00_10_01_ShellEffectParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/Common/Shell/MainParam/ExEmote00_10_ShellMainParam.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/Common/Shell/EffectParam/ExEmote00_10_ShellEffectParam.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/Common/Shell/EffectParam/ExEmote00_50_ShellEffectParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerExField_MainParam.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerExField_EffectParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerExThorn_MainParam.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerExThorn_EffectParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerExThornAttach_MainParam.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerExThornAttach_EffectParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerExThornBlast_MainParam.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerExThornBlast_EffectParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/Common/Shell/MainParam/ExEmote01_00_ShellMainParam.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/Common/Shell/EffectParam/ExEmote01_00_ShellEffectParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/Common/Shell/MainParam/ExEmote01_01_ShellMainParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerExEmote03_MainParam.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerExEmote03_EffectParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/Common/Shell/MainParam/ExEmote03_00.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/Common/Shell/EffectParam/ExEmote03_00.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/Common/Shell/MainParam/ExEmote03_01_1.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/Common/Shell/EffectParam/ExEmote03_01_1.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/Common/Shell/MainParam/ExEmote03_01_2.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/Common/Shell/EffectParam/ExEmote03_01_2.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/Common/Shell/MainParam/ExEmote03_01_3.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/Common/Shell/EffectParam/ExEmote03_01_3.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/Common/Shell/MainParam/GuardSafetySpace.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/Common/Shell/EffectParam/GuardSafetySpace.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerExCharge_MainParam.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerExCharge_EffectParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerLightPlantGround_MainParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerEm5013_MainParam.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerEm5013_EffectParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerEm5013Const_MainParam.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerEm5013Const_EffectParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerEm5013Bite_Stamina_MainParam.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerEm5013Bite_EffectParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerEm5013Bite_Energy_MainParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerEm5013Bite_Normal_MainParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerEm5013Die_MainParam.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerEm5013Die_EffectParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerEm5013Die_HitGround_MainParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerEm5013Die_HitWall_MainParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/Common/Shell/MainParam/ExLobby512GunShot_ShellMainParam.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/Common/Shell/EffectParam/ExLobby512GunShot_ShellEffectParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/Common/Shell/MainParam/ExLobby512GunChargeShot_ShellMainParam.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/Common/Shell/EffectParam/ExLobby512GunChargeShot_ShellEffectParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerExCrystal_MainParam.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerExCrystal_EffectParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerExCrystalHit_MainParam.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerExCrystalHit_EffectParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerExCrystal_Enhanced_MainParam.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerExCrystal_Enhanced_EffectParam.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerExCrystalHit_Enhanced_EffectParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/Common/Shell/MainParam/Item_PileBunker.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/Common/Shell/EffectParam/Item_PileBunker_EffectParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/Common/Shell/MainParam/ActiveSkill007_Const_MainParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/Common/Shell/MainParam/ActiveSkill007_Attack_MainParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/Common/Shell/MainParam/Skill_278_MainParam.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_DataList": [
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": true,
+            "_ShellPoolMin": 1,
+            "_ShellPoolMax": 10,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 53,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/Common/Shell/_Prefab/Slinger/SlingerShellCommon.pfb"
+            },
+            "_MainParam": {
+              "index": 2,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerStone_MainParam.user"
+            },
+            "_EffectParam": {
+              "index": 3,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerStone_EffectParam.user"
+            },
+            "_ShellNameHash": 1579778248
+          },
+          "_FixedID": 3
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": true,
+            "_ShellPoolMin": 1,
+            "_ShellPoolMax": 10,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 61,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/Common/Shell/_Prefab/Slinger/SlingerShellCommon.pfb"
+            },
+            "_MainParam": {
+              "index": 6,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerThorn_MainParam.user"
+            },
+            "_EffectParam": {
+              "index": 7,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerThorn_EffectParam.user"
+            },
+            "_ShellNameHash": 692999465
+          },
+          "_FixedID": 4
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 0,
+            "_ShellPoolMax": 10,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 1,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/Common/Shell/_Prefab/Slinger/SlingerShellThornConst.pfb"
+            },
+            "_MainParam": {
+              "index": 11,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerThornAttach_MainParam.user"
+            },
+            "_EffectParam": {
+              "index": 12,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerThornAttach_EffectParam.user"
+            },
+            "_ShellNameHash": 1902611201
+          },
+          "_FixedID": 5
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 0,
+            "_ShellPoolMax": 10,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 3,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/Common/Shell/_Prefab/Slinger/SlingerShellThorn.pfb"
+            },
+            "_MainParam": {
+              "index": 16,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerThornBlast_MainParam.user"
+            },
+            "_EffectParam": {
+              "index": 17,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerThornBlast_EffectParam.user"
+            },
+            "_ShellNameHash": 1326226805
+          },
+          "_FixedID": 6
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": true,
+            "_ShellPoolMin": 1,
+            "_ShellPoolMax": 10,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 44,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/Common/Shell/_Prefab/Slinger/SlingerShellCommon.pfb"
+            },
+            "_MainParam": {
+              "index": 20,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerScatterGeneral_MainParam.user"
+            },
+            "_EffectParam": {
+              "index": 21,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerScatterGeneral_EffectParam.user"
+            },
+            "_ShellNameHash": 3158215394
+          },
+          "_FixedID": 63
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 0,
+            "_ShellPoolMax": 10,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 1,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/Common/Shell/_Prefab/Slinger/SlingerShellScatter.pfb"
+            },
+            "_MainParam": {
+              "index": 25,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerScatterGeneralBlast_MainParam.user"
+            },
+            "_EffectParam": {
+              "index": 26,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerScatterGeneralBlast_EffectParam.user"
+            },
+            "_ShellNameHash": 761448161
+          },
+          "_FixedID": 64
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 0,
+            "_ShellPoolMax": 10,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 2,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/Common/Shell/_Prefab/Slinger/SlingerShellScatter.pfb"
+            },
+            "_MainParam": {
+              "index": 25,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerScatterGeneralBlast_MainParam.user"
+            },
+            "_EffectParam": {
+              "index": 26,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerScatterGeneralBlast_EffectParam.user"
+            },
+            "_ShellNameHash": 3433605654
+          },
+          "_FixedID": 69
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": true,
+            "_ShellPoolMin": 1,
+            "_ShellPoolMax": 10,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 44,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/Common/Shell/_Prefab/Slinger/SlingerShellCommon.pfb"
+            },
+            "_MainParam": {
+              "index": 31,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerScatter_MainParam.user"
+            },
+            "_EffectParam": {
+              "index": 32,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerScatter_EffectParam.user"
+            },
+            "_ShellNameHash": 1884066438
+          },
+          "_FixedID": 7
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 0,
+            "_ShellPoolMax": 10,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 1,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/Common/Shell/_Prefab/Slinger/SlingerShellScatter.pfb"
+            },
+            "_MainParam": {
+              "index": 35,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerScatterBlast_MainParam.user"
+            },
+            "_EffectParam": {
+              "index": 36,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerScatterBlast_EffectParam.user"
+            },
+            "_ShellNameHash": 1436466117
+          },
+          "_FixedID": 21
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 0,
+            "_ShellPoolMax": 10,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 2,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/Common/Shell/_Prefab/Slinger/SlingerShellScatter.pfb"
+            },
+            "_MainParam": {
+              "index": 35,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerScatterBlast_MainParam.user"
+            },
+            "_EffectParam": {
+              "index": 36,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerScatterBlast_EffectParam.user"
+            },
+            "_ShellNameHash": 556074686
+          },
+          "_FixedID": 68
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": true,
+            "_ShellPoolMin": 1,
+            "_ShellPoolMax": 10,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 44,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/Common/Shell/_Prefab/Slinger/SlingerShellCommon.pfb"
+            },
+            "_MainParam": {
+              "index": 41,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerScatterIce_MainParam.user"
+            },
+            "_EffectParam": {
+              "index": 42,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerScatterIce_EffectParam.user"
+            },
+            "_ShellNameHash": 3740682548
+          },
+          "_FixedID": 65
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 0,
+            "_ShellPoolMax": 10,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 3,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/Common/Shell/_Prefab/Slinger/SlingerShellScatter.pfb"
+            },
+            "_MainParam": {
+              "index": 45,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerScatterIceBlast_MainParam.user"
+            },
+            "_EffectParam": {
+              "index": 46,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerScatterIceBlast_EffectParam.user"
+            },
+            "_ShellNameHash": 1377391858
+          },
+          "_FixedID": 66
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 0,
+            "_ShellPoolMax": 10,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 4,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/Common/Shell/_Prefab/Slinger/SlingerShellScatter.pfb"
+            },
+            "_MainParam": {
+              "index": 45,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerScatterIceBlast_MainParam.user"
+            },
+            "_EffectParam": {
+              "index": 46,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerScatterIceBlast_EffectParam.user"
+            },
+            "_ShellNameHash": 322737716
+          },
+          "_FixedID": 70
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": true,
+            "_ShellPoolMin": 2,
+            "_ShellPoolMax": 10,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 26,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/Common/Shell/_Prefab/Slinger/SlingerShellCommon.pfb"
+            },
+            "_MainParam": {
+              "index": 51,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerFlash_MainParam.user"
+            },
+            "_EffectParam": {
+              "index": 52,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerFlash_EffectParam.user"
+            },
+            "_ShellNameHash": 1076232972
+          },
+          "_FixedID": 8
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 0,
+            "_ShellPoolMax": 10,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 1,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/Common/Shell/_Prefab/Slinger/SlingerShellFlash.pfb"
+            },
+            "_MainParam": {
+              "index": 56,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerFlashBlast_MainParam.user"
+            },
+            "_EffectParam": {
+              "index": 57,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerFlashBlast_EffectParam.user"
+            },
+            "_ShellNameHash": 2623946354
+          },
+          "_FixedID": 9
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": true,
+            "_ShellPoolMin": 1,
+            "_ShellPoolMax": 1,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 2,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/Common/Shell/_Prefab/Slinger/SlingerShellCommon.pfb"
+            },
+            "_MainParam": {
+              "index": 60,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerCaptureNet_MainParam.user"
+            },
+            "_EffectParam": {
+              "index": 61,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerCaptureNet_EffectParam.user"
+            },
+            "_ShellNameHash": 1018599917
+          },
+          "_FixedID": 12
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": true,
+            "_ShellPoolMin": 0,
+            "_ShellPoolMax": 1,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 2,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/Common/Shell/_Prefab/Slinger/SlingerShellCommon.pfb"
+            },
+            "_MainParam": {
+              "index": 64,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerCaptureNetHit_MainParam.user"
+            },
+            "_EffectParam": {},
+            "_ShellNameHash": 371174469
+          },
+          "_FixedID": 13
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": true,
+            "_ShellPoolMin": 2,
+            "_ShellPoolMax": 10,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 49,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/Common/Shell/_Prefab/Slinger/SlingerShellCommon.pfb"
+            },
+            "_MainParam": {
+              "index": 67,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerSonic_MainParam.user"
+            },
+            "_EffectParam": {
+              "index": 68,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerSonic_EffectParam.user"
+            },
+            "_ShellNameHash": 2125223217
+          },
+          "_FixedID": 17
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 0,
+            "_ShellPoolMax": 10,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 1,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/Common/Shell/_Prefab/Slinger/SlingerShellSonic.pfb"
+            },
+            "_MainParam": {
+              "index": 72,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerSonicBlast_MainParam.user"
+            },
+            "_EffectParam": {
+              "index": 73,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerSonicBlast_EffectParam.user"
+            },
+            "_ShellNameHash": 1473033138
+          },
+          "_FixedID": 18
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": true,
+            "_ShellPoolMin": 1,
+            "_ShellPoolMax": 10,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 49,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/Common/Shell/_Prefab/Slinger/SlingerShellCommon.pfb"
+            },
+            "_MainParam": {
+              "index": 76,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerSonicSmall_MainParam.user"
+            },
+            "_EffectParam": {
+              "index": 68,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerSonic_EffectParam.user"
+            },
+            "_ShellNameHash": 1653987045
+          },
+          "_FixedID": 44
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 0,
+            "_ShellPoolMax": 10,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 2,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/Common/Shell/_Prefab/Slinger/SlingerShellSonic.pfb"
+            },
+            "_MainParam": {
+              "index": 72,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerSonicBlast_MainParam.user"
+            },
+            "_EffectParam": {
+              "index": 73,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerSonicBlast_EffectParam.user"
+            },
+            "_ShellNameHash": 4175362596
+          },
+          "_FixedID": 43
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": true,
+            "_ShellPoolMin": 1,
+            "_ShellPoolMax": 10,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 10,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/Common/Shell/_Prefab/Slinger/SlingerShellCommon.pfb"
+            },
+            "_MainParam": {
+              "index": 81,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerDung_MainParam.user"
+            },
+            "_EffectParam": {
+              "index": 82,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerDung_EffectParam.user"
+            },
+            "_ShellNameHash": 2468255776
+          },
+          "_FixedID": 19
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": true,
+            "_ShellPoolMin": 1,
+            "_ShellPoolMax": 10,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 43,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/Common/Shell/_Prefab/Slinger/SlingerShellCommon.pfb"
+            },
+            "_MainParam": {
+              "index": 85,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerScarBreak_MainParam.user"
+            },
+            "_EffectParam": {
+              "index": 86,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerScarBreak_EffectParam.user"
+            },
+            "_ShellNameHash": 3282668428
+          },
+          "_FixedID": 20
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 1,
+            "_ShellPoolMax": 10,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 0,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/Common/Shell/_Prefab/Slinger/SlingerShellSoundReact.pfb"
+            },
+            "_MainParam": {
+              "index": 90,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerSoundReact_MainParam.user"
+            },
+            "_EffectParam": {},
+            "_ShellNameHash": 1647279146
+          },
+          "_FixedID": 22
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": true,
+            "_ShellPoolMin": 1,
+            "_ShellPoolMax": 3,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 65,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/Common/Shell/_Prefab/Slinger/SlingerShellCommon.pfb"
+            },
+            "_MainParam": {
+              "index": 93,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerWater_MainParam.user"
+            },
+            "_EffectParam": {
+              "index": 94,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerWater_EffectParam.user"
+            },
+            "_ShellNameHash": 933775117
+          },
+          "_FixedID": 100
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 0,
+            "_ShellPoolMax": 6,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 1,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/Common/Shell/_Prefab/Slinger/SlingerShellWater.pfb"
+            },
+            "_MainParam": {
+              "index": 98,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerWaterHit_MainParam.user"
+            },
+            "_EffectParam": {
+              "index": 99,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerWaterHit_EffectParam.user"
+            },
+            "_ShellNameHash": 1148965362
+          },
+          "_FixedID": 99
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 0,
+            "_ShellPoolMax": 1,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 2,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/Common/Shell/_Prefab/Slinger/SlingerShellWater.pfb"
+            },
+            "_MainParam": {
+              "index": 102,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerWaterBlast_MainParam.user"
+            },
+            "_EffectParam": {},
+            "_ShellNameHash": 1165296048
+          },
+          "_FixedID": 131
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": true,
+            "_ShellPoolMin": 1,
+            "_ShellPoolMax": 3,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 28,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/Common/Shell/_Prefab/Slinger/SlingerShellCommon.pfb"
+            },
+            "_MainParam": {
+              "index": 105,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerIce_MainParam.user"
+            },
+            "_EffectParam": {
+              "index": 106,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerIce_EffectParam.user"
+            },
+            "_ShellNameHash": 2839383304
+          },
+          "_FixedID": 98
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 0,
+            "_ShellPoolMax": 6,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 1,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/Common/Shell/_Prefab/Slinger/SlingerShellIce.pfb"
+            },
+            "_MainParam": {
+              "index": 110,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerIceHit_MainParam.user"
+            },
+            "_EffectParam": {
+              "index": 111,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerIceHit_EffectParam.user"
+            },
+            "_ShellNameHash": 3166035666
+          },
+          "_FixedID": 97
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": true,
+            "_ShellPoolMin": 1,
+            "_ShellPoolMax": 10,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 13,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/Common/Shell/_Prefab/Slinger/SlingerShellCommon.pfb"
+            },
+            "_MainParam": {
+              "index": 114,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerThunder_MainParam.user"
+            },
+            "_EffectParam": {
+              "index": 115,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerThunder_EffectParam.user"
+            },
+            "_ShellNameHash": 4233940130
+          },
+          "_FixedID": 96
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 0,
+            "_ShellPoolMax": 6,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 1,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/Common/Shell/_Prefab/Slinger/SlingerShellElec.pfb"
+            },
+            "_MainParam": {
+              "index": 119,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerThunderHit_MainParam.user"
+            },
+            "_EffectParam": {
+              "index": 120,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerThunderHit_EffectParam.user"
+            },
+            "_ShellNameHash": 1850416678
+          },
+          "_FixedID": 95
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": true,
+            "_ShellPoolMin": 1,
+            "_ShellPoolMax": 10,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 8,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/Common/Shell/_Prefab/Slinger/SlingerShellCommon.pfb"
+            },
+            "_MainParam": {
+              "index": 123,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerDragon_MainParam.user"
+            },
+            "_EffectParam": {
+              "index": 124,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerDragon_EffectParam.user"
+            },
+            "_ShellNameHash": 3220056181
+          },
+          "_FixedID": 94
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 0,
+            "_ShellPoolMax": 6,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 1,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/Common/Shell/_Prefab/Slinger/SlingerShellDragon.pfb"
+            },
+            "_MainParam": {
+              "index": 128,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerDragonHit_MainParam.user"
+            },
+            "_EffectParam": {
+              "index": 129,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerDragonHit_EffectParam.user"
+            },
+            "_ShellNameHash": 1924935371
+          },
+          "_FixedID": 93
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": true,
+            "_ShellPoolMin": 1,
+            "_ShellPoolMax": 10,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 23,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/Common/Shell/_Prefab/Slinger/SlingerShellCommon.pfb"
+            },
+            "_MainParam": {
+              "index": 132,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerFire_MainParam.user"
+            },
+            "_EffectParam": {
+              "index": 133,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerFire_EffectParam.user"
+            },
+            "_ShellNameHash": 1938787343
+          },
+          "_FixedID": 92
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 0,
+            "_ShellPoolMax": 10,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 2,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/Common/Shell/_Prefab/Slinger/SlingerShellFire.pfb"
+            },
+            "_MainParam": {
+              "index": 137,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerFireAttach_MainParam.user"
+            },
+            "_EffectParam": {
+              "index": 138,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerFireAttach_EffectParam.user"
+            },
+            "_ShellNameHash": 2205050962
+          },
+          "_FixedID": 101
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 0,
+            "_ShellPoolMax": 6,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 1,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/Common/Shell/_Prefab/Slinger/SlingerShellFire.pfb"
+            },
+            "_MainParam": {
+              "index": 141,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerFireHit_MainParam.user"
+            },
+            "_EffectParam": {
+              "index": 142,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerFireHit_EffectParam.user"
+            },
+            "_ShellNameHash": 1210643947
+          },
+          "_FixedID": 91
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": true,
+            "_ShellPoolMin": 1,
+            "_ShellPoolMax": 10,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 37,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/Common/Shell/_Prefab/Slinger/SlingerShellCommon.pfb"
+            },
+            "_MainParam": {
+              "index": 145,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerLightPlant_MainParam.user"
+            },
+            "_EffectParam": {
+              "index": 146,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerLightPlant_EffectParam.user"
+            },
+            "_ShellNameHash": 2959549624
+          },
+          "_FixedID": 24
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 0,
+            "_ShellPoolMax": 10,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 1,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/Common/Shell/_Prefab/Slinger/SlingerShellLightPlant.pfb"
+            },
+            "_MainParam": {
+              "index": 150,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerLightPlantAttach_MainParam.user"
+            },
+            "_EffectParam": {
+              "index": 151,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/EffectParam/Slinger_LightPlantAttach_EffectParam.user"
+            },
+            "_ShellNameHash": 1497411563
+          },
+          "_FixedID": 27
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 0,
+            "_ShellPoolMax": 10,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 1,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/Common/Shell/_Prefab/Slinger/SlingerShellLightPlantConst.pfb"
+            },
+            "_MainParam": {
+              "index": 155,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerLightPlantHit_MainParam.user"
+            },
+            "_EffectParam": {
+              "index": 156,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/EffectParam/Slinger_LightPlantHit_EffectParam.user"
+            },
+            "_ShellNameHash": 1419095337
+          },
+          "_FixedID": 28
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": true,
+            "_ShellPoolMin": 1,
+            "_ShellPoolMax": 10,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 35,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/Common/Shell/_Prefab/Slinger/SlingerShellCommon.pfb"
+            },
+            "_MainParam": {
+              "index": 159,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerLightning_MainParam.user"
+            },
+            "_EffectParam": {
+              "index": 160,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerLightning_EffectParam.user"
+            },
+            "_ShellNameHash": 1406338730
+          },
+          "_FixedID": 103
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 0,
+            "_ShellPoolMax": 10,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 1,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/Common/Shell/_Prefab/Slinger/SlingerShellLightning.pfb"
+            },
+            "_MainParam": {
+              "index": 164,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerLightningBlast_MainParam.user"
+            },
+            "_EffectParam": {
+              "index": 165,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerLightningBlast_EffectParam.user"
+            },
+            "_ShellNameHash": 2795559265
+          },
+          "_FixedID": 102
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": true,
+            "_ShellPoolMin": 1,
+            "_ShellPoolMax": 10,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 54,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/Common/Shell/_Prefab/Slinger/SlingerShellCommon.pfb"
+            },
+            "_MainParam": {
+              "index": 168,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerPenetrate_MainParam.user"
+            },
+            "_EffectParam": {
+              "index": 169,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerPenetrate_EffectParam.user"
+            },
+            "_ShellNameHash": 2291393913
+          },
+          "_FixedID": 60
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": true,
+            "_ShellPoolMin": 1,
+            "_ShellPoolMax": 10,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 0,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/Common/Shell/_Prefab/Slinger/SlingerShellCommon.pfb"
+            },
+            "_MainParam": {
+              "index": 172,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerBomb_MainParam.user"
+            },
+            "_EffectParam": {
+              "index": 173,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerBomb_EffectParam.user"
+            },
+            "_ShellNameHash": 1780709695
+          },
+          "_FixedID": 61
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 0,
+            "_ShellPoolMax": 10,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 0,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/Common/Shell/_Prefab/PlShellConstHitDetect.pfb"
+            },
+            "_MainParam": {
+              "index": 177,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerBombHit_MainParam.user"
+            },
+            "_EffectParam": {
+              "index": 178,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerBombHit_EffectParam.user"
+            },
+            "_ShellNameHash": 1252804396
+          },
+          "_FixedID": 71
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 0,
+            "_ShellPoolMax": 10,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 1,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/Common/Shell/_Prefab/Slinger/SlingerShellBomb.pfb"
+            },
+            "_MainParam": {
+              "index": 182,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerBombBlast_MainParam.user"
+            },
+            "_EffectParam": {
+              "index": 183,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerBombBlast_EffectParam.user"
+            },
+            "_ShellNameHash": 1206821851
+          },
+          "_FixedID": 62
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": true,
+            "_ShellPoolMin": 1,
+            "_ShellPoolMax": 10,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 6,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/Common/Shell/_Prefab/Slinger/SlingerShellCommon.pfb"
+            },
+            "_MainParam": {
+              "index": 186,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerCondition_MainParam.user"
+            },
+            "_EffectParam": {
+              "index": 187,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerParalysis_EffectParam.user"
+            },
+            "_ShellNameHash": 1536935806
+          },
+          "_FixedID": 136
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": true,
+            "_ShellPoolMin": 1,
+            "_ShellPoolMax": 10,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 7,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/Common/Shell/_Prefab/Slinger/SlingerShellCommon.pfb"
+            },
+            "_MainParam": {
+              "index": 186,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerCondition_MainParam.user"
+            },
+            "_EffectParam": {
+              "index": 190,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerSleep_EffectParam.user"
+            },
+            "_ShellNameHash": 4243107950
+          },
+          "_FixedID": 135
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": true,
+            "_ShellPoolMin": 1,
+            "_ShellPoolMax": 10,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 5,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/Common/Shell/_Prefab/Slinger/SlingerShellCommon.pfb"
+            },
+            "_MainParam": {
+              "index": 186,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerCondition_MainParam.user"
+            },
+            "_EffectParam": {
+              "index": 193,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerPoison_EffectParam.user"
+            },
+            "_ShellNameHash": 4263442339
+          },
+          "_FixedID": 134
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 1,
+            "_ShellPoolMax": 10,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 1,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/Common/Shell/_Prefab/Slinger/SlingerShellCaptureNet.pfb"
+            },
+            "_MainParam": {
+              "index": 197,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/MainParam/CaptureNet_Intimidation.user"
+            },
+            "_EffectParam": {},
+            "_ShellNameHash": 776918572
+          },
+          "_FixedID": 114
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": true,
+            "_ShellPoolMin": 1,
+            "_ShellPoolMax": 10,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 40,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/Common/Shell/_Prefab/Slinger/SlingerShellCommon.pfb"
+            },
+            "_MainParam": {
+              "index": 200,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerLead_MainParam.user"
+            },
+            "_EffectParam": {
+              "index": 201,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerLead_EffectParam.user"
+            },
+            "_ShellNameHash": 3950606868
+          },
+          "_FixedID": 126
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 0,
+            "_ShellPoolMax": 2,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": -1,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/Common/Shell/_Prefab/PlShellConstNoHit.pfb"
+            },
+            "_MainParam": {
+              "index": 205,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerLeadHit_MainParam.user"
+            },
+            "_EffectParam": {
+              "index": 206,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerLeadHit_EffectParam.user"
+            },
+            "_ShellNameHash": 3570989777
+          },
+          "_FixedID": 133
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": true,
+            "_ShellPoolMin": 1,
+            "_ShellPoolMax": 10,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 41,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/Common/Shell/_Prefab/Slinger/SlingerShellCommon.pfb"
+            },
+            "_MainParam": {
+              "index": 209,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerPaint_MainParam.user"
+            },
+            "_EffectParam": {
+              "index": 210,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerPaint_EffectParam.user"
+            },
+            "_ShellNameHash": 2861876105
+          },
+          "_FixedID": 83
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 0,
+            "_ShellPoolMax": 2,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": -1,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/Common/Shell/_Prefab/PlShellNoHit.pfb"
+            },
+            "_MainParam": {
+              "index": 214,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerPaintAttach_MainParam.user"
+            },
+            "_EffectParam": {
+              "index": 215,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerPaintHitEnemy_EffectParam.user"
+            },
+            "_ShellNameHash": 1059376670
+          },
+          "_FixedID": 86
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 0,
+            "_ShellPoolMax": 2,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": -1,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/Common/Shell/_Prefab/PlShellNoHit.pfb"
+            },
+            "_MainParam": {
+              "index": 218,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerPaintHit_MainParam.user"
+            },
+            "_EffectParam": {
+              "index": 219,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerPaintWallHit_EffectParam.user"
+            },
+            "_ShellNameHash": 1291782745
+          },
+          "_FixedID": 85
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 0,
+            "_ShellPoolMax": 2,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": -1,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/Common/Shell/_Prefab/PlShellNoHit.pfb"
+            },
+            "_MainParam": {
+              "index": 218,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerPaintHit_MainParam.user"
+            },
+            "_EffectParam": {
+              "index": 222,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerPaintGroundHit_EffectParam.user"
+            },
+            "_ShellNameHash": 478693542
+          },
+          "_FixedID": 84
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 0,
+            "_ShellPoolMax": 2,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": -1,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/Common/Shell/_Prefab/PlShellNoHit.pfb"
+            },
+            "_MainParam": {
+              "index": 225,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerPaintGimmickHit_MainParam.user"
+            },
+            "_EffectParam": {
+              "index": 215,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerPaintHitEnemy_EffectParam.user"
+            },
+            "_ShellNameHash": 3847462428
+          },
+          "_FixedID": 132
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 0,
+            "_ShellPoolMax": 2,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": -1,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/Common/Shell/_Prefab/PlShellNoHit.pfb"
+            },
+            "_MainParam": {
+              "index": 228,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerPaintWaterHit_MainParam.user"
+            },
+            "_EffectParam": {
+              "index": 215,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerPaintHitEnemy_EffectParam.user"
+            },
+            "_ShellNameHash": 2601447000
+          },
+          "_FixedID": 140
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": true,
+            "_ShellPoolMin": 1,
+            "_ShellPoolMax": 10,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 30,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/Common/Shell/_Prefab/Slinger/SlingerShellCommon.pfb"
+            },
+            "_MainParam": {
+              "index": 231,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerKnife_MainParam.user"
+            },
+            "_EffectParam": {
+              "index": 232,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerKnife_EffectParam.user"
+            },
+            "_ShellNameHash": 2594322611
+          },
+          "_FixedID": 33
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": true,
+            "_ShellPoolMin": 1,
+            "_ShellPoolMax": 10,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 31,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/Common/Shell/_Prefab/Slinger/SlingerShellCommon.pfb"
+            },
+            "_MainParam": {
+              "index": 231,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerKnife_MainParam.user"
+            },
+            "_EffectParam": {
+              "index": 235,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerKnife_Poison_EffectParam.user"
+            },
+            "_ShellNameHash": 960268078
+          },
+          "_FixedID": 32
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": true,
+            "_ShellPoolMin": 1,
+            "_ShellPoolMax": 10,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 33,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/Common/Shell/_Prefab/Slinger/SlingerShellCommon.pfb"
+            },
+            "_MainParam": {
+              "index": 231,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerKnife_MainParam.user"
+            },
+            "_EffectParam": {
+              "index": 238,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerKnife_Sleep_EffectParam.user"
+            },
+            "_ShellNameHash": 533503552
+          },
+          "_FixedID": 31
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": true,
+            "_ShellPoolMin": 1,
+            "_ShellPoolMax": 10,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 32,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/Common/Shell/_Prefab/Slinger/SlingerShellCommon.pfb"
+            },
+            "_MainParam": {
+              "index": 231,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerKnife_MainParam.user"
+            },
+            "_EffectParam": {
+              "index": 241,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerKnife_Paralyze_EffectParam.user"
+            },
+            "_ShellNameHash": 1954426052
+          },
+          "_FixedID": 30
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": true,
+            "_ShellPoolMin": 1,
+            "_ShellPoolMax": 10,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": -1,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/Common/Shell/_Prefab/PlShellNoHit.pfb"
+            },
+            "_MainParam": {
+              "index": 244,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/MainParam/ItemThrow_Smoke.user"
+            },
+            "_EffectParam": {
+              "index": 245,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/EffectParam/ItemThrow_Ball_EffectParam.user"
+            },
+            "_ShellNameHash": 4103374840
+          },
+          "_FixedID": 90
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": true,
+            "_ShellPoolMin": 1,
+            "_ShellPoolMax": 10,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 0,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/Common/Shell/_Prefab/PlShellSmoke.pfb"
+            },
+            "_MainParam": {
+              "index": 249,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/MainParam/ItemThrow_SmokeBlast.user"
+            },
+            "_EffectParam": {
+              "index": 250,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/EffectParam/ItemThrow_Smoke_EffectParam.user"
+            },
+            "_ShellNameHash": 2530154378
+          },
+          "_FixedID": 89
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": true,
+            "_ShellPoolMin": 1,
+            "_ShellPoolMax": 10,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": -1,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/Common/Shell/_Prefab/PlShellNoHit.pfb"
+            },
+            "_MainParam": {
+              "index": 253,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/MainParam/ItemThrow_PoisonSmoke.user"
+            },
+            "_EffectParam": {
+              "index": 245,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/EffectParam/ItemThrow_Ball_EffectParam.user"
+            },
+            "_ShellNameHash": 1502689174
+          },
+          "_FixedID": 34
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": true,
+            "_ShellPoolMin": 1,
+            "_ShellPoolMax": 10,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 2,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/Common/Shell/_Prefab/PlShellSmoke.pfb"
+            },
+            "_MainParam": {
+              "index": 256,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/MainParam/ItemThrow_PoisonSmokeBlast.user"
+            },
+            "_EffectParam": {
+              "index": 257,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/EffectParam/ItemThrow_PoisonSmoke_EffectParam.user"
+            },
+            "_ShellNameHash": 1658847904
+          },
+          "_FixedID": 37
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": true,
+            "_ShellPoolMin": 1,
+            "_ShellPoolMax": 10,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": -1,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/Common/Shell/_Prefab/PlShellNoHit.pfb"
+            },
+            "_MainParam": {
+              "index": 260,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/MainParam/ItemThrow_CaptureSmoke.user"
+            },
+            "_EffectParam": {
+              "index": 245,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/EffectParam/ItemThrow_Ball_EffectParam.user"
+            },
+            "_ShellNameHash": 2812663139
+          },
+          "_FixedID": 35
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": true,
+            "_ShellPoolMin": 1,
+            "_ShellPoolMax": 10,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 4,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/Common/Shell/_Prefab/PlShellSmoke.pfb"
+            },
+            "_MainParam": {
+              "index": 263,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/MainParam/ItemThrow_CaptureSmokeBlast.user"
+            },
+            "_EffectParam": {
+              "index": 264,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/EffectParam/ItemThrow_CaptureSmoke_EffectParam.user"
+            },
+            "_ShellNameHash": 1758436079
+          },
+          "_FixedID": 38
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": true,
+            "_ShellPoolMin": 1,
+            "_ShellPoolMax": 10,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": -1,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/Common/Shell/_Prefab/PlShellNoHit.pfb"
+            },
+            "_MainParam": {
+              "index": 267,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/MainParam/ItemThrow_CleanSmoke.user"
+            },
+            "_EffectParam": {
+              "index": 245,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/EffectParam/ItemThrow_Ball_EffectParam.user"
+            },
+            "_ShellNameHash": 137469736
+          },
+          "_FixedID": 36
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": true,
+            "_ShellPoolMin": 1,
+            "_ShellPoolMax": 10,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 3,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/Common/Shell/_Prefab/PlShellSmoke.pfb"
+            },
+            "_MainParam": {
+              "index": 270,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/MainParam/ItemThrow_CleanSmokeBlast.user"
+            },
+            "_EffectParam": {
+              "index": 271,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/EffectParam/ItemThrow_CleanSmoke_EffectParam.user"
+            },
+            "_ShellNameHash": 3743425131
+          },
+          "_FixedID": 40
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": true,
+            "_ShellPoolMin": 1,
+            "_ShellPoolMax": 10,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": -1,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/Common/Shell/_Prefab/PlShellNoHit.pfb"
+            },
+            "_MainParam": {
+              "index": 274,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/MainParam/ItemThrow_Modoridama.user"
+            },
+            "_EffectParam": {
+              "index": 245,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/EffectParam/ItemThrow_Ball_EffectParam.user"
+            },
+            "_ShellNameHash": 2338099839
+          },
+          "_FixedID": 41
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": true,
+            "_ShellPoolMin": 1,
+            "_ShellPoolMax": 10,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": -1,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/Common/Shell/_Prefab/PlShellNoHit.pfb"
+            },
+            "_MainParam": {
+              "index": 277,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/MainParam/ItemThrow_ModoridamaBlast.user"
+            },
+            "_EffectParam": {
+              "index": 278,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/EffectParam/ItemThrow_Modoridama_EffectParam.user"
+            },
+            "_ShellNameHash": 2542037988
+          },
+          "_FixedID": 42
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": true,
+            "_ShellPoolMin": 1,
+            "_ShellPoolMax": 10,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": -1,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/Common/Shell/_Prefab/PlShellNoHit.pfb"
+            },
+            "_MainParam": {
+              "index": 281,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerMayday_MainParam.user"
+            },
+            "_EffectParam": {
+              "index": 282,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerMayday_EffectParam.user"
+            },
+            "_ShellNameHash": 3725113033
+          },
+          "_FixedID": 46
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": true,
+            "_ShellPoolMin": 1,
+            "_ShellPoolMax": 10,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 34,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/Common/Shell/_Prefab/Slinger/SlingerShellCommon.pfb"
+            },
+            "_MainParam": {
+              "index": 231,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerKnife_MainParam.user"
+            },
+            "_EffectParam": {
+              "index": 285,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerKnife_Capture_EffectParam.user"
+            },
+            "_ShellNameHash": 636271414
+          },
+          "_FixedID": 119
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": true,
+            "_ShellPoolMin": 1,
+            "_ShellPoolMax": 2,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 54,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/Common/Shell/_Prefab/Slinger/SlingerShellCommon.pfb"
+            },
+            "_MainParam": {
+              "index": 288,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerStrongPenetrate_MainParam.user"
+            },
+            "_EffectParam": {
+              "index": 289,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerStrongPenetrate_EffectParam.user"
+            },
+            "_ShellNameHash": 4235572653
+          },
+          "_FixedID": 113
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": true,
+            "_ShellPoolMin": 1,
+            "_ShellPoolMax": 2,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 73,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/Common/Shell/_Prefab/Slinger/SlingerShellCommon.pfb"
+            },
+            "_MainParam": {
+              "index": 292,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerStrongStun_MainParam.user"
+            },
+            "_EffectParam": {
+              "index": 293,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerStrongStun_EffectParam.user"
+            },
+            "_ShellNameHash": 4266544977
+          },
+          "_FixedID": 116
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 0,
+            "_ShellPoolMax": 2,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 1,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/Common/Shell/_Prefab/Slinger/SlingerShellStrong.pfb"
+            },
+            "_MainParam": {
+              "index": 297,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerStrongStunBlast_MainParam.user"
+            },
+            "_EffectParam": {
+              "index": 298,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerStrongStunBlast_EffectParam.user"
+            },
+            "_ShellNameHash": 529206645
+          },
+          "_FixedID": 115
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": true,
+            "_ShellPoolMin": 1,
+            "_ShellPoolMax": 2,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 74,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/Common/Shell/_Prefab/Slinger/SlingerShellCommon.pfb"
+            },
+            "_MainParam": {
+              "index": 301,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerStrongSlash_MainParam.user"
+            },
+            "_EffectParam": {
+              "index": 302,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerStrongSlash_EffectParam.user"
+            },
+            "_ShellNameHash": 1930498058
+          },
+          "_FixedID": 112
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 0,
+            "_ShellPoolMax": 2,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 2,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/Common/Shell/_Prefab/Slinger/SlingerShellStrongSlashConst.pfb"
+            },
+            "_MainParam": {
+              "index": 306,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerStrongSlashBlast_MainParam.user"
+            },
+            "_EffectParam": {
+              "index": 307,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerStrongSlashBlast_EffectParam.user"
+            },
+            "_ShellNameHash": 2145832803
+          },
+          "_FixedID": 111
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": true,
+            "_ShellPoolMin": 1,
+            "_ShellPoolMax": 2,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 73,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/Common/Shell/_Prefab/Slinger/SlingerShellCommon.pfb"
+            },
+            "_MainParam": {
+              "index": 310,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerStrongBomb_MainParam.user"
+            },
+            "_EffectParam": {
+              "index": 311,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerStrongBomb_EffectParam.user"
+            },
+            "_ShellNameHash": 139260006
+          },
+          "_FixedID": 108
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 0,
+            "_ShellPoolMax": 5,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 0,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/Common/Shell/_Prefab/PlShellHitDetect.pfb"
+            },
+            "_MainParam": {
+              "index": 315,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerStrongBombChild_MainParam.user"
+            },
+            "_EffectParam": {
+              "index": 316,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerStrongBombChild_EffectParam.user"
+            },
+            "_ShellNameHash": 2365122850
+          },
+          "_FixedID": 107
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 0,
+            "_ShellPoolMax": 5,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 3,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/Common/Shell/_Prefab/Slinger/SlingerShellStrong.pfb"
+            },
+            "_MainParam": {
+              "index": 319,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerStrongBombBlast_MainParam.user"
+            },
+            "_EffectParam": {
+              "index": 320,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerStrongBombBlast_EffectParam.user"
+            },
+            "_ShellNameHash": 881744505
+          },
+          "_FixedID": 106
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 0,
+            "_ShellPoolMax": 5,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 3,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/Common/Shell/_Prefab/Slinger/SlingerShellStrong.pfb"
+            },
+            "_MainParam": {
+              "index": 319,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerStrongBombBlast_MainParam.user"
+            },
+            "_EffectParam": {
+              "index": 323,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerStrongBombBlastWall_EffectParam.user"
+            },
+            "_ShellNameHash": 260978334
+          },
+          "_FixedID": 105
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 0,
+            "_ShellPoolMax": 10,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 3,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/Common/Shell/_Prefab/Slinger/SlingerShellStrong.pfb"
+            },
+            "_MainParam": {
+              "index": 319,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerStrongBombBlast_MainParam.user"
+            },
+            "_EffectParam": {
+              "index": 326,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerStrongBombGroundBlast.user"
+            },
+            "_ShellNameHash": 2054659181
+          },
+          "_FixedID": 104
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": true,
+            "_ShellPoolMin": 1,
+            "_ShellPoolMax": 2,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 11,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/Common/Shell/_Prefab/Slinger/SlingerShellCommon.pfb"
+            },
+            "_MainParam": {
+              "index": 329,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerStrongRangeDung.user"
+            },
+            "_EffectParam": {
+              "index": 330,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerStrongRangeDung_EffectParam.user"
+            },
+            "_ShellNameHash": 3673120417
+          },
+          "_FixedID": 127
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 0,
+            "_ShellPoolMax": 2,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 2,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/Common/Shell/_Prefab/Slinger/SlingerShellDung.pfb"
+            },
+            "_MainParam": {
+              "index": 334,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerStrongRangeDungHit.user"
+            },
+            "_EffectParam": {
+              "index": 335,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerStrongRangeDungEnemyHit_EffectParam.user"
+            },
+            "_ShellNameHash": 620629062
+          },
+          "_FixedID": 128
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 0,
+            "_ShellPoolMax": 2,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 2,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/Common/Shell/_Prefab/Slinger/SlingerShellDung.pfb"
+            },
+            "_MainParam": {
+              "index": 334,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerStrongRangeDungHit.user"
+            },
+            "_EffectParam": {
+              "index": 338,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerStrongRangeDungWallHit_EffectParam.user"
+            },
+            "_ShellNameHash": 3459264084
+          },
+          "_FixedID": 129
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 0,
+            "_ShellPoolMax": 2,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 2,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/Common/Shell/_Prefab/Slinger/SlingerShellDung.pfb"
+            },
+            "_MainParam": {
+              "index": 334,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerStrongRangeDungHit.user"
+            },
+            "_EffectParam": {
+              "index": 341,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerStrongRangeDungGroundHit_EffectParam.user"
+            },
+            "_ShellNameHash": 1778029685
+          },
+          "_FixedID": 130
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 1,
+            "_ShellPoolMax": 2,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 0,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/Common/Shell/_Prefab/JustDodgeShellBase.pfb"
+            },
+            "_MainParam": {
+              "index": 345,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/MainParam/ActiveSkill004_MainParam.user"
+            },
+            "_EffectParam": {},
+            "_ShellNameHash": 2345798477
+          },
+          "_FixedID": 72
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 1,
+            "_ShellPoolMax": 10,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 1,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/Common/Shell/_Prefab/JustDodgeShellBase.pfb"
+            },
+            "_MainParam": {
+              "index": 348,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/MainParam/Skill115_MainParam.user"
+            },
+            "_EffectParam": {},
+            "_ShellNameHash": 2937373860
+          },
+          "_FixedID": 141
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": true,
+            "_ShellPoolMin": 1,
+            "_ShellPoolMax": 2,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": -1,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/Common/Shell/_Prefab/GestureShellCommon.pfb"
+            },
+            "_MainParam": {
+              "index": 352,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/MainParam/GestureFireWorkLaunch_MainParam.user"
+            },
+            "_EffectParam": {
+              "index": 353,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/EffectParam/GestureFireWorkLaunch_EffectParam.user"
+            },
+            "_ShellNameHash": 1913014848
+          },
+          "_FixedID": 138
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 0,
+            "_ShellPoolMax": 2,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": -1,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/Common/Shell/_Prefab/GestureShellBase.pfb"
+            },
+            "_MainParam": {
+              "index": 357,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/MainParam/GestureFireWork_01_MainParam.user"
+            },
+            "_EffectParam": {
+              "index": 358,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/EffectParam/GestureFireWork_01_EffectParam.user"
+            },
+            "_ShellNameHash": 4204807321
+          },
+          "_FixedID": 137
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 0,
+            "_ShellPoolMax": 2,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": -1,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/Common/Shell/_Prefab/GestureShellBase.pfb"
+            },
+            "_MainParam": {
+              "index": 361,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/MainParam/GestureFireWork_Ceiling_01_MainParam.user"
+            },
+            "_EffectParam": {
+              "index": 358,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/EffectParam/GestureFireWork_01_EffectParam.user"
+            },
+            "_ShellNameHash": 1174989635
+          },
+          "_FixedID": 139
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 0,
+            "_ShellPoolMax": 2,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 0,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/Common/Shell/_Prefab/ExEmote00ShellBase.pfb"
+            },
+            "_MainParam": {
+              "index": 365,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/MainParam/ExEmote00_10_01_ShellMainParam.user"
+            },
+            "_EffectParam": {
+              "index": 366,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/EffectParam/ExEmote00_10_01_ShellEffectParam.user"
+            },
+            "_ShellNameHash": 3555375641
+          },
+          "_FixedID": 145
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 0,
+            "_ShellPoolMax": 2,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 1,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/Common/Shell/_Prefab/ExEmote00ShellBase.pfb"
+            },
+            "_MainParam": {
+              "index": 369,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/MainParam/ExEmote00_10_ShellMainParam.user"
+            },
+            "_EffectParam": {
+              "index": 370,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/EffectParam/ExEmote00_10_ShellEffectParam.user"
+            },
+            "_ShellNameHash": 2433459132
+          },
+          "_FixedID": 143
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 0,
+            "_ShellPoolMax": 2,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 2,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/Common/Shell/_Prefab/ExEmote00ShellBase.pfb"
+            },
+            "_MainParam": {
+              "index": 365,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/MainParam/ExEmote00_10_01_ShellMainParam.user"
+            },
+            "_EffectParam": {
+              "index": 366,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/EffectParam/ExEmote00_10_01_ShellEffectParam.user"
+            },
+            "_ShellNameHash": 227417921
+          },
+          "_FixedID": 144
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": true,
+            "_ShellPoolMin": 3,
+            "_ShellPoolMax": 6,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 3,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/Common/Shell/_Prefab/GestureShellCommon.pfb"
+            },
+            "_MainParam": {
+              "index": 369,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/MainParam/ExEmote00_10_ShellMainParam.user"
+            },
+            "_EffectParam": {
+              "index": 375,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/EffectParam/ExEmote00_50_ShellEffectParam.user"
+            },
+            "_ShellNameHash": 1411772745
+          },
+          "_FixedID": 146
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 1,
+            "_ShellPoolMax": 10,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 0,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/Common/Shell/_Prefab/SlingerShellExField.pfb"
+            },
+            "_MainParam": {
+              "index": 379,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerExField_MainParam.user"
+            },
+            "_EffectParam": {
+              "index": 380,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerExField_EffectParam.user"
+            },
+            "_ShellNameHash": 2841720381
+          },
+          "_FixedID": 147
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": true,
+            "_ShellPoolMin": 2,
+            "_ShellPoolMax": 4,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 68,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/Common/Shell/_Prefab/Slinger/SlingerShellCommon.pfb"
+            },
+            "_MainParam": {
+              "index": 383,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerExThorn_MainParam.user"
+            },
+            "_EffectParam": {
+              "index": 384,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerExThorn_EffectParam.user"
+            },
+            "_ShellNameHash": 3969284615
+          },
+          "_FixedID": 150
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 0,
+            "_ShellPoolMax": 10,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 4,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/Common/Shell/_Prefab/Slinger/SlingerShellExThornConst.pfb"
+            },
+            "_MainParam": {
+              "index": 388,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerExThornAttach_MainParam.user"
+            },
+            "_EffectParam": {
+              "index": 389,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerExThornAttach_EffectParam.user"
+            },
+            "_ShellNameHash": 3543482496
+          },
+          "_FixedID": 149
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 0,
+            "_ShellPoolMax": 10,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 3,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/Common/Shell/_Prefab/Slinger/SlingerShellExThorn.pfb"
+            },
+            "_MainParam": {
+              "index": 393,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerExThornBlast_MainParam.user"
+            },
+            "_EffectParam": {
+              "index": 394,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerExThornBlast_EffectParam.user"
+            },
+            "_ShellNameHash": 3325823784
+          },
+          "_FixedID": 148
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": true,
+            "_ShellPoolMin": 1,
+            "_ShellPoolMax": 5,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 4,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/Common/Shell/_Prefab/GestureShellCommon.pfb"
+            },
+            "_MainParam": {
+              "index": 397,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/MainParam/ExEmote01_00_ShellMainParam.user"
+            },
+            "_EffectParam": {
+              "index": 398,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/EffectParam/ExEmote01_00_ShellEffectParam.user"
+            },
+            "_ShellNameHash": 2066169199
+          },
+          "_FixedID": 151
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 0,
+            "_ShellPoolMax": 10,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 1,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/Common/Shell/_Prefab/ExEmote01ShellBase.pfb"
+            },
+            "_MainParam": {
+              "index": 402,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/MainParam/ExEmote01_01_ShellMainParam.user"
+            },
+            "_EffectParam": {},
+            "_ShellNameHash": 3519936803
+          },
+          "_FixedID": 152
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 1,
+            "_ShellPoolMax": 4,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 0,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/Common/Shell/_Prefab/Slinger/SlingerShellCollab01.pfb"
+            },
+            "_MainParam": {
+              "index": 406,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerExEmote03_MainParam.user"
+            },
+            "_EffectParam": {
+              "index": 407,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerExEmote03_EffectParam.user"
+            },
+            "_ShellNameHash": 2799877949
+          },
+          "_FixedID": 153
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 0,
+            "_ShellPoolMax": 10,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 0,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/Common/Shell/_Prefab/ExEmote0300ShellBase.pfb"
+            },
+            "_MainParam": {
+              "index": 411,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/MainParam/ExEmote03_00.user"
+            },
+            "_EffectParam": {
+              "index": 412,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/EffectParam/ExEmote03_00.user"
+            },
+            "_ShellNameHash": 2673024010
+          },
+          "_FixedID": 154
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 0,
+            "_ShellPoolMax": 10,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 0,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/Common/Shell/_Prefab/ExEmote0301ShellBase.pfb"
+            },
+            "_MainParam": {
+              "index": 416,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/MainParam/ExEmote03_01_1.user"
+            },
+            "_EffectParam": {
+              "index": 417,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/EffectParam/ExEmote03_01_1.user"
+            },
+            "_ShellNameHash": 257299622
+          },
+          "_FixedID": 155
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 0,
+            "_ShellPoolMax": 10,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 1,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/Common/Shell/_Prefab/ExEmote0301ShellBase.pfb"
+            },
+            "_MainParam": {
+              "index": 420,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/MainParam/ExEmote03_01_2.user"
+            },
+            "_EffectParam": {
+              "index": 421,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/EffectParam/ExEmote03_01_2.user"
+            },
+            "_ShellNameHash": 2479814833
+          },
+          "_FixedID": 156
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 0,
+            "_ShellPoolMax": 10,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 2,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/Common/Shell/_Prefab/ExEmote0301ShellBase.pfb"
+            },
+            "_MainParam": {
+              "index": 424,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/MainParam/ExEmote03_01_3.user"
+            },
+            "_EffectParam": {
+              "index": 425,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/EffectParam/ExEmote03_01_3.user"
+            },
+            "_ShellNameHash": 3554176821
+          },
+          "_FixedID": 157
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 1,
+            "_ShellPoolMax": 10,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 0,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/Common/Shell/_Prefab/PlShellGuardSafetySpace.pfb"
+            },
+            "_MainParam": {
+              "index": 429,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/MainParam/GuardSafetySpace.user"
+            },
+            "_EffectParam": {
+              "index": 430,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/EffectParam/GuardSafetySpace.user"
+            },
+            "_ShellNameHash": 3611695346
+          },
+          "_FixedID": 158
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 1,
+            "_ShellPoolMax": 10,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 0,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/Common/Shell/_Prefab/Slinger/SlingerShellExCharge.pfb"
+            },
+            "_MainParam": {
+              "index": 434,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerExCharge_MainParam.user"
+            },
+            "_EffectParam": {
+              "index": 435,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerExCharge_EffectParam.user"
+            },
+            "_ShellNameHash": 2869779689
+          },
+          "_FixedID": 159
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 0,
+            "_ShellPoolMax": 5,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 2,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/Common/Shell/_Prefab/Slinger/SlingerShellLightPlant.pfb"
+            },
+            "_MainParam": {
+              "index": 438,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerLightPlantGround_MainParam.user"
+            },
+            "_EffectParam": {},
+            "_ShellNameHash": 2648417965
+          },
+          "_FixedID": 300
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 1,
+            "_ShellPoolMax": 10,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 0,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/Common/Shell/_Prefab/Slinger/SlingerShellEm5013.pfb"
+            },
+            "_MainParam": {
+              "index": 442,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerEm5013_MainParam.user"
+            },
+            "_EffectParam": {
+              "index": 443,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerEm5013_EffectParam.user"
+            },
+            "_ShellNameHash": 830354954
+          },
+          "_FixedID": 301
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 0,
+            "_ShellPoolMax": 10,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": -1,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/Common/Shell/_Prefab/Slinger/SlingerShellEm5013.pfb"
+            },
+            "_MainParam": {
+              "index": 446,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerEm5013Const_MainParam.user"
+            },
+            "_EffectParam": {
+              "index": 447,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerEm5013Const_EffectParam.user"
+            },
+            "_ShellNameHash": 1864597379
+          },
+          "_FixedID": 302
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 0,
+            "_ShellPoolMax": 10,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 2,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/Common/Shell/_Prefab/Slinger/SlingerShellEm5013Bite.pfb"
+            },
+            "_MainParam": {
+              "index": 451,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerEm5013Bite_Stamina_MainParam.user"
+            },
+            "_EffectParam": {
+              "index": 452,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerEm5013Bite_EffectParam.user"
+            },
+            "_ShellNameHash": 487200545
+          },
+          "_FixedID": 305
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 0,
+            "_ShellPoolMax": 10,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 3,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/Common/Shell/_Prefab/Slinger/SlingerShellEm5013Bite.pfb"
+            },
+            "_MainParam": {
+              "index": 455,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerEm5013Bite_Energy_MainParam.user"
+            },
+            "_EffectParam": {
+              "index": 452,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerEm5013Bite_EffectParam.user"
+            },
+            "_ShellNameHash": 194226499
+          },
+          "_FixedID": 306
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 0,
+            "_ShellPoolMax": 10,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 1,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/Common/Shell/_Prefab/Slinger/SlingerShellEm5013Bite.pfb"
+            },
+            "_MainParam": {
+              "index": 458,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerEm5013Bite_Normal_MainParam.user"
+            },
+            "_EffectParam": {
+              "index": 452,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerEm5013Bite_EffectParam.user"
+            },
+            "_ShellNameHash": 1532827230
+          },
+          "_FixedID": 307
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 0,
+            "_ShellPoolMax": 10,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": -1,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/Common/Shell/_Prefab/Slinger/SlingerShellEm5013.pfb"
+            },
+            "_MainParam": {
+              "index": 461,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerEm5013Die_MainParam.user"
+            },
+            "_EffectParam": {
+              "index": 462,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerEm5013Die_EffectParam.user"
+            },
+            "_ShellNameHash": 3912231432
+          },
+          "_FixedID": 304
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 0,
+            "_ShellPoolMax": 10,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": -1,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/Common/Shell/_Prefab/Slinger/SlingerShellEm5013.pfb"
+            },
+            "_MainParam": {
+              "index": 465,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerEm5013Die_HitGround_MainParam.user"
+            },
+            "_EffectParam": {
+              "index": 462,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerEm5013Die_EffectParam.user"
+            },
+            "_ShellNameHash": 3607061252
+          },
+          "_FixedID": 309
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 0,
+            "_ShellPoolMax": 10,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": -1,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/Common/Shell/_Prefab/Slinger/SlingerShellEm5013.pfb"
+            },
+            "_MainParam": {
+              "index": 468,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerEm5013Die_HitWall_MainParam.user"
+            },
+            "_EffectParam": {
+              "index": 462,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerEm5013Die_EffectParam.user"
+            },
+            "_ShellNameHash": 2630563298
+          },
+          "_FixedID": 308
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": true,
+            "_ShellPoolMin": 1,
+            "_ShellPoolMax": 10,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 0,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/Common/Shell/_Prefab/ExLobby512GunShell.pfb"
+            },
+            "_MainParam": {
+              "index": 472,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/MainParam/ExLobby512GunShot_ShellMainParam.user"
+            },
+            "_EffectParam": {
+              "index": 473,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/EffectParam/ExLobby512GunShot_ShellEffectParam.user"
+            },
+            "_ShellNameHash": 2809961912
+          },
+          "_FixedID": 310
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": true,
+            "_ShellPoolMin": 1,
+            "_ShellPoolMax": 10,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 1,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/Common/Shell/_Prefab/ExLobby512GunShell.pfb"
+            },
+            "_MainParam": {
+              "index": 476,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/MainParam/ExLobby512GunChargeShot_ShellMainParam.user"
+            },
+            "_EffectParam": {
+              "index": 477,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/EffectParam/ExLobby512GunChargeShot_ShellEffectParam.user"
+            },
+            "_ShellNameHash": 1761463155
+          },
+          "_FixedID": 311
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": true,
+            "_ShellPoolMin": 1,
+            "_ShellPoolMax": 10,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 0,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/Common/Shell/_Prefab/Slinger/SlingerShellExCrystal.pfb"
+            },
+            "_MainParam": {
+              "index": 481,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerExCrystal_MainParam.user"
+            },
+            "_EffectParam": {
+              "index": 482,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerExCrystal_EffectParam.user"
+            },
+            "_ShellNameHash": 3471885314
+          },
+          "_FixedID": 312
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 0,
+            "_ShellPoolMax": 10,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": -1,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/Common/Shell/_Prefab/Slinger/SlingerShellExCrystal.pfb"
+            },
+            "_MainParam": {
+              "index": 485,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerExCrystalHit_MainParam.user"
+            },
+            "_EffectParam": {
+              "index": 486,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerExCrystalHit_EffectParam.user"
+            },
+            "_ShellNameHash": 2832908757
+          },
+          "_FixedID": 313
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": true,
+            "_ShellPoolMin": 1,
+            "_ShellPoolMax": 10,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 2,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/Common/Shell/_Prefab/Slinger/SlingerShellExCrystal.pfb"
+            },
+            "_MainParam": {
+              "index": 489,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerExCrystal_Enhanced_MainParam.user"
+            },
+            "_EffectParam": {
+              "index": 490,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerExCrystal_Enhanced_EffectParam.user"
+            },
+            "_ShellNameHash": 2872967239
+          },
+          "_FixedID": 314
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 0,
+            "_ShellPoolMax": 10,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": -1,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/Common/Shell/_Prefab/Slinger/SlingerShellExCrystal.pfb"
+            },
+            "_MainParam": {
+              "index": 485,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/MainParam/SlingerExCrystalHit_MainParam.user"
+            },
+            "_EffectParam": {
+              "index": 493,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/EffectParam/SlingerExCrystalHit_Enhanced_EffectParam.user"
+            },
+            "_ShellNameHash": 2330010350
+          },
+          "_FixedID": 315
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 1,
+            "_ShellPoolMax": 10,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 0,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/Common/Shell/_Prefab/PlPileBunkerShell.pfb"
+            },
+            "_MainParam": {
+              "index": 497,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/MainParam/Item_PileBunker.user"
+            },
+            "_EffectParam": {
+              "index": 498,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/EffectParam/Item_PileBunker_EffectParam.user"
+            },
+            "_ShellNameHash": 3649407920
+          },
+          "_FixedID": 316
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 2,
+            "_ShellPoolMax": 10,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 0,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/Common/Shell/_Prefab/PlShellConstNoHit.pfb"
+            },
+            "_MainParam": {
+              "index": 501,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/MainParam/ActiveSkill007_Const_MainParam.user"
+            },
+            "_EffectParam": {},
+            "_ShellNameHash": 3466014131
+          },
+          "_FixedID": 317
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 0,
+            "_ShellPoolMax": 10,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 0,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/Common/Shell/_Prefab/PlActiveSkill007Shell.pfb"
+            },
+            "_MainParam": {
+              "index": 505,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/MainParam/ActiveSkill007_Attack_MainParam.user"
+            },
+            "_EffectParam": {},
+            "_ShellNameHash": 138357323
+          },
+          "_FixedID": 318
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 1,
+            "_ShellPoolMax": 10,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 0,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/Common/Shell/_Prefab/PlSkill278Shell.pfb"
+            },
+            "_MainParam": {
+              "index": 509,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/Common/Shell/MainParam/Skill_278_MainParam.user"
+            },
+            "_EffectParam": {},
+            "_ShellNameHash": 1535146500
+          },
+          "_FixedID": 319
+        }
+      ],
+      "_ShellPrefabDataList": [
+        {
+          "_ShellPrefab": {
+            "Standby": true,
+            "Path": "GameDesign/Player/ActionData/Common/Shell/_Prefab/Slinger/SlingerShellCommon.pfb"
+          },
+          "_ShellPoolMin": 2,
+          "_ShellPoolMax": 10,
+          "_IsLimitShellReplenish": false
+        },
+        {
+          "_ShellPrefab": {
+            "Standby": true,
+            "Path": "GameDesign/Player/ActionData/Common/Shell/_Prefab/PlCommonShellConstBase.pfb"
+          },
+          "_ShellPoolMin": 1,
+          "_ShellPoolMax": 16,
+          "_IsLimitShellReplenish": false
+        },
+        {
+          "_ShellPrefab": {
+            "Standby": true,
+            "Path": "GameDesign/Player/ActionData/Common/Shell/_Prefab/PlShellSmoke.pfb"
+          },
+          "_ShellPoolMin": 1,
+          "_ShellPoolMax": 10,
+          "_IsLimitShellReplenish": false
+        },
+        {
+          "_ShellPrefab": {
+            "Standby": true,
+            "Path": "GameDesign/Player/ActionData/Common/Shell/_Prefab/PlShellNoHit.pfb"
+          },
+          "_ShellPoolMin": 1,
+          "_ShellPoolMax": 10,
+          "_IsLimitShellReplenish": false
+        },
+        {
+          "_ShellPrefab": {
+            "Standby": true,
+            "Path": "GameDesign/Player/ActionData/Common/Shell/_Prefab/GestureShellCommon.pfb"
+          },
+          "_ShellPoolMin": 2,
+          "_ShellPoolMax": 10,
+          "_IsLimitShellReplenish": false
+        },
+        {
+          "_ShellPrefab": {
+            "Standby": true,
+            "Path": "GameDesign/Player/ActionData/Common/Shell/_Prefab/ExLobby512GunShell.pfb"
+          },
+          "_ShellPoolMin": 1,
+          "_ShellPoolMax": 10,
+          "_IsLimitShellReplenish": false
+        },
+        {
+          "_ShellPrefab": {
+            "Standby": true,
+            "Path": "GameDesign/Player/ActionData/Common/Shell/_Prefab/Slinger/SlingerShellExCrystal.pfb"
+          },
+          "_ShellPoolMin": 2,
+          "_ShellPoolMax": 10,
+          "_IsLimitShellReplenish": false
+        }
+      ]
+    }
+  ]
+}

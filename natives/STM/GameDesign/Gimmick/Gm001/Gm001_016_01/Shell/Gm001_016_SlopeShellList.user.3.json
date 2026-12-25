@@ -1,0 +1,85 @@
+{
+  "resource_names": [
+    "GameDesign/Gimmick/Gm001/Gm001_016_01/Shell/Gm001_016_SlopeMiddleAttackShell.pfb",
+    "GameDesign/Gimmick/Gm001/Gm001_016_01/Shell/Gm001_016_SlopeLargeAttackShell.pfb"
+  ],
+  "children": [
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Gimmick/Gm001/Gm001_016_01/Shell/Gm001_016_SlopeMiddleShellMainParam.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Gimmick/Gm001/Gm001_016_01/Shell/Gm001_016_SlopeMiddleShellEffectParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Gimmick/Gm001/Gm001_016_01/Shell/Gm001_016_SlopeLargeShellMainParam.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Gimmick/Gm001/Gm001_016_01/Shell/Gm001_016_SlopeLargeShellEffectParam.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_DataList": [
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 1,
+            "_ShellPoolMax": 10,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 0,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Gimmick/Gm001/Gm001_016_01/Shell/Gm001_016_SlopeMiddleAttackShell.pfb"
+            },
+            "_MainParam": {
+              "index": 2,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Gimmick/Gm001/Gm001_016_01/Shell/Gm001_016_SlopeMiddleShellMainParam.user"
+            },
+            "_EffectParam": {
+              "index": 3,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Gimmick/Gm001/Gm001_016_01/Shell/Gm001_016_SlopeMiddleShellEffectParam.user"
+            },
+            "_ShellNameHash": 1063847554
+          },
+          "_FixedID": 0
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 1,
+            "_ShellPoolMax": 10,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 0,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Gimmick/Gm001/Gm001_016_01/Shell/Gm001_016_SlopeLargeAttackShell.pfb"
+            },
+            "_MainParam": {
+              "index": 7,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Gimmick/Gm001/Gm001_016_01/Shell/Gm001_016_SlopeLargeShellMainParam.user"
+            },
+            "_EffectParam": {
+              "index": 8,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Gimmick/Gm001/Gm001_016_01/Shell/Gm001_016_SlopeLargeShellEffectParam.user"
+            },
+            "_ShellNameHash": 3703065990
+          },
+          "_FixedID": 2
+        }
+      ],
+      "_ShellPrefabDataList": []
+    }
+  ]
+}

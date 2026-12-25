@@ -1,0 +1,235 @@
+{
+  "resource_names": [
+    "GameDesign/NPC/CommonData/Collision/Npc_ColliderBank_Jyu.ccbk"
+  ],
+  "children": [
+    {
+      "hash": 1579081934,
+      "name": "Motion/Player/Decorate/JointGroup/PlJointGroup.user"
+    },
+    {
+      "hash": 1793435899,
+      "name": "GameDesign/Otomo/SolverParam/OtomoSolverParam_Climb.user"
+    },
+    {
+      "hash": 2697177817,
+      "name": "GameDesign/NPC/CommonData/Animation/NpcJointCtrlSetup.user"
+    },
+    {
+      "hash": 3083631360,
+      "name": "GameDesign/NPC/CommonData/Animation/NpcIkCtrlSetup.user"
+    },
+    {
+      "hash": 1409813978,
+      "name": "Motion/NPC/Decorate/AnimationLOD/NpcAnimationLod_JyuAml.user"
+    },
+    {
+      "hash": 4259951099,
+      "name": "Motion/NPC/Decorate/RetargetRig/_RetargetParameter/NpcRetargetControlParameter_JyuCmn.user"
+    },
+    {
+      "hash": 4168540834,
+      "name": "GameDesign/NPC/CommonData/Navi/NpcDefault_NaviParam.user"
+    },
+    {
+      "hash": 4149541840,
+      "name": "Motion/NPC/Decorate/IkLimbContactAdjust/NPCIkLimbContactAdjustParam.user"
+    },
+    {
+      "hash": 3048319408,
+      "name": "Motion/NPC/Decorate/IkLeg/NpcIkLeg_DefaultParam.user"
+    },
+    {
+      "hash": 917203102,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/_Package/NpcFsmActionPackages_Acting.user"
+    },
+    {
+      "hash": 2424503311,
+      "name": "GameDesign/NPC/Data/Gesture/_Packages/GestureReactionPackages_Jyujin.user"
+    },
+    {
+      "hash": 3194074340,
+      "name": "Motion/NPC/Decorate/RetargetRig/ApplyParameter/_Package/NpcDynamicFeaturePackages_Jyujin.user"
+    },
+    {
+      "hash": 3616168387,
+      "name": "Motion/NPC/Decorate/AnimationLOD/NpcCullingAnimLodParam_JyuAml.user"
+    },
+    {
+      "hash": 63661650,
+      "name": "GameDesign/Camera/OverlapTransparency/CameraOverlapTransparencyCondition_NPC_Jyu.user"
+    },
+    {
+      "hash": 11629932,
+      "name": "GameDesign/Camera/OverlapTransparency/CameraOverlapTransparencyParam.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_ActionDataSetHolder": [
+        {
+          "_DataSet": [
+            {
+              "_Param": {},
+              "_ID": {
+                "_ActionID": {},
+                "_ExportGuid": "00000000-0000-0000-0000-000000000000"
+              }
+            },
+            {
+              "_Param": {},
+              "_ID": {
+                "_ActionID": {},
+                "_ExportGuid": "00000000-0000-0000-0000-000000000000"
+              }
+            },
+            {
+              "_Param": {},
+              "_ID": {
+                "_ActionID": {},
+                "_ExportGuid": "00000000-0000-0000-0000-000000000000"
+              }
+            },
+            {
+              "_Param": {},
+              "_ID": {
+                "_ActionID": {},
+                "_ExportGuid": "00000000-0000-0000-0000-000000000000"
+              }
+            }
+          ]
+        },
+        {
+          "_DataSet": [
+            {
+              "_Param": {},
+              "_ID": {
+                "_ActionID": {},
+                "_ExportGuid": "00000000-0000-0000-0000-000000000000"
+              }
+            },
+            {
+              "_Param": {},
+              "_ID": {
+                "_ActionID": {},
+                "_ExportGuid": "00000000-0000-0000-0000-000000000000"
+              }
+            },
+            {
+              "_Param": {},
+              "_ID": {
+                "_ActionID": {},
+                "_ExportGuid": "00000000-0000-0000-0000-000000000000"
+              }
+            },
+            {
+              "_Param": {},
+              "_ID": {
+                "_ActionID": {},
+                "_ExportGuid": "00000000-0000-0000-0000-000000000000"
+              }
+            }
+          ]
+        }
+      ],
+      "_MotionBankAssetsList": [],
+      "_JointGroup": {
+        "index": 4,
+        "type": "ace.user_data.JointGroup",
+        "path": "Motion/Player/Decorate/JointGroup/PlJointGroup.user"
+      },
+      "_CharacterClimbParam": [
+        {
+          "_IsAutoControl": true,
+          "_ClimbParamUserData": {
+            "index": 5,
+            "type": "app.user_data.SolverParamClimb",
+            "path": "GameDesign/Otomo/SolverParam/OtomoSolverParam_Climb.user"
+          }
+        }
+      ],
+      "_CharacterClimbLandMoveParam": [],
+      "_JointControllerSetupParam": {
+        "index": 7,
+        "type": "ace.user_data.JointCtrlSetupParam",
+        "path": "GameDesign/NPC/CommonData/Animation/NpcJointCtrlSetup.user"
+      },
+      "_IkControllerSetupParam": {
+        "index": 8,
+        "type": "ace.user_data.IkCtrlSetupParam",
+        "path": "GameDesign/NPC/CommonData/Animation/NpcIkCtrlSetup.user"
+      },
+      "_AnimationLodParam": {
+        "index": 9,
+        "type": "app.user_data.CharacterAnimationLodParameter",
+        "path": "Motion/NPC/Decorate/AnimationLOD/NpcAnimationLod_JyuAml.user"
+      },
+      "_KeepOffsetFilter": {},
+      "_CommonShellList": {},
+      "_LobbyReplicaCommonShellList": {},
+      "_AccessoryList": {},
+      "_ActionAgentPrefab": {
+        "Standby": true,
+        "Path": ""
+      },
+      "_ReplicaAnimationLodParam": {},
+      "_Retarget": {
+        "index": 11,
+        "type": "ace.retarget.user_data.RetargetControlParameter",
+        "path": "Motion/NPC/Decorate/RetargetRig/_RetargetParameter/NpcRetargetControlParameter_JyuCmn.user"
+      },
+      "_PartsReduction": {},
+      "_InertiaFbik": {},
+      "_LyingBodyCorrection": {},
+      "_Hanging": {},
+      "_NpcColliderBank": "GameDesign/NPC/CommonData/Collision/Npc_ColliderBank_Jyu.ccbk",
+      "_AINavigationParam": {
+        "index": 12,
+        "type": "app.user_data.NpcAINavigationParam",
+        "path": "GameDesign/NPC/CommonData/Navi/NpcDefault_NaviParam.user"
+      },
+      "_IkLimbContactAdjustParam": {
+        "index": 13,
+        "type": "app.user_data.IkLimbContactAdjustParam",
+        "path": "Motion/NPC/Decorate/IkLimbContactAdjust/NPCIkLimbContactAdjustParam.user"
+      },
+      "_SeatingCorrectionParameter": {},
+      "_IkCaneData": {},
+      "_IkLegCtrlDefaultParam": {
+        "index": 14,
+        "type": "ace.user_data.IkLegCtrlDefaultParam",
+        "path": "Motion/NPC/Decorate/IkLeg/NpcIkLeg_DefaultParam.user"
+      },
+      "_FsmActionPackages_Acting": {
+        "index": 15,
+        "type": "app.user_data.NpcFsmLikeActionPackages_Acting",
+        "path": "GameDesign/NPC/Data/FsmLikeAction/_Package/NpcFsmActionPackages_Acting.user"
+      },
+      "_GeneralGestureReactionPackages": {
+        "index": 16,
+        "type": "app.user_data.NpcGeneralGestureReactionPackages",
+        "path": "GameDesign/NPC/Data/Gesture/_Packages/GestureReactionPackages_Jyujin.user"
+      },
+      "_DynamicFeaturePackages": {
+        "index": 17,
+        "type": "app.user_data.NpcDynamicFeaturePackages",
+        "path": "Motion/NPC/Decorate/RetargetRig/ApplyParameter/_Package/NpcDynamicFeaturePackages_Jyujin.user"
+      },
+      "_CullingAnimationLodParam": {
+        "index": 18,
+        "type": "app.user_data.NpcCullingAnimLodParam",
+        "path": "Motion/NPC/Decorate/AnimationLOD/NpcCullingAnimLodParam_JyuAml.user"
+      },
+      "_CameraOverlapTransparencyCondition": {
+        "index": 19,
+        "type": "app.user_data.CameraOverlapTransparencyCondition",
+        "path": "GameDesign/Camera/OverlapTransparency/CameraOverlapTransparencyCondition_NPC_Jyu.user"
+      },
+      "_CameraOverlapTransparencyParam": {
+        "index": 20,
+        "type": "app.user_data.CameraOverlapTransparencyParam",
+        "path": "GameDesign/Camera/OverlapTransparency/CameraOverlapTransparencyParam.user"
+      }
+    }
+  ]
+}

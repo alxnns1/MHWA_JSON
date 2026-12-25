@@ -1,0 +1,330 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 2804663564,
+      "name": "GameDesign/Enemy/Prop/1001_00/EmProp1001_00_ActionID.user"
+    },
+    {
+      "hash": 171102536,
+      "name": "GameDesign/Enemy/Prop/1001_00/EmProp1001_00_ActionParam.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_Info": {
+        "DecoParam": {
+          "RoutinePackList": [
+            {
+              "Comment": "荒廃のみ通常",
+              "ActionLotteryTiming": {
+                "LeastPointNum": 2,
+                "Prob": 0.0
+              },
+              "_ActionPackList": {
+                "_ParamList": [
+                  {
+                    "EnumValue": "RUIN",
+                    "Enable": true,
+                    "ActionList": [
+                      {
+                        "ActionName": "待機",
+                        "ActionGuid": "b4ef5ccc-9726-4592-ab7a-ae53ddd28460",
+                        "Prob": 30
+                      },
+                      {
+                        "ActionName": "索敵",
+                        "ActionGuid": "aafbf3f0-5660-4505-b236-597660cad9be",
+                        "Prob": 30
+                      },
+                      {
+                        "ActionName": "地上歩き",
+                        "ActionGuid": "eddc01bb-f09e-4562-a8fd-3c280044a745",
+                        "Prob": 40
+                      }
+                    ]
+                  },
+                  {
+                    "EnumValue": "ABNORMAL",
+                    "Enable": false,
+                    "ActionList": [
+                      {
+                        "ActionName": "待機",
+                        "ActionGuid": "b4ef5ccc-9726-4592-ab7a-ae53ddd28460",
+                        "Prob": 40
+                      },
+                      {
+                        "ActionName": "索敵",
+                        "ActionGuid": "aafbf3f0-5660-4505-b236-597660cad9be",
+                        "Prob": 30
+                      },
+                      {
+                        "ActionName": "地上歩き",
+                        "ActionGuid": "eddc01bb-f09e-4562-a8fd-3c280044a745",
+                        "Prob": 30
+                      }
+                    ]
+                  },
+                  {
+                    "EnumValue": "FERTILITY",
+                    "Enable": false,
+                    "ActionList": [
+                      {
+                        "ActionName": "待機",
+                        "ActionGuid": "b4ef5ccc-9726-4592-ab7a-ae53ddd28460",
+                        "Prob": 20
+                      },
+                      {
+                        "ActionName": "索敵",
+                        "ActionGuid": "aafbf3f0-5660-4505-b236-597660cad9be",
+                        "Prob": 30
+                      },
+                      {
+                        "ActionName": "地上歩き",
+                        "ActionGuid": "eddc01bb-f09e-4562-a8fd-3c280044a745",
+                        "Prob": 50
+                      }
+                    ]
+                  }
+                ]
+              }
+            },
+            {
+              "Comment": "異常のみ通常",
+              "ActionLotteryTiming": {
+                "LeastPointNum": 2,
+                "Prob": 0.0
+              },
+              "_ActionPackList": {
+                "_ParamList": [
+                  {
+                    "EnumValue": "RUIN",
+                    "Enable": false,
+                    "ActionList": [
+                      {
+                        "ActionName": "索敵",
+                        "ActionGuid": "aafbf3f0-5660-4505-b236-597660cad9be",
+                        "Prob": 50
+                      },
+                      {
+                        "ActionName": "待機",
+                        "ActionGuid": "b4ef5ccc-9726-4592-ab7a-ae53ddd28460",
+                        "Prob": 50
+                      }
+                    ]
+                  },
+                  {
+                    "EnumValue": "ABNORMAL",
+                    "Enable": true,
+                    "ActionList": [
+                      {
+                        "ActionName": "索敵",
+                        "ActionGuid": "aafbf3f0-5660-4505-b236-597660cad9be",
+                        "Prob": 40
+                      },
+                      {
+                        "ActionName": "待機",
+                        "ActionGuid": "b4ef5ccc-9726-4592-ab7a-ae53ddd28460",
+                        "Prob": 30
+                      },
+                      {
+                        "ActionName": "地上歩き",
+                        "ActionGuid": "eddc01bb-f09e-4562-a8fd-3c280044a745",
+                        "Prob": 30
+                      }
+                    ]
+                  },
+                  {
+                    "EnumValue": "FERTILITY",
+                    "Enable": false,
+                    "ActionList": [
+                      {
+                        "ActionName": "索敵",
+                        "ActionGuid": "aafbf3f0-5660-4505-b236-597660cad9be",
+                        "Prob": 40
+                      },
+                      {
+                        "ActionName": "待機",
+                        "ActionGuid": "b4ef5ccc-9726-4592-ab7a-ae53ddd28460",
+                        "Prob": 60
+                      }
+                    ]
+                  }
+                ]
+              }
+            },
+            {
+              "Comment": "固定",
+              "ActionLotteryTiming": {
+                "LeastPointNum": 2,
+                "Prob": 0.0
+              },
+              "_ActionPackList": {
+                "_ParamList": [
+                  {
+                    "EnumValue": "RUIN",
+                    "Enable": true,
+                    "ActionList": [
+                      {
+                        "ActionName": "待機",
+                        "ActionGuid": "b4ef5ccc-9726-4592-ab7a-ae53ddd28460",
+                        "Prob": 40
+                      },
+                      {
+                        "ActionName": "索敵",
+                        "ActionGuid": "aafbf3f0-5660-4505-b236-597660cad9be",
+                        "Prob": 60
+                      }
+                    ]
+                  },
+                  {
+                    "EnumValue": "ABNORMAL",
+                    "Enable": true,
+                    "ActionList": [
+                      {
+                        "ActionName": "待機",
+                        "ActionGuid": "b4ef5ccc-9726-4592-ab7a-ae53ddd28460",
+                        "Prob": 70
+                      },
+                      {
+                        "ActionName": "索敵",
+                        "ActionGuid": "aafbf3f0-5660-4505-b236-597660cad9be",
+                        "Prob": 30
+                      }
+                    ]
+                  },
+                  {
+                    "EnumValue": "FERTILITY",
+                    "Enable": true,
+                    "ActionList": [
+                      {
+                        "ActionName": "待機",
+                        "ActionGuid": "b4ef5ccc-9726-4592-ab7a-ae53ddd28460",
+                        "Prob": 30
+                      },
+                      {
+                        "ActionName": "索敵",
+                        "ActionGuid": "aafbf3f0-5660-4505-b236-597660cad9be",
+                        "Prob": 70
+                      }
+                    ]
+                  }
+                ]
+              }
+            },
+            {
+              "Comment": "荒廃異常固定",
+              "ActionLotteryTiming": {
+                "LeastPointNum": 2,
+                "Prob": 0.0
+              },
+              "_ActionPackList": {
+                "_ParamList": [
+                  {
+                    "EnumValue": "RUIN",
+                    "Enable": true,
+                    "ActionList": [
+                      {
+                        "ActionName": "待機",
+                        "ActionGuid": "b4ef5ccc-9726-4592-ab7a-ae53ddd28460",
+                        "Prob": 40
+                      },
+                      {
+                        "ActionName": "索敵",
+                        "ActionGuid": "aafbf3f0-5660-4505-b236-597660cad9be",
+                        "Prob": 60
+                      }
+                    ]
+                  },
+                  {
+                    "EnumValue": "ABNORMAL",
+                    "Enable": true,
+                    "ActionList": [
+                      {
+                        "ActionName": "待機",
+                        "ActionGuid": "b4ef5ccc-9726-4592-ab7a-ae53ddd28460",
+                        "Prob": 70
+                      },
+                      {
+                        "ActionName": "索敵",
+                        "ActionGuid": "aafbf3f0-5660-4505-b236-597660cad9be",
+                        "Prob": 30
+                      }
+                    ]
+                  },
+                  {
+                    "EnumValue": "FERTILITY",
+                    "Enable": false,
+                    "ActionList": []
+                  }
+                ]
+              }
+            },
+            {
+              "Comment": "豊穣期のみ",
+              "ActionLotteryTiming": {
+                "LeastPointNum": 2,
+                "Prob": 0.0
+              },
+              "_ActionPackList": {
+                "_ParamList": [
+                  {
+                    "EnumValue": "RUIN",
+                    "Enable": false,
+                    "ActionList": [
+                      {
+                        "ActionName": "ホバー移動",
+                        "ActionGuid": "189bf41b-50fc-4ae5-b1a6-0e1c5a941bfd",
+                        "Prob": 0
+                      }
+                    ]
+                  },
+                  {
+                    "EnumValue": "ABNORMAL",
+                    "Enable": false,
+                    "ActionList": [
+                      {
+                        "ActionName": "ホバー移動",
+                        "ActionGuid": "189bf41b-50fc-4ae5-b1a6-0e1c5a941bfd",
+                        "Prob": 0
+                      }
+                    ]
+                  },
+                  {
+                    "EnumValue": "FERTILITY",
+                    "Enable": true,
+                    "ActionList": [
+                      {
+                        "ActionName": "待機",
+                        "ActionGuid": "b4ef5ccc-9726-4592-ab7a-ae53ddd28460",
+                        "Prob": 40
+                      },
+                      {
+                        "ActionName": "索敵",
+                        "ActionGuid": "aafbf3f0-5660-4505-b236-597660cad9be",
+                        "Prob": 60
+                      }
+                    ]
+                  }
+                ]
+              }
+            }
+          ],
+          "ActionID": {
+            "_ActionID": {
+              "index": 40,
+              "type": "ace.user_data.ActionID",
+              "path": "GameDesign/Enemy/Prop/1001_00/EmProp1001_00_ActionID.user"
+            },
+            "_ExportGuid": "70fecd17-b485-4bc1-b031-f2e6560ea3d8"
+          },
+          "ActionParam": {
+            "index": 42,
+            "type": "ace.user_data.ActionParam",
+            "path": "GameDesign/Enemy/Prop/1001_00/EmProp1001_00_ActionParam.user"
+          }
+        }
+      }
+    }
+  ]
+}

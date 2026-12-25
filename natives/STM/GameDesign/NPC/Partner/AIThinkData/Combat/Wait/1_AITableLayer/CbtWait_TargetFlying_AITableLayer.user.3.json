@@ -1,0 +1,53 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 1778747021,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Combat/Wait/2_AITableAction/CbtWait_Common_AITableAction.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_ConditionParams": [
+        {
+          "_Param": {
+            "_CheckFlyingTime": true,
+            "_TimeRange": {
+              "start": 4.0,
+              "end": 996.0
+            }
+          },
+          "_Inverse": false,
+          "_IsContinue": true
+        },
+        {
+          "_Param": {
+            "_TargetType": "GROUND",
+            "_DistRange": {
+              "start": 4.0,
+              "end": 96.0
+            }
+          },
+          "_Inverse": false,
+          "_IsContinue": true
+        }
+      ],
+      "_TableHolder": {
+        "_Setting": {
+          "_LayerType": "FROM_TOP",
+          "_DisableInterrupt": false
+        },
+        "_TableList": [
+          {
+            "_InstanceGuid": "06b14df1-f38b-0017-08a4-11a6b7573760",
+            "_TableData": {
+              "index": 6,
+              "type": "app.user_data.NpcAITableActionData",
+              "path": "GameDesign/NPC/Partner/AIThinkData/Combat/Wait/2_AITableAction/CbtWait_Common_AITableAction.user"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

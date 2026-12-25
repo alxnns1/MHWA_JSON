@@ -1,0 +1,84 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 3955274629,
+      "name": "GameDesign/NPC/Data/Casting/ut102_03/WaterfallBack/JyuMrv_ut102_03_WaterfallBack_CatchFish_01.user"
+    },
+    {
+      "hash": 3955274629,
+      "name": "GameDesign/NPC/Data/Casting/ut102_03/WaterfallBack/JyuMrv_ut102_03_WaterfallBack_CatchFish_02.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_DataList": [
+        {
+          "_IsTaskAsset": true,
+          "_TaskAsset": {
+            "index": 1,
+            "type": "app.user_data.NpcTaskData",
+            "path": "GameDesign/NPC/Data/Casting/ut102_03/WaterfallBack/JyuMrv_ut102_03_WaterfallBack_CatchFish_01.user"
+          },
+          "_CombiAsset": {},
+          "_TargetFixed": {
+            "_FixedID": 1108954880
+          },
+          "_EnvironmentBit": {
+            "_Ruin": true,
+            "_BeforeAbnormal": true,
+            "_Abnormal": false,
+            "_AfterAbnormal": false,
+            "_Fertility": false
+          },
+          "_Schedule": "NONE",
+          "_RandomWeight": 100,
+          "_ActionTime": {
+            "start": 100.0,
+            "end": 200.0
+          },
+          "_IsOnceDay": false,
+          "_MediatorKey_Place": "INVALID"
+        },
+        {
+          "_IsTaskAsset": true,
+          "_TaskAsset": {
+            "index": 7,
+            "type": "app.user_data.NpcTaskData",
+            "path": "GameDesign/NPC/Data/Casting/ut102_03/WaterfallBack/JyuMrv_ut102_03_WaterfallBack_CatchFish_02.user"
+          },
+          "_CombiAsset": {},
+          "_TargetFixed": {
+            "_FixedID": -1
+          },
+          "_EnvironmentBit": {
+            "_Ruin": true,
+            "_BeforeAbnormal": true,
+            "_Abnormal": false,
+            "_AfterAbnormal": false,
+            "_Fertility": false
+          },
+          "_Schedule": "NONE",
+          "_RandomWeight": 50,
+          "_ActionTime": {
+            "start": 100.0,
+            "end": 100.0
+          },
+          "_IsOnceDay": false,
+          "_MediatorKey_Place": "INVALID"
+        }
+      ],
+      "_SettingData": {
+        "_TargetList": [
+          {
+            "_FixedID": -1953359104
+          },
+          {
+            "_FixedID": 1108954880
+          }
+        ],
+        "_Priority": -1
+      }
+    }
+  ]
+}

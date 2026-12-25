@@ -1,0 +1,61 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 1778747021,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Hunting/Caution/2_AITableAction/HntCaution_OtherTargetCombat_AITableAction.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_ConditionParams": [
+        {
+          "_Param": {
+            "_IsCheckRange": true,
+            "_Range": {
+              "start": 0.0,
+              "end": 30.0
+            }
+          },
+          "_Inverse": false,
+          "_IsContinue": true
+        },
+        {
+          "_Param": {
+            "_Range": {
+              "start": 0.0,
+              "end": 80.0
+            },
+            "_SeparateBoostMode": false,
+            "_Range_BoostOn": {
+              "start": 0.0,
+              "end": 0.0
+            },
+            "_Range_BoostOff": {
+              "start": 0.0,
+              "end": 0.0
+            }
+          },
+          "_Inverse": false,
+          "_IsContinue": true
+        }
+      ],
+      "_TableHolder": {
+        "_Setting": {
+          "_LayerType": "FROM_TOP",
+          "_DisableInterrupt": false
+        },
+        "_TableList": [
+          {
+            "_InstanceGuid": "ca913a39-c59b-4401-a627-0c704c9d186c",
+            "_TableData": {
+              "index": 6,
+              "type": "app.user_data.NpcAITableActionData",
+              "path": "GameDesign/NPC/Partner/AIThinkData/Hunting/Caution/2_AITableAction/HntCaution_OtherTargetCombat_AITableAction.user"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

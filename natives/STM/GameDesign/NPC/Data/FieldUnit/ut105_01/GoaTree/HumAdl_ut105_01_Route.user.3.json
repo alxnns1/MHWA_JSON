@@ -1,0 +1,76 @@
+{
+  "resource_names": [],
+  "children": [],
+  "rsz": [
+    {
+      "_SelfGuid": "e67bd70b-3bf8-4521-9ff2-9182a693a70a",
+      "_RootGoalNameHash": {
+        "_Hash": 4175418299
+      },
+      "_ParentAssetList": [],
+      "_CustomGoalList": [],
+      "_GoalList": [
+        {
+          "_GoalNameHash": {
+            "_Hash": 4175418299
+          },
+          "_BuildType": "SET",
+          "_SubGoalSelectType": "MOST_DESIRABILITY",
+          "_EndlessLoop": false,
+          "_ParallelWhenInterrupted": false,
+          "_UseableToReferent": false,
+          "_OverridableToReferent": false,
+          "_GoalParam": {
+            "_SubGoalWrapper": {
+              "_SubGoalList": [
+                {
+                  "_AssetGuid": "e67bd70b-3bf8-4521-9ff2-9182a693a70a",
+                  "_GoalNameHash": {
+                    "_Hash": 2763829319
+                  },
+                  "_JustOnce": false,
+                  "_Inverse": false,
+                  "_IgnoreInterrupt": false,
+                  "_EvaluatorParam": {}
+                }
+              ],
+              "_InterruptGoalList": []
+            }
+          },
+          "_GoalEffectParams": []
+        },
+        {
+          "_GoalNameHash": {
+            "_Hash": 2763829319
+          },
+          "_BuildType": "SET",
+          "_SubGoalSelectType": "MOST_DESIRABILITY",
+          "_EndlessLoop": false,
+          "_ParallelWhenInterrupted": false,
+          "_UseableToReferent": false,
+          "_OverridableToReferent": false,
+          "_GoalParam": {
+            "_SubGoalWrapper": {
+              "_SubGoalList": [],
+              "_InterruptGoalList": []
+            },
+            "_SetTiming": "GOAL_ACTION_END"
+          },
+          "_GoalEffectParams": [
+            {
+              "_Param": {
+                "_GoalActionSelector": {
+                  "_Category": 2045308544,
+                  "_MoveID": -236946880,
+                  "_ActionID": -1840392832,
+                  "_HoldMotionPackID": 501003552,
+                  "_Variation": -663541696
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

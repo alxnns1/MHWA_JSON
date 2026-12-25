@@ -1,0 +1,410 @@
+{
+  "resource_names": [
+    "MasterMaterial/ByteAddressBuffer/StainMeshBAB.gpbf"
+  ],
+  "children": [],
+  "rsz": [
+    {
+      "_StainBabResource": "MasterMaterial/ByteAddressBuffer/StainMeshBAB.gpbf",
+      "_MaxInstanceNum": 3000,
+      "_UseParamLength": 48,
+      "_StainSeparator": false,
+      "_MaterialData": [
+        {
+          "_StainType": "WET",
+          "_DyanamicMat_Color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "_DyanamicMat_Param": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "_SubHeightSpeed": 60.0,
+          "_OCCBlend": 0.15,
+          "_TopBlend": 0.15,
+          "_AddBlendSpeed": 0.4,
+          "_RemoveBlendSpeed": 0.4
+        },
+        {
+          "_StainType": "SAND",
+          "_DyanamicMat_Color": [
+            83,
+            56,
+            29,
+            245
+          ],
+          "_DyanamicMat_Param": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "_SubHeightSpeed": 15.0,
+          "_OCCBlend": 0.15,
+          "_TopBlend": 1.0,
+          "_AddBlendSpeed": 0.4,
+          "_RemoveBlendSpeed": 0.4
+        },
+        {
+          "_StainType": "OIL_MUD",
+          "_DyanamicMat_Color": [
+            5,
+            5,
+            5,
+            190
+          ],
+          "_DyanamicMat_Param": [
+            0.3,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "_SubHeightSpeed": 80.0,
+          "_OCCBlend": 0.15,
+          "_TopBlend": 0.0,
+          "_AddBlendSpeed": 0.4,
+          "_RemoveBlendSpeed": 0.4
+        },
+        {
+          "_StainType": "MUD_WATER",
+          "_DyanamicMat_Color": [
+            26,
+            26,
+            21,
+            125
+          ],
+          "_DyanamicMat_Param": [
+            0.2,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "_SubHeightSpeed": 60.0,
+          "_OCCBlend": 0.15,
+          "_TopBlend": 1.0,
+          "_AddBlendSpeed": 0.4,
+          "_RemoveBlendSpeed": 0.4
+        },
+        {
+          "_StainType": "SNOW",
+          "_DyanamicMat_Color": [
+            225,
+            225,
+            225,
+            200
+          ],
+          "_DyanamicMat_Param": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "_SubHeightSpeed": 10.0,
+          "_OCCBlend": 2.0,
+          "_TopBlend": 1.0,
+          "_AddBlendSpeed": 0.5,
+          "_RemoveBlendSpeed": 0.5
+        },
+        {
+          "_StainType": "STONE",
+          "_DyanamicMat_Color": [
+            100,
+            100,
+            100,
+            255
+          ],
+          "_DyanamicMat_Param": [
+            1.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          "_SubHeightSpeed": 0.0,
+          "_OCCBlend": 0.0,
+          "_TopBlend": 0.0,
+          "_AddBlendSpeed": 0.0,
+          "_RemoveBlendSpeed": 0.0
+        },
+        {
+          "_StainType": "TAR",
+          "_DyanamicMat_Color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "_DyanamicMat_Param": [
+            0.2,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "_SubHeightSpeed": 80.0,
+          "_OCCBlend": 0.15,
+          "_TopBlend": 0.2,
+          "_AddBlendSpeed": 0.4,
+          "_RemoveBlendSpeed": 1.0
+        }
+      ],
+      "_SandStormDryTime": 7.0,
+      "_SandGroundDryTime": 10.0,
+      "_SnowDynamicTexFade": 0.44,
+      "_SnowDynamicTexContrast": 0.5,
+      "_StornDynamicTexFade": 1.0,
+      "_TarDynamicTexFade": 0.58,
+      "_TarDynamicTexContrast": 0.6,
+      "_HeightStainSeparator": false,
+      "_SnowHeight": 0.5,
+      "_TarHeight": 1.0,
+      "_HumanData": [
+        {
+          "_StainType": "WET",
+          "_offsetHeight": 0.1,
+          "_UseRT": true,
+          "_rtOffsetHeight": 0.0,
+          "_gradationHeight": 0.5
+        },
+        {
+          "_StainType": "OIL_MUD",
+          "_offsetHeight": 0.1,
+          "_UseRT": false,
+          "_rtOffsetHeight": 0.0,
+          "_gradationHeight": 0.5
+        },
+        {
+          "_StainType": "MUD_WATER",
+          "_offsetHeight": 0.1,
+          "_UseRT": true,
+          "_rtOffsetHeight": 0.0,
+          "_gradationHeight": 0.5
+        },
+        {
+          "_StainType": "SAND",
+          "_offsetHeight": 0.15,
+          "_UseRT": false,
+          "_rtOffsetHeight": 0.15,
+          "_gradationHeight": 0.2
+        },
+        {
+          "_StainType": "SNOW",
+          "_offsetHeight": 0.15,
+          "_UseRT": false,
+          "_rtOffsetHeight": 0.15,
+          "_gradationHeight": 0.2
+        },
+        {
+          "_StainType": "TAR",
+          "_offsetHeight": 0.2,
+          "_UseRT": false,
+          "_rtOffsetHeight": 0.1,
+          "_gradationHeight": 0.2
+        }
+      ],
+      "_EmData": [
+        {
+          "_StainType": "WET",
+          "_offsetHeight": 0.5,
+          "_UseRT": true,
+          "_rtOffsetHeight": 0.0,
+          "_gradationHeight": 2.0
+        },
+        {
+          "_StainType": "OIL_MUD",
+          "_offsetHeight": 0.3,
+          "_UseRT": false,
+          "_rtOffsetHeight": 0.0,
+          "_gradationHeight": 2.0
+        },
+        {
+          "_StainType": "MUD_WATER",
+          "_offsetHeight": 0.5,
+          "_UseRT": true,
+          "_rtOffsetHeight": 0.0,
+          "_gradationHeight": 2.0
+        },
+        {
+          "_StainType": "SAND",
+          "_offsetHeight": 0.6,
+          "_UseRT": false,
+          "_rtOffsetHeight": 0.15,
+          "_gradationHeight": 2.0
+        },
+        {
+          "_StainType": "SNOW",
+          "_offsetHeight": 0.5,
+          "_UseRT": false,
+          "_rtOffsetHeight": 0.15,
+          "_gradationHeight": 2.0
+        }
+      ],
+      "_EmZakoData": [
+        {
+          "_StainType": "WET",
+          "_offsetHeight": 0.5,
+          "_UseRT": true,
+          "_rtOffsetHeight": 0.0,
+          "_gradationHeight": 1.0
+        },
+        {
+          "_StainType": "OIL_MUD",
+          "_offsetHeight": 0.3,
+          "_UseRT": false,
+          "_rtOffsetHeight": 0.0,
+          "_gradationHeight": 1.0
+        },
+        {
+          "_StainType": "MUD_WATER",
+          "_offsetHeight": 0.5,
+          "_UseRT": true,
+          "_rtOffsetHeight": 0.0,
+          "_gradationHeight": 1.0
+        },
+        {
+          "_StainType": "SAND",
+          "_offsetHeight": 0.6,
+          "_UseRT": false,
+          "_rtOffsetHeight": 0.15,
+          "_gradationHeight": 1.0
+        },
+        {
+          "_StainType": "SNOW",
+          "_offsetHeight": 0.5,
+          "_UseRT": false,
+          "_rtOffsetHeight": 0.15,
+          "_gradationHeight": 1.0
+        }
+      ],
+      "_AnimalData": [
+        {
+          "_StainType": "WET",
+          "_offsetHeight": 0.1,
+          "_UseRT": true,
+          "_rtOffsetHeight": 0.0,
+          "_gradationHeight": 0.15
+        },
+        {
+          "_StainType": "OIL_MUD",
+          "_offsetHeight": 0.0,
+          "_UseRT": false,
+          "_rtOffsetHeight": 0.0,
+          "_gradationHeight": 0.15
+        },
+        {
+          "_StainType": "MUD_WATER",
+          "_offsetHeight": 0.1,
+          "_UseRT": true,
+          "_rtOffsetHeight": 0.0,
+          "_gradationHeight": 0.15
+        },
+        {
+          "_StainType": "SAND",
+          "_offsetHeight": 0.1,
+          "_UseRT": false,
+          "_rtOffsetHeight": 0.15,
+          "_gradationHeight": 0.15
+        },
+        {
+          "_StainType": "SNOW",
+          "_offsetHeight": 0.1,
+          "_UseRT": false,
+          "_rtOffsetHeight": 0.15,
+          "_gradationHeight": 0.15
+        }
+      ],
+      "_PtData": [
+        {
+          "_StainType": "WET",
+          "_offsetHeight": 0.0,
+          "_UseRT": true,
+          "_rtOffsetHeight": 0.0,
+          "_gradationHeight": 0.6
+        },
+        {
+          "_StainType": "OIL_MUD",
+          "_offsetHeight": 0.1,
+          "_UseRT": false,
+          "_rtOffsetHeight": 0.0,
+          "_gradationHeight": 0.6
+        },
+        {
+          "_StainType": "MUD_WATER",
+          "_offsetHeight": 0.0,
+          "_UseRT": true,
+          "_rtOffsetHeight": 0.0,
+          "_gradationHeight": 0.6
+        },
+        {
+          "_StainType": "SAND",
+          "_offsetHeight": 0.1,
+          "_UseRT": false,
+          "_rtOffsetHeight": 0.15,
+          "_gradationHeight": 0.3
+        },
+        {
+          "_StainType": "SNOW",
+          "_offsetHeight": 0.1,
+          "_UseRT": false,
+          "_rtOffsetHeight": 0.15,
+          "_gradationHeight": 0.3
+        },
+        {
+          "_StainType": "TAR",
+          "_offsetHeight": 0.1,
+          "_UseRT": false,
+          "_rtOffsetHeight": 0.0,
+          "_gradationHeight": 0.3
+        }
+      ],
+      "_OtomoData": [
+        {
+          "_StainType": "WET",
+          "_offsetHeight": 0.1,
+          "_UseRT": true,
+          "_rtOffsetHeight": 0.0,
+          "_gradationHeight": 0.15
+        },
+        {
+          "_StainType": "OIL_MUD",
+          "_offsetHeight": 0.1,
+          "_UseRT": false,
+          "_rtOffsetHeight": 0.0,
+          "_gradationHeight": 0.15
+        },
+        {
+          "_StainType": "MUD_WATER",
+          "_offsetHeight": 0.1,
+          "_UseRT": true,
+          "_rtOffsetHeight": 0.0,
+          "_gradationHeight": 0.15
+        },
+        {
+          "_StainType": "SAND",
+          "_offsetHeight": 0.1,
+          "_UseRT": false,
+          "_rtOffsetHeight": 0.15,
+          "_gradationHeight": 0.2
+        },
+        {
+          "_StainType": "SNOW",
+          "_offsetHeight": 0.1,
+          "_UseRT": false,
+          "_rtOffsetHeight": 0.15,
+          "_gradationHeight": 0.2
+        },
+        {
+          "_StainType": "TAR",
+          "_offsetHeight": 0.1,
+          "_UseRT": false,
+          "_rtOffsetHeight": 0.0,
+          "_gradationHeight": 0.15
+        }
+      ],
+      "_StainEndSeparator": false
+    }
+  ]
+}

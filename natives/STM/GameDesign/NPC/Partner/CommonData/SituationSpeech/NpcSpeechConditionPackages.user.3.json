@@ -1,0 +1,2821 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 2804663564,
+      "name": "GameDesign/Enemy/Em0166/00/Action/Em0166_00_ActionID.user"
+    },
+    {
+      "hash": 1959574914,
+      "name": "GameDesign/NPC/Partner/CommonData/EnumMaker/NpcPartnerSpeechSituation.user"
+    },
+    {
+      "hash": 1959574914,
+      "name": "GameDesign/NPC/Partner/CommonData/EnumMaker/NpcPartnerSpeechGroup.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_DataList": [
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "_ReturnTimeRange": {
+                  "start": 8,
+                  "end": 27
+                }
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "_ApplyRate": 18.0
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "_DieCountRange": {
+                  "start": 2,
+                  "end": 0
+                }
+              },
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 3000.0,
+            "end": 0.0
+          },
+          "_SubCategoryFixed": "NPC_QUEST_END",
+          "_EnumFixedID": 36
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "_ReturnTimeRange": {
+                  "start": 15,
+                  "end": 20
+                }
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "_ApplyRate": 18.0
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "_UsePercentage": true,
+                "_QuestElapsedPercentage": {
+                  "start": 70,
+                  "end": 30
+                },
+                "_QuestElapsedSecond": 300.0
+              },
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 3000.0,
+            "end": 0.0
+          },
+          "_SubCategoryFixed": "NPC_QUEST_END",
+          "_EnumFixedID": 35
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "_ReturnTimeRange": {
+                  "start": 15,
+                  "end": 20
+                }
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "_ApplyRate": 15.0
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "_UsePercentage": true,
+                "_QuestElapsedPercentage": {
+                  "start": 16,
+                  "end": 84
+                },
+                "_QuestElapsedSecond": 300.0
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "_DieCountRange": {
+                  "start": 0,
+                  "end": 1
+                }
+              },
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 3000.0,
+            "end": 0.0
+          },
+          "_SubCategoryFixed": "NPC_QUEST_END",
+          "_EnumFixedID": 34
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "_ReturnTimeRange": {
+                  "start": 8,
+                  "end": 27
+                }
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "_ApplyRate": 15.0
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "_UsePercentage": true,
+                "_QuestElapsedPercentage": {
+                  "start": 0,
+                  "end": 16
+                },
+                "_QuestElapsedSecond": 300.0
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "_DieCountRange": {
+                  "start": 0,
+                  "end": 0
+                }
+              },
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 3000.0,
+            "end": 0.0
+          },
+          "_SubCategoryFixed": "NPC_QUEST_END",
+          "_EnumFixedID": 33
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "_ReturnTimeRange": {
+                  "start": 50,
+                  "end": 25
+                }
+              },
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 3000.0,
+            "end": 0.0
+          },
+          "_SubCategoryFixed": "NPC_QUEST_END_TALK",
+          "_EnumFixedID": 63
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {},
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "_Range": {
+                  "start": 0.0,
+                  "end": 80.0
+                }
+              },
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 30.0,
+            "end": 30.0
+          },
+          "_SubCategoryFixed": "NPC_STATUS",
+          "_EnumFixedID": 14
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "_ContinueTime": 0.01,
+                "_HealthThreshold": 45
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "_Range": {
+                  "start": 0.0,
+                  "end": 50.0
+                }
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {},
+              "_Inverse": true
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 90.0,
+            "end": 90.0
+          },
+          "_SubCategoryFixed": "NPC_STATUS",
+          "_EnumFixedID": 13
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "_Timing": "START",
+                "_AIInterrupt": "RIDE",
+                "_IsOnceSameTarget": false
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {},
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "_Range": {
+                  "start": 0.0,
+                  "end": 50.0
+                }
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "_IDList": [
+                  "MISSION_005360",
+                  "MISSION_005390"
+                ]
+              },
+              "_Inverse": true
+            },
+            {
+              "_Param": {},
+              "_Inverse": true
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 60.0,
+            "end": 0.0
+          },
+          "_SubCategoryFixed": "NPC_EM_OTHER",
+          "_EnumFixedID": 18
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {},
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": true,
+          "_CoolTime": {
+            "start": 0.0,
+            "end": 0.0
+          },
+          "_SubCategoryFixed": "NPC_EXIT",
+          "_EnumFixedID": 37
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {},
+              "_Inverse": false
+            },
+            {
+              "_Param": {},
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "_Range": {
+                  "start": 0.0,
+                  "end": 60.0
+                }
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "_Range": {
+                  "start": 0.0,
+                  "end": 70.0
+                }
+              },
+              "_Inverse": true
+            },
+            {
+              "_Param": {
+                "_Range": {
+                  "start": 0.0,
+                  "end": 70.0
+                }
+              },
+              "_Inverse": true
+            },
+            {
+              "_Param": {
+                "Timing": "PLAYING_UNIQUE_MISSION_01"
+              },
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 3000.0,
+            "end": 0.0
+          },
+          "_SubCategoryFixed": "NPC_QUEST_JOIN",
+          "_EnumFixedID": 0
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {},
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "_Range": {
+                  "start": 0.0,
+                  "end": 60.0
+                }
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "_Range": {
+                  "start": 0.0,
+                  "end": 30.0
+                }
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "_Range": {
+                  "start": 0.0,
+                  "end": 60.0
+                }
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {},
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "Timing": "PLAYING_UNIQUE_MISSION_01"
+              },
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 3000.0,
+            "end": 0.0
+          },
+          "_SubCategoryFixed": "NPC_QUEST_JOIN",
+          "_EnumFixedID": 1
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "_Range": {
+                  "start": 0.0,
+                  "end": 65.0
+                }
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "_AIStateListFixed": [
+                  "EXPLORE"
+                ]
+              },
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": false,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 0.0,
+            "end": 0.0
+          },
+          "_SubCategoryFixed": "NPC_JOIN_TO_PL",
+          "_EnumFixedID": 16
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "_Range": {
+                  "start": 0.0,
+                  "end": 65.0
+                }
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "_AIStateListFixed": [
+                  "COMBAT",
+                  "CAUTION"
+                ]
+              },
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 0.0,
+            "end": 0.0
+          },
+          "_SubCategoryFixed": "NPC_JOIN_TO_PL",
+          "_EnumFixedID": 17
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {},
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "hitRemainFrame": {
+                  "start": 100.0,
+                  "end": 9899.0
+                }
+              },
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 30.0,
+            "end": 30.0
+          },
+          "_SubCategoryFixed": "NPC_ANNOUNCE_PL_DANGER",
+          "_EnumFixedID": 7
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "_BadCondition": "STUN"
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "IsAny": true,
+                "_BadCondition": "POISON"
+              },
+              "_Inverse": true
+            },
+            {
+              "_Param": {
+                "_ContinueTime": 0.25,
+                "_HealthThreshold": 90
+              },
+              "_Inverse": true
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 30.0,
+            "end": 30.0
+          },
+          "_SubCategoryFixed": "NPC_ANNOUNCE_PL_DANGER",
+          "_EnumFixedID": 4
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "checkSkillArray": [
+                  "HunterSkill_100"
+                ]
+              },
+              "_Inverse": true
+            },
+            {
+              "_Param": {
+                "_AIStateListFixed": [
+                  "COMBAT"
+                ]
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "_ContinueTime": 4.5,
+                "_HealthThreshold": 55
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "IsAny": true,
+                "_BadCondition": "POISON"
+              },
+              "_Inverse": true
+            },
+            {
+              "_Param": {
+                "_ContinueTime": 4.5,
+                "_HealthThreshold": 90
+              },
+              "_Inverse": true
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 30.0,
+            "end": 30.0
+          },
+          "_SubCategoryFixed": "NPC_ANNOUNCE_PL_DANGER",
+          "_EnumFixedID": 5
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "_AIStateListFixed": [
+                  "COMBAT",
+                  "CAUTION"
+                ],
+                "_Range": {
+                  "start": 0.0,
+                  "end": 75.0
+                },
+                "_ContinueTime": 20.0
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "_ContinueTime": 0.5,
+                "_HealthThreshold": 80
+              },
+              "_Inverse": true
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 300.0,
+            "end": 0.0
+          },
+          "_SubCategoryFixed": "NPC_PL_CHHER",
+          "_EnumFixedID": 6
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {},
+              "_Inverse": false
+            },
+            {
+              "_Param": {},
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "_Range": {
+                  "start": 0.0,
+                  "end": 50.0
+                }
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "_Range": {
+                  "start": 20.0,
+                  "end": 60.0
+                }
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {},
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "Timing": "PLAYING_UNIQUE_MISSION_01"
+              },
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 3000.0,
+            "end": 0.0
+          },
+          "_SubCategoryFixed": "NPC_TARGET_ENCOUNT",
+          "_EnumFixedID": 2
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {},
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "_Timing": "START",
+                "_AIState": "COMBAT",
+                "_IsOnceSameTarget": true
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "_Range": {
+                  "start": 0.0,
+                  "end": 60.0
+                }
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "_ApplyRate": 2.0
+              },
+              "_Inverse": true
+            },
+            {
+              "_Param": {
+                "Timing": "PLAYING_UNIQUE_MISSION_01"
+              },
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 3000.0,
+            "end": 0.0
+          },
+          "_SubCategoryFixed": "NPC_COMBAT_START",
+          "_EnumFixedID": 3
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {},
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "_Range": {
+                  "start": 0.0,
+                  "end": 50.0
+                }
+              },
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 30.0,
+            "end": 0.0
+          },
+          "_SubCategoryFixed": "NPC_EM_STATUS",
+          "_EnumFixedID": 25
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "_QuestType": "CAPTURE"
+              },
+              "_Inverse": true
+            },
+            {
+              "_Param": {},
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "_ApplyRate": 10.0
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "_Range": {
+                  "start": 0.0,
+                  "end": 40.0
+                }
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "_Range": {
+                  "start": 0.0,
+                  "end": 70.0
+                }
+              },
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 3000.0,
+            "end": 0.0
+          },
+          "_SubCategoryFixed": "NPC_EM_DYING",
+          "_EnumFixedID": 24
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "_AIStateListFixed": [
+                  "EXPLORE"
+                ]
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "_Range": {
+                  "start": 0.0,
+                  "end": 50.0
+                }
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {},
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "_Range": {
+                  "start": 40.0,
+                  "end": 60.0
+                }
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {},
+              "_Inverse": true
+            },
+            {
+              "_Param": {},
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "_Range": {
+                  "start": 0.0,
+                  "end": 12.0
+                }
+              },
+              "_Inverse": true
+            },
+            {
+              "_Param": {
+                "_ApplyRate": 2.0
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "Timing": "PLAYING_UNIQUE_MISSION_01"
+              },
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 60.0,
+            "end": 120.0
+          },
+          "_SubCategoryFixed": "NPC_EM_AREA_MOVE",
+          "_EnumFixedID": 19
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "beforeHealedRate": 80,
+                "SuccessTime": 2.5,
+                "CheckRedHeal": false
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "_ItemListFixed": [
+                  "ITEM_0010",
+                  "ITEM_0204",
+                  "ITEM_0226",
+                  "ITEM_0230"
+                ],
+                "_WideningItemListFixed": [
+                  "ITEM_0000",
+                  "ITEM_0146",
+                  "ITEM_0001",
+                  "ITEM_0224"
+                ],
+                "_UsedTime": 2.5
+              },
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 10.0,
+            "end": 0.0
+          },
+          "_SubCategoryFixed": "NPC_THANKS_TO_PL",
+          "_EnumFixedID": 8
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "beforeHealedRate": 0,
+                "SuccessTime": 2.5,
+                "CheckRedHeal": false
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "_ItemListFixed": [
+                  "ITEM_0202",
+                  "ITEM_0228",
+                  "ITEM_0203",
+                  "ITEM_0229"
+                ],
+                "_WideningItemListFixed": [],
+                "_UsedTime": 2.5
+              },
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 10.0,
+            "end": 0.0
+          },
+          "_SubCategoryFixed": "NPC_THANKS_TO_PL",
+          "_EnumFixedID": 9
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {},
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "_ItemListFixed": [
+                  "ITEM_0201",
+                  "ITEM_0227"
+                ],
+                "_WideningItemListFixed": [
+                  "ITEM_0002",
+                  "ITEM_0005",
+                  "ITEM_0200"
+                ],
+                "_UsedTime": 2.5
+              },
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 10.0,
+            "end": 0.0
+          },
+          "_SubCategoryFixed": "NPC_THANKS_TO_PL",
+          "_EnumFixedID": 10
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "_ItemListFixed": [
+                  "ITEM_0017",
+                  "ITEM_0018"
+                ]
+              },
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 10.0,
+            "end": 0.0
+          },
+          "_SubCategoryFixed": "NPC_USE_ITEM",
+          "_EnumFixedID": 27
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "_ItemListFixed": [
+                  "ITEM_0010",
+                  "ITEM_0204"
+                ]
+              },
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 45.0,
+            "end": 45.0
+          },
+          "_SubCategoryFixed": "NPC_USE_ITEM",
+          "_EnumFixedID": 28
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "_ItemListFixed": [
+                  "ITEM_0202",
+                  "ITEM_0203"
+                ]
+              },
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 45.0,
+            "end": 45.0
+          },
+          "_SubCategoryFixed": "NPC_USE_ITEM",
+          "_EnumFixedID": 29
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "_ItemListFixed": [
+                  "ITEM_0013",
+                  "ITEM_0223"
+                ]
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {},
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 10.0,
+            "end": 0.0
+          },
+          "_SubCategoryFixed": "NPC_USE_ITEM",
+          "_EnumFixedID": 30
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "_ItemListFixed": [
+                  "ITEM_0212",
+                  "ITEM_0234",
+                  "ITEM_0237"
+                ]
+              },
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 30.0,
+            "end": 0.0
+          },
+          "_SubCategoryFixed": "NPC_USE_ITEM",
+          "_EnumFixedID": 65
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "_AmmoType": "FLASH"
+              },
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 60.0,
+            "end": 60.0
+          },
+          "_SubCategoryFixed": "NPC_SLINGER",
+          "_EnumFixedID": 31
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "_AmmoType": "SONIC"
+              },
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 60.0,
+            "end": 60.0
+          },
+          "_SubCategoryFixed": "NPC_SLINGER",
+          "_EnumFixedID": 32
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "_AmmoType": "DUNG"
+              },
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 60.0,
+            "end": 60.0
+          },
+          "_SubCategoryFixed": "NPC_SLINGER",
+          "_EnumFixedID": 44
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "_AmmoType": "EX_CHARGE"
+              },
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 60.0,
+            "end": 60.0
+          },
+          "_SubCategoryFixed": "NPC_SLINGER",
+          "_EnumFixedID": 69
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "_ActionIDList": [
+                  "QUICKSAND",
+                  "TRAP_IVY",
+                  "WATER_FLOW",
+                  "GIMMICK_DOWN"
+                ]
+              },
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 180.0,
+            "end": 60.0
+          },
+          "_SubCategoryFixed": "NPC_EM_DOWM",
+          "_EnumFixedID": 23
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "_IsDown": true,
+                "_IsPinch": false,
+                "_IsTired": false,
+                "_IsStun": false,
+                "_IsDownEx": false
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "_EnemyIDList": [
+                  "EM0012_00_0"
+                ]
+              },
+              "_Inverse": true
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 120.0,
+            "end": 60.0
+          },
+          "_SubCategoryFixed": "NPC_EM_DOWM",
+          "_EnumFixedID": 20
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "_IsDown": false,
+                "_IsPinch": false,
+                "_IsTired": false,
+                "_IsStun": true,
+                "_IsDownEx": false
+              },
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 120.0,
+            "end": 60.0
+          },
+          "_SubCategoryFixed": "NPC_EM_DOWM",
+          "_EnumFixedID": 21
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "_IsDown": false,
+                "_IsPinch": true,
+                "_IsTired": false,
+                "_IsStun": false,
+                "_IsDownEx": false
+              },
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 120.0,
+            "end": 60.0
+          },
+          "_SubCategoryFixed": "NPC_EM_DOWM",
+          "_EnumFixedID": 22
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "_Condition": "TIRED",
+                "_CompareType": "LESS_OR_EQUAL",
+                "_Rate": 0.1,
+                "_IgnoreActive": true
+              },
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 360.0,
+            "end": 180.0
+          },
+          "_SubCategoryFixed": "NPC_EM_DOWM",
+          "_EnumFixedID": 64
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {},
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 180.0,
+            "end": 60.0
+          },
+          "_SubCategoryFixed": "NPC_EM_DOWM",
+          "_EnumFixedID": 66
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "_ContinueTime": 100.0
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "Timing": "QUEST_SUCCESS_FREE_PLAY_TIME"
+              },
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": false,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 60.0,
+            "end": 60.0
+          },
+          "_SubCategoryFixed": "NPC_IDLE",
+          "_EnumFixedID": 11
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "_NoInputTime": 7.0,
+                "SuccessTime": 2.0
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "Timing": "QUEST_SUCCESS_FREE_PLAY_TIME"
+              },
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": false,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 60.0,
+            "end": 60.0
+          },
+          "_SubCategoryFixed": "NPC_IDLE",
+          "_EnumFixedID": 12
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "DelayTime": 0.7
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {},
+              "_Inverse": true
+            }
+          ],
+          "_IsEnable": false,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 30.0,
+            "end": 90.0
+          },
+          "_SubCategoryFixed": "NPC_IDLE",
+          "_EnumFixedID": 15
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {},
+              "_Inverse": true
+            },
+            {
+              "_Param": {
+                "_DelayTime": 3.0
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "_Range": {
+                  "start": 0.0,
+                  "end": 20.0
+                }
+              },
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 30.0,
+            "end": 0.0
+          },
+          "_SubCategoryFixed": "NPC_IDLE",
+          "_EnumFixedID": 49
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "_Range": {
+                  "start": 0.0,
+                  "end": 30.0
+                }
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "_DegAxisY": 200.0,
+                "_DegAxisX": 75.0
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "_DegAxisY": 200.0,
+                "_DegAxisX": 75.0
+              },
+              "_Inverse": true
+            },
+            {
+              "_Param": {
+                "Timing": "PLAYING_UNIQUE_MISSION_01"
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {},
+              "_Inverse": true
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 3000.0,
+            "end": 0.0
+          },
+          "_SubCategoryFixed": "NPC_MOVE_START",
+          "_EnumFixedID": 38
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "_Range": {
+                  "start": 25.0,
+                  "end": 15.0
+                }
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "_DegAxisY": 200.0,
+                "_DegAxisX": 75.0
+              },
+              "_Inverse": true
+            },
+            {
+              "_Param": {
+                "_DegAxisY": 200.0,
+                "_DegAxisX": 75.0
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "Timing": "PLAYING_UNIQUE_MISSION_01"
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {},
+              "_Inverse": true
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 3000.0,
+            "end": 0.0
+          },
+          "_SubCategoryFixed": "NPC_MOVE_START",
+          "_EnumFixedID": 39
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "_GestureType": [
+                  "APPLAUSE",
+                  "BYE",
+                  "PHOTO_B",
+                  "PHOTO_C",
+                  "PHOTO_D",
+                  "SITDOWN",
+                  "JOY_1",
+                  "JOY_2",
+                  "WAR_CRY",
+                  "FIRE_WORKS",
+                  "RELIEVE",
+                  "PHOTO_A"
+                ]
+              },
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 30.0,
+            "end": 0.0
+          },
+          "_SubCategoryFixed": "NPC_IDLE",
+          "_EnumFixedID": 40
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "_GestureType": [
+                  "APPLAUSE"
+                ]
+              },
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": false,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 30.0,
+            "end": 0.0
+          },
+          "_SubCategoryFixed": "NPC_IDLE",
+          "_EnumFixedID": 41
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "_GestureType": [
+                  "APPLAUSE"
+                ]
+              },
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": false,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 30.0,
+            "end": 0.0
+          },
+          "_SubCategoryFixed": "NPC_IDLE",
+          "_EnumFixedID": 42
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "_StageType": "ST402",
+                "_IgnoreLifeAreaCheck": false
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "_ActionType": "ST402_SHUTTER"
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {},
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "_Distance": 10.0
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "_Distance": 10.0
+              },
+              "_Inverse": true
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 30.0,
+            "end": 0.0
+          },
+          "_SubCategoryFixed": "NPC_EM_OTHER",
+          "_EnumFixedID": 45
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "_StageType": "ST402",
+                "_IgnoreLifeAreaCheck": false
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "ConditionEnemyList": [
+                  {
+                    "ActionIDSelecter": {
+                      "_Value": "28f366db-c120-4616-b668-8eef3f66d448",
+                      "_EmID": "EM0166_00_0",
+                      "_Holder": {
+                        "_ActionID": {
+                          "index": 302,
+                          "type": "ace.user_data.ActionID",
+                          "path": "GameDesign/Enemy/Em0166/00/Action/Em0166_00_ActionID.user"
+                        },
+                        "_ExportGuid": "3f3ff80a-817e-0225-1d39-59c86aa66d1d"
+                      }
+                    },
+                    "EnableTime": 1.0
+                  },
+                  {
+                    "ActionIDSelecter": {
+                      "_Value": "26225989-1ce2-4549-a090-997e778d80ed",
+                      "_EmID": "EM0166_00_0",
+                      "_Holder": {
+                        "_ActionID": {
+                          "index": 302,
+                          "type": "ace.user_data.ActionID",
+                          "path": "GameDesign/Enemy/Em0166/00/Action/Em0166_00_ActionID.user"
+                        },
+                        "_ExportGuid": "3f3ff80a-817e-0225-1d39-59c86aa66d1d"
+                      }
+                    },
+                    "EnableTime": -1.0
+                  }
+                ]
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "_Distance": 10.0
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "_Distance": 10.0
+              },
+              "_Inverse": true
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 90.0,
+            "end": 0.0
+          },
+          "_SubCategoryFixed": "NPC_EM_OTHER",
+          "_EnumFixedID": 26
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {},
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "SuccessTime": 3.0
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "_Range": {
+                  "start": 0.0,
+                  "end": 30.0
+                }
+              },
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 30.0,
+            "end": 0.0
+          },
+          "_SubCategoryFixed": "NPC_STATUS",
+          "_EnumFixedID": 51
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {},
+              "_Inverse": true
+            },
+            {
+              "_Param": {
+                "SuccessTime": 3.0
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "_Range": {
+                  "start": 0.0,
+                  "end": 30.0
+                }
+              },
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 30.0,
+            "end": 0.0
+          },
+          "_SubCategoryFixed": "NPC_STATUS",
+          "_EnumFixedID": 54
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "_AIStateListFixed": [
+                  "EXPLORE"
+                ]
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "_Range": {
+                  "start": 0.0,
+                  "end": 30.0
+                }
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {},
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "_TimeRange": {
+                  "start": 5.0,
+                  "end": 15.0
+                }
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {},
+              "_Inverse": false
+            },
+            {
+              "_Param": {},
+              "_Inverse": true
+            },
+            {
+              "_Param": {
+                "Timing": "PLAYING_UNIQUE_MISSION_01"
+              },
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 120.0,
+            "end": 0.0
+          },
+          "_SubCategoryFixed": "NPC_EM_OTHER",
+          "_EnumFixedID": 61
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {},
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "_Range": {
+                  "start": 0.0,
+                  "end": 30.0
+                }
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {},
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "_EnemyIDList": [
+                  "EM0078_00_0"
+                ]
+              },
+              "_Inverse": true
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 240.0,
+            "end": 120.0
+          },
+          "_SubCategoryFixed": "NPC_TRAP_LEAD",
+          "_EnumFixedID": 68
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {},
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": true,
+          "_CoolTime": {
+            "start": 60.0,
+            "end": 0.0
+          },
+          "_SubCategoryFixed": "NONE",
+          "_EnumFixedID": 48
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {},
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 60.0,
+            "end": 0.0
+          },
+          "_SubCategoryFixed": "NONE",
+          "_EnumFixedID": 46
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {},
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 60.0,
+            "end": 0.0
+          },
+          "_SubCategoryFixed": "NONE",
+          "_EnumFixedID": 70
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "SuccessTime": 2.0
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "_Range": {
+                  "start": 0.0,
+                  "end": 20.0
+                }
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "_Range": {
+                  "start": 0.0,
+                  "end": 20.0
+                }
+              },
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 10.0,
+            "end": 0.0
+          },
+          "_SubCategoryFixed": "NPC_PL_STATUS",
+          "_EnumFixedID": 50
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "_EnemyIDList": [
+                  "EM0166_00_0",
+                  "EM0070_00_0"
+                ]
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "STRUCT_IsTarget__HasValue": true,
+                "STRUCT_IsTarget__Value": true,
+                "SuccessTime": 10.0
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "STRUCT_IsTarget__HasValue": true,
+                "STRUCT_IsTarget__Value": false,
+                "SuccessTime": 10.0
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "_Range": {
+                  "start": 0.0,
+                  "end": 30.0
+                }
+              },
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 30.0,
+            "end": 0.0
+          },
+          "_SubCategoryFixed": "NPC_THANKS_TO_PL",
+          "_EnumFixedID": 53
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "_EnemyIDList": [
+                  "EM0166_00_0",
+                  "EM0070_00_0"
+                ]
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "STRUCT_IsTarget__HasValue": true,
+                "STRUCT_IsTarget__Value": true,
+                "SuccessTime": 5.0
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "_Range": {
+                  "start": 0.0,
+                  "end": 30.0
+                }
+              },
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 30.0,
+            "end": 0.0
+          },
+          "_SubCategoryFixed": "NPC_EM_OTHER",
+          "_EnumFixedID": 52
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {},
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "_Range": {
+                  "start": 0.0,
+                  "end": 50.0
+                }
+              },
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 30.0,
+            "end": 0.0
+          },
+          "_SubCategoryFixed": "NPC_EM_OTHER",
+          "_EnumFixedID": 67
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "_Category": "ATK_UP"
+              },
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 30.0,
+            "end": 0.0
+          },
+          "_SubCategoryFixed": "NPC_WP05_MUSIC",
+          "_EnumFixedID": 55
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "_Category": "DEF_UP"
+              },
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 30.0,
+            "end": 0.0
+          },
+          "_SubCategoryFixed": "NPC_WP05_MUSIC",
+          "_EnumFixedID": 56
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "_Category": "STAMINA_UP"
+              },
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 30.0,
+            "end": 0.0
+          },
+          "_SubCategoryFixed": "NPC_WP05_MUSIC",
+          "_EnumFixedID": 57
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "_Category": "WIND_DISABLE"
+              },
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 30.0,
+            "end": 0.0
+          },
+          "_SubCategoryFixed": "NPC_WP05_MUSIC",
+          "_EnumFixedID": 58
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "_Category": "HEAL"
+              },
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 30.0,
+            "end": 0.0
+          },
+          "_SubCategoryFixed": "NPC_WP05_MUSIC",
+          "_EnumFixedID": 59
+        },
+        {
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "_Category": "HIBIKI"
+              },
+              "_Inverse": false
+            }
+          ],
+          "_IsEnable": true,
+          "_IsNoRegularlyEvaluate": false,
+          "_CoolTime": {
+            "start": 30.0,
+            "end": 0.0
+          },
+          "_SubCategoryFixed": "NPC_WP05_MUSIC",
+          "_EnumFixedID": 60
+        }
+      ],
+      "_SpeechSituationEnum": {
+        "index": 377,
+        "type": "ace.user_data.EnumMaker",
+        "path": "GameDesign/NPC/Partner/CommonData/EnumMaker/NpcPartnerSpeechSituation.user"
+      },
+      "_GroupList": [
+        {
+          "_DataHolders": [
+            {
+              "_SpeechFixedID": 14
+            },
+            {
+              "_SpeechFixedID": 13
+            },
+            {
+              "_SpeechFixedID": 18
+            },
+            {
+              "_SpeechFixedID": 45
+            },
+            {
+              "_SpeechFixedID": 26
+            },
+            {
+              "_SpeechFixedID": 37
+            },
+            {
+              "_SpeechFixedID": 51
+            },
+            {
+              "_SpeechFixedID": 54
+            },
+            {
+              "_SpeechFixedID": 61
+            },
+            {
+              "_SpeechFixedID": 62
+            },
+            {
+              "_SpeechFixedID": 68
+            }
+          ],
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "Timing": "QUEST_SUCCESS_FREE_PLAY_TIME"
+              },
+              "_Inverse": false
+            }
+          ],
+          "_EnumFixedID": 0
+        },
+        {
+          "_DataHolders": [
+            {
+              "_SpeechFixedID": 0
+            },
+            {
+              "_SpeechFixedID": 1
+            },
+            {
+              "_SpeechFixedID": 16
+            },
+            {
+              "_SpeechFixedID": 17
+            },
+            {
+              "_SpeechFixedID": 7
+            },
+            {
+              "_SpeechFixedID": 4
+            },
+            {
+              "_SpeechFixedID": 5
+            },
+            {
+              "_SpeechFixedID": 85
+            },
+            {
+              "_SpeechFixedID": 84
+            },
+            {
+              "_SpeechFixedID": 83
+            },
+            {
+              "_SpeechFixedID": 87
+            },
+            {
+              "_SpeechFixedID": 86
+            },
+            {
+              "_SpeechFixedID": 6
+            }
+          ],
+          "_ConditionParams": [
+            {
+              "_Param": {},
+              "_Inverse": true
+            },
+            {
+              "_Param": {
+                "_Range": {
+                  "start": 0.0,
+                  "end": 70.0
+                }
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "Timing": "QUEST_SUCCESS_FREE_PLAY_TIME"
+              },
+              "_Inverse": false
+            }
+          ],
+          "_EnumFixedID": 13
+        },
+        {
+          "_DataHolders": [],
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "_DegAxisY": 200.0,
+                "_DegAxisX": 75.0
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {},
+              "_Inverse": true
+            },
+            {
+              "_Param": {
+                "_Range": {
+                  "start": 0.0,
+                  "end": 70.0
+                }
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "Timing": "QUEST_SUCCESS_FREE_PLAY_TIME"
+              },
+              "_Inverse": false
+            }
+          ],
+          "_EnumFixedID": 11
+        },
+        {
+          "_DataHolders": [
+            {
+              "_SpeechFixedID": 2
+            },
+            {
+              "_SpeechFixedID": 3
+            },
+            {
+              "_SpeechFixedID": 25
+            },
+            {
+              "_SpeechFixedID": 24
+            },
+            {
+              "_SpeechFixedID": 19
+            },
+            {
+              "_SpeechFixedID": 48
+            },
+            {
+              "_SpeechFixedID": 46
+            },
+            {
+              "_SpeechFixedID": 70
+            },
+            {
+              "_SpeechFixedID": 50
+            },
+            {
+              "_SpeechFixedID": 88
+            },
+            {
+              "_SpeechFixedID": 80
+            },
+            {
+              "_SpeechFixedID": 79
+            },
+            {
+              "_SpeechFixedID": 53
+            },
+            {
+              "_SpeechFixedID": 82
+            },
+            {
+              "_SpeechFixedID": 81
+            },
+            {
+              "_SpeechFixedID": 52
+            },
+            {
+              "_SpeechFixedID": 67
+            },
+            {
+              "_SpeechFixedID": 90
+            },
+            {
+              "_SpeechFixedID": 89
+            }
+          ],
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "_DegAxisY": 200.0,
+                "_DegAxisX": 75.0
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {},
+              "_Inverse": false
+            },
+            {
+              "_Param": {},
+              "_Inverse": true
+            },
+            {
+              "_Param": {
+                "Timing": "QUEST_SUCCESS_FREE_PLAY_TIME"
+              },
+              "_Inverse": false
+            }
+          ],
+          "_EnumFixedID": 10
+        },
+        {
+          "_DataHolders": [
+            {
+              "_SpeechFixedID": 20
+            },
+            {
+              "_SpeechFixedID": 21
+            },
+            {
+              "_SpeechFixedID": 23
+            },
+            {
+              "_SpeechFixedID": 22
+            },
+            {
+              "_SpeechFixedID": 64
+            },
+            {
+              "_SpeechFixedID": 66
+            },
+            {
+              "_SpeechFixedID": 78
+            },
+            {
+              "_SpeechFixedID": 93
+            },
+            {
+              "_SpeechFixedID": 92
+            },
+            {
+              "_SpeechFixedID": 91
+            }
+          ],
+          "_ConditionParams": [
+            {
+              "_Param": {},
+              "_Inverse": true
+            },
+            {
+              "_Param": {
+                "_Range": {
+                  "start": 0.0,
+                  "end": 70.0
+                }
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {},
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "_Range": {
+                  "start": 0.0,
+                  "end": 40.0
+                }
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "_ContinueTime": 0.5,
+                "_HealthThreshold": 80
+              },
+              "_Inverse": true
+            },
+            {
+              "_Param": {
+                "Timing": "QUEST_SUCCESS_FREE_PLAY_TIME"
+              },
+              "_Inverse": false
+            }
+          ],
+          "_EnumFixedID": 5
+        },
+        {
+          "_DataHolders": [
+            {
+              "_SpeechFixedID": 27
+            },
+            {
+              "_SpeechFixedID": 28
+            },
+            {
+              "_SpeechFixedID": 29
+            },
+            {
+              "_SpeechFixedID": 30
+            },
+            {
+              "_SpeechFixedID": 65
+            }
+          ],
+          "_ConditionParams": [
+            {
+              "_Param": {},
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "_Range": {
+                  "start": 0.0,
+                  "end": 50.0
+                }
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {},
+              "_Inverse": true
+            },
+            {
+              "_Param": {
+                "Timing": "QUEST_SUCCESS_FREE_PLAY_TIME"
+              },
+              "_Inverse": false
+            }
+          ],
+          "_EnumFixedID": 3
+        },
+        {
+          "_DataHolders": [
+            {
+              "_SpeechFixedID": 8
+            },
+            {
+              "_SpeechFixedID": 9
+            },
+            {
+              "_SpeechFixedID": 10
+            }
+          ],
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "_UsedTime": 2.5
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "_Range": {
+                  "start": 0.0,
+                  "end": 50.0
+                }
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {},
+              "_Inverse": true
+            },
+            {
+              "_Param": {
+                "Timing": "QUEST_SUCCESS_FREE_PLAY_TIME"
+              },
+              "_Inverse": false
+            }
+          ],
+          "_EnumFixedID": 9
+        },
+        {
+          "_DataHolders": [
+            {
+              "_SpeechFixedID": 31
+            },
+            {
+              "_SpeechFixedID": 32
+            },
+            {
+              "_SpeechFixedID": 44
+            },
+            {
+              "_SpeechFixedID": 69
+            }
+          ],
+          "_ConditionParams": [
+            {
+              "_Param": {},
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "_Range": {
+                  "start": 0.0,
+                  "end": 70.0
+                }
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {},
+              "_Inverse": true
+            },
+            {
+              "_Param": {
+                "Timing": "QUEST_SUCCESS_FREE_PLAY_TIME"
+              },
+              "_Inverse": false
+            }
+          ],
+          "_EnumFixedID": 4
+        },
+        {
+          "_DataHolders": [
+            {
+              "_SpeechFixedID": 38
+            },
+            {
+              "_SpeechFixedID": 39
+            }
+          ],
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "_UsePercentage": true,
+                "_QuestElapsedPercentage": {
+                  "start": 0,
+                  "end": 10
+                },
+                "_QuestElapsedSecond": 300.0
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {},
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "_AIStateListFixed": [
+                  "COMBAT",
+                  "CAUTION"
+                ]
+              },
+              "_Inverse": true
+            },
+            {
+              "_Param": {},
+              "_Inverse": true
+            },
+            {
+              "_Param": {
+                "_IDList": [
+                  "MISSION_007035"
+                ]
+              },
+              "_Inverse": true
+            },
+            {
+              "_Param": {
+                "Timing": "QUEST_SUCCESS_FREE_PLAY_TIME"
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "_ApplyRate": 0.0
+              },
+              "_Inverse": true
+            },
+            {
+              "_Param": {},
+              "_Inverse": true
+            },
+            {
+              "_Param": {},
+              "_Inverse": true
+            }
+          ],
+          "_EnumFixedID": 8
+        },
+        {
+          "_DataHolders": [
+            {
+              "_SpeechFixedID": 36
+            },
+            {
+              "_SpeechFixedID": 35
+            },
+            {
+              "_SpeechFixedID": 34
+            },
+            {
+              "_SpeechFixedID": 33
+            },
+            {
+              "_SpeechFixedID": 63
+            }
+          ],
+          "_ConditionParams": [
+            {
+              "_Param": {},
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "_Range": {
+                  "start": 0.0,
+                  "end": 50.0
+                }
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {},
+              "_Inverse": true
+            },
+            {
+              "_Param": {
+                "Timing": "PLAYING_UNIQUE_MISSION_01"
+              },
+              "_Inverse": false
+            }
+          ],
+          "_EnumFixedID": 2
+        },
+        {
+          "_DataHolders": [
+            {
+              "_SpeechFixedID": 11
+            },
+            {
+              "_SpeechFixedID": 12
+            },
+            {
+              "_SpeechFixedID": 15
+            },
+            {
+              "_SpeechFixedID": 49
+            }
+          ],
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "_AIStateListFixed": [
+                  "EXPLORE",
+                  "COMBAT"
+                ]
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {},
+              "_Inverse": true
+            },
+            {
+              "_Param": {
+                "_Range": {
+                  "start": 0.0,
+                  "end": 30.0
+                }
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "_DegAxisY": 200.0,
+                "_DegAxisX": 75.0
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "_IDList": [
+                  "MISSION_005360",
+                  "MISSION_005390"
+                ]
+              },
+              "_Inverse": true
+            }
+          ],
+          "_EnumFixedID": 7
+        },
+        {
+          "_DataHolders": [
+            {
+              "_SpeechFixedID": 40
+            },
+            {
+              "_SpeechFixedID": 41
+            },
+            {
+              "_SpeechFixedID": 42
+            }
+          ],
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "_AIStateListFixed": [
+                  "REACTION"
+                ]
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {},
+              "_Inverse": true
+            },
+            {
+              "_Param": {
+                "_Range": {
+                  "start": 0.0,
+                  "end": 8.0
+                }
+              },
+              "_Inverse": false
+            }
+          ],
+          "_EnumFixedID": 6
+        },
+        {
+          "_DataHolders": [
+            {
+              "_SpeechFixedID": 55
+            },
+            {
+              "_SpeechFixedID": 56
+            },
+            {
+              "_SpeechFixedID": 57
+            },
+            {
+              "_SpeechFixedID": 58
+            },
+            {
+              "_SpeechFixedID": 59
+            },
+            {
+              "_SpeechFixedID": 60
+            }
+          ],
+          "_ConditionParams": [
+            {
+              "_Param": {
+                "_WeaponTypeArray": [
+                  "WHISTLE"
+                ]
+              },
+              "_Inverse": false
+            },
+            {
+              "_Param": {
+                "_Range": {
+                  "start": 0.0,
+                  "end": 18.0
+                }
+              },
+              "_Inverse": false
+            }
+          ],
+          "_EnumFixedID": 12
+        }
+      ],
+      "_GroupEnum": {
+        "index": 510,
+        "type": "ace.user_data.EnumMaker",
+        "path": "GameDesign/NPC/Partner/CommonData/EnumMaker/NpcPartnerSpeechGroup.user"
+      },
+      "_ConditionList": [
+        {
+          "_Param": {},
+          "_Inverse": true
+        },
+        {
+          "_Param": {},
+          "_Inverse": true
+        }
+      ],
+      "_JudgeTime": 0.0
+    }
+  ]
+}

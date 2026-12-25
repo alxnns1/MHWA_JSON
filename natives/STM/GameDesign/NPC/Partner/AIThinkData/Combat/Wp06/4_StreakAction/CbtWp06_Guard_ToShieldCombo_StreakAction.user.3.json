@@ -1,0 +1,94 @@
+{
+  "resource_names": [],
+  "children": [],
+  "rsz": [
+    {
+      "_TerminateType": "ACTION_EXECUTED",
+      "_ActionEffectParam": {
+        "_Param": {
+          "_ContinueType": "TIME",
+          "_KeepTimeSec": 1.0,
+          "_GuardReleaseDelay": 0.0
+        }
+      },
+      "_LStickEffectParam": {
+        "_Param": {
+          "_Reach": 0.03,
+          "_ContinueMove": true,
+          "_StopWhenReached": false,
+          "_MoveType": "COMBAT",
+          "_UseAIMoveEnd": false,
+          "_FixedSpeedLv": "RUN",
+          "_IsMoveStopTurn": false,
+          "_StopTurnDir": "PL_AXIS_Z",
+          "_DegRange": {
+            "start": 0.0,
+            "end": 180.0
+          },
+          "_TargetType": "CURRENT",
+          "_IsOverwritePartsType": true,
+          "_OverwritePartsType": "HEAD"
+        }
+      },
+      "_AimEffectParam": {
+        "_Param": {
+          "_StartType": "NONE",
+          "_EndType": "NONE",
+          "_CanAimWpOff": false,
+          "_UseParabora": "NONE",
+          "_NoUseFlickAim": false,
+          "_TraceAimType": "DEFAULT",
+          "_StartActionSelector": {
+            "_Category": 773579456,
+            "_Action": 0
+          },
+          "_EndActionSelector": {
+            "_Category": 773579456,
+            "_Action": 0
+          },
+          "_IsOverwritePartsType": true,
+          "_OverwritePartsType": "HEAD"
+        }
+      },
+      "_EvaluatorParams": [
+        {
+          "_Param": {},
+          "_Inverse": false
+        },
+        {
+          "_Param": {
+            "_IsReaction": true
+          },
+          "_Inverse": true
+        },
+        {
+          "_Param": {},
+          "_Inverse": true
+        },
+        {
+          "_Param": {},
+          "_Inverse": true
+        },
+        {
+          "_Param": {
+            "_Condition": "STUN",
+            "_CompareType": "LESS",
+            "_ActiveCount": 2
+          },
+          "_Inverse": false
+        },
+        {
+          "_Param": {
+            "_TargetPartsType": "HEAD",
+            "_Range": {
+              "start": 4.0,
+              "end": 3.0
+            },
+            "_Deg": 60.0
+          },
+          "_Inverse": false
+        }
+      ]
+    }
+  ]
+}

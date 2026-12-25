@@ -1,0 +1,55 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 924172941,
+      "name": "GameDesign/NPC/Partner/CommonData/Desire/LotteryTable/SetBomb_DesireLotteryTable_Random.user"
+    },
+    {
+      "hash": 77626988,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Support/It03/3_StreakPlan/SptIt03_SetBomb_It0223_StreakPlan.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_ConditionParams": [
+        {
+          "_Param": {
+            "_DesireFixedID": "EVENT_ITEM_01"
+          },
+          "_Inverse": false,
+          "_IsContinue": false
+        },
+        {
+          "_Param": {},
+          "_Inverse": false,
+          "_IsContinue": true
+        },
+        {
+          "_Param": {
+            "_LotteryTable": {
+              "index": 5,
+              "type": "app.user_data.NpcDesireLotteryTable_Random",
+              "path": "GameDesign/NPC/Partner/CommonData/Desire/LotteryTable/SetBomb_DesireLotteryTable_Random.user"
+            }
+          },
+          "_Inverse": false,
+          "_IsContinue": false
+        }
+      ],
+      "_ActionSetting": {
+        "_ForceInterrupt": false,
+        "_TableEnd": false
+      },
+      "_Param": {
+        "_Param": {
+          "_StreakPlanData": {
+            "index": 9,
+            "type": "app.user_data.NpcStreakPlanData",
+            "path": "GameDesign/NPC/Partner/AIThinkData/Support/It03/3_StreakPlan/SptIt03_SetBomb_It0223_StreakPlan.user"
+          }
+        }
+      }
+    }
+  ]
+}

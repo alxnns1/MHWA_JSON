@@ -1,0 +1,74 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 1778747021,
+      "name": "GameDesign/NPC/Partner/AIMoveTable/NpcAction/AITableAction/CmnLink_AdvisorStop_AITableAction.user"
+    },
+    {
+      "hash": 1778747021,
+      "name": "GameDesign/NPC/Partner/AIMoveTable/NpcAction/AITableAction/CmnLink_RideStop_AITableAction.user"
+    },
+    {
+      "hash": 1778747021,
+      "name": "GameDesign/NPC/Partner/AIMoveTable/NpcAction/AITableAction/CmnLink_RideOffPorter_AITableAction.user"
+    },
+    {
+      "hash": 1778747021,
+      "name": "GameDesign/NPC/Partner/AIMoveTable/NpcAction/AITableAction/CmnLink_ButtonPush_AITableAction.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_ConditionParams": [
+        {
+          "_Param": {
+            "_NaviAttr": "SWIM"
+          },
+          "_Inverse": false,
+          "_IsContinue": true
+        }
+      ],
+      "_TableHolder": {
+        "_Setting": {
+          "_LayerType": "FROM_TOP",
+          "_DisableInterrupt": false
+        },
+        "_TableList": [
+          {
+            "_InstanceGuid": "4e774074-b969-4f7e-890a-f50f144b734d",
+            "_TableData": {
+              "index": 4,
+              "type": "app.user_data.NpcAITableActionData",
+              "path": "GameDesign/NPC/Partner/AIMoveTable/NpcAction/AITableAction/CmnLink_AdvisorStop_AITableAction.user"
+            }
+          },
+          {
+            "_InstanceGuid": "20ba0644-65a9-4738-ad6c-30a6dd106db1",
+            "_TableData": {
+              "index": 6,
+              "type": "app.user_data.NpcAITableActionData",
+              "path": "GameDesign/NPC/Partner/AIMoveTable/NpcAction/AITableAction/CmnLink_RideStop_AITableAction.user"
+            }
+          },
+          {
+            "_InstanceGuid": "d2ed3b77-75c0-4716-8f40-a4d177f0740e",
+            "_TableData": {
+              "index": 8,
+              "type": "app.user_data.NpcAITableActionData",
+              "path": "GameDesign/NPC/Partner/AIMoveTable/NpcAction/AITableAction/CmnLink_RideOffPorter_AITableAction.user"
+            }
+          },
+          {
+            "_InstanceGuid": "274b29d7-0521-4fd7-982b-9ad5db2219ee",
+            "_TableData": {
+              "index": 10,
+              "type": "app.user_data.NpcAITableActionData",
+              "path": "GameDesign/NPC/Partner/AIMoveTable/NpcAction/AITableAction/CmnLink_ButtonPush_AITableAction.user"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

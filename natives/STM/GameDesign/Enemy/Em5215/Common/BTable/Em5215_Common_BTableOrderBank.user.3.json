@@ -1,0 +1,92 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 3498178241,
+      "name": "Ace/Data/BTable/DefaultBTableOrderList.user"
+    },
+    {
+      "hash": 3498178241,
+      "name": "GameDesign/Enemy/CommonData/Data/EmCommonBTableOrderList.user"
+    },
+    {
+      "hash": 3498178241,
+      "name": "GameDesign/Enemy/Em5215/Common/BTable/Em5215_Common_BTableOrderList.user"
+    },
+    {
+      "hash": 3498178241,
+      "name": "GameDesign/Enemy/CommonData/Data/EmAnimalBTableOrderList.user"
+    },
+    {
+      "hash": 2804663564,
+      "name": "GameDesign/Enemy/Em5215/Common/Action/Em5215_Common_ActionID.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_OperatorWorkFactory": {
+        "_WorkType": "app.btable.cEnemyBTableOperatorWork"
+      },
+      "_CommandWorkFactory": {
+        "_WorkType": "app.cEnemyBTableCommandWork"
+      },
+      "_OrderLists": [
+        {
+          "_OrderList": {
+            "index": 3,
+            "type": "ace.btable.user_data.BTableOrderList",
+            "path": "Ace/Data/BTable/DefaultBTableOrderList.user"
+          }
+        },
+        {
+          "_OrderList": {
+            "index": 5,
+            "type": "ace.btable.user_data.BTableOrderList",
+            "path": "GameDesign/Enemy/CommonData/Data/EmCommonBTableOrderList.user"
+          }
+        },
+        {
+          "_OrderList": {
+            "index": 7,
+            "type": "ace.btable.user_data.BTableOrderList",
+            "path": "GameDesign/Enemy/Em5215/Common/BTable/Em5215_Common_BTableOrderList.user"
+          }
+        },
+        {
+          "_OrderList": {
+            "index": 9,
+            "type": "ace.btable.user_data.BTableOrderList",
+            "path": "GameDesign/Enemy/CommonData/Data/EmAnimalBTableOrderList.user"
+          }
+        }
+      ],
+      "_OperatorArgumentSettingList": [],
+      "_CommandArgumentSettingList": [
+        {
+          "_AssetDataList": [
+            {
+              "_Asset": {
+                "_ActionID": {
+                  "index": 11,
+                  "type": "ace.user_data.ActionID",
+                  "path": "GameDesign/Enemy/Em5215/Common/Action/Em5215_Common_ActionID.user"
+                },
+                "_ExportGuid": "2b717bcc-3263-476b-ba8e-b32622ce4594"
+              },
+              "_ParamAsset": {}
+            }
+          ]
+        },
+        {},
+        {},
+        {},
+        {},
+        {
+          "_ParamParts": {}
+        }
+      ],
+      "_VariableAsset": {},
+      "_VariableListAsset": {}
+    }
+  ]
+}

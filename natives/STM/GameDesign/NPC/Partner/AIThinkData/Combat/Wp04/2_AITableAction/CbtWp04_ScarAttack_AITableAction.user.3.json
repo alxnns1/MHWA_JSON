@@ -1,0 +1,75 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 77626988,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Combat/Wp04/3_StreakPlan/CbtWp04_ScarAttack_StreakPlan.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_ConditionParams": [
+        {
+          "_Param": {},
+          "_Inverse": false,
+          "_IsContinue": false
+        },
+        {
+          "_Param": {
+            "_CancelMotSeq": "WP"
+          },
+          "_Inverse": false,
+          "_IsContinue": false
+        },
+        {
+          "_Param": {
+            "_Immediate": true,
+            "_Strict": false,
+            "_ActionSelector": {
+              "_Category": -1974898176,
+              "_Action": 2
+            }
+          },
+          "_Inverse": false,
+          "_IsContinue": false
+        },
+        {
+          "_Param": {
+            "_IsBladeMaster": true,
+            "_CheckFront": false,
+            "_Deg": 0.0
+          },
+          "_Inverse": false,
+          "_IsContinue": false
+        },
+        {
+          "_Param": {
+            "_WhereNeedAvoid": false,
+            "_ReactJumpDodge": false,
+            "_OnlyFrameDodge": true,
+            "_WhereNeedGuard": false,
+            "_CheckCanGuard": false,
+            "_IgnoreShell": false,
+            "_IgnoreDisabling": true,
+            "_IgnoreEffect": false
+          },
+          "_Inverse": true,
+          "_IsContinue": false
+        }
+      ],
+      "_ActionSetting": {
+        "_ForceInterrupt": false,
+        "_TableEnd": false
+      },
+      "_Param": {
+        "_Param": {
+          "_StreakPlanData": {
+            "index": 13,
+            "type": "app.user_data.NpcStreakPlanData",
+            "path": "GameDesign/NPC/Partner/AIThinkData/Combat/Wp04/3_StreakPlan/CbtWp04_ScarAttack_StreakPlan.user"
+          }
+        }
+      }
+    }
+  ]
+}

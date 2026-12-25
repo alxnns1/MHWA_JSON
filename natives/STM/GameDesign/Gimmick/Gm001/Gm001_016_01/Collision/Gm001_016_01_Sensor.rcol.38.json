@@ -1,0 +1,208 @@
+{
+  "version": 38,
+  "header": {
+    "magic": [
+      82,
+      67,
+      79,
+      76
+    ],
+    "group_count": 2,
+    "user_data_count": 2,
+    "unknown_count": 2,
+    "request_set_count": 2,
+    "max_request_set_id": 1,
+    "ignore_tag_count": 0,
+    "auto_generate_joint_count": 0,
+    "user_data_size": 252,
+    "status": 0,
+    "resource_info_count": 0,
+    "user_data_info_count": 0,
+    "groups_offset": 112,
+    "data_offset": 592,
+    "request_set_offset": 848,
+    "ignore_tag_offset": 1008,
+    "auto_generate_joint_offset": 1008,
+    "resource_info_table": 1008,
+    "user_data_info_table": 1008
+  },
+  "groups": [
+    {
+      "info": {
+        "guid": "99a4ee9c-2571-453a-a870-4720da1736b1",
+        "name": "",
+        "name_hash": 2376776116,
+        "shape_count": 1,
+        "mirror_shape_count": 0,
+        "mask_guid_count": 2,
+        "shapes_offset": 272,
+        "layer_index": 0,
+        "mask_bits": 0,
+        "mask_guid_offset": 944,
+        "layer_guid": "123410c1-64cd-43db-8eb2-805eae619318",
+        "mask_guids": [
+          "8626915e-aee1-42d0-a562-7bd612b97bdd",
+          "5d637fff-4c9b-4bfd-aa9b-96c8bca7c6fb"
+        ]
+      },
+      "shapes": [
+        {
+          "info": {
+            "guid": "9cd5463f-9feb-4fa6-8597-e8cfea47b9f3",
+            "name": "",
+            "name_hash": 2180083513,
+            "status": 0,
+            "layer_index": 0,
+            "attribute": -1,
+            "skip_id_bits": 0,
+            "shape_type": 1,
+            "ignore_tag_bits": 0,
+            "primary_joint_name": "",
+            "secondary_joint_name": "",
+            "primary_joint_name_hash": 2180083513,
+            "secondary_joint_name_hash": 2180083513
+          },
+          "data": {
+            "kind": "sphere",
+            "center": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "radius": 2.0
+          }
+        }
+      ],
+      "mirror_shapes": []
+    },
+    {
+      "info": {
+        "guid": "02a557de-afc2-4383-818b-2dd138cfbeb0",
+        "name": "",
+        "name_hash": 57363640,
+        "shape_count": 1,
+        "mirror_shape_count": 0,
+        "mask_guid_count": 2,
+        "shapes_offset": 432,
+        "layer_index": 0,
+        "mask_bits": 0,
+        "mask_guid_offset": 944,
+        "layer_guid": "123410c1-64cd-43db-8eb2-805eae619318",
+        "mask_guids": [
+          "8626915e-aee1-42d0-a562-7bd612b97bdd",
+          "5d637fff-4c9b-4bfd-aa9b-96c8bca7c6fb"
+        ]
+      },
+      "shapes": [
+        {
+          "info": {
+            "guid": "f5230f65-f4e3-4cd9-aab4-1a4a50004cd4",
+            "name": "",
+            "name_hash": 2180083513,
+            "status": 0,
+            "layer_index": 0,
+            "attribute": -1,
+            "skip_id_bits": 0,
+            "shape_type": 1,
+            "ignore_tag_bits": 0,
+            "primary_joint_name": "",
+            "secondary_joint_name": "",
+            "primary_joint_name_hash": 2180083513,
+            "secondary_joint_name_hash": 2180083513
+          },
+          "data": {
+            "kind": "sphere",
+            "center": [
+              4.2,
+              0.0,
+              0.0
+            ],
+            "radius": 9.0
+          }
+        }
+      ],
+      "mirror_shapes": []
+    }
+  ],
+  "request_sets": [
+    {
+      "info": {
+        "id": 0,
+        "id_raw": 0,
+        "group_index": 0,
+        "request_set_user_data_index": 0,
+        "group_user_data_index_start": 1,
+        "request_set_index": 0,
+        "status": 1,
+        "name": "",
+        "name_hash": 977748848,
+        "key_name": "",
+        "key_hash": 2376776116
+      },
+      "shape_guids": []
+    },
+    {
+      "info": {
+        "id": 1,
+        "id_raw": 1,
+        "group_index": 1,
+        "request_set_user_data_index": 2,
+        "group_user_data_index_start": 3,
+        "request_set_index": 1,
+        "status": 0,
+        "name": "",
+        "name_hash": 1768365110,
+        "key_name": "",
+        "key_hash": 57363640
+      },
+      "shape_guids": []
+    }
+  ],
+  "ignore_tags": [],
+  "auto_generate_joints": [],
+  "resource_infos": [],
+  "rsz": [
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 0,
+      "_HitType": "POS_ONLY",
+      "_OwnRangeDegree": 0.0,
+      "STRUCT__OwnRangeDegreeRiding__HasValue": false,
+      "STRUCT__OwnRangeDegreeRiding__Value": 0.0,
+      "_TargetRangeDegree": 0.0,
+      "_UniqueIndex": "NONE",
+      "_FreeInt": 0,
+      "_FreeFloat": 0.0
+    },
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 0
+    },
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 1,
+      "_Type": "TYPE_02",
+      "_LookAtType": "NONE",
+      "_LookAtOffset": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "_LookAtSecond": 0.5,
+      "_IsCharacterAvoid": true,
+      "_IsDisableBomb": false,
+      "_IsDisableTrap": false,
+      "_IsDisableTrapMeat": false,
+      "_IsDisableBonfire": false
+    },
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 1
+    }
+  ]
+}

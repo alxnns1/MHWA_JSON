@@ -1,0 +1,3458 @@
+{
+  "version": 38,
+  "header": {
+    "magic": [
+      82,
+      67,
+      79,
+      76
+    ],
+    "group_count": 11,
+    "user_data_count": 32,
+    "unknown_count": 8,
+    "request_set_count": 10,
+    "max_request_set_id": 9,
+    "ignore_tag_count": 0,
+    "auto_generate_joint_count": 0,
+    "user_data_size": 4564,
+    "status": 0,
+    "resource_info_count": 0,
+    "user_data_info_count": 1,
+    "groups_offset": 112,
+    "data_offset": 6272,
+    "request_set_offset": 10848,
+    "ignore_tag_offset": 11472,
+    "auto_generate_joint_offset": 11472,
+    "resource_info_table": 11472,
+    "user_data_info_table": 11472
+  },
+  "groups": [
+    {
+      "info": {
+        "guid": "c527a4c0-d6ee-46e7-9fcf-d72c43189eaa",
+        "name": "",
+        "name_hash": 3106196021,
+        "shape_count": 12,
+        "mirror_shape_count": 0,
+        "mask_guid_count": 0,
+        "shapes_offset": 992,
+        "layer_index": 0,
+        "mask_bits": 0,
+        "mask_guid_offset": 11328,
+        "layer_guid": "9e8f7679-6a4a-42ef-9274-e760dd328405",
+        "mask_guids": []
+      },
+      "shapes": [
+        {
+          "info": {
+            "guid": "235b4aa6-cf90-42ad-8f3f-15305dddda86",
+            "name": "",
+            "name_hash": 701452609,
+            "status": 0,
+            "layer_index": 0,
+            "attribute": -1,
+            "skip_id_bits": 0,
+            "shape_type": 1,
+            "ignore_tag_bits": 0,
+            "primary_joint_name": "Center",
+            "secondary_joint_name": "Center",
+            "primary_joint_name_hash": 966538387,
+            "secondary_joint_name_hash": 966538387
+          },
+          "data": {
+            "kind": "sphere",
+            "center": [
+              0.0,
+              -0.5,
+              0.0
+            ],
+            "radius": 2.5
+          }
+        },
+        {
+          "info": {
+            "guid": "0518a646-2311-4996-b0ae-d07f545d5d80",
+            "name": "",
+            "name_hash": 3159306638,
+            "status": 0,
+            "layer_index": 0,
+            "attribute": -1,
+            "skip_id_bits": 0,
+            "shape_type": 3,
+            "ignore_tag_bits": 0,
+            "primary_joint_name": "Center",
+            "secondary_joint_name": "Center",
+            "primary_joint_name_hash": 966538387,
+            "secondary_joint_name_hash": 966538387
+          },
+          "data": {
+            "kind": "capsule",
+            "start": [
+              0.0,
+              1.3000005,
+              -0.9
+            ],
+            "end": [
+              0.0,
+              0.20000002,
+              -0.9
+            ],
+            "radius": 1.2
+          }
+        },
+        {
+          "info": {
+            "guid": "045ec7d0-a972-4060-9722-a48067832052",
+            "name": "",
+            "name_hash": 861276003,
+            "status": 0,
+            "layer_index": 0,
+            "attribute": -1,
+            "skip_id_bits": 0,
+            "shape_type": 3,
+            "ignore_tag_bits": 0,
+            "primary_joint_name": "Center",
+            "secondary_joint_name": "Center",
+            "primary_joint_name_hash": 966538387,
+            "secondary_joint_name_hash": 966538387
+          },
+          "data": {
+            "kind": "capsule",
+            "start": [
+              -0.08,
+              2.25,
+              -0.9
+            ],
+            "end": [
+              -0.08,
+              1.9,
+              -0.9
+            ],
+            "radius": 0.75
+          }
+        },
+        {
+          "info": {
+            "guid": "ef156e76-945a-4881-8528-4256f41da63e",
+            "name": "",
+            "name_hash": 2836548036,
+            "status": 0,
+            "layer_index": 0,
+            "attribute": -1,
+            "skip_id_bits": 0,
+            "shape_type": 1,
+            "ignore_tag_bits": 0,
+            "primary_joint_name": "Center",
+            "secondary_joint_name": "",
+            "primary_joint_name_hash": 966538387,
+            "secondary_joint_name_hash": 2180083513
+          },
+          "data": {
+            "kind": "sphere",
+            "center": [
+              0.0,
+              1.9,
+              0.75
+            ],
+            "radius": 0.6
+          }
+        },
+        {
+          "info": {
+            "guid": "240e2a0b-3fa5-488b-8f05-ac1f5ea29b63",
+            "name": "",
+            "name_hash": 2133175062,
+            "status": 0,
+            "layer_index": 0,
+            "attribute": -1,
+            "skip_id_bits": 0,
+            "shape_type": 3,
+            "ignore_tag_bits": 0,
+            "primary_joint_name": "Center",
+            "secondary_joint_name": "Center",
+            "primary_joint_name_hash": 966538387,
+            "secondary_joint_name_hash": 966538387
+          },
+          "data": {
+            "kind": "capsule",
+            "start": [
+              1.6,
+              0.0,
+              1.1
+            ],
+            "end": [
+              1.6,
+              0.0,
+              -1.0
+            ],
+            "radius": 1.05
+          }
+        },
+        {
+          "info": {
+            "guid": "2a7a906e-d435-44fd-9d7c-eb3d19bcef0f",
+            "name": "",
+            "name_hash": 3805590232,
+            "status": 0,
+            "layer_index": 0,
+            "attribute": -1,
+            "skip_id_bits": 0,
+            "shape_type": 3,
+            "ignore_tag_bits": 0,
+            "primary_joint_name": "Center",
+            "secondary_joint_name": "Center",
+            "primary_joint_name_hash": 966538387,
+            "secondary_joint_name_hash": 966538387
+          },
+          "data": {
+            "kind": "capsule",
+            "start": [
+              -1.6,
+              0.0,
+              1.1
+            ],
+            "end": [
+              -1.5,
+              0.0,
+              -1.0
+            ],
+            "radius": 1.05
+          }
+        },
+        {
+          "info": {
+            "guid": "c414bd5a-284e-4684-a7c9-f9c767c68989",
+            "name": "",
+            "name_hash": 3855099443,
+            "status": 0,
+            "layer_index": 0,
+            "attribute": -1,
+            "skip_id_bits": 0,
+            "shape_type": 3,
+            "ignore_tag_bits": 0,
+            "primary_joint_name": "Center",
+            "secondary_joint_name": "Center",
+            "primary_joint_name_hash": 966538387,
+            "secondary_joint_name_hash": 966538387
+          },
+          "data": {
+            "kind": "capsule",
+            "start": [
+              1.4,
+              1.4901161e-8,
+              1.9
+            ],
+            "end": [
+              -1.4,
+              0.0,
+              1.9
+            ],
+            "radius": 0.7
+          }
+        },
+        {
+          "info": {
+            "guid": "90cad1b2-9757-43aa-a2fb-0c5b3026317b",
+            "name": "",
+            "name_hash": 3799317166,
+            "status": 0,
+            "layer_index": 0,
+            "attribute": -1,
+            "skip_id_bits": 0,
+            "shape_type": 3,
+            "ignore_tag_bits": 0,
+            "primary_joint_name": "Center",
+            "secondary_joint_name": "Center",
+            "primary_joint_name_hash": 966538387,
+            "secondary_joint_name_hash": 966538387
+          },
+          "data": {
+            "kind": "capsule",
+            "start": [
+              1.5000001,
+              2.1,
+              -1.75
+            ],
+            "end": [
+              -1.5000001,
+              2.1,
+              -1.75
+            ],
+            "radius": 0.5
+          }
+        },
+        {
+          "info": {
+            "guid": "e8866f34-6827-404c-a462-de6d5b4c42b3",
+            "name": "",
+            "name_hash": 1688873161,
+            "status": 0,
+            "layer_index": 0,
+            "attribute": -1,
+            "skip_id_bits": 0,
+            "shape_type": 3,
+            "ignore_tag_bits": 0,
+            "primary_joint_name": "Center",
+            "secondary_joint_name": "Center",
+            "primary_joint_name_hash": 966538387,
+            "secondary_joint_name_hash": 966538387
+          },
+          "data": {
+            "kind": "capsule",
+            "start": [
+              1.5000001,
+              1.3000002,
+              -1.75
+            ],
+            "end": [
+              -1.5000001,
+              1.3000002,
+              -1.75
+            ],
+            "radius": 0.5
+          }
+        },
+        {
+          "info": {
+            "guid": "f723e6b2-8b9e-4aee-b1a9-facce1ec64be",
+            "name": "",
+            "name_hash": 2794662046,
+            "status": 0,
+            "layer_index": 0,
+            "attribute": -1,
+            "skip_id_bits": 0,
+            "shape_type": 3,
+            "ignore_tag_bits": 0,
+            "primary_joint_name": "Center",
+            "secondary_joint_name": "Center",
+            "primary_joint_name_hash": 966538387,
+            "secondary_joint_name_hash": 966538387
+          },
+          "data": {
+            "kind": "capsule",
+            "start": [
+              1.3000001,
+              0.3,
+              -1.5
+            ],
+            "end": [
+              -1.3000001,
+              0.3,
+              -1.5
+            ],
+            "radius": 0.8
+          }
+        },
+        {
+          "info": {
+            "guid": "81fea9f1-2367-4b5e-ae65-977df7645811",
+            "name": "",
+            "name_hash": 3626584100,
+            "status": 0,
+            "layer_index": 0,
+            "attribute": -1,
+            "skip_id_bits": 0,
+            "shape_type": 3,
+            "ignore_tag_bits": 0,
+            "primary_joint_name": "Arm",
+            "secondary_joint_name": "Arm",
+            "primary_joint_name_hash": 4098472653,
+            "secondary_joint_name_hash": 4098472653
+          },
+          "data": {
+            "kind": "capsule",
+            "start": [
+              0.10000002,
+              -0.2,
+              2.6999996
+            ],
+            "end": [
+              1.1000001,
+              -0.2,
+              3.5999987
+            ],
+            "radius": 0.3
+          }
+        },
+        {
+          "info": {
+            "guid": "0928dd58-bc69-4091-b40b-4ec9f6d12938",
+            "name": "",
+            "name_hash": 3740619361,
+            "status": 0,
+            "layer_index": 0,
+            "attribute": -1,
+            "skip_id_bits": 0,
+            "shape_type": 1,
+            "ignore_tag_bits": 0,
+            "primary_joint_name": "Arm",
+            "secondary_joint_name": "",
+            "primary_joint_name_hash": 4098472653,
+            "secondary_joint_name_hash": 2180083513
+          },
+          "data": {
+            "kind": "sphere",
+            "center": [
+              1.55,
+              -0.25,
+              3.6999998
+            ],
+            "radius": 0.45
+          }
+        }
+      ],
+      "mirror_shapes": []
+    },
+    {
+      "info": {
+        "guid": "453ab7b5-0eae-4c3a-9280-ff171f047b99",
+        "name": "",
+        "name_hash": 2029727050,
+        "shape_count": 1,
+        "mirror_shape_count": 0,
+        "mask_guid_count": 0,
+        "shapes_offset": 2912,
+        "layer_index": 0,
+        "mask_bits": 0,
+        "mask_guid_offset": 11328,
+        "layer_guid": "a24714ee-a659-4161-a0ab-45d02d7bc76f",
+        "mask_guids": []
+      },
+      "shapes": [
+        {
+          "info": {
+            "guid": "901865b4-07de-4407-b3ae-512905bd1b4b",
+            "name": "",
+            "name_hash": 943074192,
+            "status": 0,
+            "layer_index": 0,
+            "attribute": -1,
+            "skip_id_bits": 0,
+            "shape_type": 1,
+            "ignore_tag_bits": 0,
+            "primary_joint_name": "Center",
+            "secondary_joint_name": "",
+            "primary_joint_name_hash": 966538387,
+            "secondary_joint_name_hash": 2180083513
+          },
+          "data": {
+            "kind": "sphere",
+            "center": [
+              0.0,
+              0.4,
+              0.4
+            ],
+            "radius": 2.8
+          }
+        }
+      ],
+      "mirror_shapes": []
+    },
+    {
+      "info": {
+        "guid": "60e3cc24-b317-461e-86de-e726ffe92660",
+        "name": "",
+        "name_hash": 2222361119,
+        "shape_count": 3,
+        "mirror_shape_count": 0,
+        "mask_guid_count": 1,
+        "shapes_offset": 3072,
+        "layer_index": 0,
+        "mask_bits": 0,
+        "mask_guid_offset": 11328,
+        "layer_guid": "f26ddf73-ea95-4cc4-9f5e-d297b199ed89",
+        "mask_guids": [
+          "de74ded7-3a39-4e95-a725-af017affbd19"
+        ]
+      },
+      "shapes": [
+        {
+          "info": {
+            "guid": "85783b29-16a2-408a-ade8-89c489ccd124",
+            "name": "",
+            "name_hash": 3279880037,
+            "status": 0,
+            "layer_index": 0,
+            "attribute": -1,
+            "skip_id_bits": 0,
+            "shape_type": 3,
+            "ignore_tag_bits": 0,
+            "primary_joint_name": "L_barrel",
+            "secondary_joint_name": "L_barrel",
+            "primary_joint_name_hash": 3410541038,
+            "secondary_joint_name_hash": 3410541038
+          },
+          "data": {
+            "kind": "capsule",
+            "start": [
+              0.0,
+              0.1,
+              0.40000004
+            ],
+            "end": [
+              0.0,
+              0.1,
+              -0.3
+            ],
+            "radius": 0.75
+          }
+        },
+        {
+          "info": {
+            "guid": "47cbe201-4032-4a11-82ed-ca3642a8a6fb",
+            "name": "",
+            "name_hash": 1312867384,
+            "status": 0,
+            "layer_index": 0,
+            "attribute": -1,
+            "skip_id_bits": 0,
+            "shape_type": 3,
+            "ignore_tag_bits": 0,
+            "primary_joint_name": "R_barrel",
+            "secondary_joint_name": "R_barrel",
+            "primary_joint_name_hash": 271787974,
+            "secondary_joint_name_hash": 271787974
+          },
+          "data": {
+            "kind": "capsule",
+            "start": [
+              0.0,
+              0.1,
+              0.4
+            ],
+            "end": [
+              0.0,
+              0.1,
+              -0.3
+            ],
+            "radius": 0.75
+          }
+        },
+        {
+          "info": {
+            "guid": "bfcffaf8-5fac-455b-8599-f58804eefccc",
+            "name": "",
+            "name_hash": 1204244830,
+            "status": 0,
+            "layer_index": 0,
+            "attribute": -1,
+            "skip_id_bits": 0,
+            "shape_type": 1,
+            "ignore_tag_bits": 0,
+            "primary_joint_name": "C_barrel",
+            "secondary_joint_name": "C_barrel",
+            "primary_joint_name_hash": 1384882909,
+            "secondary_joint_name_hash": 1384882909
+          },
+          "data": {
+            "kind": "sphere",
+            "center": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "radius": 0.65
+          }
+        }
+      ],
+      "mirror_shapes": []
+    },
+    {
+      "info": {
+        "guid": "91940488-3da9-4b43-9757-ae154207e315",
+        "name": "",
+        "name_hash": 1649864080,
+        "shape_count": 5,
+        "mirror_shape_count": 0,
+        "mask_guid_count": 1,
+        "shapes_offset": 3552,
+        "layer_index": 0,
+        "mask_bits": 0,
+        "mask_guid_offset": 11328,
+        "layer_guid": "f26ddf73-ea95-4cc4-9f5e-d297b199ed89",
+        "mask_guids": [
+          "de74ded7-3a39-4e95-a725-af017affbd19"
+        ]
+      },
+      "shapes": [
+        {
+          "info": {
+            "guid": "19768dcb-16a4-42b0-b14f-53e63f00e9ef",
+            "name": "",
+            "name_hash": 3989667835,
+            "status": 0,
+            "layer_index": 0,
+            "attribute": -1,
+            "skip_id_bits": 0,
+            "shape_type": 5,
+            "ignore_tag_bits": 0,
+            "primary_joint_name": "SmallBarrel02_CH_01",
+            "secondary_joint_name": "SmallBarrel01",
+            "primary_joint_name_hash": 540322497,
+            "secondary_joint_name_hash": 3264371029
+          },
+          "data": {
+            "kind": "box",
+            "matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                -0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "extent": [
+              0.55,
+              0.25,
+              0.55
+            ]
+          }
+        },
+        {
+          "info": {
+            "guid": "2ee3148f-4d4b-4053-b55d-e49fbea557cb",
+            "name": "",
+            "name_hash": 3802423624,
+            "status": 0,
+            "layer_index": 0,
+            "attribute": -1,
+            "skip_id_bits": 0,
+            "shape_type": 5,
+            "ignore_tag_bits": 0,
+            "primary_joint_name": "SmallBarrel03_02",
+            "secondary_joint_name": "SmallBarrel02",
+            "primary_joint_name_hash": 1290811462,
+            "secondary_joint_name_hash": 1884000037
+          },
+          "data": {
+            "kind": "box",
+            "matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                -0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.1,
+                0.0,
+                1.0
+              ]
+            ],
+            "extent": [
+              0.75,
+              0.25,
+              0.6
+            ]
+          }
+        },
+        {
+          "info": {
+            "guid": "6a699945-a829-4ecd-ac98-650ce0442edd",
+            "name": "",
+            "name_hash": 2904856575,
+            "status": 0,
+            "layer_index": 0,
+            "attribute": -1,
+            "skip_id_bits": 0,
+            "shape_type": 5,
+            "ignore_tag_bits": 0,
+            "primary_joint_name": "SmallBarrel03",
+            "secondary_joint_name": "SmallBarrel03",
+            "primary_joint_name_hash": 574418868,
+            "secondary_joint_name_hash": 574418868
+          },
+          "data": {
+            "kind": "box",
+            "matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                -0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.05,
+                0.0,
+                0.1,
+                1.0
+              ]
+            ],
+            "extent": [
+              0.95,
+              0.25,
+              0.8
+            ]
+          }
+        },
+        {
+          "info": {
+            "guid": "21b86e79-9203-4c77-8db8-91a3e86e0794",
+            "name": "",
+            "name_hash": 499469919,
+            "status": 0,
+            "layer_index": 0,
+            "attribute": -1,
+            "skip_id_bits": 0,
+            "shape_type": 5,
+            "ignore_tag_bits": 0,
+            "primary_joint_name": "SmallBarrel04",
+            "secondary_joint_name": "SmallBarrel04",
+            "primary_joint_name_hash": 3972288025,
+            "secondary_joint_name_hash": 3972288025
+          },
+          "data": {
+            "kind": "box",
+            "matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                -0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.05,
+                0.0,
+                0.1,
+                1.0
+              ]
+            ],
+            "extent": [
+              1.05,
+              0.25,
+              0.85
+            ]
+          }
+        },
+        {
+          "info": {
+            "guid": "eac285cf-ee27-402c-b229-c16c032af7e1",
+            "name": "",
+            "name_hash": 439142807,
+            "status": 0,
+            "layer_index": 0,
+            "attribute": -1,
+            "skip_id_bits": 0,
+            "shape_type": 5,
+            "ignore_tag_bits": 0,
+            "primary_joint_name": "SmallBarrel05",
+            "secondary_joint_name": "SmallBarrel05",
+            "primary_joint_name_hash": 2995077382,
+            "secondary_joint_name_hash": 2995077382
+          },
+          "data": {
+            "kind": "box",
+            "matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                -0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.05,
+                0.0,
+                0.1,
+                1.0
+              ]
+            ],
+            "extent": [
+              1.0,
+              0.25,
+              0.8
+            ]
+          }
+        }
+      ],
+      "mirror_shapes": []
+    },
+    {
+      "info": {
+        "guid": "d18cef93-3fa6-45dc-966b-6d1adc6a8bc7",
+        "name": "",
+        "name_hash": 3057664327,
+        "shape_count": 2,
+        "mirror_shape_count": 0,
+        "mask_guid_count": 1,
+        "shapes_offset": 4352,
+        "layer_index": 0,
+        "mask_bits": 0,
+        "mask_guid_offset": 11328,
+        "layer_guid": "f26ddf73-ea95-4cc4-9f5e-d297b199ed89",
+        "mask_guids": [
+          "de74ded7-3a39-4e95-a725-af017affbd19"
+        ]
+      },
+      "shapes": [
+        {
+          "info": {
+            "guid": "e7593a99-e261-4718-87b5-89b4bbf2bf4b",
+            "name": "",
+            "name_hash": 3078641052,
+            "status": 0,
+            "layer_index": 0,
+            "attribute": -1,
+            "skip_id_bits": 0,
+            "shape_type": 5,
+            "ignore_tag_bits": 0,
+            "primary_joint_name": "Center",
+            "secondary_joint_name": "Center",
+            "primary_joint_name_hash": 966538387,
+            "secondary_joint_name_hash": 966538387
+          },
+          "data": {
+            "kind": "box",
+            "matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                -0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.025,
+                0.55,
+                -0.6,
+                1.0
+              ]
+            ],
+            "extent": [
+              1.35,
+              0.8000001,
+              0.75
+            ]
+          }
+        },
+        {
+          "info": {
+            "guid": "8c4970d0-5dd3-4f63-a409-002925ede1bc",
+            "name": "",
+            "name_hash": 2589234443,
+            "status": 0,
+            "layer_index": 0,
+            "attribute": -1,
+            "skip_id_bits": 0,
+            "shape_type": 5,
+            "ignore_tag_bits": 0,
+            "primary_joint_name": "Center",
+            "secondary_joint_name": "Center",
+            "primary_joint_name_hash": 966538387,
+            "secondary_joint_name_hash": 966538387
+          },
+          "data": {
+            "kind": "box",
+            "matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                -0.0,
+                1.0,
+                0.0
+              ],
+              [
+                -0.025,
+                0.1,
+                0.8000001,
+                1.0
+              ]
+            ],
+            "extent": [
+              1.25,
+              0.3,
+              0.9
+            ]
+          }
+        }
+      ],
+      "mirror_shapes": []
+    },
+    {
+      "info": {
+        "guid": "bbaaaf00-78e9-4014-8948-f9e65ac83d99",
+        "name": "",
+        "name_hash": 1653708830,
+        "shape_count": 1,
+        "mirror_shape_count": 0,
+        "mask_guid_count": 1,
+        "shapes_offset": 4672,
+        "layer_index": 0,
+        "mask_bits": 0,
+        "mask_guid_offset": 11328,
+        "layer_guid": "f26ddf73-ea95-4cc4-9f5e-d297b199ed89",
+        "mask_guids": [
+          "de74ded7-3a39-4e95-a725-af017affbd19"
+        ]
+      },
+      "shapes": [
+        {
+          "info": {
+            "guid": "e698a8d0-1bbe-4c95-b451-325d004c15b1",
+            "name": "",
+            "name_hash": 1653708830,
+            "status": 0,
+            "layer_index": 0,
+            "attribute": -1,
+            "skip_id_bits": 0,
+            "shape_type": 5,
+            "ignore_tag_bits": 0,
+            "primary_joint_name": "C_board_shock01",
+            "secondary_joint_name": "C_board_shock01",
+            "primary_joint_name_hash": 1282703954,
+            "secondary_joint_name_hash": 1282703954
+          },
+          "data": {
+            "kind": "box",
+            "matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                -0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.15,
+                0.0,
+                1.0
+              ]
+            ],
+            "extent": [
+              1.3,
+              0.70000005,
+              0.45
+            ]
+          }
+        }
+      ],
+      "mirror_shapes": []
+    },
+    {
+      "info": {
+        "guid": "aab9d49d-9eff-4962-9389-11cd1320ec34",
+        "name": "",
+        "name_hash": 1934835662,
+        "shape_count": 2,
+        "mirror_shape_count": 0,
+        "mask_guid_count": 1,
+        "shapes_offset": 4832,
+        "layer_index": 0,
+        "mask_bits": 0,
+        "mask_guid_offset": 11328,
+        "layer_guid": "f26ddf73-ea95-4cc4-9f5e-d297b199ed89",
+        "mask_guids": [
+          "de74ded7-3a39-4e95-a725-af017affbd19"
+        ]
+      },
+      "shapes": [
+        {
+          "info": {
+            "guid": "97ff2b43-fc9a-402b-8dec-774155f08ae2",
+            "name": "",
+            "name_hash": 1934835662,
+            "status": 0,
+            "layer_index": 0,
+            "attribute": -1,
+            "skip_id_bits": 0,
+            "shape_type": 5,
+            "ignore_tag_bits": 0,
+            "primary_joint_name": "L_board_shock01",
+            "secondary_joint_name": "L_board_shock01",
+            "primary_joint_name_hash": 3413577699,
+            "secondary_joint_name_hash": 3413577699
+          },
+          "data": {
+            "kind": "box",
+            "matrix": [
+              [
+                0.90630776,
+                0.4226183,
+                0.0,
+                0.0
+              ],
+              [
+                -0.4226183,
+                0.90630776,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                -0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.24999999,
+                1.0
+              ]
+            ],
+            "extent": [
+              0.35,
+              0.8,
+              1.95
+            ]
+          }
+        },
+        {
+          "info": {
+            "guid": "60e6f0c9-f501-4dac-91c1-123942f26365",
+            "name": "",
+            "name_hash": 1365462483,
+            "status": 0,
+            "layer_index": 0,
+            "attribute": -1,
+            "skip_id_bits": 0,
+            "shape_type": 5,
+            "ignore_tag_bits": 0,
+            "primary_joint_name": "L_Wheel",
+            "secondary_joint_name": "L_Wheel",
+            "primary_joint_name_hash": 4231800396,
+            "secondary_joint_name_hash": 4231800396
+          },
+          "data": {
+            "kind": "box",
+            "matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                -0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "extent": [
+              0.1,
+              0.8,
+              0.8
+            ]
+          }
+        }
+      ],
+      "mirror_shapes": []
+    },
+    {
+      "info": {
+        "guid": "33acb127-f3e0-47ab-922a-5545e98824ff",
+        "name": "",
+        "name_hash": 288234212,
+        "shape_count": 2,
+        "mirror_shape_count": 0,
+        "mask_guid_count": 1,
+        "shapes_offset": 5152,
+        "layer_index": 0,
+        "mask_bits": 0,
+        "mask_guid_offset": 11328,
+        "layer_guid": "f26ddf73-ea95-4cc4-9f5e-d297b199ed89",
+        "mask_guids": [
+          "de74ded7-3a39-4e95-a725-af017affbd19"
+        ]
+      },
+      "shapes": [
+        {
+          "info": {
+            "guid": "fbb985e0-486a-4a50-afac-6443bc824058",
+            "name": "",
+            "name_hash": 288234212,
+            "status": 0,
+            "layer_index": 0,
+            "attribute": -1,
+            "skip_id_bits": 0,
+            "shape_type": 5,
+            "ignore_tag_bits": 0,
+            "primary_joint_name": "R_board_shock01",
+            "secondary_joint_name": "R_board_shock01",
+            "primary_joint_name_hash": 3933499552,
+            "secondary_joint_name_hash": 3933499552
+          },
+          "data": {
+            "kind": "box",
+            "matrix": [
+              [
+                0.90630776,
+                0.4226183,
+                0.0,
+                0.0
+              ],
+              [
+                -0.4226183,
+                0.90630776,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                -0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                -0.25,
+                1.0
+              ]
+            ],
+            "extent": [
+              0.35,
+              0.8,
+              1.95
+            ]
+          }
+        },
+        {
+          "info": {
+            "guid": "616a73f3-6148-4c1c-ba31-8e173a055b8c",
+            "name": "",
+            "name_hash": 2900124093,
+            "status": 0,
+            "layer_index": 0,
+            "attribute": -1,
+            "skip_id_bits": 0,
+            "shape_type": 5,
+            "ignore_tag_bits": 0,
+            "primary_joint_name": "R_Wheel",
+            "secondary_joint_name": "R_Wheel",
+            "primary_joint_name_hash": 513441402,
+            "secondary_joint_name_hash": 513441402
+          },
+          "data": {
+            "kind": "box",
+            "matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                -0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "extent": [
+              0.1,
+              0.8,
+              0.8
+            ]
+          }
+        }
+      ],
+      "mirror_shapes": []
+    },
+    {
+      "info": {
+        "guid": "4c043822-5cb1-4c53-a5d8-809d7e79ec8f",
+        "name": "",
+        "name_hash": 1800743781,
+        "shape_count": 1,
+        "mirror_shape_count": 0,
+        "mask_guid_count": 1,
+        "shapes_offset": 5472,
+        "layer_index": 0,
+        "mask_bits": 0,
+        "mask_guid_offset": 11328,
+        "layer_guid": "f26ddf73-ea95-4cc4-9f5e-d297b199ed89",
+        "mask_guids": [
+          "de74ded7-3a39-4e95-a725-af017affbd19"
+        ]
+      },
+      "shapes": [
+        {
+          "info": {
+            "guid": "420197f2-da8a-4d29-ad8f-2d8538cfb412",
+            "name": "",
+            "name_hash": 1800743781,
+            "status": 0,
+            "layer_index": 0,
+            "attribute": -1,
+            "skip_id_bits": 0,
+            "shape_type": 5,
+            "ignore_tag_bits": 0,
+            "primary_joint_name": "Center",
+            "secondary_joint_name": "Center",
+            "primary_joint_name_hash": 966538387,
+            "secondary_joint_name_hash": 966538387
+          },
+          "data": {
+            "kind": "box",
+            "matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                -0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.05,
+                1.4000001,
+                -1.85,
+                1.0
+              ]
+            ],
+            "extent": [
+              2.0,
+              1.8000001,
+              0.4
+            ]
+          }
+        }
+      ],
+      "mirror_shapes": []
+    },
+    {
+      "info": {
+        "guid": "44b72c43-29ba-4ce3-89aa-a592245f35c7",
+        "name": "",
+        "name_hash": 953333941,
+        "shape_count": 3,
+        "mirror_shape_count": 0,
+        "mask_guid_count": 1,
+        "shapes_offset": 5632,
+        "layer_index": 0,
+        "mask_bits": 0,
+        "mask_guid_offset": 11328,
+        "layer_guid": "f26ddf73-ea95-4cc4-9f5e-d297b199ed89",
+        "mask_guids": [
+          "de74ded7-3a39-4e95-a725-af017affbd19"
+        ]
+      },
+      "shapes": [
+        {
+          "info": {
+            "guid": "7023967f-e5b5-4b49-b0c3-4ce836325b26",
+            "name": "",
+            "name_hash": 1033543062,
+            "status": 0,
+            "layer_index": 0,
+            "attribute": -1,
+            "skip_id_bits": 0,
+            "shape_type": 3,
+            "ignore_tag_bits": 0,
+            "primary_joint_name": "Arm",
+            "secondary_joint_name": "Arm",
+            "primary_joint_name_hash": 4098472653,
+            "secondary_joint_name_hash": 4098472653
+          },
+          "data": {
+            "kind": "capsule",
+            "start": [
+              0.0,
+              0.0,
+              -0.4
+            ],
+            "end": [
+              0.0,
+              -0.1,
+              2.3
+            ],
+            "radius": 0.25
+          }
+        },
+        {
+          "info": {
+            "guid": "81252dd1-026a-4242-a112-5970aeff45e2",
+            "name": "",
+            "name_hash": 3925674024,
+            "status": 0,
+            "layer_index": 0,
+            "attribute": -1,
+            "skip_id_bits": 0,
+            "shape_type": 3,
+            "ignore_tag_bits": 0,
+            "primary_joint_name": "Arm",
+            "secondary_joint_name": "Arm",
+            "primary_joint_name_hash": 4098472653,
+            "secondary_joint_name_hash": 4098472653
+          },
+          "data": {
+            "kind": "capsule",
+            "start": [
+              1.4901161e-8,
+              -0.1,
+              2.5
+            ],
+            "end": [
+              1.1000001,
+              -0.10000002,
+              3.5999987
+            ],
+            "radius": 0.35
+          }
+        },
+        {
+          "info": {
+            "guid": "3c8a640a-56a6-4d85-be70-4bd6f9e71f62",
+            "name": "",
+            "name_hash": 559460495,
+            "status": 0,
+            "layer_index": 0,
+            "attribute": -1,
+            "skip_id_bits": 0,
+            "shape_type": 1,
+            "ignore_tag_bits": 0,
+            "primary_joint_name": "Arm",
+            "secondary_joint_name": "",
+            "primary_joint_name_hash": 4098472653,
+            "secondary_joint_name_hash": 2180083513
+          },
+          "data": {
+            "kind": "sphere",
+            "center": [
+              1.55,
+              -0.25,
+              3.7
+            ],
+            "radius": 0.5
+          }
+        }
+      ],
+      "mirror_shapes": []
+    },
+    {
+      "info": {
+        "guid": "54c9a24a-77be-4f19-87d1-ae27e7c64f1a",
+        "name": "",
+        "name_hash": 1651168893,
+        "shape_count": 1,
+        "mirror_shape_count": 0,
+        "mask_guid_count": 1,
+        "shapes_offset": 6112,
+        "layer_index": 0,
+        "mask_bits": 0,
+        "mask_guid_offset": 11328,
+        "layer_guid": "f26ddf73-ea95-4cc4-9f5e-d297b199ed89",
+        "mask_guids": [
+          "de74ded7-3a39-4e95-a725-af017affbd19"
+        ]
+      },
+      "shapes": [
+        {
+          "info": {
+            "guid": "6447d80b-143f-4799-8547-e8b910dd0cdc",
+            "name": "",
+            "name_hash": 1651168893,
+            "status": 0,
+            "layer_index": 0,
+            "attribute": -1,
+            "skip_id_bits": 0,
+            "shape_type": 3,
+            "ignore_tag_bits": 0,
+            "primary_joint_name": "Spine_0",
+            "secondary_joint_name": "Head",
+            "primary_joint_name_hash": 3992101857,
+            "secondary_joint_name_hash": 935285574
+          },
+          "data": {
+            "kind": "capsule",
+            "start": [
+              0.0,
+              -0.3,
+              0.0
+            ],
+            "end": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "radius": 0.25
+          }
+        }
+      ],
+      "mirror_shapes": []
+    }
+  ],
+  "request_sets": [
+    {
+      "info": {
+        "id": 0,
+        "id_raw": 0,
+        "group_index": 0,
+        "request_set_user_data_index": 0,
+        "group_user_data_index_start": 1,
+        "request_set_index": 0,
+        "status": 1,
+        "name": "",
+        "name_hash": 3338571092,
+        "key_name": "Push_Body",
+        "key_hash": 4027343701
+      },
+      "shape_guids": []
+    },
+    {
+      "info": {
+        "id": 1,
+        "id_raw": 1,
+        "group_index": 1,
+        "request_set_user_data_index": 13,
+        "group_user_data_index_start": 14,
+        "request_set_index": 1,
+        "status": 1,
+        "name": "",
+        "name_hash": 2029727050,
+        "key_name": "Push_Enemy",
+        "key_hash": 507646586
+      },
+      "shape_guids": []
+    },
+    {
+      "info": {
+        "id": 2,
+        "id_raw": 2,
+        "group_index": 8,
+        "request_set_user_data_index": 15,
+        "group_user_data_index_start": 16,
+        "request_set_index": 2,
+        "status": 1,
+        "name": "",
+        "name_hash": 1800743781,
+        "key_name": "Fence_B",
+        "key_hash": 3094432577
+      },
+      "shape_guids": []
+    },
+    {
+      "info": {
+        "id": 3,
+        "id_raw": 3,
+        "group_index": 5,
+        "request_set_user_data_index": 17,
+        "group_user_data_index_start": 18,
+        "request_set_index": 3,
+        "status": 1,
+        "name": "",
+        "name_hash": 1653708830,
+        "key_name": "Fence_F",
+        "key_hash": 4132027405
+      },
+      "shape_guids": []
+    },
+    {
+      "info": {
+        "id": 4,
+        "id_raw": 4,
+        "group_index": 6,
+        "request_set_user_data_index": 19,
+        "group_user_data_index_start": 20,
+        "request_set_index": 4,
+        "status": 1,
+        "name": "",
+        "name_hash": 1934835662,
+        "key_name": "Fence_L",
+        "key_hash": 1554382370
+      },
+      "shape_guids": []
+    },
+    {
+      "info": {
+        "id": 5,
+        "id_raw": 5,
+        "group_index": 7,
+        "request_set_user_data_index": 22,
+        "group_user_data_index_start": 23,
+        "request_set_index": 5,
+        "status": 1,
+        "name": "",
+        "name_hash": 288234212,
+        "key_name": "Fence_R",
+        "key_hash": 3414073986
+      },
+      "shape_guids": []
+    },
+    {
+      "info": {
+        "id": 6,
+        "id_raw": 6,
+        "group_index": 9,
+        "request_set_user_data_index": 25,
+        "group_user_data_index_start": 26,
+        "request_set_index": 6,
+        "status": 1,
+        "name": "",
+        "name_hash": 953333941,
+        "key_name": "Arm",
+        "key_hash": 4098472653
+      },
+      "shape_guids": []
+    },
+    {
+      "info": {
+        "id": 7,
+        "id_raw": 7,
+        "group_index": 2,
+        "request_set_user_data_index": 29,
+        "group_user_data_index_start": 30,
+        "request_set_index": 7,
+        "status": 1,
+        "name": "",
+        "name_hash": 2222361119,
+        "key_name": "Barrel_B",
+        "key_hash": 3553753696
+      },
+      "shape_guids": []
+    },
+    {
+      "info": {
+        "id": 8,
+        "id_raw": 8,
+        "group_index": 3,
+        "request_set_user_data_index": 33,
+        "group_user_data_index_start": 34,
+        "request_set_index": 8,
+        "status": 1,
+        "name": "",
+        "name_hash": 1649864080,
+        "key_name": "Barrel_S",
+        "key_hash": 3223454696
+      },
+      "shape_guids": []
+    },
+    {
+      "info": {
+        "id": 9,
+        "id_raw": 9,
+        "group_index": 4,
+        "request_set_user_data_index": 39,
+        "group_user_data_index_start": 40,
+        "request_set_index": 9,
+        "status": 1,
+        "name": "",
+        "name_hash": 3057664327,
+        "key_name": "Base",
+        "key_hash": 2580786953
+      },
+      "shape_guids": []
+    }
+  ],
+  "ignore_tags": [],
+  "auto_generate_joints": [],
+  "resource_infos": [],
+  "rsz": [
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 0,
+      "_PressLevel": "NO_MOVE"
+    },
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 0
+    },
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 0
+    },
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 0
+    },
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 0
+    },
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 0
+    },
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 0
+    },
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 0
+    },
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 0
+    },
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 0
+    },
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 0
+    },
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 0
+    },
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 0
+    },
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 1,
+      "_PressLevel": "NO_MOVE"
+    },
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 1
+    },
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 2,
+      "_PriorityFixed": "PRIO_10",
+      "_IsSensorCollision": false,
+      "_IsArrowFlipCollision": false,
+      "_Parts": {
+        "_Category": "PARTS",
+        "_PartsDataGuid": "7efc1d18-af99-43c2-bf94-dba974aa336d"
+      }
+    },
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 2,
+      "_IsCylinder": false,
+      "_AdjustRate": 0.0,
+      "_IsLimitAdjustDist": false,
+      "_IsAdjustContactPointGameObject": false,
+      "_AdjustRateGameObject": 0.0,
+      "_IsEnableOcclusionCheck": false,
+      "_EnableDynamicShape": false,
+      "_DynamicSphere": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "_DynamicCapsule": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "_DynamicBox": {
+        "center": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "half_extents": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "orientation": [
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "_DynamicShapeType": "Sphere",
+      "_DynamicInterpolationSec": 1.0,
+      "_EnableAngleLimit": false,
+      "_AngleLimitType": "PLANE",
+      "_AngleLimitJointRotation": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "_AngleLimit": 180.0
+    },
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 3,
+      "_PriorityFixed": "PRIO_8",
+      "_IsSensorCollision": false,
+      "_IsArrowFlipCollision": false,
+      "_Parts": {
+        "_Category": "PARTS",
+        "_PartsDataGuid": "d714770b-254c-4e23-aa38-dcec3d60d43d"
+      }
+    },
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 3
+    },
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 4,
+      "_PriorityFixed": "PRIO_8",
+      "_IsSensorCollision": false,
+      "_IsArrowFlipCollision": false,
+      "_Parts": {
+        "_Category": "PARTS",
+        "_PartsDataGuid": "8750c762-3213-4db8-9dde-6e1ce8043925"
+      }
+    },
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 4
+    },
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 4
+    },
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 5,
+      "_PriorityFixed": "PRIO_8",
+      "_IsSensorCollision": false,
+      "_IsArrowFlipCollision": false,
+      "_Parts": {
+        "_Category": "PARTS",
+        "_PartsDataGuid": "8030b5b5-7eee-4026-8ca8-a5bd9d31f472"
+      }
+    },
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 5
+    },
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 5
+    },
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 6,
+      "_PriorityFixed": "PRIO_8",
+      "_IsSensorCollision": false,
+      "_IsArrowFlipCollision": false,
+      "_Parts": {
+        "_Category": "PARTS",
+        "_PartsDataGuid": "3e5b5a24-d759-4a90-a1b3-82a51cdd92ba"
+      }
+    },
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 6,
+      "_IsCylinder": false,
+      "_AdjustRate": 0.0,
+      "_IsLimitAdjustDist": false,
+      "_IsAdjustContactPointGameObject": false,
+      "_AdjustRateGameObject": 0.0,
+      "_IsEnableOcclusionCheck": false,
+      "_EnableDynamicShape": false,
+      "_DynamicSphere": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "_DynamicCapsule": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "_DynamicBox": {
+        "center": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "half_extents": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "orientation": [
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "_DynamicShapeType": "Sphere",
+      "_DynamicInterpolationSec": 1.0,
+      "_EnableAngleLimit": false,
+      "_AngleLimitType": "PLANE",
+      "_AngleLimitJointRotation": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "_AngleLimit": 180.0
+    },
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 6,
+      "_IsCylinder": false,
+      "_AdjustRate": 0.0,
+      "_IsLimitAdjustDist": false,
+      "_IsAdjustContactPointGameObject": false,
+      "_AdjustRateGameObject": 0.0,
+      "_IsEnableOcclusionCheck": false,
+      "_EnableDynamicShape": false,
+      "_DynamicSphere": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "_DynamicCapsule": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "_DynamicBox": {
+        "center": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "half_extents": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "orientation": [
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "_DynamicShapeType": "Sphere",
+      "_DynamicInterpolationSec": 1.0,
+      "_EnableAngleLimit": false,
+      "_AngleLimitType": "PLANE",
+      "_AngleLimitJointRotation": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "_AngleLimit": 180.0
+    },
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 6,
+      "_IsCylinder": false,
+      "_AdjustRate": 0.0,
+      "_IsLimitAdjustDist": false,
+      "_IsAdjustContactPointGameObject": false,
+      "_AdjustRateGameObject": 0.0,
+      "_IsEnableOcclusionCheck": false,
+      "_EnableDynamicShape": false,
+      "_DynamicSphere": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "_DynamicCapsule": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "_DynamicBox": {
+        "center": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "half_extents": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "orientation": [
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "_DynamicShapeType": "Sphere",
+      "_DynamicInterpolationSec": 1.0,
+      "_EnableAngleLimit": false,
+      "_AngleLimitType": "PLANE",
+      "_AngleLimitJointRotation": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "_AngleLimit": 180.0
+    },
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 7,
+      "_PriorityFixed": "PRIO_7",
+      "_IsSensorCollision": false,
+      "_IsArrowFlipCollision": false,
+      "_Parts": {
+        "_Category": "PARTS",
+        "_PartsDataGuid": "61f96dd1-406b-4d93-bd36-560b9bc79cc1"
+      }
+    },
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 7,
+      "_IsCylinder": false,
+      "_AdjustRate": 0.0,
+      "_IsLimitAdjustDist": false,
+      "_IsAdjustContactPointGameObject": false,
+      "_AdjustRateGameObject": 0.0,
+      "_IsEnableOcclusionCheck": false,
+      "_EnableDynamicShape": false,
+      "_DynamicSphere": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "_DynamicCapsule": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "_DynamicBox": {
+        "center": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "half_extents": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "orientation": [
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "_DynamicShapeType": "Sphere",
+      "_DynamicInterpolationSec": 1.0,
+      "_EnableAngleLimit": false,
+      "_AngleLimitType": "PLANE",
+      "_AngleLimitJointRotation": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "_AngleLimit": 180.0
+    },
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 7,
+      "_IsCylinder": false,
+      "_AdjustRate": 0.0,
+      "_IsLimitAdjustDist": false,
+      "_IsAdjustContactPointGameObject": false,
+      "_AdjustRateGameObject": 0.0,
+      "_IsEnableOcclusionCheck": false,
+      "_EnableDynamicShape": false,
+      "_DynamicSphere": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "_DynamicCapsule": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "_DynamicBox": {
+        "center": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "half_extents": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "orientation": [
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "_DynamicShapeType": "Sphere",
+      "_DynamicInterpolationSec": 1.0,
+      "_EnableAngleLimit": false,
+      "_AngleLimitType": "PLANE",
+      "_AngleLimitJointRotation": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "_AngleLimit": 180.0
+    },
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 7,
+      "_IsCylinder": false,
+      "_AdjustRate": 0.0,
+      "_IsLimitAdjustDist": false,
+      "_IsAdjustContactPointGameObject": false,
+      "_AdjustRateGameObject": 0.0,
+      "_IsEnableOcclusionCheck": false,
+      "_EnableDynamicShape": false,
+      "_DynamicSphere": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "_DynamicCapsule": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "_DynamicBox": {
+        "center": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "half_extents": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "orientation": [
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "_DynamicShapeType": "Sphere",
+      "_DynamicInterpolationSec": 1.0,
+      "_EnableAngleLimit": false,
+      "_AngleLimitType": "PLANE",
+      "_AngleLimitJointRotation": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "_AngleLimit": 180.0
+    },
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 8,
+      "_PriorityFixed": "PRIO_7",
+      "_IsSensorCollision": false,
+      "_IsArrowFlipCollision": false,
+      "_Parts": {
+        "_Category": "PARTS",
+        "_PartsDataGuid": "61f96dd1-406b-4d93-bd36-560b9bc79cc1"
+      }
+    },
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 8,
+      "_IsCylinder": false,
+      "_AdjustRate": 0.0,
+      "_IsLimitAdjustDist": false,
+      "_IsAdjustContactPointGameObject": false,
+      "_AdjustRateGameObject": 0.0,
+      "_IsEnableOcclusionCheck": false,
+      "_EnableDynamicShape": false,
+      "_DynamicSphere": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "_DynamicCapsule": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "_DynamicBox": {
+        "center": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "half_extents": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "orientation": [
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "_DynamicShapeType": "Sphere",
+      "_DynamicInterpolationSec": 1.0,
+      "_EnableAngleLimit": false,
+      "_AngleLimitType": "PLANE",
+      "_AngleLimitJointRotation": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "_AngleLimit": 180.0
+    },
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 8,
+      "_IsCylinder": false,
+      "_AdjustRate": 0.0,
+      "_IsLimitAdjustDist": false,
+      "_IsAdjustContactPointGameObject": false,
+      "_AdjustRateGameObject": 0.0,
+      "_IsEnableOcclusionCheck": false,
+      "_EnableDynamicShape": false,
+      "_DynamicSphere": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "_DynamicCapsule": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "_DynamicBox": {
+        "center": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "half_extents": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "orientation": [
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "_DynamicShapeType": "Sphere",
+      "_DynamicInterpolationSec": 1.0,
+      "_EnableAngleLimit": false,
+      "_AngleLimitType": "PLANE",
+      "_AngleLimitJointRotation": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "_AngleLimit": 180.0
+    },
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 8,
+      "_IsCylinder": false,
+      "_AdjustRate": 0.0,
+      "_IsLimitAdjustDist": false,
+      "_IsAdjustContactPointGameObject": false,
+      "_AdjustRateGameObject": 0.0,
+      "_IsEnableOcclusionCheck": false,
+      "_EnableDynamicShape": false,
+      "_DynamicSphere": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "_DynamicCapsule": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "_DynamicBox": {
+        "center": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "half_extents": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "orientation": [
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "_DynamicShapeType": "Sphere",
+      "_DynamicInterpolationSec": 1.0,
+      "_EnableAngleLimit": false,
+      "_AngleLimitType": "PLANE",
+      "_AngleLimitJointRotation": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "_AngleLimit": 180.0
+    },
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 8,
+      "_IsCylinder": false,
+      "_AdjustRate": 0.0,
+      "_IsLimitAdjustDist": false,
+      "_IsAdjustContactPointGameObject": false,
+      "_AdjustRateGameObject": 0.0,
+      "_IsEnableOcclusionCheck": false,
+      "_EnableDynamicShape": false,
+      "_DynamicSphere": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "_DynamicCapsule": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "_DynamicBox": {
+        "center": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "half_extents": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "orientation": [
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "_DynamicShapeType": "Sphere",
+      "_DynamicInterpolationSec": 1.0,
+      "_EnableAngleLimit": false,
+      "_AngleLimitType": "PLANE",
+      "_AngleLimitJointRotation": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "_AngleLimit": 180.0
+    },
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 8,
+      "_IsCylinder": false,
+      "_AdjustRate": 0.0,
+      "_IsLimitAdjustDist": false,
+      "_IsAdjustContactPointGameObject": false,
+      "_AdjustRateGameObject": 0.0,
+      "_IsEnableOcclusionCheck": false,
+      "_EnableDynamicShape": false,
+      "_DynamicSphere": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "_DynamicCapsule": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "_DynamicBox": {
+        "center": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "half_extents": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "orientation": [
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "_DynamicShapeType": "Sphere",
+      "_DynamicInterpolationSec": 1.0,
+      "_EnableAngleLimit": false,
+      "_AngleLimitType": "PLANE",
+      "_AngleLimitJointRotation": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "_AngleLimit": 180.0
+    },
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 9,
+      "_PriorityFixed": "PRIO_7",
+      "_IsSensorCollision": false,
+      "_IsArrowFlipCollision": false,
+      "_Parts": {
+        "_Category": "PARTS",
+        "_PartsDataGuid": "61f96dd1-406b-4d93-bd36-560b9bc79cc1"
+      }
+    },
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 9,
+      "_IsCylinder": false,
+      "_AdjustRate": 0.0,
+      "_IsLimitAdjustDist": false,
+      "_IsAdjustContactPointGameObject": false,
+      "_AdjustRateGameObject": 0.0,
+      "_IsEnableOcclusionCheck": false,
+      "_EnableDynamicShape": false,
+      "_DynamicSphere": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "_DynamicCapsule": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "_DynamicBox": {
+        "center": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "half_extents": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "orientation": [
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "_DynamicShapeType": "Sphere",
+      "_DynamicInterpolationSec": 1.0,
+      "_EnableAngleLimit": false,
+      "_AngleLimitType": "PLANE",
+      "_AngleLimitJointRotation": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "_AngleLimit": 180.0
+    },
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 9,
+      "_IsCylinder": false,
+      "_AdjustRate": 0.0,
+      "_IsLimitAdjustDist": false,
+      "_IsAdjustContactPointGameObject": false,
+      "_AdjustRateGameObject": 0.0,
+      "_IsEnableOcclusionCheck": false,
+      "_EnableDynamicShape": false,
+      "_DynamicSphere": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "_DynamicCapsule": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "_DynamicBox": {
+        "center": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "half_extents": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "orientation": [
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "_DynamicShapeType": "Sphere",
+      "_DynamicInterpolationSec": 1.0,
+      "_EnableAngleLimit": false,
+      "_AngleLimitType": "PLANE",
+      "_AngleLimitJointRotation": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "_AngleLimit": 180.0
+    }
+  ]
+}

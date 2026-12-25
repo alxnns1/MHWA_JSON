@@ -1,0 +1,53 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 77626988,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Combat/Wp12/3_StreakPlan/CbtWp12_PrepareCompressReload_StreakPlan.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_ConditionParams": [
+        {
+          "_Param": {
+            "_FixedBulletTypes": [
+              "COMP_NORMAL",
+              "COMP_PENETRATE",
+              "COMP_SHOT_GUN",
+              "COMP_GRENADE",
+              "COMP_MORTAR",
+              "COMP_SLASH",
+              "COMP_RYUUGEKI",
+              "COMP_FIRE",
+              "COMP_WATER",
+              "COMP_ELEC",
+              "COMP_ICE",
+              "COMP_DRAGON"
+            ]
+          },
+          "_Inverse": true,
+          "_IsContinue": false
+        },
+        {
+          "_Param": {},
+          "_Inverse": true,
+          "_IsContinue": false
+        }
+      ],
+      "_ActionSetting": {
+        "_ForceInterrupt": false,
+        "_TableEnd": false
+      },
+      "_Param": {
+        "_Param": {
+          "_StreakPlanData": {
+            "index": 6,
+            "type": "app.user_data.NpcStreakPlanData",
+            "path": "GameDesign/NPC/Partner/AIThinkData/Combat/Wp12/3_StreakPlan/CbtWp12_PrepareCompressReload_StreakPlan.user"
+          }
+        }
+      }
+    }
+  ]
+}

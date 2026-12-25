@@ -1,0 +1,122 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 1778747021,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Combat/Wp04/2_AITableAction/CbtWp04_ParryUpper_AITableAction.user"
+    },
+    {
+      "hash": 1778747021,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Combat/Wp04/2_AITableAction/CbtWp04_ParryUpperCharge_AITableAction.user"
+    },
+    {
+      "hash": 1778747021,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Combat/Wp04/2_AITableAction/CbtWp04_Parry_Charge_To_UpperSuperCharge_AITableAction.user"
+    },
+    {
+      "hash": 1778747021,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Combat/Wp04/2_AITableAction/CbtWp04_ParryUpperSuperCharge_AITableAction.user"
+    },
+    {
+      "hash": 1778747021,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Combat/Wp04/2_AITableAction/CbtWp04_ParryBoostAddStamp_AITableAction.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_ConditionParams": [
+        {
+          "_Param": {
+            "_WhereNeedAvoid": false,
+            "_ReactJumpDodge": false,
+            "_OnlyFrameDodge": true,
+            "_WhereNeedGuard": false,
+            "_CheckCanGuard": false,
+            "_IgnoreShell": true,
+            "_IgnoreDisabling": false,
+            "_IgnoreEffect": false
+          },
+          "_Inverse": false,
+          "_IsContinue": false
+        },
+        {
+          "_Param": {
+            "_Range": {
+              "start": 0.0,
+              "end": 10.0
+            },
+            "_SeparateBoostMode": false,
+            "_Range_BoostOn": {
+              "start": 0.0,
+              "end": 0.0
+            },
+            "_Range_BoostOff": {
+              "start": 0.0,
+              "end": 0.0
+            }
+          },
+          "_Inverse": false,
+          "_IsContinue": false
+        },
+        {
+          "_Param": {},
+          "_Inverse": true,
+          "_IsContinue": true
+        },
+        {
+          "_Param": {},
+          "_Inverse": false,
+          "_IsContinue": false
+        }
+      ],
+      "_TableHolder": {
+        "_Setting": {
+          "_LayerType": "FROM_TOP",
+          "_DisableInterrupt": false
+        },
+        "_TableList": [
+          {
+            "_InstanceGuid": "f6282708-4be9-463f-9050-5a5601f66297",
+            "_TableData": {
+              "index": 10,
+              "type": "app.user_data.NpcAITableActionData",
+              "path": "GameDesign/NPC/Partner/AIThinkData/Combat/Wp04/2_AITableAction/CbtWp04_ParryUpper_AITableAction.user"
+            }
+          },
+          {
+            "_InstanceGuid": "b0b4898e-4bc5-4544-be22-be42507a2d1f",
+            "_TableData": {
+              "index": 12,
+              "type": "app.user_data.NpcAITableActionData",
+              "path": "GameDesign/NPC/Partner/AIThinkData/Combat/Wp04/2_AITableAction/CbtWp04_ParryUpperCharge_AITableAction.user"
+            }
+          },
+          {
+            "_InstanceGuid": "042989dd-2711-45af-b50d-842348f8f283",
+            "_TableData": {
+              "index": 14,
+              "type": "app.user_data.NpcAITableActionData",
+              "path": "GameDesign/NPC/Partner/AIThinkData/Combat/Wp04/2_AITableAction/CbtWp04_Parry_Charge_To_UpperSuperCharge_AITableAction.user"
+            }
+          },
+          {
+            "_InstanceGuid": "065616d1-2dee-4cf6-bc36-223e180571ee",
+            "_TableData": {
+              "index": 16,
+              "type": "app.user_data.NpcAITableActionData",
+              "path": "GameDesign/NPC/Partner/AIThinkData/Combat/Wp04/2_AITableAction/CbtWp04_ParryUpperSuperCharge_AITableAction.user"
+            }
+          },
+          {
+            "_InstanceGuid": "0889d7f3-656e-47c5-8f1f-0bc6264e1d0b",
+            "_TableData": {
+              "index": 18,
+              "type": "app.user_data.NpcAITableActionData",
+              "path": "GameDesign/NPC/Partner/AIThinkData/Combat/Wp04/2_AITableAction/CbtWp04_ParryBoostAddStamp_AITableAction.user"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

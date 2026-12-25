@@ -1,0 +1,394 @@
+{
+  "resource_names": [],
+  "children": [],
+  "rsz": [
+    {
+      "_DataList": [
+        {
+          "_EnumName": "INVALID",
+          "_EnumValue": -1,
+          "_FixedID": 0
+        },
+        {
+          "_EnumName": "STAB_1",
+          "_EnumValue": 0,
+          "_FixedID": 1
+        },
+        {
+          "_EnumName": "STAB_2",
+          "_EnumValue": 1,
+          "_FixedID": 2
+        },
+        {
+          "_EnumName": "STAB_2_DELAY",
+          "_EnumValue": 2,
+          "_FixedID": 79
+        },
+        {
+          "_EnumName": "STAB_3",
+          "_EnumValue": 3,
+          "_FixedID": 3
+        },
+        {
+          "_EnumName": "STAB_UP_1",
+          "_EnumValue": 4,
+          "_FixedID": 4
+        },
+        {
+          "_EnumName": "STAB_UP_2",
+          "_EnumValue": 5,
+          "_FixedID": 5
+        },
+        {
+          "_EnumName": "STAB_UP_2_DELAY",
+          "_EnumValue": 6,
+          "_FixedID": 81
+        },
+        {
+          "_EnumName": "STAB_UP_3",
+          "_EnumValue": 7,
+          "_FixedID": 6
+        },
+        {
+          "_EnumName": "FULL_SWING_1",
+          "_EnumValue": 8,
+          "_FixedID": 7
+        },
+        {
+          "_EnumName": "FULL_SWING_2",
+          "_EnumValue": 9,
+          "_FixedID": 8
+        },
+        {
+          "_EnumName": "FULL_SWING_2_DELAY",
+          "_EnumValue": 10,
+          "_FixedID": 83
+        },
+        {
+          "_EnumName": "FULL_SWING_3",
+          "_EnumValue": 11,
+          "_FixedID": 9
+        },
+        {
+          "_EnumName": "STRONG_STAB_1",
+          "_EnumValue": 12,
+          "_FixedID": 10
+        },
+        {
+          "_EnumName": "FINISH_STINGER",
+          "_EnumValue": 13,
+          "_FixedID": 11
+        },
+        {
+          "_EnumName": "FINISH_STINGER_CHARGE_01",
+          "_EnumValue": 14,
+          "_FixedID": 12
+        },
+        {
+          "_EnumName": "FINISH_STINGER_CHARGE_SP_01",
+          "_EnumValue": 15,
+          "_FixedID": 60
+        },
+        {
+          "_EnumName": "FINISH_COUNTER_STINGER",
+          "_EnumValue": 16,
+          "_FixedID": 13
+        },
+        {
+          "_EnumName": "DODGE_BACK_LONG",
+          "_EnumValue": 17,
+          "_FixedID": 14
+        },
+        {
+          "_EnumName": "RUSH",
+          "_EnumValue": 18,
+          "_FixedID": 15
+        },
+        {
+          "_EnumName": "RUSH_RECOIL",
+          "_EnumValue": 19,
+          "_FixedID": 16
+        },
+        {
+          "_EnumName": "RUSH_STOP",
+          "_EnumValue": 20,
+          "_FixedID": 17
+        },
+        {
+          "_EnumName": "RUSH_TO_JUMP",
+          "_EnumValue": 21,
+          "_FixedID": 18
+        },
+        {
+          "_EnumName": "RUSH_TO_TURN",
+          "_EnumValue": 22,
+          "_FixedID": 19
+        },
+        {
+          "_EnumName": "RUSH_STEP_LEFT",
+          "_EnumValue": 23,
+          "_FixedID": 20
+        },
+        {
+          "_EnumName": "RUSH_STEP_RIGHT",
+          "_EnumValue": 24,
+          "_FixedID": 21
+        },
+        {
+          "_EnumName": "STINGER",
+          "_EnumValue": 25,
+          "_FixedID": 22
+        },
+        {
+          "_EnumName": "STRONG_STINGER",
+          "_EnumValue": 26,
+          "_FixedID": 23
+        },
+        {
+          "_EnumName": "SLIDING_TO_STINGER",
+          "_EnumValue": 27,
+          "_FixedID": 24
+        },
+        {
+          "_EnumName": "SLIDING_TO_STRONG_STINGER",
+          "_EnumValue": 28,
+          "_FixedID": 25
+        },
+        {
+          "_EnumName": "RUSH_TO_TURN_STAB",
+          "_EnumValue": 29,
+          "_FixedID": 26
+        },
+        {
+          "_EnumName": "RUSH_LOOP_TO_GUARD_LOOP",
+          "_EnumValue": 30,
+          "_FixedID": 27
+        },
+        {
+          "_EnumName": "RUSH_READY_AIR",
+          "_EnumValue": 31,
+          "_FixedID": 28
+        },
+        {
+          "_EnumName": "LANDING_TO_RUSH",
+          "_EnumValue": 32,
+          "_FixedID": 29
+        },
+        {
+          "_EnumName": "RUSH_TO_STEP_UP_1",
+          "_EnumValue": 33,
+          "_FixedID": 30
+        },
+        {
+          "_EnumName": "RUSH_TO_STEP_UP_2",
+          "_EnumValue": 34,
+          "_FixedID": 31
+        },
+        {
+          "_EnumName": "RUSH_TO_STEP_UP_3",
+          "_EnumValue": 35,
+          "_FixedID": 32
+        },
+        {
+          "_EnumName": "JUMP_STAB",
+          "_EnumValue": 36,
+          "_FixedID": 33
+        },
+        {
+          "_EnumName": "JUMP_STAB_LAND_STAB",
+          "_EnumValue": 37,
+          "_FixedID": 34
+        },
+        {
+          "_EnumName": "JUMP_STAB_LAND",
+          "_EnumValue": 38,
+          "_FixedID": 35
+        },
+        {
+          "_EnumName": "WALL_DASH_TO_FALL_STAB",
+          "_EnumValue": 39,
+          "_FixedID": 36
+        },
+        {
+          "_EnumName": "GUARD_DASH",
+          "_EnumValue": 40,
+          "_FixedID": 37
+        },
+        {
+          "_EnumName": "GUARD_DASH_FRONT",
+          "_EnumValue": 41,
+          "_FixedID": 38
+        },
+        {
+          "_EnumName": "GUARD_DASH_BACK",
+          "_EnumValue": 42,
+          "_FixedID": 39
+        },
+        {
+          "_EnumName": "GUARD_DASH_RIGHT",
+          "_EnumValue": 43,
+          "_FixedID": 40
+        },
+        {
+          "_EnumName": "GUARD_DASH_LEFT",
+          "_EnumValue": 44,
+          "_FixedID": 41
+        },
+        {
+          "_EnumName": "SHIELD_BASH",
+          "_EnumValue": 45,
+          "_FixedID": 42
+        },
+        {
+          "_EnumName": "STRONG_STAB",
+          "_EnumValue": 46,
+          "_FixedID": 43
+        },
+        {
+          "_EnumName": "GUARD_WALK",
+          "_EnumValue": 47,
+          "_FixedID": 44
+        },
+        {
+          "_EnumName": "GUARD_STAB",
+          "_EnumValue": 48,
+          "_FixedID": 45
+        },
+        {
+          "_EnumName": "CHARGE_GUARD",
+          "_EnumValue": 49,
+          "_FixedID": 46
+        },
+        {
+          "_EnumName": "CHARGE_STAB",
+          "_EnumValue": 50,
+          "_FixedID": 47
+        },
+        {
+          "_EnumName": "SUPER_GUARD_START",
+          "_EnumValue": 51,
+          "_FixedID": 48
+        },
+        {
+          "_EnumName": "SUPER_GUARD_LOOP",
+          "_EnumValue": 52,
+          "_FixedID": 49
+        },
+        {
+          "_EnumName": "SUPER_GUARD_TO_CHARGE_STAB",
+          "_EnumValue": 53,
+          "_FixedID": 50
+        },
+        {
+          "_EnumName": "SUPER_GUARD_END",
+          "_EnumValue": 54,
+          "_FixedID": 51
+        },
+        {
+          "_EnumName": "SUPER_GUARD_TO_STRONG_STAB",
+          "_EnumValue": 55,
+          "_FixedID": 52
+        },
+        {
+          "_EnumName": "COUNTER_ATTACK",
+          "_EnumValue": 56,
+          "_FixedID": 53
+        },
+        {
+          "_EnumName": "STRONG_COUNTER_ATTACK",
+          "_EnumValue": 57,
+          "_FixedID": 54
+        },
+        {
+          "_EnumName": "SUPER_STRONG_COUNTER_ATTACK",
+          "_EnumValue": 58,
+          "_FixedID": 59
+        },
+        {
+          "_EnumName": "COUNTER_ATTACK_DELAY",
+          "_EnumValue": 59,
+          "_FixedID": 75
+        },
+        {
+          "_EnumName": "STRONG_COUNTER_ATTACK_DELAY",
+          "_EnumValue": 60,
+          "_FixedID": 76
+        },
+        {
+          "_EnumName": "SUPER_STRONG_COUNTER_ATTACK_DELAY",
+          "_EnumValue": 61,
+          "_FixedID": 77
+        },
+        {
+          "_EnumName": "COUNTER_GUARD_DASH",
+          "_EnumValue": 62,
+          "_FixedID": 55
+        },
+        {
+          "_EnumName": "AIM_ATTACK",
+          "_EnumValue": 63,
+          "_FixedID": 56
+        },
+        {
+          "_EnumName": "AIM_ATTACK_HIT_PUSH",
+          "_EnumValue": 64,
+          "_FixedID": 57
+        },
+        {
+          "_EnumName": "RUSH_JUMP_STAB",
+          "_EnumValue": 65,
+          "_FixedID": 58
+        },
+        {
+          "_EnumName": "GUARD_LASER_COUNTER",
+          "_EnumValue": 66,
+          "_FixedID": 61
+        },
+        {
+          "_EnumName": "GUARD_START",
+          "_EnumValue": 67,
+          "_FixedID": 62
+        },
+        {
+          "_EnumName": "GUARD_LOOP",
+          "_EnumValue": 68,
+          "_FixedID": 63
+        },
+        {
+          "_EnumName": "BOOST_ACTION_ATTACK",
+          "_EnumValue": 69,
+          "_FixedID": 65
+        },
+        {
+          "_EnumName": "BOOST_FINISH_STINGER",
+          "_EnumValue": 70,
+          "_FixedID": 67
+        },
+        {
+          "_EnumName": "BOOST_FINISH_STINGER_CHARGE",
+          "_EnumValue": 71,
+          "_FixedID": 66
+        },
+        {
+          "_EnumName": "BOOST_FINISH_STINGER_FINISH",
+          "_EnumValue": 72,
+          "_FixedID": 68
+        },
+        {
+          "_EnumName": "PARRY_CLOSE_MOVE",
+          "_EnumValue": 73,
+          "_FixedID": 70
+        },
+        {
+          "_EnumName": "PARRY_CLOSE_STRONG_STAB",
+          "_EnumValue": 74,
+          "_FixedID": 69
+        }
+      ],
+      "_ExportNamespaceName": "app",
+      "_ExportClassName": "NpcPartnerDef",
+      "_ExportEnumName": "WP_06_ACTION",
+      "_EnumNameOfMaxElementCount": "MAX"
+    }
+  ]
+}

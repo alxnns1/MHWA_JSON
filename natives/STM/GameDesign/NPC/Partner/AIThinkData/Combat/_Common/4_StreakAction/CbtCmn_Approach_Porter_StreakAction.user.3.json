@@ -1,0 +1,65 @@
+{
+  "resource_names": [],
+  "children": [],
+  "rsz": [
+    {
+      "_TerminateType": "LSTICK_EXECUTED",
+      "_ActionEffectParam": {
+        "_Param": {}
+      },
+      "_LStickEffectParam": {
+        "_Param": {
+          "_Reach": 2.0,
+          "_ContinueMove": false,
+          "_StopWhenReached": false,
+          "_MoveType": "COMBAT",
+          "_UseAIMoveEnd": false,
+          "_FixedSpeedLv": "TOP",
+          "_IsMoveStopTurn": false,
+          "_StopTurnDir": "PL_AXIS_Z",
+          "_DegRange": {
+            "start": 0.0,
+            "end": 180.0
+          },
+          "_TargetType": "PREDICTED",
+          "_IsOverwritePartsType": true,
+          "_OverwritePartsType": "ROOT"
+        }
+      },
+      "_AimEffectParam": {
+        "_Param": {
+          "_StartType": "NONE",
+          "_EndType": "NONE",
+          "_CanAimWpOff": false,
+          "_UseParabora": "NONE",
+          "_NoUseFlickAim": false,
+          "_TraceAimType": "DEFAULT",
+          "_StartActionSelector": {
+            "_Category": 773579456,
+            "_Action": 0
+          },
+          "_EndActionSelector": {
+            "_Category": 773579456,
+            "_Action": 0
+          },
+          "_LogicType": "NEAR_COLLIDER",
+          "_AdjustType": "TO_KEY_JOINTS",
+          "_UpdateTiming": "ALWAYS",
+          "_CheckRayCast": false,
+          "_IsDirectionAim": false
+        }
+      },
+      "_EvaluatorParams": [
+        {
+          "_Param": {
+            "_Range": {
+              "start": 0.0,
+              "end": 10.0
+            }
+          },
+          "_Inverse": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 77626988,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Combat/Wp12/3_StreakPlan/CbtWp12_TargetDown_Boost_StreakPlan.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_ConditionParams": [
+        {
+          "_Param": {
+            "_Category": 0,
+            "_ID": 26
+          },
+          "_Inverse": false,
+          "_IsContinue": false
+        },
+        {
+          "_Param": {
+            "_Range": {
+              "start": 0.0,
+              "end": 3.0
+            },
+            "_SeparateBoostMode": false,
+            "_Range_BoostOn": {
+              "start": 0.0,
+              "end": 0.0
+            },
+            "_Range_BoostOff": {
+              "start": 0.0,
+              "end": 0.0
+            }
+          },
+          "_Inverse": true,
+          "_IsContinue": false
+        },
+        {
+          "_Param": {},
+          "_Inverse": true,
+          "_IsContinue": false
+        },
+        {
+          "_Param": {},
+          "_Inverse": false,
+          "_IsContinue": false
+        },
+        {
+          "_Param": {
+            "_CompareType": "GREATER_OR_EQUAL",
+            "_MaxStockCount": false,
+            "_Stock": 3,
+            "_CheckBoostMode": false
+          },
+          "_Inverse": false,
+          "_IsContinue": false
+        },
+        {
+          "_Param": {
+            "_Immediate": true,
+            "_Strict": false,
+            "_IsWpSpOn": false,
+            "_ActionSelector": {
+              "_Category": -614648896,
+              "_Action": 11
+            }
+          },
+          "_Inverse": false,
+          "_IsContinue": false
+        },
+        {
+          "_Param": {
+            "_HitRemainFrameRange": {
+              "start": 0.0,
+              "end": 100.0
+            },
+            "_IgnoreDisabling": true,
+            "_IgnoreEffect": false,
+            "_CheckCanGuard": false,
+            "_CheckCanParry": false,
+            "_IsUseWpOffFrameRange": false,
+            "_WpOffFrameRange": {
+              "start": 30.0,
+              "end": 30.0
+            },
+            "_IgnoreArea": false
+          },
+          "_Inverse": true,
+          "_IsContinue": false
+        },
+        {
+          "_Param": {
+            "_IgnoreBreakableGimmick": true,
+            "_RayCastForTargetparts": false
+          },
+          "_Inverse": false,
+          "_IsContinue": false
+        }
+      ],
+      "_ActionSetting": {
+        "_ForceInterrupt": false,
+        "_TableEnd": false
+      },
+      "_Param": {
+        "_Param": {
+          "_StreakPlanData": {
+            "index": 19,
+            "type": "app.user_data.NpcStreakPlanData",
+            "path": "GameDesign/NPC/Partner/AIThinkData/Combat/Wp12/3_StreakPlan/CbtWp12_TargetDown_Boost_StreakPlan.user"
+          }
+        }
+      }
+    }
+  ]
+}

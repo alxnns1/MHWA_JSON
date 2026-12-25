@@ -1,0 +1,237 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 4191357875,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Combat/Wp12/4_StreakAction/CbtWp12_WpSwitchOn_StreakAction.user"
+    },
+    {
+      "hash": 4191357875,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Combat/Wp12/4_StreakAction/CbtWp12_ShootEnergyGatling_StreakAction.user"
+    },
+    {
+      "hash": 4191357875,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Combat/Wp12/4_StreakAction/CbtWp12_ShootEnergyLaser_StreakAction.user"
+    },
+    {
+      "hash": 4191357875,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Combat/Wp12/4_StreakAction/CbtWp12_ShootEnergyWeekPoint_StreakAction.user"
+    },
+    {
+      "hash": 4191357875,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Combat/Wp12/4_StreakAction/CbtWp12_ENShoot_End_StreakAction.user"
+    },
+    {
+      "hash": 4191357875,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Combat/Wp12/4_StreakAction/CbtWp12_ToNormal_StreakAction.user"
+    },
+    {
+      "hash": 4191357875,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Combat/Wp12/4_StreakAction/CbtWp12_ToNormalAim_EN_StreakAction.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_ActionDataList": {
+        "_DataArray": [
+          {
+            "_InstanceGuid": "c0506cc9-6d51-400c-adfd-51135f11aa2e",
+            "_ActionData": {
+              "index": 1,
+              "type": "app.user_data.NpcStreakActionData",
+              "path": "GameDesign/NPC/Partner/AIThinkData/Combat/Wp12/4_StreakAction/CbtWp12_WpSwitchOn_StreakAction.user"
+            },
+            "_DerivedAction_Combo": {
+              "_DerivedActionParams": [
+                {
+                  "_ActionGuid": "a33aa8f0-37e3-4028-954e-dc074d13bd1c",
+                  "_RandomWeight": 50
+                },
+                {
+                  "_ActionGuid": "f5774544-e46b-401b-8c08-5d858fe3ef70",
+                  "_RandomWeight": 50
+                },
+                {
+                  "_ActionGuid": "a1754dcc-e90e-4f7a-abe4-f0ab0cbbb09d",
+                  "_RandomWeight": -1
+                }
+              ]
+            },
+            "_DerivedAction_Interrupt": {
+              "_DerivedActionParams": []
+            }
+          },
+          {
+            "_InstanceGuid": "a33aa8f0-37e3-4028-954e-dc074d13bd1c",
+            "_ActionData": {
+              "index": 8,
+              "type": "app.user_data.NpcStreakActionData",
+              "path": "GameDesign/NPC/Partner/AIThinkData/Combat/Wp12/4_StreakAction/CbtWp12_ShootEnergyGatling_StreakAction.user"
+            },
+            "_DerivedAction_Combo": {
+              "_DerivedActionParams": [
+                {
+                  "_ActionGuid": "a5a1707c-e841-4612-a3f1-adb3fe28445e",
+                  "_RandomWeight": 50
+                },
+                {
+                  "_ActionGuid": "a1754dcc-e90e-4f7a-abe4-f0ab0cbbb09d",
+                  "_RandomWeight": -1
+                }
+              ]
+            },
+            "_DerivedAction_Interrupt": {
+              "_DerivedActionParams": []
+            }
+          },
+          {
+            "_InstanceGuid": "f5774544-e46b-401b-8c08-5d858fe3ef70",
+            "_ActionData": {
+              "index": 12,
+              "type": "app.user_data.NpcStreakActionData",
+              "path": "GameDesign/NPC/Partner/AIThinkData/Combat/Wp12/4_StreakAction/CbtWp12_ShootEnergyLaser_StreakAction.user"
+            },
+            "_DerivedAction_Combo": {
+              "_DerivedActionParams": [
+                {
+                  "_ActionGuid": "a5a1707c-e841-4612-a3f1-adb3fe28445e",
+                  "_RandomWeight": 50
+                },
+                {
+                  "_ActionGuid": "a1754dcc-e90e-4f7a-abe4-f0ab0cbbb09d",
+                  "_RandomWeight": -1
+                }
+              ]
+            },
+            "_DerivedAction_Interrupt": {
+              "_DerivedActionParams": []
+            }
+          },
+          {
+            "_InstanceGuid": "d1f5bf7a-5270-45cf-a7a7-c5f8b117f224",
+            "_ActionData": {
+              "index": 14,
+              "type": "app.user_data.NpcStreakActionData",
+              "path": "GameDesign/NPC/Partner/AIThinkData/Combat/Wp12/4_StreakAction/CbtWp12_ShootEnergyWeekPoint_StreakAction.user"
+            },
+            "_DerivedAction_Combo": {
+              "_DerivedActionParams": [
+                {
+                  "_ActionGuid": "a1754dcc-e90e-4f7a-abe4-f0ab0cbbb09d",
+                  "_RandomWeight": -1
+                },
+                {
+                  "_ActionGuid": "f35bd0a1-4809-4f9c-a455-52d9a37e3f96",
+                  "_RandomWeight": -1
+                }
+              ]
+            },
+            "_DerivedAction_Interrupt": {
+              "_DerivedActionParams": []
+            }
+          },
+          {
+            "_InstanceGuid": "a1754dcc-e90e-4f7a-abe4-f0ab0cbbb09d",
+            "_ActionData": {
+              "index": 18,
+              "type": "app.user_data.NpcStreakActionData",
+              "path": "GameDesign/NPC/Partner/AIThinkData/Combat/Wp12/4_StreakAction/CbtWp12_ENShoot_End_StreakAction.user"
+            },
+            "_DerivedAction_Combo": {
+              "_DerivedActionParams": []
+            },
+            "_DerivedAction_Interrupt": {
+              "_DerivedActionParams": []
+            }
+          },
+          {
+            "_InstanceGuid": "f35bd0a1-4809-4f9c-a455-52d9a37e3f96",
+            "_ActionData": {
+              "index": 20,
+              "type": "app.user_data.NpcStreakActionData",
+              "path": "GameDesign/NPC/Partner/AIThinkData/Combat/Wp12/4_StreakAction/CbtWp12_ToNormal_StreakAction.user"
+            },
+            "_DerivedAction_Combo": {
+              "_DerivedActionParams": [
+                {
+                  "_ActionGuid": "a5a1707c-e841-4612-a3f1-adb3fe28445e",
+                  "_RandomWeight": -1
+                },
+                {
+                  "_ActionGuid": "a1754dcc-e90e-4f7a-abe4-f0ab0cbbb09d",
+                  "_RandomWeight": -1
+                }
+              ]
+            },
+            "_DerivedAction_Interrupt": {
+              "_DerivedActionParams": []
+            }
+          },
+          {
+            "_InstanceGuid": "a5a1707c-e841-4612-a3f1-adb3fe28445e",
+            "_ActionData": {
+              "index": 24,
+              "type": "app.user_data.NpcStreakActionData",
+              "path": "GameDesign/NPC/Partner/AIThinkData/Combat/Wp12/4_StreakAction/CbtWp12_ToNormalAim_EN_StreakAction.user"
+            },
+            "_DerivedAction_Combo": {
+              "_DerivedActionParams": [
+                {
+                  "_ActionGuid": "a33aa8f0-37e3-4028-954e-dc074d13bd1c",
+                  "_RandomWeight": 50
+                },
+                {
+                  "_ActionGuid": "f5774544-e46b-401b-8c08-5d858fe3ef70",
+                  "_RandomWeight": 50
+                },
+                {
+                  "_ActionGuid": "d1f5bf7a-5270-45cf-a7a7-c5f8b117f224",
+                  "_RandomWeight": -1
+                },
+                {
+                  "_ActionGuid": "a1754dcc-e90e-4f7a-abe4-f0ab0cbbb09d",
+                  "_RandomWeight": -1
+                }
+              ]
+            },
+            "_DerivedAction_Interrupt": {
+              "_DerivedActionParams": []
+            }
+          }
+        ]
+      },
+      "_DerivedAction_Activate": {
+        "_DerivedActionParams": [
+          {
+            "_ActionGuid": "c0506cc9-6d51-400c-adfd-51135f11aa2e",
+            "_RandomWeight": -1
+          }
+        ]
+      },
+      "_DerivedAction_Activate_WpOn": {
+        "_DerivedActionParams": [
+          {
+            "_ActionGuid": "a33aa8f0-37e3-4028-954e-dc074d13bd1c",
+            "_RandomWeight": 50
+          },
+          {
+            "_ActionGuid": "f5774544-e46b-401b-8c08-5d858fe3ef70",
+            "_RandomWeight": 50
+          },
+          {
+            "_ActionGuid": "d1f5bf7a-5270-45cf-a7a7-c5f8b117f224",
+            "_RandomWeight": -1
+          }
+        ]
+      },
+      "_DerivedAction_Activate_Breaked": {
+        "_DerivedActionParams": []
+      },
+      "_DerivedAction_Always": {
+        "_DerivedActionParams": []
+      },
+      "_TargetType": "COMBAT_ENEMY",
+      "_TargetPartsType": "NEAR_PARTS"
+    }
+  ]
+}

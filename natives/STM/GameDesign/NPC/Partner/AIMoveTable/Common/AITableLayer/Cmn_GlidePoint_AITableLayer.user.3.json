@@ -1,0 +1,74 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 1778747021,
+      "name": "GameDesign/NPC/Partner/AIMoveTable/Common/AITableAction/Cmn_PorterGlideEnd_AITableAction.user"
+    },
+    {
+      "hash": 1778747021,
+      "name": "GameDesign/NPC/Partner/AIMoveTable/Common/AITableAction/Cmn_PorterGlideStart_AITableAction.user"
+    },
+    {
+      "hash": 1778747021,
+      "name": "GameDesign/NPC/Partner/AIMoveTable/Common/AITableAction/Cmn_PorterGlideMove_AITableAction.user"
+    },
+    {
+      "hash": 1778747021,
+      "name": "GameDesign/NPC/Partner/AIMoveTable/Common/AITableAction/Cmn_PorterAdjustGlidePoint_AITableAction.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_ConditionParams": [
+        {
+          "_Param": {
+            "_NaviAttr": "GLIDE_POINT"
+          },
+          "_Inverse": false,
+          "_IsContinue": true
+        }
+      ],
+      "_TableHolder": {
+        "_Setting": {
+          "_LayerType": "FROM_TOP",
+          "_DisableInterrupt": false
+        },
+        "_TableList": [
+          {
+            "_InstanceGuid": "6866fe83-68c5-4990-a632-d0dddb84bc56",
+            "_TableData": {
+              "index": 4,
+              "type": "app.user_data.NpcAITableActionData",
+              "path": "GameDesign/NPC/Partner/AIMoveTable/Common/AITableAction/Cmn_PorterGlideEnd_AITableAction.user"
+            }
+          },
+          {
+            "_InstanceGuid": "cc44f201-eb13-4db9-a76d-6721ec0915c4",
+            "_TableData": {
+              "index": 6,
+              "type": "app.user_data.NpcAITableActionData",
+              "path": "GameDesign/NPC/Partner/AIMoveTable/Common/AITableAction/Cmn_PorterGlideStart_AITableAction.user"
+            }
+          },
+          {
+            "_InstanceGuid": "e7e7fd0c-e07b-483b-af25-23c670170d8d",
+            "_TableData": {
+              "index": 8,
+              "type": "app.user_data.NpcAITableActionData",
+              "path": "GameDesign/NPC/Partner/AIMoveTable/Common/AITableAction/Cmn_PorterGlideMove_AITableAction.user"
+            }
+          },
+          {
+            "_InstanceGuid": "a9d791c9-b991-4e1d-a41d-e94a51237a5a",
+            "_TableData": {
+              "index": 10,
+              "type": "app.user_data.NpcAITableActionData",
+              "path": "GameDesign/NPC/Partner/AIMoveTable/Common/AITableAction/Cmn_PorterAdjustGlidePoint_AITableAction.user"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

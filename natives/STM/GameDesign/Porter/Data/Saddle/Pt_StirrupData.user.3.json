@@ -1,0 +1,161 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 1358021555,
+      "name": "GameDesign/Porter/Data/Saddle/StirrupDeflectionAdjuster.user"
+    },
+    {
+      "hash": 1358021555,
+      "name": "GameDesign/Porter/Data/Saddle/StirrupDeflectionAdjuster_ride.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_RiderConstData": [
+        {
+          "_PresetType": "DEFAULT",
+          "_RiderConstData": {
+            "_ChainDeflectParam": {
+              "index": 1,
+              "type": "app.user_data.ChainDeflectionAdjusterParam",
+              "path": "GameDesign/Porter/Data/Saddle/StirrupDeflectionAdjuster.user"
+            },
+            "_UseOptionalConst": false,
+            "_LeftConstInfo": {
+              "_RopeGroup": {
+                "_Hash": 414893850
+              },
+              "_Params": [
+                {
+                  "_ConstNode": 4,
+                  "_ConstPosOffset": [
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "_ConstRotOffset": [
+                    0.0,
+                    90.0,
+                    -90.0,
+                    0.0
+                  ]
+                }
+              ]
+            },
+            "_LeftOptionalConstInfo": {
+              "_RopeGroup": {
+                "_Hash": 0
+              },
+              "_Params": []
+            },
+            "_RightConstInfo": {
+              "_RopeGroup": {
+                "_Hash": 3122971177
+              },
+              "_Params": [
+                {
+                  "_ConstNode": 4,
+                  "_ConstPosOffset": [
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "_ConstRotOffset": [
+                    0.0,
+                    -90.0,
+                    90.0,
+                    0.0
+                  ]
+                }
+              ]
+            },
+            "_RightOptionalConstInfo": {
+              "_RopeGroup": {
+                "_Hash": 0
+              },
+              "_Params": []
+            },
+            "_ConstSwitchingLerpTime": 0.1,
+            "_ConstNoSwitchLerpTime": 0.1
+          }
+        },
+        {
+          "_PresetType": "RIDE_DEFAULT",
+          "_RiderConstData": {
+            "_ChainDeflectParam": {
+              "index": 12,
+              "type": "app.user_data.ChainDeflectionAdjusterParam",
+              "path": "GameDesign/Porter/Data/Saddle/StirrupDeflectionAdjuster_ride.user"
+            },
+            "_UseOptionalConst": false,
+            "_LeftConstInfo": {
+              "_RopeGroup": {
+                "_Hash": 414893850
+              },
+              "_Params": [
+                {
+                  "_ConstNode": 4,
+                  "_ConstPosOffset": [
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "_ConstRotOffset": [
+                    0.0,
+                    90.0,
+                    -90.0,
+                    0.0
+                  ]
+                }
+              ]
+            },
+            "_LeftOptionalConstInfo": {
+              "_RopeGroup": {
+                "_Hash": 0
+              },
+              "_Params": []
+            },
+            "_RightConstInfo": {
+              "_RopeGroup": {
+                "_Hash": 3122971177
+              },
+              "_Params": [
+                {
+                  "_ConstNode": 4,
+                  "_ConstPosOffset": [
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "_ConstRotOffset": [
+                    0.0,
+                    -90.0,
+                    90.0,
+                    0.0
+                  ]
+                }
+              ]
+            },
+            "_RightOptionalConstInfo": {
+              "_RopeGroup": {
+                "_Hash": 0
+              },
+              "_Params": []
+            },
+            "_ConstSwitchingLerpTime": 0.1,
+            "_ConstNoSwitchLerpTime": 0.1
+          }
+        }
+      ],
+      "_ReactBlendRate": 1.0,
+      "_ReactMinAngle": -30.0,
+      "_ReactMaxAngle": 45.0,
+      "_ReactDecisionNode": 2
+    }
+  ]
+}

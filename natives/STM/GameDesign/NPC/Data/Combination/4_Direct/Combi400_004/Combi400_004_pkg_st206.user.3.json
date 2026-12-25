@@ -1,0 +1,191 @@
+{
+  "resource_names": [
+    "GameDesign/NPC/Data/Combination/4_Direct/Combi400_004/Combi400_004_fsm.fsmv2"
+  ],
+  "children": [
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/Combination/_MotionPack/Combi400_004_A_MotionPack.user"
+    },
+    {
+      "hash": 3573756684,
+      "name": "GameDesign/NPC/Data/Combination/_MotionPack/Combi400_004_A_MotionPack_Sub.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/Combination/_MotionPack/Combi400_004_B_MotionPack.user"
+    },
+    {
+      "hash": 3573756684,
+      "name": "GameDesign/NPC/Data/Combination/_MotionPack/Combi400_004_B_MotionPack_Sub.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/Combination/_MotionPack/Combi400_004_C_MotionPack.user"
+    },
+    {
+      "hash": 3573756684,
+      "name": "GameDesign/NPC/Data/Combination/_MotionPack/Combi400_004_C_MotionPack_Sub.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_ParamHolder": {
+        "_Value": {
+          "_Fsm": "GameDesign/NPC/Data/Combination/4_Direct/Combi400_004/Combi400_004_fsm.fsmv2",
+          "_DisableTalk": true,
+          "_CanInterrupt": true,
+          "_IsInterruptEnd": true,
+          "_InterruptEndTime": {
+            "start": 2.0,
+            "end": 3.0
+          },
+          "_DisableUpstreamSkip": false,
+          "_CenterData": {
+            "_Pos": [
+              291.23422,
+              -98.89032,
+              -569.10986,
+              0.0
+            ],
+            "_DegY": 125
+          },
+          "_Range": 2.0,
+          "_DestType": "PACKAGE_OFFSET",
+          "_CombiType": "INVALID",
+          "_ForceBind": false,
+          "_Situations": [
+            {
+              "_Character": {
+                "_DestData": {
+                  "_Pos": [
+                    0.09614,
+                    0.0,
+                    -0.69956,
+                    0.0
+                  ],
+                  "_DegY": -20
+                },
+                "_VisualChecker": {
+                  "_SkeletonType": "INVALID",
+                  "_Gender": "NOTHING",
+                  "_ParamPackOwCategory": "INVALID",
+                  "_VisualType": {
+                    "_Species": 0,
+                    "_ModelKindFixedID": 1897164032
+                  },
+                  "_ID": "NPC101_02_001"
+                },
+                "_IsTerminateAction": false,
+                "_MotionPack_Base": {
+                  "index": 6,
+                  "type": "app.user_data.NpcMotionPack_Base",
+                  "path": "GameDesign/NPC/Data/Combination/_MotionPack/Combi400_004_A_MotionPack.user"
+                },
+                "_MotionPack_Sub": {
+                  "index": 7,
+                  "type": "app.user_data.NpcMotionPack_Sub",
+                  "path": "GameDesign/NPC/Data/Combination/_MotionPack/Combi400_004_A_MotionPack_Sub.user"
+                },
+                "_IsMotionPackFullLoad": false,
+                "_Accessories": {
+                  "_AccessoryTypes": [
+                    65535,
+                    65535,
+                    65535
+                  ]
+                }
+              }
+            },
+            {
+              "_Character": {
+                "_DestData": {
+                  "_Pos": [
+                    -0.55,
+                    0.0,
+                    -1.3,
+                    0.0
+                  ],
+                  "_DegY": -125
+                },
+                "_VisualChecker": {
+                  "_SkeletonType": "INVALID",
+                  "_Gender": "NOTHING",
+                  "_ParamPackOwCategory": "INVALID",
+                  "_VisualType": {
+                    "_Species": 0,
+                    "_ModelKindFixedID": 1897164032
+                  },
+                  "_ID": "NPC320_12_016"
+                },
+                "_IsTerminateAction": false,
+                "_MotionPack_Base": {
+                  "index": 14,
+                  "type": "app.user_data.NpcMotionPack_Base",
+                  "path": "GameDesign/NPC/Data/Combination/_MotionPack/Combi400_004_B_MotionPack.user"
+                },
+                "_MotionPack_Sub": {
+                  "index": 15,
+                  "type": "app.user_data.NpcMotionPack_Sub",
+                  "path": "GameDesign/NPC/Data/Combination/_MotionPack/Combi400_004_B_MotionPack_Sub.user"
+                },
+                "_IsMotionPackFullLoad": false,
+                "_Accessories": {
+                  "_AccessoryTypes": [
+                    65535,
+                    65535,
+                    65535
+                  ]
+                }
+              }
+            },
+            {
+              "_Character": {
+                "_DestData": {
+                  "_Pos": [
+                    -0.1,
+                    0.0,
+                    0.7,
+                    0.0
+                  ],
+                  "_DegY": -160
+                },
+                "_VisualChecker": {
+                  "_SkeletonType": "HUMAN_ADL",
+                  "_Gender": "NOTHING",
+                  "_ParamPackOwCategory": "INVALID",
+                  "_VisualType": {
+                    "_Species": 3,
+                    "_ModelKindFixedID": -1616889216
+                  },
+                  "_ID": "INVALID"
+                },
+                "_IsTerminateAction": false,
+                "_MotionPack_Base": {
+                  "index": 22,
+                  "type": "app.user_data.NpcMotionPack_Base",
+                  "path": "GameDesign/NPC/Data/Combination/_MotionPack/Combi400_004_C_MotionPack.user"
+                },
+                "_MotionPack_Sub": {
+                  "index": 23,
+                  "type": "app.user_data.NpcMotionPack_Sub",
+                  "path": "GameDesign/NPC/Data/Combination/_MotionPack/Combi400_004_C_MotionPack_Sub.user"
+                },
+                "_IsMotionPackFullLoad": false,
+                "_Accessories": {
+                  "_AccessoryTypes": [
+                    65535,
+                    65535,
+                    65535
+                  ]
+                }
+              }
+            }
+          ],
+          "_LookAtDestinations": [],
+          "_IsBind": true
+        }
+      }
+    }
+  ]
+}

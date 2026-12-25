@@ -1,0 +1,58 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 77626988,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Combat/Wp04/3_StreakPlan/CbtWp04_AreaDodge_StreakPlan.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_ConditionParams": [
+        {
+          "_Param": {
+            "_HitRemainFrameRange": {
+              "start": 0.0,
+              "end": 10.0
+            },
+            "_IgnoreDisabling": true,
+            "_IgnoreEffect": false,
+            "_CheckCanGuard": false,
+            "_CheckCanParry": false,
+            "_IsUseWpOffFrameRange": false,
+            "_WpOffFrameRange": {
+              "start": 30.0,
+              "end": 30.0
+            },
+            "_IgnoreArea": false
+          },
+          "_Inverse": false,
+          "_IsContinue": true
+        },
+        {
+          "_Param": {},
+          "_Inverse": false,
+          "_IsContinue": false
+        },
+        {
+          "_Param": {},
+          "_Inverse": true,
+          "_IsContinue": false
+        }
+      ],
+      "_ActionSetting": {
+        "_ForceInterrupt": false,
+        "_TableEnd": false
+      },
+      "_Param": {
+        "_Param": {
+          "_StreakPlanData": {
+            "index": 8,
+            "type": "app.user_data.NpcStreakPlanData",
+            "path": "GameDesign/NPC/Partner/AIThinkData/Combat/Wp04/3_StreakPlan/CbtWp04_AreaDodge_StreakPlan.user"
+          }
+        }
+      }
+    }
+  ]
+}

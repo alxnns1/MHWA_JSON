@@ -1,0 +1,207 @@
+{
+  "version": 38,
+  "header": {
+    "magic": [
+      82,
+      67,
+      79,
+      76
+    ],
+    "group_count": 3,
+    "user_data_count": 1,
+    "unknown_count": 3,
+    "request_set_count": 2,
+    "max_request_set_id": 110,
+    "ignore_tag_count": 0,
+    "auto_generate_joint_count": 0,
+    "user_data_size": 196,
+    "status": 0,
+    "resource_info_count": 0,
+    "user_data_info_count": 3,
+    "groups_offset": 112,
+    "data_offset": 672,
+    "request_set_offset": 880,
+    "ignore_tag_offset": 1024,
+    "auto_generate_joint_offset": 1024,
+    "resource_info_table": 1024,
+    "user_data_info_table": 1024
+  },
+  "groups": [
+    {
+      "info": {
+        "guid": "8d2fee52-82b5-02da-27ff-c302a7db3d1e",
+        "name": "",
+        "name_hash": 3713374030,
+        "shape_count": 0,
+        "mirror_shape_count": 0,
+        "mask_guid_count": 1,
+        "shapes_offset": 352,
+        "layer_index": 0,
+        "mask_bits": 0,
+        "mask_guid_offset": 976,
+        "layer_guid": "123410c1-64cd-43db-8eb2-805eae619318",
+        "mask_guids": [
+          "db1ae534-4b20-4ebd-aa18-1dabb357ad33"
+        ]
+      },
+      "shapes": [],
+      "mirror_shapes": []
+    },
+    {
+      "info": {
+        "guid": "a3629a61-eddf-0393-26bf-4560028f202d",
+        "name": "",
+        "name_hash": 4076401732,
+        "shape_count": 1,
+        "mirror_shape_count": 0,
+        "mask_guid_count": 1,
+        "shapes_offset": 352,
+        "layer_index": 0,
+        "mask_bits": 0,
+        "mask_guid_offset": 992,
+        "layer_guid": "a5ba1ce4-aa17-4c00-97c4-1bf0e61c35e6",
+        "mask_guids": [
+          "8626915e-aee1-42d0-a562-7bd612b97bdd"
+        ]
+      },
+      "shapes": [
+        {
+          "info": {
+            "guid": "b9c10e44-0180-0c7f-0856-4fa1cf920f44",
+            "name": "",
+            "name_hash": 2180083513,
+            "status": 0,
+            "layer_index": 0,
+            "attribute": -1,
+            "skip_id_bits": 0,
+            "shape_type": 1,
+            "ignore_tag_bits": 0,
+            "primary_joint_name": "",
+            "secondary_joint_name": "",
+            "primary_joint_name_hash": 2180083513,
+            "secondary_joint_name_hash": 2180083513
+          },
+          "data": {
+            "kind": "sphere",
+            "center": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "radius": 1.0
+          }
+        }
+      ],
+      "mirror_shapes": []
+    },
+    {
+      "info": {
+        "guid": "e356c2de-2997-4ac9-b8df-9734dde05783",
+        "name": "",
+        "name_hash": 3524949110,
+        "shape_count": 1,
+        "mirror_shape_count": 0,
+        "mask_guid_count": 1,
+        "shapes_offset": 512,
+        "layer_index": 0,
+        "mask_bits": 0,
+        "mask_guid_offset": 1008,
+        "layer_guid": "123410c1-64cd-43db-8eb2-805eae619318",
+        "mask_guids": [
+          "a5ca093d-a8b3-47fc-b682-2e3a2bcc180d"
+        ]
+      },
+      "shapes": [
+        {
+          "info": {
+            "guid": "fdb49d45-9fe3-4a74-983c-555fa0e61fd7",
+            "name": "",
+            "name_hash": 2180083513,
+            "status": 0,
+            "layer_index": 0,
+            "attribute": -1,
+            "skip_id_bits": 0,
+            "shape_type": 1,
+            "ignore_tag_bits": 0,
+            "primary_joint_name": "",
+            "secondary_joint_name": "",
+            "primary_joint_name_hash": 2180083513,
+            "secondary_joint_name_hash": 2180083513
+          },
+          "data": {
+            "kind": "sphere",
+            "center": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "radius": 0.65
+          }
+        }
+      ],
+      "mirror_shapes": []
+    }
+  ],
+  "request_sets": [
+    {
+      "info": {
+        "id": 0,
+        "id_raw": 110,
+        "group_index": 0,
+        "request_set_user_data_index": 0,
+        "group_user_data_index_start": 1,
+        "request_set_index": 0,
+        "status": 0,
+        "name": "",
+        "name_hash": 1582691807,
+        "key_name": "AnimalParkInteractSensor",
+        "key_hash": 1866526319
+      },
+      "shape_guids": []
+    },
+    {
+      "info": {
+        "id": 1,
+        "id_raw": 0,
+        "group_index": 2,
+        "request_set_user_data_index": 1,
+        "group_user_data_index_start": 2,
+        "request_set_index": 1,
+        "status": 1,
+        "name": "",
+        "name_hash": 746994945,
+        "key_name": "ToGimmick",
+        "key_hash": 238064506
+      },
+      "shape_guids": []
+    }
+  ],
+  "ignore_tags": [],
+  "auto_generate_joints": [],
+  "resource_infos": [],
+  "rsz": [
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 0,
+      "_HitType": "POS_ONLY",
+      "_OwnRangeDegree": 0.0,
+      "STRUCT__OwnRangeDegreeRiding__HasValue": false,
+      "STRUCT__OwnRangeDegreeRiding__Value": 0.0,
+      "_TargetRangeDegree": 0.0,
+      "_UniqueIndex": "PARTS_02",
+      "_FreeInt": 0,
+      "_FreeFloat": 0.0
+    },
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 1
+    },
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 1
+    }
+  ]
+}

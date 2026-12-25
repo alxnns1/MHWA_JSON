@@ -1,0 +1,267 @@
+{
+  "resource_names": [],
+  "children": [],
+  "rsz": [
+    {
+      "_UpstreamActionParam": {
+        "_ActionParamList": [
+          {
+            "_PointSelectType": "NEAR",
+            "_PointSearcher": {
+              "_TargetType": "POS",
+              "_DestList": [
+                {
+                  "_Pos": [
+                    44.30167,
+                    124.142204,
+                    -100.207565,
+                    0.0
+                  ],
+                  "_DegY": -120
+                }
+              ],
+              "_PointSelector": {
+                "_Category": "NPC_GIMMICK",
+                "_PointType": -1255316864
+              },
+              "STRUCT__IsOnOff__HasValue": false,
+              "STRUCT__IsOnOff__Value": false,
+              "_Pos": [
+                47.15,
+                14.387,
+                155.99,
+                0.0
+              ],
+              "_Range": 2.0,
+              "_GroupAIType": "INVALID",
+              "_FieldUnitType": "INVALID"
+            },
+            "_GoalActionSelector": {
+              "_Category": -1369853952,
+              "_MoveID": -144299280,
+              "_ActionID": -1682717056,
+              "_HoldMotionPackID": 666361728,
+              "_Variation": -663541696
+            },
+            "_InfiniteActionTime": false,
+            "_ActionTime": {
+              "start": 0.0,
+              "end": 0.0
+            },
+            "_InterruptTime": {
+              "start": 0.0,
+              "end": 0.0
+            },
+            "_InterruptProbability": 100,
+            "_InterruptActionParamList": [],
+            "_TaskColliderID": "INVALID",
+            "_TaskDialogueID": "INVALID",
+            "_DisableStreet": false
+          }
+        ]
+      },
+      "_IsLoopMainstream": true,
+      "_MainstreamActionParam": {
+        "_ActionParamList": [
+          {
+            "_PointSelectType": "NEAR_ALL",
+            "_PointSearcher": {
+              "_TargetType": "POS",
+              "_DestList": [
+                {
+                  "_Pos": [
+                    36.944695,
+                    123.77037,
+                    -104.78678,
+                    0.0
+                  ],
+                  "_DegY": 150
+                }
+              ],
+              "_PointSelector": {
+                "_Category": "NPC_GIMMICK",
+                "_PointType": -1255316864
+              },
+              "STRUCT__IsOnOff__HasValue": false,
+              "STRUCT__IsOnOff__Value": false,
+              "_Pos": [
+                47.15,
+                14.387,
+                155.99,
+                0.0
+              ],
+              "_Range": 2.0,
+              "_GroupAIType": "INVALID",
+              "_FieldUnitType": "INVALID"
+            },
+            "_GoalActionSelector": {
+              "_Category": -1369853952,
+              "_MoveID": 1781073152,
+              "_ActionID": 2012161664,
+              "_HoldMotionPackID": 1763781760,
+              "_Variation": -663541696
+            },
+            "_InfiniteActionTime": true,
+            "_ActionTime": {
+              "start": 60.0,
+              "end": 30.0
+            },
+            "_InterruptTime": {
+              "start": 60.0,
+              "end": 30.0
+            },
+            "_InterruptProbability": 100,
+            "_InterruptActionParamList": [
+              {
+                "_DestData": {
+                  "_Pos": [
+                    36.72013,
+                    123.867256,
+                    -107.24864,
+                    0.0
+                  ],
+                  "_DegY": 175
+                },
+                "_GoalActionSelector": {
+                  "_Category": -1369853952,
+                  "_MoveID": -144299280,
+                  "_ActionID": -2114244096,
+                  "_HoldMotionPackID": 1763781760,
+                  "_Variation": -663541696
+                },
+                "_ActionTime": {
+                  "start": 0.0,
+                  "end": 0.0
+                }
+              },
+              {
+                "_DestData": {
+                  "_Pos": [
+                    38.751358,
+                    124.20953,
+                    -103.87334,
+                    0.0
+                  ],
+                  "_DegY": 65
+                },
+                "_GoalActionSelector": {
+                  "_Category": -1369853952,
+                  "_MoveID": -144299280,
+                  "_ActionID": -2114244096,
+                  "_HoldMotionPackID": 1763781760,
+                  "_Variation": -663541696
+                },
+                "_ActionTime": {
+                  "start": 0.0,
+                  "end": 0.0
+                }
+              },
+              {
+                "_DestData": {
+                  "_Pos": [
+                    13.034495,
+                    129.06172,
+                    -108.86586,
+                    0.0
+                  ],
+                  "_DegY": -45
+                },
+                "_GoalActionSelector": {
+                  "_Category": -1369853952,
+                  "_MoveID": 1781073152,
+                  "_ActionID": 1570196608,
+                  "_HoldMotionPackID": 1763781760,
+                  "_Variation": -663541696
+                },
+                "_ActionTime": {
+                  "start": 60.0,
+                  "end": 30.0
+                }
+              }
+            ],
+            "_TaskColliderID": "INVALID",
+            "_TaskDialogueID": "INVALID",
+            "_DisableStreet": false
+          }
+        ]
+      },
+      "_DownstreamActionParam": {
+        "_ActionParamList": [
+          {
+            "_PointSelectType": "NEAR",
+            "_PointSearcher": {
+              "_TargetType": "POS",
+              "_DestList": [
+                {
+                  "_Pos": [
+                    36.944695,
+                    123.77037,
+                    -104.78678,
+                    0.0
+                  ],
+                  "_DegY": 150
+                }
+              ],
+              "_PointSelector": {
+                "_Category": "NPC_GIMMICK",
+                "_PointType": -1255316864
+              },
+              "STRUCT__IsOnOff__HasValue": false,
+              "STRUCT__IsOnOff__Value": false,
+              "_Pos": [
+                47.15,
+                14.387,
+                155.99,
+                0.0
+              ],
+              "_Range": 2.0,
+              "_GroupAIType": "INVALID",
+              "_FieldUnitType": "INVALID"
+            },
+            "_GoalActionSelector": {
+              "_Category": -1369853952,
+              "_MoveID": -144299280,
+              "_ActionID": 924887424,
+              "_HoldMotionPackID": 1763781760,
+              "_Variation": -663541696
+            },
+            "_InfiniteActionTime": false,
+            "_ActionTime": {
+              "start": 0.0,
+              "end": 0.0
+            },
+            "_InterruptTime": {
+              "start": 0.0,
+              "end": 0.0
+            },
+            "_InterruptProbability": 100,
+            "_InterruptActionParamList": [],
+            "_TaskColliderID": "INVALID",
+            "_TaskDialogueID": "INVALID",
+            "_DisableStreet": false
+          }
+        ]
+      },
+      "_VariousData": {
+        "_SkeletonType": "JYUJIN_MRV",
+        "_OnlyDefaultBodyScale": false,
+        "_Gender": "NOTHING",
+        "_VisualType": {
+          "_Species": 2,
+          "_ModelKindFixedID": 25088912
+        },
+        "_NeedRunTimerByMove": false,
+        "_CanInterrupt_Rest": true,
+        "_CanInterrupt_Combi": true,
+        "_NotSkipUpstream": false,
+        "_PtJackVisualChecker": {
+          "_ScaleType": "NOT_SUPPORTED"
+        },
+        "_EmJackVisualChecker": {
+          "STRUCT__IsChild__HasValue": false,
+          "STRUCT__IsChild__Value": false
+        }
+      }
+    }
+  ]
+}

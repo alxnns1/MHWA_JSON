@@ -1,0 +1,74 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 1959574914,
+      "name": "GameDesign/Player/EnumMaker/HunterPartsReductionPartId.user"
+    },
+    {
+      "hash": 1959574914,
+      "name": "Motion/Player/Decorate/RetargetRig/Player_RetargetDynamicFeatureType.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_PartIdDefinition": {
+        "index": 1,
+        "type": "ace.user_data.EnumMaker",
+        "path": "GameDesign/Player/EnumMaker/HunterPartsReductionPartId.user"
+      },
+      "_PartInfo": [
+        {
+          "_FixedPartId": -463107392,
+          "_JointUnit": {
+            "_Sections": [],
+            "_Tips": [
+              {
+                "_RootJoint": {
+                  "_Hash": 682134405
+                },
+                "_IncludeRootJoint": false,
+                "_IsSymmetry": false
+              }
+            ],
+            "_UniqueJoints": []
+          }
+        },
+        {
+          "_FixedPartId": -1748465280,
+          "_JointUnit": {
+            "_Sections": [],
+            "_Tips": [
+              {
+                "_RootJoint": {
+                  "_Hash": 315581468
+                },
+                "_IncludeRootJoint": false,
+                "_IsSymmetry": false
+              }
+            ],
+            "_UniqueJoints": []
+          }
+        }
+      ],
+      "_DynamicFeatureDefinition": {
+        "index": 10,
+        "type": "ace.user_data.EnumMaker",
+        "path": "Motion/Player/Decorate/RetargetRig/Player_RetargetDynamicFeatureType.user"
+      },
+      "_RetargetRelations": [
+        {
+          "_RelativeDynamicFeatureFixed": 1816796032,
+          "_PartRelations": [
+            {
+              "_PartIdFixed": -1748465280,
+              "_ReductionRateN0": 0.0,
+              "_ReductionRate0": 0.0,
+              "_ReductionRate1": 1.0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

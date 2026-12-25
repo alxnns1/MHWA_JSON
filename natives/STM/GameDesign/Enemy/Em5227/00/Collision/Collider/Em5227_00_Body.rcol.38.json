@@ -1,0 +1,115 @@
+{
+  "version": 38,
+  "header": {
+    "magic": [
+      82,
+      67,
+      79,
+      76
+    ],
+    "group_count": 1,
+    "user_data_count": 1,
+    "unknown_count": 1,
+    "request_set_count": 1,
+    "max_request_set_id": 0,
+    "ignore_tag_count": 0,
+    "auto_generate_joint_count": 0,
+    "user_data_size": 116,
+    "status": 0,
+    "resource_info_count": 0,
+    "user_data_info_count": 1,
+    "groups_offset": 112,
+    "data_offset": 352,
+    "request_set_offset": 480,
+    "ignore_tag_offset": 528,
+    "auto_generate_joint_offset": 528,
+    "resource_info_table": 528,
+    "user_data_info_table": 528
+  },
+  "groups": [
+    {
+      "info": {
+        "guid": "dd065124-dbb1-4427-b9b1-32bc30b2c240",
+        "name": "",
+        "name_hash": 4248362243,
+        "shape_count": 1,
+        "mirror_shape_count": 0,
+        "mask_guid_count": 0,
+        "shapes_offset": 192,
+        "layer_index": 0,
+        "mask_bits": 0,
+        "mask_guid_offset": 528,
+        "layer_guid": "9e8f7679-6a4a-42ef-9274-e760dd328405",
+        "mask_guids": []
+      },
+      "shapes": [
+        {
+          "info": {
+            "guid": "298ad801-a916-44b8-98f9-4bb07a4a61a4",
+            "name": "",
+            "name_hash": 2180083513,
+            "status": 0,
+            "layer_index": 0,
+            "attribute": -1,
+            "skip_id_bits": 0,
+            "shape_type": 3,
+            "ignore_tag_bits": 0,
+            "primary_joint_name": "Hip",
+            "secondary_joint_name": "Feather",
+            "primary_joint_name_hash": 1549972489,
+            "secondary_joint_name_hash": 2430103275
+          },
+          "data": {
+            "kind": "capsule",
+            "start": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "end": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "radius": 0.1
+          }
+        }
+      ],
+      "mirror_shapes": []
+    }
+  ],
+  "request_sets": [
+    {
+      "info": {
+        "id": 0,
+        "id_raw": 0,
+        "group_index": 0,
+        "request_set_user_data_index": 0,
+        "group_user_data_index_start": 1,
+        "request_set_index": 0,
+        "status": 1,
+        "name": "",
+        "name_hash": 4248362243,
+        "key_name": "Push",
+        "key_hash": 396010129
+      },
+      "shape_guids": []
+    }
+  ],
+  "ignore_tags": [],
+  "auto_generate_joints": [],
+  "resource_infos": [],
+  "rsz": [
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 0,
+      "_PressLevel": "NO_MOVE"
+    },
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 0
+    }
+  ]
+}

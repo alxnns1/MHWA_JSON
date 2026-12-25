@@ -1,0 +1,200 @@
+{
+  "version": 38,
+  "header": {
+    "magic": [
+      82,
+      67,
+      79,
+      76
+    ],
+    "group_count": 1,
+    "user_data_count": 1,
+    "unknown_count": 2,
+    "request_set_count": 1,
+    "max_request_set_id": 0,
+    "ignore_tag_count": 0,
+    "auto_generate_joint_count": 0,
+    "user_data_size": 560,
+    "status": 0,
+    "resource_info_count": 0,
+    "user_data_info_count": 3,
+    "groups_offset": 112,
+    "data_offset": 352,
+    "request_set_offset": 912,
+    "ignore_tag_offset": 976,
+    "auto_generate_joint_offset": 976,
+    "resource_info_table": 976,
+    "user_data_info_table": 976
+  },
+  "groups": [
+    {
+      "info": {
+        "guid": "c09186ff-f9df-4181-946e-f23d13c93194",
+        "name": "",
+        "name_hash": 774725647,
+        "shape_count": 1,
+        "mirror_shape_count": 0,
+        "mask_guid_count": 1,
+        "shapes_offset": 192,
+        "layer_index": 0,
+        "mask_bits": 0,
+        "mask_guid_offset": 960,
+        "layer_guid": "8b712289-e894-4218-819b-180c19900de2",
+        "mask_guids": [
+          "1ed68a2e-1328-4f2d-9989-b5eb55018f4e"
+        ]
+      },
+      "shapes": [
+        {
+          "info": {
+            "guid": "458d9a40-77c8-4aa4-a4ac-a1f2be444df0",
+            "name": "",
+            "name_hash": 2180083513,
+            "status": 0,
+            "layer_index": 0,
+            "attribute": -1,
+            "skip_id_bits": 0,
+            "shape_type": 3,
+            "ignore_tag_bits": 0,
+            "primary_joint_name": "",
+            "secondary_joint_name": "",
+            "primary_joint_name_hash": 2180083513,
+            "secondary_joint_name_hash": 2180083513
+          },
+          "data": {
+            "kind": "capsule",
+            "start": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "end": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "radius": 3.0
+          }
+        }
+      ],
+      "mirror_shapes": []
+    }
+  ],
+  "request_sets": [
+    {
+      "info": {
+        "id": 0,
+        "id_raw": 0,
+        "group_index": 0,
+        "request_set_user_data_index": 0,
+        "group_user_data_index_start": 1,
+        "request_set_index": 0,
+        "status": 0,
+        "name": "",
+        "name_hash": 774725647,
+        "key_name": "HEAL",
+        "key_hash": 4215156435
+      },
+      "shape_guids": []
+    }
+  ],
+  "ignore_tags": [],
+  "auto_generate_joints": [],
+  "resource_infos": [],
+  "rsz": [
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 0,
+      "_DamageTypeFixed": "NONE",
+      "_DamageTypeCustom": 1996289920,
+      "_DamageAngleFixed": "FRONT",
+      "_DamageAngleOffsetDeg": 0.0,
+      "_IsApplyMirrorDamageAngleOffsetDeg": false,
+      "_Attack": 0.0,
+      "_FixAttack": 0.0,
+      "_GuardType": "NORMAL",
+      "_VersusGuardPower": 0.0,
+      "_StageDamageTypeFixed": "AUTO",
+      "_StageDamageExIDFixed": "NONE",
+      "_AttackAttrFixed": "NONE",
+      "_AttrValue": 0.0,
+      "_AttackCond": 1220034176,
+      "_IsForceCond": false,
+      "_CondValue": 0.0,
+      "_IsUseCondDefaultSec": true,
+      "_CondCustomSec": 0.0,
+      "_StunDamage": 0.0,
+      "_FlagBit": "USE_MULIT_HIT",
+      "_MultiHitTimer": 0.0,
+      "_HealValue": 20.0,
+      "_PriorityFixed": "PRIO_8",
+      "_PriorityTypeFixed": "ATTACK_FIRST",
+      "_DisableContactPointAdjust": false,
+      "_IsContactPointAdjustIgnoreDamageAngle": false,
+      "_PorterDodgeFixed": "AUTO",
+      "_ForceBreakLimeStoneType": "NONE",
+      "_DamageLevel": 0,
+      "_ExtraGuardDamageAngles": [],
+      "_ToEmDamageRate": 1.0,
+      "_IsEnableMRRate": false,
+      "_ToEmDamageRateMR": 1.0,
+      "_BadConditionPresetGuid": "00000000-0000-0000-0000-000000000000",
+      "_FrenzyOutbreakPoint": 0.0,
+      "_AttackFilterType": "DEFAULT",
+      "_IsOverridePorterNoRideDamageType": false,
+      "_OverridePorterNoRideDamageType": "NONE",
+      "_IsParryFix": false,
+      "_IsParryStockOnly": false,
+      "_IsParryBreak": false,
+      "_IsTechGuardBreak": false,
+      "_IsBlockEnable": false,
+      "_IsNoWakeUpPl": false,
+      "_IsDropDamage": false,
+      "_IsAffectScarVital": false,
+      "_IsTearScarForce": false,
+      "_IsCoercionEnemyDamage": false,
+      "_IsKillable": false,
+      "_IsUseCondValueEm": false,
+      "_CondValueEm": 0.0,
+      "_IsForceCondEm": false,
+      "_IsUseStunDamageEm": false,
+      "_StunDamageEm": 0.0,
+      "_IsForceStunEm": false,
+      "_EmRateAttack": 0.0,
+      "_LaserContinueDamageRate": 1.0,
+      "_FriendHitType": "NONE",
+      "_EnemyDamageType": "AUTO",
+      "_IsEnergyAttack": false,
+      "_IsExFieldContsCancel": false,
+      "_MaxHealthDownValue": 0,
+      "_ForceKillType": "NONE",
+      "_IsTarDirtyAttack": false,
+      "_IsLastResortSuccessFinish": false,
+      "_IsFrozenAttack": false,
+      "_IceWallCrackTime": 0.0,
+      "_IsForceExplosionLimeStone": false,
+      "_IsExplodeEnergyCrystal": false,
+      "_IsForciblyExplosionEnergyCrystal": false,
+      "_ExplosionAttr": "NONE",
+      "_IsParryOnly": false,
+      "_BlockDir": "NONE",
+      "_IsParryDamageAngleOwnerCenter": false,
+      "_ParryLimitDistance": 0.0,
+      "_EarAttackParamPresetGuid_S": "00000000-0000-0000-0000-000000000000",
+      "_EarAttackParamPresetGuid_L": "00000000-0000-0000-0000-000000000000",
+      "_HitEffectTypeFixed": "NONE",
+      "_DisableHitEffect": {
+        "_Value": [],
+        "_MaxElement": 3
+      },
+      "_HitEffectAngleZ": 0.0,
+      "_HitEffectAngleX": 0.0
+    },
+    {
+      "Name": "",
+      "ParentUserData": {},
+      "RequestSetIndex": 0
+    }
+  ]
+}

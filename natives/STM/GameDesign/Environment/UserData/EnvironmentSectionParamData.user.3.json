@@ -1,0 +1,62 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 2613755090,
+      "name": "GameDesign/Environment/UserData/EnvironmentSectionSandGroundSetting.user"
+    },
+    {
+      "hash": 3432555432,
+      "name": "GameDesign/Environment/UserData/EnvironmentForestGroundSetting.user"
+    },
+    {
+      "hash": 3432555432,
+      "name": "GameDesign/Environment/UserData/EnvironmentOilGroundWetSetting.user"
+    }
+  ],
+  "rsz": [
+    {
+      "SandGround": {
+        "index": 1,
+        "type": "app.SandGroundSectionData",
+        "path": "GameDesign/Environment/UserData/EnvironmentSectionSandGroundSetting.user"
+      },
+      "ForestGround": {
+        "index": 2,
+        "type": "app.user_data.GroundWetSectionData",
+        "path": "GameDesign/Environment/UserData/EnvironmentForestGroundSetting.user"
+      },
+      "OilGround": {
+        "index": 3,
+        "type": "app.user_data.GroundWetSectionData",
+        "path": "GameDesign/Environment/UserData/EnvironmentOilGroundWetSetting.user"
+      },
+      "SandStormWaitSeconds": 0,
+      "HeavyRainWaitSeconds": 0,
+      "HeatWaveWaitSeconds": 0,
+      "BlizzardWaitSeconds": 0,
+      "St106_DevastationAbnormalTransitionTime": {
+        "start": 0.0,
+        "end": 20.0
+      },
+      "TornadoWaitSeconds": 0,
+      "cEm5222_00EggExpandTime": 30.0,
+      "cEm5222_00EggShrinkTime": 20.0,
+      "st405LightTransiton_Middle": {
+        "_TransitionSecRange": {
+          "start": 10.0,
+          "end": 0.0
+        },
+        "_DelaySecRange": {
+          "start": 4.5,
+          "end": 0.0
+        }
+      },
+      "STRUCT_st407LightTransition_SecondHalf__TransitionTime": 30.0,
+      "STRUCT_st407LightTransition_SecondHalf__DelayTime": 1.0,
+      "AngryType25LightTransitionTime": 3.0,
+      "STRUCT_st106SlimeMoldLightTransitionParam__TransitionTime": 35.0,
+      "STRUCT_st106SlimeMoldLightTransitionParam__DelayTime": 0.0
+    }
+  ]
+}

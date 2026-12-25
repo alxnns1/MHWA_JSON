@@ -1,0 +1,67 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 1778747021,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Acting/Reaction/2_AITableAction/ActReaction_GestureMove_Flag_AITableAction.user"
+    },
+    {
+      "hash": 1778747021,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Acting/Reaction/2_AITableAction/ActReaction_GestureMove_Dist_AITableAction.user"
+    },
+    {
+      "hash": 1778747021,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Acting/Reaction/2_AITableAction/ActReaction_GestureAction_AITableAction.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_ConditionParams": [
+        {
+          "_Param": {
+            "_ReactionTypeArray": [
+              "GESTURE",
+              "PHOTO_TOGETHER",
+              "EX_EMOTE_03",
+              "EX_EMOTE_04"
+            ]
+          },
+          "_Inverse": false,
+          "_IsContinue": true
+        }
+      ],
+      "_TableHolder": {
+        "_Setting": {
+          "_LayerType": "FROM_TOP",
+          "_DisableInterrupt": false
+        },
+        "_TableList": [
+          {
+            "_InstanceGuid": "fb323c23-f212-4986-9d3b-d5e6bc998feb",
+            "_TableData": {
+              "index": 4,
+              "type": "app.user_data.NpcAITableActionData",
+              "path": "GameDesign/NPC/Partner/AIThinkData/Acting/Reaction/2_AITableAction/ActReaction_GestureMove_Flag_AITableAction.user"
+            }
+          },
+          {
+            "_InstanceGuid": "6637cb1e-9328-40a9-859c-105611d581e0",
+            "_TableData": {
+              "index": 6,
+              "type": "app.user_data.NpcAITableActionData",
+              "path": "GameDesign/NPC/Partner/AIThinkData/Acting/Reaction/2_AITableAction/ActReaction_GestureMove_Dist_AITableAction.user"
+            }
+          },
+          {
+            "_InstanceGuid": "d216c108-9cb1-45ce-a4fa-f94472a10d73",
+            "_TableData": {
+              "index": 8,
+              "type": "app.user_data.NpcAITableActionData",
+              "path": "GameDesign/NPC/Partner/AIThinkData/Acting/Reaction/2_AITableAction/ActReaction_GestureAction_AITableAction.user"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

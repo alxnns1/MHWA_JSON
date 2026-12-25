@@ -1,0 +1,210 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 1086757291,
+      "name": "GameDesign/NPC/Partner/CommonData/Desire/Pack/Partner_Common_DesirePack.user"
+    },
+    {
+      "hash": 1086757291,
+      "name": "GameDesign/NPC/Partner/CommonData/Desire/Pack/Partner_Combat_WpCmn_DesirePack.user"
+    },
+    {
+      "hash": 1086757291,
+      "name": "GameDesign/NPC/Partner/CommonData/Desire/Pack/Partner_Combat_Wp12_DesirePack.user"
+    },
+    {
+      "hash": 1086757291,
+      "name": "GameDesign/NPC/Partner/CommonData/Desire/Pack/Partner_Combat_Ex00_DesirePack.user"
+    },
+    {
+      "hash": 1086757291,
+      "name": "GameDesign/NPC/Partner/CommonData/Desire/Pack/Partner_Explore_DesirePack.user"
+    },
+    {
+      "hash": 1086757291,
+      "name": "GameDesign/NPC/Partner/CommonData/Desire/Pack/Partner_Caution_DesirePack.user"
+    },
+    {
+      "hash": 1959574914,
+      "name": "GameDesign/NPC/Partner/CommonData/EnumMaker/NpcDesireGroup_Partner.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_DataList": [
+        {
+          "_DesirePack": {
+            "index": 1,
+            "type": "app.user_data.NpcDesirePack",
+            "path": "GameDesign/NPC/Partner/CommonData/Desire/Pack/Partner_Common_DesirePack.user"
+          },
+          "_UpdateAiStates": [
+            "COMBAT",
+            "EXPLORE",
+            "CAUTION"
+          ],
+          "_EnumFixedID": 1
+        },
+        {
+          "_DesirePack": {
+            "index": 3,
+            "type": "app.user_data.NpcDesirePack",
+            "path": "GameDesign/NPC/Partner/CommonData/Desire/Pack/Partner_Combat_WpCmn_DesirePack.user"
+          },
+          "_UpdateAiStates": [
+            "COMBAT"
+          ],
+          "_EnumFixedID": 2
+        },
+        {
+          "_DesirePack": {},
+          "_UpdateAiStates": [
+            "COMBAT"
+          ],
+          "_EnumFixedID": 7
+        },
+        {
+          "_DesirePack": {},
+          "_UpdateAiStates": [
+            "COMBAT"
+          ],
+          "_EnumFixedID": 8
+        },
+        {
+          "_DesirePack": {},
+          "_UpdateAiStates": [
+            "COMBAT"
+          ],
+          "_EnumFixedID": 9
+        },
+        {
+          "_DesirePack": {},
+          "_UpdateAiStates": [
+            "COMBAT"
+          ],
+          "_EnumFixedID": 10
+        },
+        {
+          "_DesirePack": {},
+          "_UpdateAiStates": [
+            "COMBAT"
+          ],
+          "_EnumFixedID": 11
+        },
+        {
+          "_DesirePack": {},
+          "_UpdateAiStates": [
+            "COMBAT"
+          ],
+          "_EnumFixedID": 12
+        },
+        {
+          "_DesirePack": {},
+          "_UpdateAiStates": [
+            "COMBAT"
+          ],
+          "_EnumFixedID": 3
+        },
+        {
+          "_DesirePack": {},
+          "_UpdateAiStates": [
+            "COMBAT"
+          ],
+          "_EnumFixedID": 13
+        },
+        {
+          "_DesirePack": {},
+          "_UpdateAiStates": [
+            "COMBAT"
+          ],
+          "_EnumFixedID": 14
+        },
+        {
+          "_DesirePack": {},
+          "_UpdateAiStates": [
+            "COMBAT"
+          ],
+          "_EnumFixedID": 15
+        },
+        {
+          "_DesirePack": {},
+          "_UpdateAiStates": [
+            "COMBAT"
+          ],
+          "_EnumFixedID": 16
+        },
+        {
+          "_DesirePack": {},
+          "_UpdateAiStates": [
+            "COMBAT"
+          ],
+          "_EnumFixedID": 17
+        },
+        {
+          "_DesirePack": {
+            "index": 17,
+            "type": "app.user_data.NpcDesirePack",
+            "path": "GameDesign/NPC/Partner/CommonData/Desire/Pack/Partner_Combat_Wp12_DesirePack.user"
+          },
+          "_UpdateAiStates": [
+            "COMBAT",
+            "CAUTION"
+          ],
+          "_EnumFixedID": 4
+        },
+        {
+          "_DesirePack": {},
+          "_UpdateAiStates": [
+            "COMBAT"
+          ],
+          "_EnumFixedID": 18
+        },
+        {
+          "_DesirePack": {
+            "index": 20,
+            "type": "app.user_data.NpcDesirePack",
+            "path": "GameDesign/NPC/Partner/CommonData/Desire/Pack/Partner_Combat_Ex00_DesirePack.user"
+          },
+          "_UpdateAiStates": [
+            "COMBAT"
+          ],
+          "_EnumFixedID": 19
+        },
+        {
+          "_DesirePack": {},
+          "_UpdateAiStates": [],
+          "_EnumFixedID": 20
+        },
+        {
+          "_DesirePack": {
+            "index": 23,
+            "type": "app.user_data.NpcDesirePack",
+            "path": "GameDesign/NPC/Partner/CommonData/Desire/Pack/Partner_Explore_DesirePack.user"
+          },
+          "_UpdateAiStates": [
+            "EXPLORE"
+          ],
+          "_EnumFixedID": 5
+        },
+        {
+          "_DesirePack": {
+            "index": 25,
+            "type": "app.user_data.NpcDesirePack",
+            "path": "GameDesign/NPC/Partner/CommonData/Desire/Pack/Partner_Caution_DesirePack.user"
+          },
+          "_UpdateAiStates": [
+            "CAUTION"
+          ],
+          "_EnumFixedID": 6
+        }
+      ],
+      "_DesireGroupEnum": {
+        "index": 27,
+        "type": "ace.user_data.EnumMaker",
+        "path": "GameDesign/NPC/Partner/CommonData/EnumMaker/NpcDesireGroup_Partner.user"
+      },
+      "_OwnerType": "PARTNER"
+    }
+  ]
+}

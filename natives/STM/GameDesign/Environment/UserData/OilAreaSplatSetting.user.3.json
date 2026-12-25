@@ -1,0 +1,42 @@
+{
+  "resource_names": [
+    "systems/develop/PaintBrush/landformDefaultPaintBrush.tex"
+  ],
+  "children": [
+    {
+      "hash": 710956696,
+      "name": "System/Ground/OilSplatAreaSetting.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_GroundSplatBaseSetting": {
+        "_SplatTexture": "systems/develop/PaintBrush/landformDefaultPaintBrush.tex",
+        "_GradiateCurve": [
+          {
+            "time": 0.0,
+            "val": [
+              1e-45,
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "time": 1.0,
+            "val": [
+              0.007812501,
+              0.0,
+              0.0
+            ]
+          }
+        ],
+        "_SplatAreaSetting": {
+          "index": 2,
+          "type": "app.user_data.SplatAreaSetting",
+          "path": "System/Ground/OilSplatAreaSetting.user"
+        },
+        "_DefaultWeight": 1.0
+      }
+    }
+  ]
+}

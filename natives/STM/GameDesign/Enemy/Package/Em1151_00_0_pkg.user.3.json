@@ -1,0 +1,65 @@
+{
+  "resource_names": [
+    "GameDesign/Enemy/Em1151/00/Ragdoll/Em1151_00_Ragdoll.rdd"
+  ],
+  "children": [
+    {
+      "hash": 617746842,
+      "name": "GameDesign/Enemy/Em1151/00/Data/Em1151_00_ParamPack.user"
+    },
+    {
+      "hash": 4259387927,
+      "name": "GameDesign/Enemy/CommonData/Data/EmCommonData.user"
+    },
+    {
+      "hash": 4274419575,
+      "name": "GameDesign/Enemy/CommonData/Data/EmCommonGimmickData.user"
+    },
+    {
+      "hash": 4213279679,
+      "name": "GameDesign/Enemy/CommonData/Data/EmCommonInteractData_Zako.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_Prefab": {
+        "Standby": false,
+        "Path": "GameDesign/Enemy/_Prefab/Character/Em1151_00_0.pfb"
+      },
+      "_ParamPack": {
+        "index": 2,
+        "type": "app.user_data.EnemyParamPack",
+        "path": "GameDesign/Enemy/Em1151/00/Data/Em1151_00_ParamPack.user"
+      },
+      "_Common": {
+        "index": 3,
+        "type": "app.user_data.EmParamCommon",
+        "path": "GameDesign/Enemy/CommonData/Data/EmCommonData.user"
+      },
+      "_CommonGimmck": {
+        "index": 4,
+        "type": "app.user_data.EmParamCommonGimmick",
+        "path": "GameDesign/Enemy/CommonData/Data/EmCommonGimmickData.user"
+      },
+      "_BossPrefab": {
+        "Standby": false,
+        "Path": ""
+      },
+      "_ChildPrefab": {
+        "Standby": false,
+        "Path": "GameDesign/Enemy/_Prefab/Character/Em1151_00_0_2.pfb"
+      },
+      "_FrenzyPrefab": {
+        "Standby": true,
+        "Path": ""
+      },
+      "_LostPartsPrefabs": [],
+      "_RagdollAsset": "GameDesign/Enemy/Em1151/00/Ragdoll/Em1151_00_Ragdoll.rdd",
+      "_InteractData": {
+        "index": 8,
+        "type": "app.user_data.InteractData",
+        "path": "GameDesign/Enemy/CommonData/Data/EmCommonInteractData_Zako.user"
+      }
+    }
+  ]
+}

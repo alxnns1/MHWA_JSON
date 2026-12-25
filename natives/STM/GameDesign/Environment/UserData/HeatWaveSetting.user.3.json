@@ -1,0 +1,177 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 4184378174,
+      "name": "GameDesign/Environment/EnumMaker/HeatWaveRequests.user"
+    },
+    {
+      "hash": 1046860025,
+      "name": "GameDesign/Environment/UserData/HeatWaveInnerRate.user"
+    },
+    {
+      "hash": 2749822857,
+      "name": "GameDesign/Environment/UserData/HeatWaveLightBlend.user"
+    },
+    {
+      "hash": 2226339255,
+      "name": "GameDesign/Environment/UserData/HeatWaveWindScale.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_Requests": {
+        "index": 1,
+        "type": "app.AbnormalRequestOBBDatas",
+        "path": "GameDesign/Environment/EnumMaker/HeatWaveRequests.user"
+      },
+      "_Abnormal_Offset": {
+        "center": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "half_extents": [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        "orientation": [
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          [
+            415.0,
+            400.0,
+            400.0,
+            0.0
+          ]
+        ]
+      },
+      "_DefaultVisibleData": {
+        "InnerRate": 1.0,
+        "LightBlend": 0.0,
+        "WindParam": {
+          "Life": 0.0,
+          "Cycle0": 0.5,
+          "Cycle1": 1.0,
+          "Speed0": 0.0,
+          "Speed1": 0.0,
+          "PressureMin": 0.0,
+          "PressureMax": 0.0,
+          "Spread": 1.0,
+          "LimitSpeedMin": 0.0,
+          "Angle0": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "Angle1": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "GustType": "NONE",
+          "GustSpeed0": 0.0,
+          "GustSpeed1": 0.0,
+          "GustPressureMin": 0.0,
+          "GustPressureMax": 0.0,
+          "GustSpread": 1.0,
+          "GustCycle0": 60.0,
+          "GustCycle1": 120.0,
+          "GustLife0": 0.0,
+          "GustLife1": 0.0,
+          "GustAngle0": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "GustAngle1": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "_AfterHeatWaveVisibleData": {
+        "InnerRate": 1.0,
+        "LightBlend": 0.0,
+        "WindParam": {
+          "Life": 0.0,
+          "Cycle0": 0.5,
+          "Cycle1": 1.0,
+          "Speed0": 0.0,
+          "Speed1": 0.0,
+          "PressureMin": 0.0,
+          "PressureMax": 0.0,
+          "Spread": 1.0,
+          "LimitSpeedMin": 0.0,
+          "Angle0": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "Angle1": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "GustType": "NONE",
+          "GustSpeed0": 0.0,
+          "GustSpeed1": 0.0,
+          "GustPressureMin": 0.0,
+          "GustPressureMax": 0.0,
+          "GustSpread": 1.0,
+          "GustCycle0": 60.0,
+          "GustCycle1": 120.0,
+          "GustLife0": 0.0,
+          "GustLife1": 0.0,
+          "GustAngle0": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "GustAngle1": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "_InLinearData": {
+        "index": 4,
+        "type": "app.OpacityLinearNodeData",
+        "path": "GameDesign/Environment/UserData/HeatWaveInnerRate.user"
+      },
+      "_BlendLightData": {
+        "index": 5,
+        "type": "app.LightBlendLinearNodeData",
+        "path": "GameDesign/Environment/UserData/HeatWaveLightBlend.user"
+      },
+      "_WindChangeData": {
+        "index": 6,
+        "type": "app.SandWindParameter",
+        "path": "GameDesign/Environment/UserData/HeatWaveWindScale.user"
+      }
+    }
+  ]
+}

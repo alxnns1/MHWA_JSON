@@ -1,0 +1,118 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 3955274629,
+      "name": "GameDesign/NPC/Data/FixSpot/TaskData/HumAdl_st101_FixSpot_InviteDining.user"
+    },
+    {
+      "hash": 3955274629,
+      "name": "GameDesign/NPC/Data/FixSpot/TaskData/RyuNml_st104_FixSpot_FlashbackTutorial.user"
+    },
+    {
+      "hash": 3955274629,
+      "name": "GameDesign/NPC/Data/FixSpot/TaskData_Side/HumAdl_st101_FixSpot_Ms529010.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_DataList": [
+        {
+          "_Enabled": true,
+          "_NpcID": "NPC101_11_066",
+          "_Stage": "ST101",
+          "_FacilityID": "INVITE_DINING",
+          "_DialogueID": "INVALID",
+          "_EnvironmentBit": {
+            "_Ruin": true,
+            "_BeforeAbnormal": true,
+            "_Abnormal": true,
+            "_AfterAbnormal": true,
+            "_Fertility": true
+          },
+          "_TaskData": {
+            "index": 2,
+            "type": "app.user_data.NpcTaskData",
+            "path": "GameDesign/NPC/Data/FixSpot/TaskData/HumAdl_st101_FixSpot_InviteDining.user"
+          }
+        },
+        {
+          "_Enabled": true,
+          "_NpcID": "NPC202_14_002",
+          "_Stage": "ST404",
+          "_FacilityID": "INVALID",
+          "_DialogueID": "Dia_stChMR410000_Ms410000_0020",
+          "_EnvironmentBit": {
+            "_Ruin": true,
+            "_BeforeAbnormal": true,
+            "_Abnormal": true,
+            "_AfterAbnormal": true,
+            "_Fertility": true
+          },
+          "_TaskData": {
+            "index": 4,
+            "type": "app.user_data.NpcTaskData",
+            "path": "GameDesign/NPC/Data/FixSpot/TaskData/RyuNml_st104_FixSpot_FlashbackTutorial.user"
+          }
+        },
+        {
+          "_Enabled": true,
+          "_NpcID": "NPC202_14_002",
+          "_Stage": "ST404",
+          "_FacilityID": "INVALID",
+          "_DialogueID": "Dia_NPC202_14_002_MRFacility_600",
+          "_EnvironmentBit": {
+            "_Ruin": true,
+            "_BeforeAbnormal": true,
+            "_Abnormal": true,
+            "_AfterAbnormal": true,
+            "_Fertility": true
+          },
+          "_TaskData": {
+            "index": 4,
+            "type": "app.user_data.NpcTaskData",
+            "path": "GameDesign/NPC/Data/FixSpot/TaskData/RyuNml_st104_FixSpot_FlashbackTutorial.user"
+          }
+        },
+        {
+          "_Enabled": true,
+          "_NpcID": "NPC112_61_005",
+          "_Stage": "ST101",
+          "_FacilityID": "INVALID",
+          "_DialogueID": "Dia_stChMR529010_Ms529010_0010",
+          "_EnvironmentBit": {
+            "_Ruin": true,
+            "_BeforeAbnormal": true,
+            "_Abnormal": true,
+            "_AfterAbnormal": true,
+            "_Fertility": true
+          },
+          "_TaskData": {
+            "index": 7,
+            "type": "app.user_data.NpcTaskData",
+            "path": "GameDesign/NPC/Data/FixSpot/TaskData_Side/HumAdl_st101_FixSpot_Ms529010.user"
+          }
+        },
+        {
+          "_Enabled": true,
+          "_NpcID": "NPC112_61_005",
+          "_Stage": "ST101",
+          "_FacilityID": "INVALID",
+          "_DialogueID": "Dia_stChMR529010_Ms529010_0040",
+          "_EnvironmentBit": {
+            "_Ruin": true,
+            "_BeforeAbnormal": true,
+            "_Abnormal": true,
+            "_AfterAbnormal": true,
+            "_Fertility": true
+          },
+          "_TaskData": {
+            "index": 7,
+            "type": "app.user_data.NpcTaskData",
+            "path": "GameDesign/NPC/Data/FixSpot/TaskData_Side/HumAdl_st101_FixSpot_Ms529010.user"
+          }
+        }
+      ]
+    }
+  ]
+}

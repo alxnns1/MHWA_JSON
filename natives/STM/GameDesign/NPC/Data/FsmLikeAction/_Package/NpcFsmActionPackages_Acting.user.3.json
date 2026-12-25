@@ -1,0 +1,205 @@
+{
+  "resource_names": [
+    "GameDesign/NPC/Data/FsmLikeAction/Acting/Basic/Acting_Basic_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Acting/HunterWalkStop/Acting_HunterWalkStop_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Acting/HunterRunStop/Acting_HunterRunStop_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Acting/LinearAct/Acting_LinearAct.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Acting/Cutscene/Acting_Cutscene.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Acting/Custom/Acting_Custom_Action.fsmv2"
+  ],
+  "children": [
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Acting/Basic/Acting_Basic_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Acting/HunterWalkStop/Acting_HunterWalkStop_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Acting/HunterRunStop/Acting_HunterRunStop_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Acting/Custom/Acting_Custom_MotionPack.user"
+    },
+    {
+      "hash": 1959574914,
+      "name": "GameDesign/NPC/EnumMaker/NpcFsmLikeAction_Acting.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_DataList": [
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Acting/Basic/Acting_Basic_Action.fsmv2",
+          "_TalkFsm": "",
+          "_MotionPack": {
+            "index": 1,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Acting/Basic/Acting_Basic_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            65535,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Acting/HunterWalkStop/Acting_HunterWalkStop_Action.fsmv2",
+          "_TalkFsm": "",
+          "_MotionPack": {
+            "index": 6,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Acting/HunterWalkStop/Acting_HunterWalkStop_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": false,
+          "_PlayStartMotion_Of_NextMoveAction": false,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            65535,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Acting/HunterRunStop/Acting_HunterRunStop_Action.fsmv2",
+          "_TalkFsm": "",
+          "_MotionPack": {
+            "index": 8,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Acting/HunterRunStop/Acting_HunterRunStop_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": false,
+          "_PlayStartMotion_Of_NextMoveAction": false,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            65535,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Acting/LinearAct/Acting_LinearAct.fsmv2",
+          "_TalkFsm": "",
+          "_MotionPack": {
+            "index": 1,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Acting/Basic/Acting_Basic_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            65535,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": "LINEAR_ACT",
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Acting/Cutscene/Acting_Cutscene.fsmv2",
+          "_TalkFsm": "",
+          "_MotionPack": {
+            "index": 1,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Acting/Basic/Acting_Basic_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            65535,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Acting/Custom/Acting_Custom_Action.fsmv2",
+          "_TalkFsm": "",
+          "_MotionPack": {
+            "index": 13,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Acting/Custom/Acting_Custom_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            65535,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        }
+      ],
+      "_ActionEnum": {
+        "index": 15,
+        "type": "ace.user_data.EnumMaker",
+        "path": "GameDesign/NPC/EnumMaker/NpcFsmLikeAction_Acting.user"
+      }
+    }
+  ]
+}

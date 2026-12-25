@@ -1,0 +1,34 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 1241513139,
+      "name": "System/SystemSetting/GrassCullingSetting.user"
+    },
+    {
+      "hash": 2987576293,
+      "name": "System/SystemSetting/MossCullingSetting.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_MaxFoliageSettingNum": 1000,
+      "_UseRayOffset": false,
+      "_EnableUserVertexShaderDynamicShadow": true,
+      "_UseTextureStreamingDistanceThreshold": true,
+      "_TextureStreamingDistanceThreshold": 200.0,
+      "_IsEnableLodGpuMode": false,
+      "_LodGpuModeInstanceNum": 500,
+      "_GrassCullingSetting": {
+        "index": 1,
+        "type": "app.user_data.GrassCullingSetting",
+        "path": "System/SystemSetting/GrassCullingSetting.user"
+      },
+      "_MossCullingSetting": {
+        "index": 2,
+        "type": "app.user_data.MossCullingSetting",
+        "path": "System/SystemSetting/MossCullingSetting.user"
+      }
+    }
+  ]
+}

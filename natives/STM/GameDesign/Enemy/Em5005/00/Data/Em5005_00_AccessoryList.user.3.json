@@ -1,0 +1,132 @@
+{
+  "resource_names": [
+    "GameDesign/Accessory/_Prefab/Player/Acc001_072.pfb"
+  ],
+  "children": [],
+  "rsz": [
+    {
+      "_Accessories": [
+        {
+          "_Prefab": {
+            "Standby": true,
+            "Path": "GameDesign/Accessory/_Prefab/Player/Acc001_072.pfb"
+          },
+          "_Offset": {
+            "UseOffset": false,
+            "OffsetOrder": "ROT_POS",
+            "STRUCT_Coord_Position": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "STRUCT_Coord_Rotation": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "PositionOffsetCtrl": "LOCAL",
+            "RotationOffsetCtrl": "LOCAL"
+          },
+          "_AllowDisableMotionByAnimationLOD": false,
+          "_DeadStopOnInvisible": false,
+          "_States": [
+            {
+              "_Guid": "5e8df34a-1be7-4202-9e85-0ad2f1a3c633",
+              "_Tag": "VISIBLE",
+              "_Actions": [
+                {
+                  "_Visibility": "VISIBLE"
+                }
+              ],
+              "_StandAloneActions": []
+            },
+            {
+              "_Guid": "b0bd5d2d-b89f-0421-0efe-f611e7d9947c",
+              "_Tag": "HIDE",
+              "_Actions": [
+                {
+                  "_Visibility": "HIDDEN"
+                }
+              ],
+              "_StandAloneActions": []
+            },
+            {
+              "_Guid": "05f647a3-227c-4792-ac84-e47ac4b9c01b",
+              "_Tag": "PLAY_EFFECT",
+              "_Actions": [
+                {
+                  "_ContainerId": 0,
+                  "_ElementId": 0,
+                  "_FollowTarget": "NONE",
+                  "_FollowJoint": ""
+                }
+              ],
+              "_StandAloneActions": []
+            },
+            {
+              "_Guid": "c0c98d09-14cf-4c7a-bbf0-f3a12831b0da",
+              "_Tag": "COLLECT_ANIMAL_HAND",
+              "_Actions": [
+                {
+                  "_BankId": 0,
+                  "_MotionId": 2,
+                  "_LayerIndex": 0,
+                  "_ImmediateSetup": false,
+                  "_InterpolationFrame": 0.0,
+                  "_InterpolationMode": "None",
+                  "_InterpolationCurve": "Linear",
+                  "_StartFrameMode": "SPECIFIED",
+                  "_StartFrame": 0.0
+                }
+              ],
+              "_StandAloneActions": []
+            },
+            {
+              "_Guid": "ae18fb17-71de-4c8d-a22a-0283fc8ee93f",
+              "_Tag": "COLLECT_ANIMAL_SLINGER",
+              "_Actions": [
+                {
+                  "_BankId": 0,
+                  "_MotionId": 1,
+                  "_LayerIndex": 0,
+                  "_ImmediateSetup": false,
+                  "_InterpolationFrame": 0.0,
+                  "_InterpolationMode": "None",
+                  "_InterpolationCurve": "Linear",
+                  "_StartFrameMode": "SPECIFIED",
+                  "_StartFrame": 0.0
+                }
+              ],
+              "_StandAloneActions": []
+            }
+          ]
+        }
+      ],
+      "_JointConsts": [
+        {
+          "_Guid": "56a49a27-ccb0-480c-9017-645172d88c1e",
+          "_Data": {
+            "_JointName": {
+              "_Hash": 0
+            },
+            "_OffsetPosition": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "_IgnoreJointRotation": false,
+            "_OffsetRotationDegree": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

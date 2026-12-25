@@ -1,0 +1,109 @@
+{
+  "resource_names": [
+    "GameDesign/Enemy/Em0070/00/Shell/em0070_00_ShellOEM.pfb"
+  ],
+  "children": [],
+  "rsz": [
+    {
+      "_ArgumentHolder": {
+        "_Argument": {
+          "_CallEffectPrefab": {
+            "Standby": true,
+            "Path": "GameDesign/Enemy/Em0070/00/Shell/em0070_00_ShellOEM.pfb"
+          }
+        }
+      },
+      "_ShellEffectMiniParams": [
+        {
+          "MiniParamName": "CallCommonEffect",
+          "MiniParamtype": "CALL_EFFECT",
+          "_IsDependedOn": false,
+          "UpdateOrder": 0,
+          "LateUpdateOrder": 0,
+          "_EffectID": -1,
+          "_PosOffset": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "_RotOffset": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "_CheckIsFinished": false,
+          "_CommonEffectID": {
+            "_MazzleEffect": {
+              "_CategoryID_Fixed": 1,
+              "_ElementID_Fixed": 13
+            },
+            "_BodyLoopEffect": {
+              "_CategoryID_Fixed": 1,
+              "_ElementID_Fixed": 12
+            },
+            "_BodySingleEffect": {
+              "_CategoryID_Fixed": 1,
+              "_ElementID_Fixed": -136147582
+            },
+            "_HitGroundEffect": {
+              "_CategoryID_Fixed": 1,
+              "_ElementID_Fixed": 18
+            },
+            "_HitWallEffect": {
+              "_CategoryID_Fixed": 1,
+              "_ElementID_Fixed": 17
+            },
+            "_HitCeilingEffect": {
+              "_CategoryID_Fixed": 1,
+              "_ElementID_Fixed": -59927826
+            },
+            "_HitCharaEffect": {
+              "_CategoryID_Fixed": 1,
+              "_ElementID_Fixed": 16
+            },
+            "_HitWaterSurfaceEffect": {
+              "_CategoryID_Fixed": 1,
+              "_ElementID_Fixed": -2083391758
+            },
+            "_HitWaterGroundEffect": {
+              "_CategoryID_Fixed": 1,
+              "_ElementID_Fixed": 215102914
+            },
+            "_HitObjectEffect": {
+              "_CategoryID_Fixed": 1,
+              "_ElementID_Fixed": 15
+            },
+            "_DamageBreakEffect": {
+              "_CategoryID_Fixed": 1,
+              "_ElementID_Fixed": 423874224
+            },
+            "_CustomEffect": {
+              "_CategoryID_Fixed": 2,
+              "_ElementID_Fixed": 21
+            }
+          },
+          "_IsEnableTag": true,
+          "TagNameHash": {
+            "_Hash": 3802236053
+          },
+          "_IsBodySingleFollow": false,
+          "_IsArrangeRot": false,
+          "_IsEffectFollowParent": false,
+          "_Mesh": "",
+          "_Material": "",
+          "_Prefab": {
+            "Standby": true,
+            "Path": ""
+          },
+          "_EffectJointHash": {
+            "_Hash": 0
+          },
+          "_IsCheckFirstDelete": false,
+          "_IsApplyMirrorAll": false
+        }
+      ]
+    }
+  ]
+}

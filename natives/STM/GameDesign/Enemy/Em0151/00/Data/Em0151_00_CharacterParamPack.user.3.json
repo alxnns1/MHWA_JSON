@@ -1,0 +1,169 @@
+{
+  "resource_names": [
+    "Motion/Enemy/em0151/00/em0151_00.motbank"
+  ],
+  "children": [
+    {
+      "hash": 171102536,
+      "name": "GameDesign/Enemy/Em0151/00/Action/Em0151_00_ActionParam.user"
+    },
+    {
+      "hash": 2804663564,
+      "name": "GameDesign/Enemy/Em0151/00/Action/Em0151_00_ActionID.user"
+    },
+    {
+      "hash": 171102536,
+      "name": "GameDesign/Enemy/Em0151/00/Action/Em0151_00_SubActionParam.user"
+    },
+    {
+      "hash": 2804663564,
+      "name": "GameDesign/Enemy/Em0151/00/Action/Em0151_00_SubActionID.user"
+    },
+    {
+      "hash": 4121874154,
+      "name": "Motion/Enemy/em0151/00/em0151_00_meb.user"
+    },
+    {
+      "hash": 3607999196,
+      "name": "Motion/Enemy/em0151/00/em0151_00_mcb.user"
+    },
+    {
+      "hash": 1579081934,
+      "name": "Motion/Enemy/em0151/00/Common/JointMap/em0151_JointGroup.user"
+    },
+    {
+      "hash": 1409813978,
+      "name": "Motion/Enemy/Decorate/AnimationLOD/EmAnimationLod_Boss_Balance.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_ActionDataSetHolder": [
+        {
+          "_DataSet": [
+            {
+              "_Param": {
+                "index": 1,
+                "type": "ace.user_data.ActionParam",
+                "path": "GameDesign/Enemy/Em0151/00/Action/Em0151_00_ActionParam.user"
+              },
+              "_ID": {
+                "_ActionID": {
+                  "index": 2,
+                  "type": "ace.user_data.ActionID",
+                  "path": "GameDesign/Enemy/Em0151/00/Action/Em0151_00_ActionID.user"
+                },
+                "_ExportGuid": "245db674-672c-40de-bfcf-5feb471e4804"
+              }
+            },
+            {
+              "_Param": {},
+              "_ID": {
+                "_ActionID": {},
+                "_ExportGuid": "00000000-0000-0000-0000-000000000000"
+              }
+            },
+            {
+              "_Param": {},
+              "_ID": {
+                "_ActionID": {},
+                "_ExportGuid": "00000000-0000-0000-0000-000000000000"
+              }
+            },
+            {
+              "_Param": {},
+              "_ID": {
+                "_ActionID": {},
+                "_ExportGuid": "00000000-0000-0000-0000-000000000000"
+              }
+            }
+          ]
+        },
+        {
+          "_DataSet": [
+            {
+              "_Param": {
+                "index": 8,
+                "type": "ace.user_data.ActionParam",
+                "path": "GameDesign/Enemy/Em0151/00/Action/Em0151_00_SubActionParam.user"
+              },
+              "_ID": {
+                "_ActionID": {
+                  "index": 9,
+                  "type": "ace.user_data.ActionID",
+                  "path": "GameDesign/Enemy/Em0151/00/Action/Em0151_00_SubActionID.user"
+                },
+                "_ExportGuid": "e393b9df-68b6-4340-8431-5e3ea1e541ba"
+              }
+            },
+            {
+              "_Param": {},
+              "_ID": {
+                "_ActionID": {},
+                "_ExportGuid": "00000000-0000-0000-0000-000000000000"
+              }
+            },
+            {
+              "_Param": {},
+              "_ID": {
+                "_ActionID": {},
+                "_ExportGuid": "00000000-0000-0000-0000-000000000000"
+              }
+            },
+            {
+              "_Param": {},
+              "_ID": {
+                "_ActionID": {},
+                "_ExportGuid": "00000000-0000-0000-0000-000000000000"
+              }
+            }
+          ]
+        }
+      ],
+      "_MotionBankAssetsList": [
+        {
+          "_MotionBank": "Motion/Enemy/em0151/00/em0151_00.motbank",
+          "_MotionExtendBank": {
+            "index": 13,
+            "type": "ace.user_data.MotionExtendBank",
+            "path": "Motion/Enemy/em0151/00/em0151_00_meb.user"
+          },
+          "_MotionConnectBank": {
+            "index": 14,
+            "type": "ace.user_data.MotionConnectBank",
+            "path": "Motion/Enemy/em0151/00/em0151_00_mcb.user"
+          },
+          "_Order": 0
+        }
+      ],
+      "_JointGroup": {
+        "index": 16,
+        "type": "ace.user_data.JointGroup",
+        "path": "Motion/Enemy/em0151/00/Common/JointMap/em0151_JointGroup.user"
+      },
+      "_CharacterClimbParam": [
+        {
+          "_IsAutoControl": true,
+          "_ClimbParamUserData": {}
+        },
+        {
+          "_IsAutoControl": true,
+          "_ClimbParamUserData": {}
+        },
+        {
+          "_IsAutoControl": true,
+          "_ClimbParamUserData": {}
+        }
+      ],
+      "_CharacterClimbLandMoveParam": [],
+      "_JointControllerSetupParam": {},
+      "_IkControllerSetupParam": {},
+      "_AnimationLodParam": {
+        "index": 18,
+        "type": "app.user_data.CharacterAnimationLodParameter",
+        "path": "Motion/Enemy/Decorate/AnimationLOD/EmAnimationLod_Boss_Balance.user"
+      },
+      "_KeepOffsetFilter": {}
+    }
+  ]
+}

@@ -1,0 +1,152 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 1243322160,
+      "name": "GameDesign/Environment/UserData/TornadoRequestData.user"
+    },
+    {
+      "hash": 1603350472,
+      "name": "GameDesign/Environment/UserData/TornadoInnerRate.user"
+    },
+    {
+      "hash": 2749822857,
+      "name": "GameDesign/Environment/UserData/TornadoLightBlend.user"
+    },
+    {
+      "hash": 2226339255,
+      "name": "GameDesign/Environment/UserData/TornadoWindScale.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_Requests": {
+        "index": 1,
+        "type": "app.TornadoRequestData",
+        "path": "GameDesign/Environment/UserData/TornadoRequestData.user"
+      },
+      "_DefaultVisibleData": {
+        "InnerRate": 0.0,
+        "LightBlend": 0.0,
+        "Radius": 0.0,
+        "FinOpacity": 1.0,
+        "Progress": 0.0,
+        "RotY": 0.0,
+        "WindParam": {
+          "Life": 0.0,
+          "Cycle0": 0.5,
+          "Cycle1": 1.0,
+          "Speed0": 0.0,
+          "Speed1": 0.0,
+          "PressureMin": 0.0,
+          "PressureMax": 0.0,
+          "Spread": 1.0,
+          "LimitSpeedMin": 0.0,
+          "Angle0": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "Angle1": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "GustType": "NONE",
+          "GustSpeed0": 0.0,
+          "GustSpeed1": 0.0,
+          "GustPressureMin": 0.0,
+          "GustPressureMax": 0.0,
+          "GustSpread": 1.0,
+          "GustCycle0": 60.0,
+          "GustCycle1": 120.0,
+          "GustLife0": 0.0,
+          "GustLife1": 0.0,
+          "GustAngle0": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "GustAngle1": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "_AfterTornadoVisibleData": {
+        "InnerRate": 0.0,
+        "LightBlend": 0.0,
+        "Radius": 0.0,
+        "FinOpacity": 0.0,
+        "Progress": 0.0,
+        "RotY": 0.0,
+        "WindParam": {
+          "Life": 0.0,
+          "Cycle0": 0.5,
+          "Cycle1": 1.0,
+          "Speed0": 0.0,
+          "Speed1": 0.0,
+          "PressureMin": 0.0,
+          "PressureMax": 0.0,
+          "Spread": 1.0,
+          "LimitSpeedMin": 0.0,
+          "Angle0": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "Angle1": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "GustType": "NONE",
+          "GustSpeed0": 0.0,
+          "GustSpeed1": 0.0,
+          "GustPressureMin": 0.0,
+          "GustPressureMax": 0.0,
+          "GustSpread": 1.0,
+          "GustCycle0": 60.0,
+          "GustCycle1": 120.0,
+          "GustLife0": 0.0,
+          "GustLife1": 0.0,
+          "GustAngle0": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "GustAngle1": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "_CalcParamRadius": 1000.0,
+      "_InnerRateLinearData": {
+        "index": 5,
+        "type": "app.DistanceLinearNodeData",
+        "path": "GameDesign/Environment/UserData/TornadoInnerRate.user"
+      },
+      "_BlendLightData": {
+        "index": 6,
+        "type": "app.LightBlendLinearNodeData",
+        "path": "GameDesign/Environment/UserData/TornadoLightBlend.user"
+      },
+      "_WindChangeData": {
+        "index": 7,
+        "type": "app.SandWindParameter",
+        "path": "GameDesign/Environment/UserData/TornadoWindScale.user"
+      }
+    }
+  ]
+}

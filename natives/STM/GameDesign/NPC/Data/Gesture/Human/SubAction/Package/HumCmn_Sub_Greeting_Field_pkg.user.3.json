@@ -1,0 +1,64 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 4621999,
+      "name": "GameDesign/NPC/Data/Gesture/_BTable/SubAction/NpcBTable_Cmn_Sub_Greeting_Field.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_Type": {
+        "_Param": {
+          "_UseMultiAction": true,
+          "_UseReactionPackagesAction": false,
+          "_IsTerminateByUpdateEnd": false,
+          "_SubActionSelector": {
+            "_Category": 0,
+            "_ActionID": -1540735360,
+            "_UseVariation": false,
+            "_Variation": "VARI_0"
+          },
+          "_SubActionSelector_Multi": [
+            {
+              "_Category": 0,
+              "_ActionID": 167488864,
+              "_UseVariation": false,
+              "_Variation": "VARI_0"
+            },
+            {
+              "_Category": 0,
+              "_ActionID": -489376032,
+              "_UseVariation": false,
+              "_Variation": "VARI_0"
+            }
+          ]
+        }
+      },
+      "_Common": {
+        "_BTable": {
+          "index": 6,
+          "type": "ace.btable.user_data.BTable",
+          "path": "GameDesign/NPC/Data/Gesture/_BTable/SubAction/NpcBTable_Cmn_Sub_Greeting_Field.user"
+        },
+        "_CoolTime": {
+          "start": 0.0,
+          "end": 0.0
+        },
+        "_Probability": 100,
+        "_Category": "GREETING",
+        "_TagBit": "GREETING"
+      },
+      "_Meta": {
+        "STRUCT__MaxNum__HasValue": true,
+        "STRUCT__MaxNum__Value": 2,
+        "_ValidRange": 20.0,
+        "_ValidTime": {
+          "start": 20.0,
+          "end": 10.0
+        }
+      },
+      "_Hash": 1634708804
+    }
+  ]
+}

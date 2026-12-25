@@ -1,0 +1,50 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 1778747021,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Combat/Ex00/2_AITableAction/CbtEx00_Bcr_UseItem_AITableAction.user"
+    },
+    {
+      "hash": 1778747021,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Combat/Ex00/2_AITableAction/CbtEx00_Bcr_UseItemImmediately_AITableAction.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_ConditionParams": [
+        {
+          "_Param": {
+            "_DesireFixedID": "BAD_CONDITION_RELEASE"
+          },
+          "_Inverse": false,
+          "_IsContinue": false
+        }
+      ],
+      "_TableHolder": {
+        "_Setting": {
+          "_LayerType": "FROM_TOP",
+          "_DisableInterrupt": false
+        },
+        "_TableList": [
+          {
+            "_InstanceGuid": "b0fb9197-24c4-0473-35a1-af4392a05464",
+            "_TableData": {
+              "index": 4,
+              "type": "app.user_data.NpcAITableActionData",
+              "path": "GameDesign/NPC/Partner/AIThinkData/Combat/Ex00/2_AITableAction/CbtEx00_Bcr_UseItem_AITableAction.user"
+            }
+          },
+          {
+            "_InstanceGuid": "bcc378c8-c9a3-05e8-2ea0-3bfd3d5e4a52",
+            "_TableData": {
+              "index": 6,
+              "type": "app.user_data.NpcAITableActionData",
+              "path": "GameDesign/NPC/Partner/AIThinkData/Combat/Ex00/2_AITableAction/CbtEx00_Bcr_UseItemImmediately_AITableAction.user"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

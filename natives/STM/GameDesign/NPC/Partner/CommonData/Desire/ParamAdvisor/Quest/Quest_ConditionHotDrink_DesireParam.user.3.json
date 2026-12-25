@@ -1,0 +1,37 @@
+{
+  "resource_names": [],
+  "children": [],
+  "rsz": [
+    {
+      "_DefaultParam": {
+        "_CoolTime": {
+          "_Complete": {
+            "start": 300.0,
+            "end": 100.0
+          },
+          "_Cancel": {
+            "start": 5.0,
+            "end": 0.0
+          },
+          "_Group": {
+            "start": 15.0,
+            "end": 15.0
+          }
+        },
+        "_StartConditionParams": [
+          {
+            "_Param": {
+              "BadConditions": [
+                "COLD"
+              ]
+            },
+            "_Inverse": false
+          }
+        ],
+        "_EndConditionParams": [],
+        "_ContinueConditionParams": []
+      },
+      "_OverwriteKindParams": []
+    }
+  ]
+}

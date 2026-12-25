@@ -1,0 +1,278 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 2804663564,
+      "name": "GameDesign/Enemy/Prop/0002_00/EmProp0002_00_ActionID.user"
+    },
+    {
+      "hash": 171102536,
+      "name": "GameDesign/Enemy/Prop/0002_00/EmProp0002_00_ActionParam.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_Info": {
+        "DecoParam": {
+          "RoutinePackList": [
+            {
+              "Comment": "通常",
+              "ActionLotteryTiming": {
+                "LeastPointNum": 2,
+                "Prob": 0.0
+              },
+              "_ActionPackList": {
+                "_ParamList": [
+                  {
+                    "EnumValue": "RUIN",
+                    "Enable": true,
+                    "ActionList": [
+                      {
+                        "ActionName": "地上待機",
+                        "ActionGuid": "bbd2d41b-8dd8-4990-be02-170b9e2e6e71",
+                        "Prob": 30
+                      },
+                      {
+                        "ActionName": "地上キョロキョロ",
+                        "ActionGuid": "c31cb821-c440-4b1c-affd-b471501dfb8a",
+                        "Prob": 10
+                      },
+                      {
+                        "ActionName": "毛づくろい",
+                        "ActionGuid": "189471aa-10dc-4ac1-8ed2-a748bb47cede",
+                        "Prob": 10
+                      },
+                      {
+                        "ActionName": "羽干し",
+                        "ActionGuid": "812029e0-014a-4b8e-b73e-212cd5ecbafe",
+                        "Prob": 10
+                      },
+                      {
+                        "ActionName": "羽干し(キョロキョロ)",
+                        "ActionGuid": "e3b25a88-d498-457c-af1c-8b52e11061f6",
+                        "Prob": 10
+                      },
+                      {
+                        "ActionName": "羽干し(羽パタパタ)",
+                        "ActionGuid": "ae53318f-9701-443c-8501-5523c3e48c55",
+                        "Prob": 10
+                      },
+                      {
+                        "ActionName": "浅瀬漁り",
+                        "ActionGuid": "eb8adaa7-151e-4942-bdc8-19453e7d0f89",
+                        "Prob": 10
+                      },
+                      {
+                        "ActionName": "浅瀬漁り(捕食有り)",
+                        "ActionGuid": "5d1337a1-29c1-4bc4-9fb8-ddd008427c8d",
+                        "Prob": 10
+                      }
+                    ]
+                  },
+                  {
+                    "EnumValue": "ABNORMAL",
+                    "Enable": false,
+                    "ActionList": []
+                  },
+                  {
+                    "EnumValue": "FERTILITY",
+                    "Enable": true,
+                    "ActionList": [
+                      {
+                        "ActionName": "地上待機",
+                        "ActionGuid": "bbd2d41b-8dd8-4990-be02-170b9e2e6e71",
+                        "Prob": 20
+                      },
+                      {
+                        "ActionName": "地上キョロキョロ",
+                        "ActionGuid": "c31cb821-c440-4b1c-affd-b471501dfb8a",
+                        "Prob": 20
+                      },
+                      {
+                        "ActionName": "毛づくろい",
+                        "ActionGuid": "189471aa-10dc-4ac1-8ed2-a748bb47cede",
+                        "Prob": 10
+                      },
+                      {
+                        "ActionName": "羽干し",
+                        "ActionGuid": "812029e0-014a-4b8e-b73e-212cd5ecbafe",
+                        "Prob": 10
+                      },
+                      {
+                        "ActionName": "羽干し(キョロキョロ)",
+                        "ActionGuid": "e3b25a88-d498-457c-af1c-8b52e11061f6",
+                        "Prob": 10
+                      },
+                      {
+                        "ActionName": "羽干し(羽パタパタ)",
+                        "ActionGuid": "ae53318f-9701-443c-8501-5523c3e48c55",
+                        "Prob": 10
+                      },
+                      {
+                        "ActionName": "浅瀬漁り",
+                        "ActionGuid": "eb8adaa7-151e-4942-bdc8-19453e7d0f89",
+                        "Prob": 10
+                      },
+                      {
+                        "ActionName": "浅瀬漁り(捕食有り)",
+                        "ActionGuid": "5d1337a1-29c1-4bc4-9fb8-ddd008427c8d",
+                        "Prob": 10
+                      }
+                    ]
+                  }
+                ]
+              }
+            },
+            {
+              "Comment": "通常_豊穣期のみ",
+              "ActionLotteryTiming": {
+                "LeastPointNum": 2,
+                "Prob": 0.0
+              },
+              "_ActionPackList": {
+                "_ParamList": [
+                  {
+                    "EnumValue": "RUIN",
+                    "Enable": false,
+                    "ActionList": [
+                      {
+                        "ActionName": "地上待機",
+                        "ActionGuid": "bbd2d41b-8dd8-4990-be02-170b9e2e6e71",
+                        "Prob": 100
+                      },
+                      {
+                        "ActionName": "地上キョロキョロ",
+                        "ActionGuid": "c31cb821-c440-4b1c-affd-b471501dfb8a",
+                        "Prob": 0
+                      },
+                      {
+                        "ActionName": "毛づくろい",
+                        "ActionGuid": "189471aa-10dc-4ac1-8ed2-a748bb47cede",
+                        "Prob": 0
+                      },
+                      {
+                        "ActionName": "羽干し",
+                        "ActionGuid": "812029e0-014a-4b8e-b73e-212cd5ecbafe",
+                        "Prob": 0
+                      },
+                      {
+                        "ActionName": "羽干し(キョロキョロ)",
+                        "ActionGuid": "e3b25a88-d498-457c-af1c-8b52e11061f6",
+                        "Prob": 0
+                      },
+                      {
+                        "ActionName": "羽干し(羽パタパタ)",
+                        "ActionGuid": "ae53318f-9701-443c-8501-5523c3e48c55",
+                        "Prob": 0
+                      },
+                      {
+                        "ActionName": "浅瀬漁り",
+                        "ActionGuid": "eb8adaa7-151e-4942-bdc8-19453e7d0f89",
+                        "Prob": 0
+                      },
+                      {
+                        "ActionName": "浅瀬漁り(捕食有り)",
+                        "ActionGuid": "5d1337a1-29c1-4bc4-9fb8-ddd008427c8d",
+                        "Prob": 0
+                      }
+                    ]
+                  },
+                  {
+                    "EnumValue": "ABNORMAL",
+                    "Enable": false,
+                    "ActionList": []
+                  },
+                  {
+                    "EnumValue": "FERTILITY",
+                    "Enable": true,
+                    "ActionList": [
+                      {
+                        "ActionName": "地上待機",
+                        "ActionGuid": "bbd2d41b-8dd8-4990-be02-170b9e2e6e71",
+                        "Prob": 20
+                      },
+                      {
+                        "ActionName": "地上キョロキョロ",
+                        "ActionGuid": "c31cb821-c440-4b1c-affd-b471501dfb8a",
+                        "Prob": 20
+                      },
+                      {
+                        "ActionName": "毛づくろい",
+                        "ActionGuid": "189471aa-10dc-4ac1-8ed2-a748bb47cede",
+                        "Prob": 10
+                      },
+                      {
+                        "ActionName": "羽干し",
+                        "ActionGuid": "812029e0-014a-4b8e-b73e-212cd5ecbafe",
+                        "Prob": 10
+                      },
+                      {
+                        "ActionName": "羽干し(キョロキョロ)",
+                        "ActionGuid": "e3b25a88-d498-457c-af1c-8b52e11061f6",
+                        "Prob": 10
+                      },
+                      {
+                        "ActionName": "羽干し(羽パタパタ)",
+                        "ActionGuid": "ae53318f-9701-443c-8501-5523c3e48c55",
+                        "Prob": 10
+                      },
+                      {
+                        "ActionName": "浅瀬漁り",
+                        "ActionGuid": "eb8adaa7-151e-4942-bdc8-19453e7d0f89",
+                        "Prob": 10
+                      },
+                      {
+                        "ActionName": "浅瀬漁り(捕食有り)",
+                        "ActionGuid": "5d1337a1-29c1-4bc4-9fb8-ddd008427c8d",
+                        "Prob": 10
+                      }
+                    ]
+                  }
+                ]
+              }
+            },
+            {
+              "Comment": "",
+              "ActionLotteryTiming": {
+                "LeastPointNum": 2,
+                "Prob": 0.0
+              },
+              "_ActionPackList": {
+                "_ParamList": [
+                  {
+                    "EnumValue": "RUIN",
+                    "Enable": false,
+                    "ActionList": []
+                  },
+                  {
+                    "EnumValue": "ABNORMAL",
+                    "Enable": false,
+                    "ActionList": []
+                  },
+                  {
+                    "EnumValue": "FERTILITY",
+                    "Enable": false,
+                    "ActionList": []
+                  }
+                ]
+              }
+            }
+          ],
+          "ActionID": {
+            "_ActionID": {
+              "index": 32,
+              "type": "ace.user_data.ActionID",
+              "path": "GameDesign/Enemy/Prop/0002_00/EmProp0002_00_ActionID.user"
+            },
+            "_ExportGuid": "ef39ecdc-b2e4-44d7-87ff-467e3ac9860c"
+          },
+          "ActionParam": {
+            "index": 34,
+            "type": "ace.user_data.ActionParam",
+            "path": "GameDesign/Enemy/Prop/0002_00/EmProp0002_00_ActionParam.user"
+          }
+        }
+      }
+    }
+  ]
+}

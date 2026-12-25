@@ -1,0 +1,162 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 1579081934,
+      "name": "Motion/Player/Decorate/JointGroup/PlJointGroup.user"
+    },
+    {
+      "hash": 4121874154,
+      "name": "Motion/NPC/Child/NPC_Child_meb.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_DataList": [
+        {
+          "_MotionID": 801,
+          "_IsOverride": false,
+          "_IsRedirect": false,
+          "_IsMirroringRedirect": false,
+          "_RedirectMotionID": 4294967295,
+          "_InterpolationSteps": -1,
+          "_MotionEndFrame": -1,
+          "_MotionEndType": "FRAME_FROM_END",
+          "_ChangeParamList": [
+            {
+              "_MotionListName": "_Default_",
+              "_MotionID": 0,
+              "_StartFrame": 0,
+              "_InterpolationFrame": 20,
+              "_InterpolationMode": "CrossFade",
+              "_InterpolationCurve": "Smooth",
+              "_ContinueFromPrevEnd": "NONE",
+              "_CrossFadeRootBlendType": "Normal",
+              "_EnableStepInterpolation": false,
+              "_ExpireFrame": -1,
+              "_OverrideLayer": -1,
+              "_SyncStartFrame": false,
+              "_EnabledGroupInterpolation": true,
+              "_GroupInterpolations": [],
+              "_ReferenceGroupInterpolations": {
+                "_Interpolations": [
+                  {
+                    "_StartFrame": 0,
+                    "_InterpolationFrame": 30,
+                    "_InterpolationCurve": "Smooth",
+                    "_GroupGuid": [
+                      "058bdf4e-43d4-4a94-92cf-5d18e4633f8c",
+                      "1b946904-7060-4ad9-bea9-ce854f27445d"
+                    ]
+                  }
+                ]
+              }
+            }
+          ],
+          "_ChangeToParamList": [],
+          "_ToEmptyParamList": [
+            {
+              "_MotionListName": "",
+              "_MotionID": 0,
+              "_StartFrame": 0,
+              "_InterpolationFrame": 0,
+              "_InterpolationMode": "CrossFade",
+              "_InterpolationCurve": "Smooth",
+              "_ContinueFromPrevEnd": "NONE",
+              "_CrossFadeRootBlendType": "Normal",
+              "_EnableStepInterpolation": false,
+              "_ExpireFrame": -1,
+              "_OverrideLayer": -1,
+              "_SyncStartFrame": false,
+              "_EnabledGroupInterpolation": true,
+              "_GroupInterpolations": [],
+              "_ReferenceGroupInterpolations": {
+                "_Interpolations": []
+              }
+            }
+          ],
+          "_LinkMotionList": [],
+          "_AddOn": {
+            "_FadeInFrame": 0,
+            "_FadeInCurve": "Smooth",
+            "_FadeOutFrame": 0,
+            "_FadeOutCurve": "Smooth"
+          }
+        },
+        {
+          "_MotionID": 802,
+          "_IsOverride": false,
+          "_IsRedirect": true,
+          "_IsMirroringRedirect": false,
+          "_RedirectMotionID": 801,
+          "_InterpolationSteps": -1,
+          "_MotionEndFrame": -1,
+          "_MotionEndType": "FRAME_FROM_END",
+          "_ChangeParamList": [
+            {
+              "_MotionListName": "_Default_",
+              "_MotionID": 0,
+              "_StartFrame": 0,
+              "_InterpolationFrame": 30,
+              "_InterpolationMode": "CrossFade",
+              "_InterpolationCurve": "Smooth",
+              "_ContinueFromPrevEnd": "NONE",
+              "_CrossFadeRootBlendType": "Normal",
+              "_EnableStepInterpolation": false,
+              "_ExpireFrame": -1,
+              "_OverrideLayer": -1,
+              "_SyncStartFrame": false,
+              "_EnabledGroupInterpolation": true,
+              "_GroupInterpolations": [],
+              "_ReferenceGroupInterpolations": {
+                "_Interpolations": []
+              }
+            }
+          ],
+          "_ChangeToParamList": [],
+          "_ToEmptyParamList": [
+            {
+              "_MotionListName": "",
+              "_MotionID": 0,
+              "_StartFrame": 0,
+              "_InterpolationFrame": 0,
+              "_InterpolationMode": "CrossFade",
+              "_InterpolationCurve": "Smooth",
+              "_ContinueFromPrevEnd": "NONE",
+              "_CrossFadeRootBlendType": "Normal",
+              "_EnableStepInterpolation": false,
+              "_ExpireFrame": -1,
+              "_OverrideLayer": -1,
+              "_SyncStartFrame": false,
+              "_EnabledGroupInterpolation": true,
+              "_GroupInterpolations": [],
+              "_ReferenceGroupInterpolations": {
+                "_Interpolations": []
+              }
+            }
+          ],
+          "_LinkMotionList": [],
+          "_AddOn": {
+            "_FadeInFrame": 0,
+            "_FadeInCurve": "Smooth",
+            "_FadeOutFrame": 0,
+            "_FadeOutCurve": "Smooth"
+          }
+        }
+      ],
+      "_JointGroup": {
+        "index": 10,
+        "type": "ace.user_data.JointGroup",
+        "path": "Motion/Player/Decorate/JointGroup/PlJointGroup.user"
+      },
+      "_MotionListConvertTable": [],
+      "_InheritMct": {},
+      "_MotionExtendBank": {
+        "index": 11,
+        "type": "ace.user_data.MotionExtendBank",
+        "path": "Motion/NPC/Child/NPC_Child_meb.user"
+      },
+      "_AddOn": {}
+    }
+  ]
+}

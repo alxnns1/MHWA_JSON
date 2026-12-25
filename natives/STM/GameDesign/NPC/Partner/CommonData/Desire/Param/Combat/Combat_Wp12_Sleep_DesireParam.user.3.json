@@ -1,0 +1,89 @@
+{
+  "resource_names": [],
+  "children": [],
+  "rsz": [
+    {
+      "_DefaultParam": {
+        "_CoolTime": {
+          "_Complete": {
+            "start": 0.0,
+            "end": 0.0
+          },
+          "_Cancel": {
+            "start": 0.0,
+            "end": 0.0
+          },
+          "_Group": {
+            "start": 420.0,
+            "end": 140.0
+          }
+        },
+        "_StartConditionParams": [
+          {
+            "_Param": {
+              "_ShellType": "SLEEP"
+            },
+            "_Inverse": false
+          },
+          {
+            "_Param": {},
+            "_Inverse": false
+          },
+          {
+            "_Param": {
+              "_Condition": "SLEEP"
+            },
+            "_Inverse": true
+          },
+          {
+            "_Param": {},
+            "_Inverse": true
+          },
+          {
+            "_Param": {
+              "_Condition": "SLEEP",
+              "_UnitValue": 40.0,
+              "_AssumedHitCount": 12,
+              "_ActiveCount": 1
+            },
+            "_Inverse": false
+          },
+          {
+            "_Param": {
+              "_Condition": "PARALYSE"
+            },
+            "_Inverse": true
+          },
+          {
+            "_Param": {},
+            "_Inverse": false
+          },
+          {
+            "_Param": {},
+            "_Inverse": true
+          },
+          {
+            "_Param": {
+              "_IsDown": true,
+              "_IsPinch": true,
+              "_IsTired": true,
+              "_IsUniqueDown": false,
+              "_ActionIDList": []
+            },
+            "_Inverse": true
+          }
+        ],
+        "_EndConditionParams": [
+          {
+            "_Param": {
+              "_Condition": "SLEEP"
+            },
+            "_Inverse": false
+          }
+        ],
+        "_ContinueConditionParams": []
+      },
+      "_OverwriteKindParams": []
+    }
+  ]
+}

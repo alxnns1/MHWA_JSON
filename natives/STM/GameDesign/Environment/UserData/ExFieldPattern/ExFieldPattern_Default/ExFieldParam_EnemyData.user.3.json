@@ -1,0 +1,1891 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 2052955886,
+      "name": "GameDesign/Environment/UserData/ExFieldPattern/ExFieldPattern_Default/ExFieldParam_EmAreaMove_00.user"
+    },
+    {
+      "hash": 2052955886,
+      "name": "GameDesign/Environment/UserData/ExFieldPattern/ExFieldPattern_Default/ExFieldParam_EmAreaMove_10.user"
+    },
+    {
+      "hash": 2052955886,
+      "name": "GameDesign/Environment/UserData/ExFieldPattern/ExFieldPattern_Default/ExFieldParam_EmAreaMove_15.user"
+    },
+    {
+      "hash": 2052955886,
+      "name": "GameDesign/Environment/UserData/ExFieldPattern/ExFieldPattern_Default/ExFieldParam_EmAreaMove_20.user"
+    },
+    {
+      "hash": 2052955886,
+      "name": "GameDesign/Environment/UserData/ExFieldPattern/ExFieldPattern_Default/ExFieldParam_EmAreaMove_30.user"
+    },
+    {
+      "hash": 2052955886,
+      "name": "GameDesign/Environment/UserData/ExFieldPattern/ExFieldPattern_Default/ExFieldParam_EmAreaMove_40.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_IntervalMin": 2.5,
+      "_StayBufferMinute": 1.6,
+      "_StayMinute": 30,
+      "_BattlefieldBelongingStageStayMinute": 20,
+      "_AddQuestMinute": 20,
+      "_AddSpOfferQuestMinute": 25,
+      "_QuestTimeFraction": 5,
+      "_NotAllowQuestRemain": 0,
+      "_DisableQuestTargetGuaranteedMinute": 10,
+      "_BattlefieldQuestMinute": 50,
+      "_BattlefieldQuestAcceptableMinute": 30,
+      "_YummyInterval": 90,
+      "_YummyLotNum": 1,
+      "_SuitableEm_Min": 1,
+      "_EmBossDifficultyRange": 2,
+      "_EvaluationPoint_Rank": 5,
+      "_EvaluationPoint_VillageBoost": 10,
+      "_EvaluationPoint_SideMisison": 10,
+      "_EvaluationPoint_WishList": 10,
+      "_EvaluationBorder": 0,
+      "_ViewSummaryMin": 0,
+      "_ViewSummaryMax": 10,
+      "_NotifyRemainMinute": 3,
+      "_FirstScheduleEmRemovalRemainMinute": 10,
+      "_PopTypePriorityTbl": [
+        {
+          "_PopEmType": "OVERRIDE_SWARM",
+          "_Priority": 255,
+          "_EnvBits": "RUIN|ABNORMAL|FERTILITY"
+        },
+        {
+          "_PopEmType": "OVERRIDE",
+          "_Priority": 255,
+          "_EnvBits": "RUIN|ABNORMAL|FERTILITY"
+        },
+        {
+          "_PopEmType": "ASSUME_POPPED",
+          "_Priority": 255,
+          "_EnvBits": "RUIN|ABNORMAL|FERTILITY"
+        },
+        {
+          "_PopEmType": "NUSHI",
+          "_Priority": 150,
+          "_EnvBits": "ABNORMAL"
+        },
+        {
+          "_PopEmType": "COCOON",
+          "_Priority": 140,
+          "_EnvBits": "RUIN|ABNORMAL|FERTILITY"
+        },
+        {
+          "_PopEmType": "BATTLEFIELD",
+          "_Priority": 125,
+          "_EnvBits": "RUIN|ABNORMAL|FERTILITY"
+        },
+        {
+          "_PopEmType": "BF_POP_BELONGING",
+          "_Priority": 120,
+          "_EnvBits": "RUIN|ABNORMAL|FERTILITY"
+        },
+        {
+          "_PopEmType": "POP_MANY_2",
+          "_Priority": 100,
+          "_EnvBits": "RUIN|ABNORMAL|FERTILITY"
+        },
+        {
+          "_PopEmType": "POP_MANY",
+          "_Priority": 90,
+          "_EnvBits": "RUIN|ABNORMAL|FERTILITY"
+        },
+        {
+          "_PopEmType": "SWARM",
+          "_Priority": 80,
+          "_EnvBits": "RUIN|ABNORMAL|FERTILITY"
+        },
+        {
+          "_PopEmType": "FRENZY",
+          "_Priority": 60,
+          "_EnvBits": "RUIN|ABNORMAL|FERTILITY"
+        },
+        {
+          "_PopEmType": "LEGENDARY",
+          "_Priority": 50,
+          "_EnvBits": "RUIN|ABNORMAL|FERTILITY"
+        },
+        {
+          "_PopEmType": "NUSHI",
+          "_Priority": 40,
+          "_EnvBits": "RUIN|FERTILITY"
+        },
+        {
+          "_PopEmType": "NORMAL",
+          "_Priority": 0,
+          "_EnvBits": "RUIN|ABNORMAL|FERTILITY"
+        }
+      ],
+      "_ExEnemies": [
+        {
+          "_EmID": "EM0152_00_0",
+          "_RoleID": "NORMAL",
+          "_LegendaryID": "NONE",
+          "_Rank": "EX",
+          "_DifficultyRank": "INVALID",
+          "_GeneralRewardTblID": 402,
+          "_AcceptableHR": 9,
+          "_SuitableHR": {
+            "start": 9.0,
+            "end": 11.0
+          },
+          "_PremiseMission": "INVALID",
+          "_QuestClearCondition": "EM_BOSS_HUNTING",
+          "_OptionTagArray": []
+        },
+        {
+          "_EmID": "EM0152_00_0",
+          "_RoleID": "NORMAL",
+          "_LegendaryID": "NORMAL",
+          "_Rank": "EX",
+          "_DifficultyRank": "INVALID",
+          "_GeneralRewardTblID": 420,
+          "_AcceptableHR": 21,
+          "_SuitableHR": {
+            "start": 21.0,
+            "end": 19.0
+          },
+          "_PremiseMission": "INVALID",
+          "_QuestClearCondition": "EM_BOSS_HUNTING",
+          "_OptionTagArray": []
+        },
+        {
+          "_EmID": "EM0150_00_0",
+          "_RoleID": "NORMAL",
+          "_LegendaryID": "NONE",
+          "_Rank": "EX",
+          "_DifficultyRank": "INVALID",
+          "_GeneralRewardTblID": 501,
+          "_AcceptableHR": 9,
+          "_SuitableHR": {
+            "start": 21.0,
+            "end": 19.0
+          },
+          "_PremiseMission": "INVALID",
+          "_QuestClearCondition": "EM_BOSS_HUNTING",
+          "_OptionTagArray": []
+        },
+        {
+          "_EmID": "EM0150_00_0",
+          "_RoleID": "NORMAL",
+          "_LegendaryID": "NORMAL",
+          "_Rank": "EX",
+          "_DifficultyRank": "INVALID",
+          "_GeneralRewardTblID": 520,
+          "_AcceptableHR": 31,
+          "_SuitableHR": {
+            "start": 31.0,
+            "end": 29.0
+          },
+          "_PremiseMission": "MISSION_007030",
+          "_QuestClearCondition": "EM_BOSS_HUNTING",
+          "_OptionTagArray": []
+        },
+        {
+          "_EmID": "EM0150_00_0",
+          "_RoleID": "BOSS",
+          "_LegendaryID": "NONE",
+          "_Rank": "EX",
+          "_DifficultyRank": "INVALID",
+          "_GeneralRewardTblID": 501,
+          "_AcceptableHR": 9,
+          "_SuitableHR": {
+            "start": 21.0,
+            "end": 19.0
+          },
+          "_PremiseMission": "INVALID",
+          "_QuestClearCondition": "EM_BOSS_HUNTING",
+          "_OptionTagArray": []
+        },
+        {
+          "_EmID": "EM0150_00_0",
+          "_RoleID": "BOSS",
+          "_LegendaryID": "NORMAL",
+          "_Rank": "EX",
+          "_DifficultyRank": "INVALID",
+          "_GeneralRewardTblID": 520,
+          "_AcceptableHR": 31,
+          "_SuitableHR": {
+            "start": 31.0,
+            "end": 29.0
+          },
+          "_PremiseMission": "MISSION_007030",
+          "_QuestClearCondition": "EM_BOSS_HUNTING",
+          "_OptionTagArray": []
+        },
+        {
+          "_EmID": "EM0001_00_0",
+          "_RoleID": "NORMAL",
+          "_LegendaryID": "NONE",
+          "_Rank": "EX",
+          "_DifficultyRank": "INVALID",
+          "_GeneralRewardTblID": 406,
+          "_AcceptableHR": 9,
+          "_SuitableHR": {
+            "start": 16.0,
+            "end": 14.0
+          },
+          "_PremiseMission": "INVALID",
+          "_QuestClearCondition": "EM_BOSS_HUNTING",
+          "_OptionTagArray": []
+        },
+        {
+          "_EmID": "EM0001_00_0",
+          "_RoleID": "NORMAL",
+          "_LegendaryID": "NORMAL",
+          "_Rank": "EX",
+          "_DifficultyRank": "INVALID",
+          "_GeneralRewardTblID": 420,
+          "_AcceptableHR": 21,
+          "_SuitableHR": {
+            "start": 21.0,
+            "end": 19.0
+          },
+          "_PremiseMission": "INVALID",
+          "_QuestClearCondition": "EM_BOSS_HUNTING",
+          "_OptionTagArray": []
+        },
+        {
+          "_EmID": "EM0151_00_0",
+          "_RoleID": "NORMAL",
+          "_LegendaryID": "NONE",
+          "_Rank": "EX",
+          "_DifficultyRank": "INVALID",
+          "_GeneralRewardTblID": 409,
+          "_AcceptableHR": 9,
+          "_SuitableHR": {
+            "start": 16.0,
+            "end": 14.0
+          },
+          "_PremiseMission": "INVALID",
+          "_QuestClearCondition": "EM_BOSS_HUNTING",
+          "_OptionTagArray": []
+        },
+        {
+          "_EmID": "EM0151_00_0",
+          "_RoleID": "NORMAL",
+          "_LegendaryID": "NORMAL",
+          "_Rank": "EX",
+          "_DifficultyRank": "INVALID",
+          "_GeneralRewardTblID": 420,
+          "_AcceptableHR": 21,
+          "_SuitableHR": {
+            "start": 21.0,
+            "end": 19.0
+          },
+          "_PremiseMission": "INVALID",
+          "_QuestClearCondition": "EM_BOSS_HUNTING",
+          "_OptionTagArray": []
+        },
+        {
+          "_EmID": "EM0153_00_0",
+          "_RoleID": "NORMAL",
+          "_LegendaryID": "NONE",
+          "_Rank": "EX",
+          "_DifficultyRank": "INVALID",
+          "_GeneralRewardTblID": 401,
+          "_AcceptableHR": 9,
+          "_SuitableHR": {
+            "start": 9.0,
+            "end": 11.0
+          },
+          "_PremiseMission": "INVALID",
+          "_QuestClearCondition": "EM_BOSS_HUNTING",
+          "_OptionTagArray": []
+        },
+        {
+          "_EmID": "EM0153_00_0",
+          "_RoleID": "NORMAL",
+          "_LegendaryID": "NORMAL",
+          "_Rank": "EX",
+          "_DifficultyRank": "INVALID",
+          "_GeneralRewardTblID": 420,
+          "_AcceptableHR": 21,
+          "_SuitableHR": {
+            "start": 21.0,
+            "end": 19.0
+          },
+          "_PremiseMission": "INVALID",
+          "_QuestClearCondition": "EM_BOSS_HUNTING",
+          "_OptionTagArray": []
+        },
+        {
+          "_EmID": "EM0156_00_0",
+          "_RoleID": "NORMAL",
+          "_LegendaryID": "NONE",
+          "_Rank": "EX",
+          "_DifficultyRank": "INVALID",
+          "_GeneralRewardTblID": 601,
+          "_AcceptableHR": 30,
+          "_SuitableHR": {
+            "start": 31.0,
+            "end": 968.0
+          },
+          "_PremiseMission": "MISSION_008060",
+          "_QuestClearCondition": "EM_BOSS_HUNTING",
+          "_OptionTagArray": []
+        },
+        {
+          "_EmID": "EM0156_00_0",
+          "_RoleID": "NORMAL",
+          "_LegendaryID": "NORMAL",
+          "_Rank": "EX",
+          "_DifficultyRank": "INVALID",
+          "_GeneralRewardTblID": 620,
+          "_AcceptableHR": 41,
+          "_SuitableHR": {
+            "start": 41.0,
+            "end": 958.0
+          },
+          "_PremiseMission": "MISSION_011125",
+          "_QuestClearCondition": "EM_BOSS_HUNTING",
+          "_OptionTagArray": []
+        },
+        {
+          "_EmID": "EM0154_00_0",
+          "_RoleID": "NORMAL",
+          "_LegendaryID": "NONE",
+          "_Rank": "EX",
+          "_DifficultyRank": "INVALID",
+          "_GeneralRewardTblID": 403,
+          "_AcceptableHR": 9,
+          "_SuitableHR": {
+            "start": 9.0,
+            "end": 11.0
+          },
+          "_PremiseMission": "INVALID",
+          "_QuestClearCondition": "EM_BOSS_HUNTING",
+          "_OptionTagArray": []
+        },
+        {
+          "_EmID": "EM0154_00_0",
+          "_RoleID": "NORMAL",
+          "_LegendaryID": "NORMAL",
+          "_Rank": "EX",
+          "_DifficultyRank": "INVALID",
+          "_GeneralRewardTblID": 420,
+          "_AcceptableHR": 21,
+          "_SuitableHR": {
+            "start": 21.0,
+            "end": 19.0
+          },
+          "_PremiseMission": "INVALID",
+          "_QuestClearCondition": "EM_BOSS_HUNTING",
+          "_OptionTagArray": []
+        },
+        {
+          "_EmID": "EM0157_00_0",
+          "_RoleID": "NORMAL",
+          "_LegendaryID": "NONE",
+          "_Rank": "EX",
+          "_DifficultyRank": "INVALID",
+          "_GeneralRewardTblID": 603,
+          "_AcceptableHR": 30,
+          "_SuitableHR": {
+            "start": 31.0,
+            "end": 968.0
+          },
+          "_PremiseMission": "MISSION_008060",
+          "_QuestClearCondition": "EM_BOSS_HUNTING",
+          "_OptionTagArray": []
+        },
+        {
+          "_EmID": "EM0157_00_0",
+          "_RoleID": "NORMAL",
+          "_LegendaryID": "NORMAL",
+          "_Rank": "EX",
+          "_DifficultyRank": "INVALID",
+          "_GeneralRewardTblID": 620,
+          "_AcceptableHR": 41,
+          "_SuitableHR": {
+            "start": 41.0,
+            "end": 958.0
+          },
+          "_PremiseMission": "MISSION_011125",
+          "_QuestClearCondition": "EM_BOSS_HUNTING",
+          "_OptionTagArray": []
+        },
+        {
+          "_EmID": "EM0021_00_0",
+          "_RoleID": "NORMAL",
+          "_LegendaryID": "NONE",
+          "_Rank": "EX",
+          "_DifficultyRank": "INVALID",
+          "_GeneralRewardTblID": 402,
+          "_AcceptableHR": 9,
+          "_SuitableHR": {
+            "start": 9.0,
+            "end": 11.0
+          },
+          "_PremiseMission": "INVALID",
+          "_QuestClearCondition": "EM_BOSS_HUNTING",
+          "_OptionTagArray": []
+        },
+        {
+          "_EmID": "EM0021_00_0",
+          "_RoleID": "NORMAL",
+          "_LegendaryID": "NORMAL",
+          "_Rank": "EX",
+          "_DifficultyRank": "INVALID",
+          "_GeneralRewardTblID": 420,
+          "_AcceptableHR": 21,
+          "_SuitableHR": {
+            "start": 21.0,
+            "end": 19.0
+          },
+          "_PremiseMission": "INVALID",
+          "_QuestClearCondition": "EM_BOSS_HUNTING",
+          "_OptionTagArray": []
+        },
+        {
+          "_EmID": "EM0009_00_0",
+          "_RoleID": "NORMAL",
+          "_LegendaryID": "NONE",
+          "_Rank": "EX",
+          "_DifficultyRank": "INVALID",
+          "_GeneralRewardTblID": 405,
+          "_AcceptableHR": 9,
+          "_SuitableHR": {
+            "start": 9.0,
+            "end": 11.0
+          },
+          "_PremiseMission": "INVALID",
+          "_QuestClearCondition": "EM_BOSS_HUNTING",
+          "_OptionTagArray": []
+        },
+        {
+          "_EmID": "EM0009_00_0",
+          "_RoleID": "FRENZY",
+          "_LegendaryID": "NONE",
+          "_Rank": "EX",
+          "_DifficultyRank": "INVALID",
+          "_GeneralRewardTblID": 400,
+          "_AcceptableHR": 16,
+          "_SuitableHR": {
+            "start": 9.0,
+            "end": 11.0
+          },
+          "_PremiseMission": "INVALID",
+          "_QuestClearCondition": "EM_BOSS_HUNTING",
+          "_OptionTagArray": []
+        },
+        {
+          "_EmID": "EM0009_00_0",
+          "_RoleID": "NORMAL",
+          "_LegendaryID": "NORMAL",
+          "_Rank": "EX",
+          "_DifficultyRank": "INVALID",
+          "_GeneralRewardTblID": 420,
+          "_AcceptableHR": 21,
+          "_SuitableHR": {
+            "start": 21.0,
+            "end": 19.0
+          },
+          "_PremiseMission": "INVALID",
+          "_QuestClearCondition": "EM_BOSS_HUNTING",
+          "_OptionTagArray": []
+        },
+        {
+          "_EmID": "EM0008_00_0",
+          "_RoleID": "NORMAL",
+          "_LegendaryID": "NONE",
+          "_Rank": "EX",
+          "_DifficultyRank": "INVALID",
+          "_GeneralRewardTblID": 406,
+          "_AcceptableHR": 9,
+          "_SuitableHR": {
+            "start": 9.0,
+            "end": 11.0
+          },
+          "_PremiseMission": "INVALID",
+          "_QuestClearCondition": "EM_BOSS_HUNTING",
+          "_OptionTagArray": []
+        },
+        {
+          "_EmID": "EM0008_00_0",
+          "_RoleID": "FRENZY",
+          "_LegendaryID": "NONE",
+          "_Rank": "EX",
+          "_DifficultyRank": "INVALID",
+          "_GeneralRewardTblID": 400,
+          "_AcceptableHR": 16,
+          "_SuitableHR": {
+            "start": 9.0,
+            "end": 11.0
+          },
+          "_PremiseMission": "INVALID",
+          "_QuestClearCondition": "EM_BOSS_HUNTING",
+          "_OptionTagArray": []
+        },
+        {
+          "_EmID": "EM0008_00_0",
+          "_RoleID": "NORMAL",
+          "_LegendaryID": "NORMAL",
+          "_Rank": "EX",
+          "_DifficultyRank": "INVALID",
+          "_GeneralRewardTblID": 420,
+          "_AcceptableHR": 21,
+          "_SuitableHR": {
+            "start": 21.0,
+            "end": 19.0
+          },
+          "_PremiseMission": "INVALID",
+          "_QuestClearCondition": "EM_BOSS_HUNTING",
+          "_OptionTagArray": []
+        },
+        {
+          "_EmID": "EM0160_00_0",
+          "_RoleID": "NORMAL",
+          "_LegendaryID": "NONE",
+          "_Rank": "EX",
+          "_DifficultyRank": "INVALID",
+          "_GeneralRewardTblID": 601,
+          "_AcceptableHR": 41,
+          "_SuitableHR": {
+            "start": 41.0,
+            "end": 958.0
+          },
+          "_PremiseMission": "MISSION_011125",
+          "_QuestClearCondition": "EM_BOSS_HUNTING",
+          "_OptionTagArray": []
+        },
+        {
+          "_EmID": "EM0160_00_0",
+          "_RoleID": "NORMAL",
+          "_LegendaryID": "NORMAL",
+          "_Rank": "EX",
+          "_DifficultyRank": "INVALID",
+          "_GeneralRewardTblID": 630,
+          "_AcceptableHR": 41,
+          "_SuitableHR": {
+            "start": 41.0,
+            "end": 958.0
+          },
+          "_PremiseMission": "MISSION_011125",
+          "_QuestClearCondition": "EM_BOSS_HUNTING",
+          "_OptionTagArray": []
+        },
+        {
+          "_EmID": "EM0152_00_0",
+          "_RoleID": "NORMAL",
+          "_LegendaryID": "NONE",
+          "_Rank": "STORY",
+          "_DifficultyRank": "INVALID",
+          "_GeneralRewardTblID": 101,
+          "_AcceptableHR": 1,
+          "_SuitableHR": {
+            "start": 1.0,
+            "end": 7.0
+          },
+          "_PremiseMission": "MISSION_001040",
+          "_QuestClearCondition": "EM_BOSS_HUNTING",
+          "_OptionTagArray": []
+        },
+        {
+          "_EmID": "EM0150_00_0",
+          "_RoleID": "NORMAL",
+          "_LegendaryID": "NONE",
+          "_Rank": "STORY",
+          "_DifficultyRank": "INVALID",
+          "_GeneralRewardTblID": 101,
+          "_AcceptableHR": 2,
+          "_SuitableHR": {
+            "start": 1.0,
+            "end": 7.0
+          },
+          "_PremiseMission": "MISSION_001135",
+          "_QuestClearCondition": "EM_BOSS_HUNTING",
+          "_OptionTagArray": []
+        },
+        {
+          "_EmID": "EM0150_00_0",
+          "_RoleID": "BOSS",
+          "_LegendaryID": "NONE",
+          "_Rank": "STORY",
+          "_DifficultyRank": "INVALID",
+          "_GeneralRewardTblID": 101,
+          "_AcceptableHR": 2,
+          "_SuitableHR": {
+            "start": 1.0,
+            "end": 7.0
+          },
+          "_PremiseMission": "MISSION_001135",
+          "_QuestClearCondition": "EM_BOSS_HUNTING",
+          "_OptionTagArray": []
+        },
+        {
+          "_EmID": "EM0151_00_0",
+          "_RoleID": "NORMAL",
+          "_LegendaryID": "NONE",
+          "_Rank": "STORY",
+          "_DifficultyRank": "INVALID",
+          "_GeneralRewardTblID": 101,
+          "_AcceptableHR": 2,
+          "_SuitableHR": {
+            "start": 1.0,
+            "end": 7.0
+          },
+          "_PremiseMission": "MISSION_001130",
+          "_QuestClearCondition": "EM_BOSS_HUNTING",
+          "_OptionTagArray": []
+        },
+        {
+          "_EmID": "EM0153_00_0",
+          "_RoleID": "NORMAL",
+          "_LegendaryID": "NONE",
+          "_Rank": "STORY",
+          "_DifficultyRank": "INVALID",
+          "_GeneralRewardTblID": 101,
+          "_AcceptableHR": 1,
+          "_SuitableHR": {
+            "start": 1.0,
+            "end": 7.0
+          },
+          "_PremiseMission": "MISSION_001050",
+          "_QuestClearCondition": "EM_BOSS_HUNTING",
+          "_OptionTagArray": []
+        },
+        {
+          "_EmID": "EM0156_00_0",
+          "_RoleID": "NORMAL",
+          "_LegendaryID": "NONE",
+          "_Rank": "STORY",
+          "_DifficultyRank": "INVALID",
+          "_GeneralRewardTblID": 201,
+          "_AcceptableHR": 3,
+          "_SuitableHR": {
+            "start": 1.0,
+            "end": 7.0
+          },
+          "_PremiseMission": "MISSION_003210",
+          "_QuestClearCondition": "EM_BOSS_HUNTING",
+          "_OptionTagArray": []
+        },
+        {
+          "_EmID": "EM0154_00_0",
+          "_RoleID": "NORMAL",
+          "_LegendaryID": "NONE",
+          "_Rank": "STORY",
+          "_DifficultyRank": "INVALID",
+          "_GeneralRewardTblID": 101,
+          "_AcceptableHR": 2,
+          "_SuitableHR": {
+            "start": 1.0,
+            "end": 7.0
+          },
+          "_PremiseMission": "MISSION_001080",
+          "_QuestClearCondition": "EM_BOSS_HUNTING",
+          "_OptionTagArray": []
+        },
+        {
+          "_EmID": "EM0157_00_0",
+          "_RoleID": "NORMAL",
+          "_LegendaryID": "NONE",
+          "_Rank": "STORY",
+          "_DifficultyRank": "INVALID",
+          "_GeneralRewardTblID": 201,
+          "_AcceptableHR": 3,
+          "_SuitableHR": {
+            "start": 1.0,
+            "end": 7.0
+          },
+          "_PremiseMission": "MISSION_002150",
+          "_QuestClearCondition": "EM_BOSS_HUNTING",
+          "_OptionTagArray": []
+        },
+        {
+          "_EmID": "EM0021_00_0",
+          "_RoleID": "NORMAL",
+          "_LegendaryID": "NONE",
+          "_Rank": "STORY",
+          "_DifficultyRank": "INVALID",
+          "_GeneralRewardTblID": 101,
+          "_AcceptableHR": 2,
+          "_SuitableHR": {
+            "start": 1.0,
+            "end": 7.0
+          },
+          "_PremiseMission": "MISSION_001110",
+          "_QuestClearCondition": "EM_BOSS_HUNTING",
+          "_OptionTagArray": []
+        },
+        {
+          "_EmID": "EM0002_00_0",
+          "_RoleID": "NORMAL",
+          "_LegendaryID": "NONE",
+          "_Rank": "EX",
+          "_DifficultyRank": "INVALID",
+          "_GeneralRewardTblID": 503,
+          "_AcceptableHR": 9,
+          "_SuitableHR": {
+            "start": 21.0,
+            "end": 19.0
+          },
+          "_PremiseMission": "INVALID",
+          "_QuestClearCondition": "EM_BOSS_HUNTING",
+          "_OptionTagArray": []
+        },
+        {
+          "_EmID": "EM0002_00_0",
+          "_RoleID": "NORMAL",
+          "_LegendaryID": "NORMAL",
+          "_Rank": "EX",
+          "_DifficultyRank": "INVALID",
+          "_GeneralRewardTblID": 520,
+          "_AcceptableHR": 31,
+          "_SuitableHR": {
+            "start": 31.0,
+            "end": 29.0
+          },
+          "_PremiseMission": "MISSION_007030",
+          "_QuestClearCondition": "EM_BOSS_HUNTING",
+          "_OptionTagArray": []
+        },
+        {
+          "_EmID": "EM0155_00_0",
+          "_RoleID": "NORMAL",
+          "_LegendaryID": "NONE",
+          "_Rank": "STORY",
+          "_DifficultyRank": "INVALID",
+          "_GeneralRewardTblID": 201,
+          "_AcceptableHR": 3,
+          "_SuitableHR": {
+            "start": 1.0,
+            "end": 7.0
+          },
+          "_PremiseMission": "MISSION_002190",
+          "_QuestClearCondition": "EM_BOSS_HUNTING",
+          "_OptionTagArray": []
+        },
+        {
+          "_EmID": "EM0155_00_0",
+          "_RoleID": "NORMAL",
+          "_LegendaryID": "NONE",
+          "_Rank": "EX",
+          "_DifficultyRank": "INVALID",
+          "_GeneralRewardTblID": 404,
+          "_AcceptableHR": 9,
+          "_SuitableHR": {
+            "start": 9.0,
+            "end": 11.0
+          },
+          "_PremiseMission": "INVALID",
+          "_QuestClearCondition": "EM_BOSS_HUNTING",
+          "_OptionTagArray": []
+        },
+        {
+          "_EmID": "EM0155_00_0",
+          "_RoleID": "NORMAL",
+          "_LegendaryID": "NORMAL",
+          "_Rank": "EX",
+          "_DifficultyRank": "INVALID",
+          "_GeneralRewardTblID": 420,
+          "_AcceptableHR": 21,
+          "_SuitableHR": {
+            "start": 21.0,
+            "end": 19.0
+          },
+          "_PremiseMission": "INVALID",
+          "_QuestClearCondition": "EM_BOSS_HUNTING",
+          "_OptionTagArray": []
+        },
+        {
+          "_EmID": "EM0159_00_0",
+          "_RoleID": "NORMAL",
+          "_LegendaryID": "NONE",
+          "_Rank": "STORY",
+          "_DifficultyRank": "INVALID",
+          "_GeneralRewardTblID": 201,
+          "_AcceptableHR": 4,
+          "_SuitableHR": {
+            "start": 1.0,
+            "end": 7.0
+          },
+          "_PremiseMission": "MISSION_003250",
+          "_QuestClearCondition": "EM_BOSS_HUNTING",
+          "_OptionTagArray": []
+        },
+        {
+          "_EmID": "EM0159_00_0",
+          "_RoleID": "NORMAL",
+          "_LegendaryID": "NONE",
+          "_Rank": "EX",
+          "_DifficultyRank": "INVALID",
+          "_GeneralRewardTblID": 501,
+          "_AcceptableHR": 9,
+          "_SuitableHR": {
+            "start": 21.0,
+            "end": 19.0
+          },
+          "_PremiseMission": "INVALID",
+          "_QuestClearCondition": "EM_BOSS_HUNTING",
+          "_OptionTagArray": []
+        },
+        {
+          "_EmID": "EM0159_00_0",
+          "_RoleID": "NORMAL",
+          "_LegendaryID": "NORMAL",
+          "_Rank": "EX",
+          "_DifficultyRank": "INVALID",
+          "_GeneralRewardTblID": 520,
+          "_AcceptableHR": 31,
+          "_SuitableHR": {
+            "start": 31.0,
+            "end": 29.0
+          },
+          "_PremiseMission": "MISSION_007030",
+          "_QuestClearCondition": "EM_BOSS_HUNTING",
+          "_OptionTagArray": []
+        },
+        {
+          "_EmID": "EM0158_00_0",
+          "_RoleID": "NORMAL",
+          "_LegendaryID": "NONE",
+          "_Rank": "STORY",
+          "_DifficultyRank": "INVALID",
+          "_GeneralRewardTblID": 301,
+          "_AcceptableHR": 4,
+          "_SuitableHR": {
+            "start": 1.0,
+            "end": 7.0
+          },
+          "_PremiseMission": "MISSION_003260",
+          "_QuestClearCondition": "EM_BOSS_HUNTING",
+          "_OptionTagArray": []
+        },
+        {
+          "_EmID": "EM0158_00_0",
+          "_RoleID": "NORMAL",
+          "_LegendaryID": "NONE",
+          "_Rank": "EX",
+          "_DifficultyRank": "INVALID",
+          "_GeneralRewardTblID": 602,
+          "_AcceptableHR": 30,
+          "_SuitableHR": {
+            "start": 31.0,
+            "end": 968.0
+          },
+          "_PremiseMission": "MISSION_008060",
+          "_QuestClearCondition": "EM_BOSS_HUNTING",
+          "_OptionTagArray": []
+        },
+        {
+          "_EmID": "EM0158_00_0",
+          "_RoleID": "NORMAL",
+          "_LegendaryID": "NORMAL",
+          "_Rank": "EX",
+          "_DifficultyRank": "INVALID",
+          "_GeneralRewardTblID": 620,
+          "_AcceptableHR": 41,
+          "_SuitableHR": {
+            "start": 41.0,
+            "end": 958.0
+          },
+          "_PremiseMission": "MISSION_011125",
+          "_QuestClearCondition": "EM_BOSS_HUNTING",
+          "_OptionTagArray": []
+        },
+        {
+          "_EmID": "EM0005_00_0",
+          "_RoleID": "NORMAL",
+          "_LegendaryID": "NONE",
+          "_Rank": "EX",
+          "_DifficultyRank": "INVALID",
+          "_GeneralRewardTblID": 504,
+          "_AcceptableHR": 9,
+          "_SuitableHR": {
+            "start": 21.0,
+            "end": 19.0
+          },
+          "_PremiseMission": "INVALID",
+          "_QuestClearCondition": "EM_BOSS_HUNTING",
+          "_OptionTagArray": []
+        },
+        {
+          "_EmID": "EM0005_00_0",
+          "_RoleID": "NORMAL",
+          "_LegendaryID": "NORMAL",
+          "_Rank": "EX",
+          "_DifficultyRank": "INVALID",
+          "_GeneralRewardTblID": 520,
+          "_AcceptableHR": 31,
+          "_SuitableHR": {
+            "start": 31.0,
+            "end": 29.0
+          },
+          "_PremiseMission": "MISSION_007030",
+          "_QuestClearCondition": "EM_BOSS_HUNTING",
+          "_OptionTagArray": []
+        },
+        {
+          "_EmID": "EM0070_00_0",
+          "_RoleID": "NORMAL",
+          "_LegendaryID": "NONE",
+          "_Rank": "STORY",
+          "_DifficultyRank": "INVALID",
+          "_GeneralRewardTblID": 201,
+          "_AcceptableHR": 4,
+          "_SuitableHR": {
+            "start": 1.0,
+            "end": 7.0
+          },
+          "_PremiseMission": "MISSION_003230",
+          "_QuestClearCondition": "EM_BOSS_HUNTING",
+          "_OptionTagArray": []
+        },
+        {
+          "_EmID": "EM0070_00_0",
+          "_RoleID": "NORMAL",
+          "_LegendaryID": "NONE",
+          "_Rank": "EX",
+          "_DifficultyRank": "INVALID",
+          "_GeneralRewardTblID": 408,
+          "_AcceptableHR": 9,
+          "_SuitableHR": {
+            "start": 16.0,
+            "end": 14.0
+          },
+          "_PremiseMission": "INVALID",
+          "_QuestClearCondition": "EM_BOSS_HUNTING",
+          "_OptionTagArray": []
+        },
+        {
+          "_EmID": "EM0070_00_0",
+          "_RoleID": "FRENZY",
+          "_LegendaryID": "NONE",
+          "_Rank": "EX",
+          "_DifficultyRank": "INVALID",
+          "_GeneralRewardTblID": 400,
+          "_AcceptableHR": 16,
+          "_SuitableHR": {
+            "start": 16.0,
+            "end": 14.0
+          },
+          "_PremiseMission": "INVALID",
+          "_QuestClearCondition": "EM_BOSS_HUNTING",
+          "_OptionTagArray": []
+        },
+        {
+          "_EmID": "EM0070_00_0",
+          "_RoleID": "NORMAL",
+          "_LegendaryID": "NORMAL",
+          "_Rank": "EX",
+          "_DifficultyRank": "INVALID",
+          "_GeneralRewardTblID": 420,
+          "_AcceptableHR": 21,
+          "_SuitableHR": {
+            "start": 21.0,
+            "end": 19.0
+          },
+          "_PremiseMission": "INVALID",
+          "_QuestClearCondition": "EM_BOSS_HUNTING",
+          "_OptionTagArray": []
+        },
+        {
+          "_EmID": "EM0161_00_0",
+          "_RoleID": "NORMAL",
+          "_LegendaryID": "NONE",
+          "_Rank": "STORY",
+          "_DifficultyRank": "INVALID",
+          "_GeneralRewardTblID": 201,
+          "_AcceptableHR": 4,
+          "_SuitableHR": {
+            "start": 1.0,
+            "end": 7.0
+          },
+          "_PremiseMission": "MISSION_003240",
+          "_QuestClearCondition": "EM_BOSS_HUNTING",
+          "_OptionTagArray": []
+        },
+        {
+          "_EmID": "EM0161_00_0",
+          "_RoleID": "NORMAL",
+          "_LegendaryID": "NONE",
+          "_Rank": "EX",
+          "_DifficultyRank": "INVALID",
+          "_GeneralRewardTblID": 407,
+          "_AcceptableHR": 9,
+          "_SuitableHR": {
+            "start": 16.0,
+            "end": 14.0
+          },
+          "_PremiseMission": "INVALID",
+          "_QuestClearCondition": "EM_BOSS_HUNTING",
+          "_OptionTagArray": [
+            {
+              "_OptionTag": {
+                "Value": 0
+              },
+              "_RandomWeight": 10,
+              "_IsCheckStage": false,
+              "_Stage": "INVALID",
+              "_IsCheckEnv": false,
+              "_EnvType": "RUIN"
+            },
+            {
+              "_OptionTag": {
+                "Value": 1
+              },
+              "_RandomWeight": 10,
+              "_IsCheckStage": true,
+              "_Stage": "ST402",
+              "_IsCheckEnv": false,
+              "_EnvType": "RUIN"
+            },
+            {
+              "_OptionTag": {
+                "Value": 2
+              },
+              "_RandomWeight": 10,
+              "_IsCheckStage": true,
+              "_Stage": "ST402",
+              "_IsCheckEnv": false,
+              "_EnvType": "RUIN"
+            }
+          ]
+        },
+        {
+          "_EmID": "EM0161_00_0",
+          "_RoleID": "FRENZY",
+          "_LegendaryID": "NONE",
+          "_Rank": "EX",
+          "_DifficultyRank": "INVALID",
+          "_GeneralRewardTblID": 400,
+          "_AcceptableHR": 16,
+          "_SuitableHR": {
+            "start": 16.0,
+            "end": 14.0
+          },
+          "_PremiseMission": "INVALID",
+          "_QuestClearCondition": "EM_BOSS_HUNTING",
+          "_OptionTagArray": []
+        },
+        {
+          "_EmID": "EM0161_00_0",
+          "_RoleID": "NORMAL",
+          "_LegendaryID": "NORMAL",
+          "_Rank": "EX",
+          "_DifficultyRank": "INVALID",
+          "_GeneralRewardTblID": 420,
+          "_AcceptableHR": 21,
+          "_SuitableHR": {
+            "start": 21.0,
+            "end": 19.0
+          },
+          "_PremiseMission": "INVALID",
+          "_QuestClearCondition": "EM_BOSS_HUNTING",
+          "_OptionTagArray": []
+        },
+        {
+          "_EmID": "EM0022_00_0",
+          "_RoleID": "NORMAL",
+          "_LegendaryID": "NONE",
+          "_Rank": "EX",
+          "_DifficultyRank": "INVALID",
+          "_GeneralRewardTblID": 501,
+          "_AcceptableHR": 9,
+          "_SuitableHR": {
+            "start": 21.0,
+            "end": 19.0
+          },
+          "_PremiseMission": "INVALID",
+          "_QuestClearCondition": "EM_BOSS_HUNTING",
+          "_OptionTagArray": []
+        },
+        {
+          "_EmID": "EM0022_00_0",
+          "_RoleID": "FRENZY",
+          "_LegendaryID": "NONE",
+          "_Rank": "EX",
+          "_DifficultyRank": "INVALID",
+          "_GeneralRewardTblID": 500,
+          "_AcceptableHR": 16,
+          "_SuitableHR": {
+            "start": 16.0,
+            "end": 24.0
+          },
+          "_PremiseMission": "INVALID",
+          "_QuestClearCondition": "EM_BOSS_HUNTING",
+          "_OptionTagArray": [
+            {
+              "_OptionTag": {
+                "Value": 1
+              },
+              "_RandomWeight": 10,
+              "_IsCheckStage": false,
+              "_Stage": "INVALID",
+              "_IsCheckEnv": false,
+              "_EnvType": "RUIN"
+            }
+          ]
+        },
+        {
+          "_EmID": "EM0022_00_0",
+          "_RoleID": "NORMAL",
+          "_LegendaryID": "NORMAL",
+          "_Rank": "EX",
+          "_DifficultyRank": "INVALID",
+          "_GeneralRewardTblID": 520,
+          "_AcceptableHR": 31,
+          "_SuitableHR": {
+            "start": 31.0,
+            "end": 29.0
+          },
+          "_PremiseMission": "MISSION_007030",
+          "_QuestClearCondition": "EM_BOSS_HUNTING",
+          "_OptionTagArray": []
+        },
+        {
+          "_EmID": "EM0162_00_0",
+          "_RoleID": "NORMAL",
+          "_LegendaryID": "NONE",
+          "_Rank": "EX",
+          "_DifficultyRank": "INVALID",
+          "_GeneralRewardTblID": 604,
+          "_AcceptableHR": 31,
+          "_SuitableHR": {
+            "start": 31.0,
+            "end": 968.0
+          },
+          "_PremiseMission": "MISSION_008050",
+          "_QuestClearCondition": "EM_BOSS_KILL",
+          "_OptionTagArray": [
+            {
+              "_OptionTag": {
+                "Value": 0
+              },
+              "_RandomWeight": 10,
+              "_IsCheckStage": false,
+              "_Stage": "INVALID",
+              "_IsCheckEnv": false,
+              "_EnvType": "RUIN"
+            },
+            {
+              "_OptionTag": {
+                "Value": 2
+              },
+              "_RandomWeight": 10,
+              "_IsCheckStage": false,
+              "_Stage": "INVALID",
+              "_IsCheckEnv": false,
+              "_EnvType": "RUIN"
+            },
+            {
+              "_OptionTag": {
+                "Value": 8
+              },
+              "_RandomWeight": 10,
+              "_IsCheckStage": false,
+              "_Stage": "INVALID",
+              "_IsCheckEnv": false,
+              "_EnvType": "RUIN"
+            },
+            {
+              "_OptionTag": {
+                "Value": 16
+              },
+              "_RandomWeight": 10,
+              "_IsCheckStage": false,
+              "_Stage": "INVALID",
+              "_IsCheckEnv": false,
+              "_EnvType": "RUIN"
+            }
+          ]
+        },
+        {
+          "_EmID": "EM0162_00_0",
+          "_RoleID": "NORMAL",
+          "_LegendaryID": "NORMAL",
+          "_Rank": "EX",
+          "_DifficultyRank": "INVALID",
+          "_GeneralRewardTblID": 621,
+          "_AcceptableHR": 41,
+          "_SuitableHR": {
+            "start": 41.0,
+            "end": 958.0
+          },
+          "_PremiseMission": "MISSION_011125",
+          "_QuestClearCondition": "EM_BOSS_KILL",
+          "_OptionTagArray": [
+            {
+              "_OptionTag": {
+                "Value": 0
+              },
+              "_RandomWeight": 10,
+              "_IsCheckStage": false,
+              "_Stage": "INVALID",
+              "_IsCheckEnv": false,
+              "_EnvType": "RUIN"
+            },
+            {
+              "_OptionTag": {
+                "Value": 2
+              },
+              "_RandomWeight": 10,
+              "_IsCheckStage": false,
+              "_Stage": "INVALID",
+              "_IsCheckEnv": false,
+              "_EnvType": "RUIN"
+            },
+            {
+              "_OptionTag": {
+                "Value": 8
+              },
+              "_RandomWeight": 10,
+              "_IsCheckStage": false,
+              "_Stage": "INVALID",
+              "_IsCheckEnv": false,
+              "_EnvType": "RUIN"
+            },
+            {
+              "_OptionTag": {
+                "Value": 16
+              },
+              "_RandomWeight": 10,
+              "_IsCheckStage": false,
+              "_Stage": "INVALID",
+              "_IsCheckEnv": false,
+              "_EnvType": "RUIN"
+            }
+          ]
+        },
+        {
+          "_EmID": "EM0071_00_0",
+          "_RoleID": "NORMAL",
+          "_LegendaryID": "NONE",
+          "_Rank": "EX",
+          "_DifficultyRank": "INVALID",
+          "_GeneralRewardTblID": 600,
+          "_AcceptableHR": 31,
+          "_SuitableHR": {
+            "start": 31.0,
+            "end": 968.0
+          },
+          "_PremiseMission": "MISSION_010110",
+          "_QuestClearCondition": "EM_BOSS_HUNTING",
+          "_OptionTagArray": []
+        },
+        {
+          "_EmID": "EM0071_00_0",
+          "_RoleID": "NORMAL",
+          "_LegendaryID": "NORMAL",
+          "_Rank": "EX",
+          "_DifficultyRank": "INVALID",
+          "_GeneralRewardTblID": 620,
+          "_AcceptableHR": 41,
+          "_SuitableHR": {
+            "start": 41.0,
+            "end": 958.0
+          },
+          "_PremiseMission": "INVALID",
+          "_QuestClearCondition": "EM_BOSS_HUNTING",
+          "_OptionTagArray": []
+        },
+        {
+          "_EmID": "EM0150_50_0",
+          "_RoleID": "NORMAL",
+          "_LegendaryID": "NONE",
+          "_Rank": "STORY",
+          "_DifficultyRank": "INVALID",
+          "_GeneralRewardTblID": 302,
+          "_AcceptableHR": 5,
+          "_SuitableHR": {
+            "start": 1.0,
+            "end": 7.0
+          },
+          "_PremiseMission": "MISSION_004270",
+          "_QuestClearCondition": "EM_BOSS_HUNTING",
+          "_OptionTagArray": []
+        },
+        {
+          "_EmID": "EM0150_50_0",
+          "_RoleID": "NORMAL",
+          "_LegendaryID": "NONE",
+          "_Rank": "EX",
+          "_DifficultyRank": "INVALID",
+          "_GeneralRewardTblID": 505,
+          "_AcceptableHR": 21,
+          "_SuitableHR": {
+            "start": 21.0,
+            "end": 19.0
+          },
+          "_PremiseMission": "INVALID",
+          "_QuestClearCondition": "EM_BOSS_HUNTING",
+          "_OptionTagArray": []
+        },
+        {
+          "_EmID": "EM0150_50_0",
+          "_RoleID": "NORMAL",
+          "_LegendaryID": "NORMAL",
+          "_Rank": "EX",
+          "_DifficultyRank": "INVALID",
+          "_GeneralRewardTblID": 520,
+          "_AcceptableHR": 31,
+          "_SuitableHR": {
+            "start": 31.0,
+            "end": 29.0
+          },
+          "_PremiseMission": "MISSION_007030",
+          "_QuestClearCondition": "EM_BOSS_HUNTING",
+          "_OptionTagArray": []
+        },
+        {
+          "_EmID": "EM0002_50_0",
+          "_RoleID": "NORMAL",
+          "_LegendaryID": "NONE",
+          "_Rank": "STORY",
+          "_DifficultyRank": "INVALID",
+          "_GeneralRewardTblID": 303,
+          "_AcceptableHR": 5,
+          "_SuitableHR": {
+            "start": 1.0,
+            "end": 7.0
+          },
+          "_PremiseMission": "MISSION_004290",
+          "_QuestClearCondition": "EM_BOSS_HUNTING",
+          "_OptionTagArray": []
+        },
+        {
+          "_EmID": "EM0002_50_0",
+          "_RoleID": "NORMAL",
+          "_LegendaryID": "NONE",
+          "_Rank": "EX",
+          "_DifficultyRank": "INVALID",
+          "_GeneralRewardTblID": 508,
+          "_AcceptableHR": 21,
+          "_SuitableHR": {
+            "start": 21.0,
+            "end": 19.0
+          },
+          "_PremiseMission": "INVALID",
+          "_QuestClearCondition": "EM_BOSS_HUNTING",
+          "_OptionTagArray": []
+        },
+        {
+          "_EmID": "EM0002_50_0",
+          "_RoleID": "NORMAL",
+          "_LegendaryID": "NORMAL",
+          "_Rank": "EX",
+          "_DifficultyRank": "INVALID",
+          "_GeneralRewardTblID": 520,
+          "_AcceptableHR": 31,
+          "_SuitableHR": {
+            "start": 31.0,
+            "end": 29.0
+          },
+          "_PremiseMission": "MISSION_007030",
+          "_QuestClearCondition": "EM_BOSS_HUNTING",
+          "_OptionTagArray": []
+        },
+        {
+          "_EmID": "EM0113_51_0",
+          "_RoleID": "NORMAL",
+          "_LegendaryID": "NONE",
+          "_Rank": "STORY",
+          "_DifficultyRank": "INVALID",
+          "_GeneralRewardTblID": 303,
+          "_AcceptableHR": 6,
+          "_SuitableHR": {
+            "start": 1.0,
+            "end": 7.0
+          },
+          "_PremiseMission": "MISSION_005340",
+          "_QuestClearCondition": "EM_BOSS_HUNTING",
+          "_OptionTagArray": []
+        },
+        {
+          "_EmID": "EM0113_51_0",
+          "_RoleID": "NORMAL",
+          "_LegendaryID": "NONE",
+          "_Rank": "EX",
+          "_DifficultyRank": "INVALID",
+          "_GeneralRewardTblID": 507,
+          "_AcceptableHR": 21,
+          "_SuitableHR": {
+            "start": 21.0,
+            "end": 19.0
+          },
+          "_PremiseMission": "INVALID",
+          "_QuestClearCondition": "EM_BOSS_HUNTING",
+          "_OptionTagArray": []
+        },
+        {
+          "_EmID": "EM0113_51_0",
+          "_RoleID": "NORMAL",
+          "_LegendaryID": "NORMAL",
+          "_Rank": "EX",
+          "_DifficultyRank": "INVALID",
+          "_GeneralRewardTblID": 520,
+          "_AcceptableHR": 31,
+          "_SuitableHR": {
+            "start": 31.0,
+            "end": 29.0
+          },
+          "_PremiseMission": "MISSION_007030",
+          "_QuestClearCondition": "EM_BOSS_HUNTING",
+          "_OptionTagArray": []
+        },
+        {
+          "_EmID": "EM0100_51_0",
+          "_RoleID": "NORMAL",
+          "_LegendaryID": "NONE",
+          "_Rank": "EX",
+          "_DifficultyRank": "INVALID",
+          "_GeneralRewardTblID": 506,
+          "_AcceptableHR": 21,
+          "_SuitableHR": {
+            "start": 21.0,
+            "end": 19.0
+          },
+          "_PremiseMission": "INVALID",
+          "_QuestClearCondition": "EM_BOSS_HUNTING",
+          "_OptionTagArray": []
+        },
+        {
+          "_EmID": "EM0100_51_0",
+          "_RoleID": "NORMAL",
+          "_LegendaryID": "NORMAL",
+          "_Rank": "EX",
+          "_DifficultyRank": "INVALID",
+          "_GeneralRewardTblID": 520,
+          "_AcceptableHR": 31,
+          "_SuitableHR": {
+            "start": 31.0,
+            "end": 29.0
+          },
+          "_PremiseMission": "MISSION_007030",
+          "_QuestClearCondition": "EM_BOSS_HUNTING",
+          "_OptionTagArray": []
+        },
+        {
+          "_EmID": "EM0082_00_0",
+          "_RoleID": "NORMAL",
+          "_LegendaryID": "NONE",
+          "_Rank": "EX",
+          "_DifficultyRank": "INVALID",
+          "_GeneralRewardTblID": 509,
+          "_AcceptableHR": 21,
+          "_SuitableHR": {
+            "start": 21.0,
+            "end": 19.0
+          },
+          "_PremiseMission": "MISSION_700010",
+          "_QuestClearCondition": "EM_BOSS_HUNTING",
+          "_OptionTagArray": []
+        },
+        {
+          "_EmID": "EM0163_00_0",
+          "_RoleID": "NORMAL",
+          "_LegendaryID": "NONE",
+          "_Rank": "STORY",
+          "_DifficultyRank": "INVALID",
+          "_GeneralRewardTblID": 301,
+          "_AcceptableHR": 6,
+          "_SuitableHR": {
+            "start": 1.0,
+            "end": 7.0
+          },
+          "_PremiseMission": "MISSION_005350",
+          "_QuestClearCondition": "EM_BOSS_HUNTING",
+          "_OptionTagArray": []
+        },
+        {
+          "_EmID": "EM0163_00_0",
+          "_RoleID": "NORMAL",
+          "_LegendaryID": "NONE",
+          "_Rank": "EX",
+          "_DifficultyRank": "INVALID",
+          "_GeneralRewardTblID": 502,
+          "_AcceptableHR": 21,
+          "_SuitableHR": {
+            "start": 21.0,
+            "end": 19.0
+          },
+          "_PremiseMission": "INVALID",
+          "_QuestClearCondition": "EM_BOSS_HUNTING",
+          "_OptionTagArray": []
+        },
+        {
+          "_EmID": "EM0163_00_0",
+          "_RoleID": "NORMAL",
+          "_LegendaryID": "NORMAL",
+          "_Rank": "EX",
+          "_DifficultyRank": "INVALID",
+          "_GeneralRewardTblID": 520,
+          "_AcceptableHR": 31,
+          "_SuitableHR": {
+            "start": 31.0,
+            "end": 29.0
+          },
+          "_PremiseMission": "MISSION_007030",
+          "_QuestClearCondition": "EM_BOSS_HUNTING",
+          "_OptionTagArray": []
+        },
+        {
+          "_EmID": "EM0082_00_0",
+          "_RoleID": "NORMAL",
+          "_LegendaryID": "NORMAL",
+          "_Rank": "EX",
+          "_DifficultyRank": "INVALID",
+          "_GeneralRewardTblID": 630,
+          "_AcceptableHR": 41,
+          "_SuitableHR": {
+            "start": 41.0,
+            "end": 958.0
+          },
+          "_PremiseMission": "MISSION_700010",
+          "_QuestClearCondition": "EM_BOSS_HUNTING",
+          "_OptionTagArray": []
+        },
+        {
+          "_EmID": "EM0164_50_0",
+          "_RoleID": "NORMAL",
+          "_LegendaryID": "NONE",
+          "_Rank": "EX",
+          "_DifficultyRank": "INVALID",
+          "_GeneralRewardTblID": 631,
+          "_AcceptableHR": 50,
+          "_SuitableHR": {
+            "start": 50.0,
+            "end": 949.0
+          },
+          "_PremiseMission": "MISSION_700020",
+          "_QuestClearCondition": "EM_BOSS_KILL",
+          "_OptionTagArray": []
+        },
+        {
+          "_EmID": "EM0046_00_0",
+          "_RoleID": "NORMAL",
+          "_LegendaryID": "NONE",
+          "_Rank": "EX",
+          "_DifficultyRank": "INVALID",
+          "_GeneralRewardTblID": 601,
+          "_AcceptableHR": 31,
+          "_SuitableHR": {
+            "start": 31.0,
+            "end": 968.0
+          },
+          "_PremiseMission": "MISSION_720010",
+          "_QuestClearCondition": "EM_BOSS_HUNTING",
+          "_OptionTagArray": []
+        },
+        {
+          "_EmID": "EM0046_00_0",
+          "_RoleID": "NORMAL",
+          "_LegendaryID": "NORMAL",
+          "_Rank": "EX",
+          "_DifficultyRank": "INVALID",
+          "_GeneralRewardTblID": 632,
+          "_AcceptableHR": 41,
+          "_SuitableHR": {
+            "start": 41.0,
+            "end": 958.0
+          },
+          "_PremiseMission": "MISSION_720010",
+          "_QuestClearCondition": "EM_BOSS_HUNTING",
+          "_OptionTagArray": []
+        },
+        {
+          "_EmID": "EM0077_00_0",
+          "_RoleID": "NORMAL",
+          "_LegendaryID": "NONE",
+          "_Rank": "EX",
+          "_DifficultyRank": "INVALID",
+          "_GeneralRewardTblID": 601,
+          "_AcceptableHR": 31,
+          "_SuitableHR": {
+            "start": 31.0,
+            "end": 968.0
+          },
+          "_PremiseMission": "MISSION_720020",
+          "_QuestClearCondition": "EM_BOSS_HUNTING",
+          "_OptionTagArray": []
+        },
+        {
+          "_EmID": "EM0077_00_0",
+          "_RoleID": "NORMAL",
+          "_LegendaryID": "NORMAL",
+          "_Rank": "EX",
+          "_DifficultyRank": "INVALID",
+          "_GeneralRewardTblID": 633,
+          "_AcceptableHR": 41,
+          "_SuitableHR": {
+            "start": 41.0,
+            "end": 958.0
+          },
+          "_PremiseMission": "MISSION_720020",
+          "_QuestClearCondition": "EM_BOSS_HUNTING",
+          "_OptionTagArray": []
+        },
+        {
+          "_EmID": "EM0156_00_0",
+          "_RoleID": "NORMAL",
+          "_LegendaryID": "NORMAL",
+          "_Rank": "EX",
+          "_DifficultyRank": "REWARD_RANK_09",
+          "_GeneralRewardTblID": 109,
+          "_AcceptableHR": 100,
+          "_SuitableHR": {
+            "start": 100.0,
+            "end": 899.0
+          },
+          "_PremiseMission": "INVALID",
+          "_QuestClearCondition": "EM_BOSS_HUNTING",
+          "_OptionTagArray": []
+        },
+        {
+          "_EmID": "EM0157_00_0",
+          "_RoleID": "NORMAL",
+          "_LegendaryID": "NORMAL",
+          "_Rank": "EX",
+          "_DifficultyRank": "REWARD_RANK_09",
+          "_GeneralRewardTblID": 109,
+          "_AcceptableHR": 100,
+          "_SuitableHR": {
+            "start": 100.0,
+            "end": 899.0
+          },
+          "_PremiseMission": "INVALID",
+          "_QuestClearCondition": "EM_BOSS_HUNTING",
+          "_OptionTagArray": []
+        },
+        {
+          "_EmID": "EM0158_00_0",
+          "_RoleID": "NORMAL",
+          "_LegendaryID": "NORMAL",
+          "_Rank": "EX",
+          "_DifficultyRank": "REWARD_RANK_09",
+          "_GeneralRewardTblID": 109,
+          "_AcceptableHR": 100,
+          "_SuitableHR": {
+            "start": 100.0,
+            "end": 899.0
+          },
+          "_PremiseMission": "INVALID",
+          "_QuestClearCondition": "EM_BOSS_HUNTING",
+          "_OptionTagArray": []
+        },
+        {
+          "_EmID": "EM0162_00_0",
+          "_RoleID": "NORMAL",
+          "_LegendaryID": "NORMAL",
+          "_Rank": "EX",
+          "_DifficultyRank": "REWARD_RANK_09",
+          "_GeneralRewardTblID": 120,
+          "_AcceptableHR": 100,
+          "_SuitableHR": {
+            "start": 100.0,
+            "end": 899.0
+          },
+          "_PremiseMission": "INVALID",
+          "_QuestClearCondition": "EM_BOSS_KILL",
+          "_OptionTagArray": [
+            {
+              "_OptionTag": {
+                "Value": 0
+              },
+              "_RandomWeight": 10,
+              "_IsCheckStage": false,
+              "_Stage": "INVALID",
+              "_IsCheckEnv": false,
+              "_EnvType": "RUIN"
+            },
+            {
+              "_OptionTag": {
+                "Value": 2
+              },
+              "_RandomWeight": 10,
+              "_IsCheckStage": false,
+              "_Stage": "INVALID",
+              "_IsCheckEnv": false,
+              "_EnvType": "RUIN"
+            },
+            {
+              "_OptionTag": {
+                "Value": 8
+              },
+              "_RandomWeight": 10,
+              "_IsCheckStage": false,
+              "_Stage": "INVALID",
+              "_IsCheckEnv": false,
+              "_EnvType": "RUIN"
+            },
+            {
+              "_OptionTag": {
+                "Value": 16
+              },
+              "_RandomWeight": 10,
+              "_IsCheckStage": false,
+              "_Stage": "INVALID",
+              "_IsCheckEnv": false,
+              "_EnvType": "RUIN"
+            }
+          ]
+        },
+        {
+          "_EmID": "EM0071_00_0",
+          "_RoleID": "NORMAL",
+          "_LegendaryID": "NORMAL",
+          "_Rank": "EX",
+          "_DifficultyRank": "REWARD_RANK_09",
+          "_GeneralRewardTblID": 120,
+          "_AcceptableHR": 100,
+          "_SuitableHR": {
+            "start": 100.0,
+            "end": 899.0
+          },
+          "_PremiseMission": "INVALID",
+          "_QuestClearCondition": "EM_BOSS_HUNTING",
+          "_OptionTagArray": []
+        },
+        {
+          "_EmID": "EM0160_00_0",
+          "_RoleID": "NORMAL",
+          "_LegendaryID": "NORMAL",
+          "_Rank": "EX",
+          "_DifficultyRank": "REWARD_RANK_09",
+          "_GeneralRewardTblID": 119,
+          "_AcceptableHR": 100,
+          "_SuitableHR": {
+            "start": 100.0,
+            "end": 899.0
+          },
+          "_PremiseMission": "INVALID",
+          "_QuestClearCondition": "EM_BOSS_HUNTING",
+          "_OptionTagArray": []
+        },
+        {
+          "_EmID": "EM0046_00_0",
+          "_RoleID": "NORMAL",
+          "_LegendaryID": "NORMAL",
+          "_Rank": "EX",
+          "_DifficultyRank": "REWARD_RANK_09",
+          "_GeneralRewardTblID": 119,
+          "_AcceptableHR": 100,
+          "_SuitableHR": {
+            "start": 100.0,
+            "end": 899.0
+          },
+          "_PremiseMission": "MISSION_720010",
+          "_QuestClearCondition": "EM_BOSS_HUNTING",
+          "_OptionTagArray": []
+        },
+        {
+          "_EmID": "EM0077_00_0",
+          "_RoleID": "NORMAL",
+          "_LegendaryID": "NORMAL",
+          "_Rank": "EX",
+          "_DifficultyRank": "REWARD_RANK_09",
+          "_GeneralRewardTblID": 119,
+          "_AcceptableHR": 100,
+          "_SuitableHR": {
+            "start": 100.0,
+            "end": 899.0
+          },
+          "_PremiseMission": "MISSION_720020",
+          "_QuestClearCondition": "EM_BOSS_HUNTING",
+          "_OptionTagArray": []
+        },
+        {
+          "_EmID": "EM0082_00_0",
+          "_RoleID": "NORMAL",
+          "_LegendaryID": "NORMAL",
+          "_Rank": "EX",
+          "_DifficultyRank": "REWARD_RANK_09",
+          "_GeneralRewardTblID": 109,
+          "_AcceptableHR": 100,
+          "_SuitableHR": {
+            "start": 100.0,
+            "end": 899.0
+          },
+          "_PremiseMission": "MISSION_700010",
+          "_QuestClearCondition": "EM_BOSS_HUNTING",
+          "_OptionTagArray": []
+        },
+        {
+          "_EmID": "EM0002_00_0",
+          "_RoleID": "NORMAL",
+          "_LegendaryID": "NORMAL",
+          "_Rank": "EX",
+          "_DifficultyRank": "REWARD_RANK_09",
+          "_GeneralRewardTblID": 109,
+          "_AcceptableHR": 100,
+          "_SuitableHR": {
+            "start": 100.0,
+            "end": 899.0
+          },
+          "_PremiseMission": "INVALID",
+          "_QuestClearCondition": "EM_BOSS_HUNTING",
+          "_OptionTagArray": []
+        }
+      ],
+      "_ExclusiveEmArray": [
+        "EM0046_00_0",
+        "EM0071_00_0"
+      ],
+      "_ZakoPopConditions": [
+        {
+          "_EmID": "EM1164_50_0",
+          "_Rank": "STORY",
+          "_PopableHR": 0,
+          "_PremiseMission": "INVALID",
+          "_PremiseQuest": "MISSION_004310"
+        },
+        {
+          "_EmID": "EM1023_00_0",
+          "_Rank": "EX",
+          "_PopableHR": 0,
+          "_PremiseMission": "INVALID",
+          "_PremiseQuest": "INVALID"
+        },
+        {
+          "_EmID": "EM1165_00_0",
+          "_Rank": "EX",
+          "_PopableHR": 0,
+          "_PremiseMission": "INVALID",
+          "_PremiseQuest": "MISSION_730025"
+        }
+      ],
+      "_EmAreaMove": [
+        {
+          "index": 162,
+          "type": "app.user_data.ExFieldParam_EmAreaMove",
+          "path": "GameDesign/Environment/UserData/ExFieldPattern/ExFieldPattern_Default/ExFieldParam_EmAreaMove_00.user"
+        },
+        {
+          "index": 163,
+          "type": "app.user_data.ExFieldParam_EmAreaMove",
+          "path": "GameDesign/Environment/UserData/ExFieldPattern/ExFieldPattern_Default/ExFieldParam_EmAreaMove_10.user"
+        },
+        {
+          "index": 164,
+          "type": "app.user_data.ExFieldParam_EmAreaMove",
+          "path": "GameDesign/Environment/UserData/ExFieldPattern/ExFieldPattern_Default/ExFieldParam_EmAreaMove_15.user"
+        },
+        {
+          "index": 165,
+          "type": "app.user_data.ExFieldParam_EmAreaMove",
+          "path": "GameDesign/Environment/UserData/ExFieldPattern/ExFieldPattern_Default/ExFieldParam_EmAreaMove_20.user"
+        },
+        {
+          "index": 166,
+          "type": "app.user_data.ExFieldParam_EmAreaMove",
+          "path": "GameDesign/Environment/UserData/ExFieldPattern/ExFieldPattern_Default/ExFieldParam_EmAreaMove_30.user"
+        },
+        {
+          "index": 167,
+          "type": "app.user_data.ExFieldParam_EmAreaMove",
+          "path": "GameDesign/Environment/UserData/ExFieldPattern/ExFieldPattern_Default/ExFieldParam_EmAreaMove_40.user"
+        }
+      ]
+    }
+  ]
+}

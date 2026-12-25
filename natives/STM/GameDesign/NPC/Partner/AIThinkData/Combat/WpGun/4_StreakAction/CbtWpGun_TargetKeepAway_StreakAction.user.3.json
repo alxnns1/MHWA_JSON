@@ -1,0 +1,73 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 3314998623,
+      "name": "GameDesign/NPC/Partner/CommonData/PointQuery/Combat/Wp12_Approach_PQSScoringData.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_TerminateType": "ALL_END",
+      "_ActionEffectParam": {
+        "_Param": {}
+      },
+      "_LStickEffectParam": {
+        "_Param": {
+          "_Reach": 2.0,
+          "_ContinueMove": false,
+          "_StopWhenReached": false,
+          "_MoveType": "COMBAT",
+          "_UseAIMoveEnd": false,
+          "_FixedSpeedLv": "RUN",
+          "_IsMoveStopTurn": false,
+          "_StopTurnDir": "PL_AXIS_Z",
+          "_DegRange": {
+            "start": 0.0,
+            "end": 180.0
+          },
+          "_TargetParam": {
+            "_ScoringData": {
+              "index": 3,
+              "type": "app.user_data.NpcPQSScoringData",
+              "path": "GameDesign/NPC/Partner/CommonData/PointQuery/Combat/Wp12_Approach_PQSScoringData.user"
+            },
+            "_VerticalData": {},
+            "_RelayingData": {},
+            "_RouteType": "HIGHSCORE_POINT",
+            "_JudgeLength": 1.5,
+            "_LowerRange": 4.0,
+            "_DecreaseRate": false,
+            "_IsPredictMove": false
+          }
+        }
+      },
+      "_AimEffectParam": {
+        "_Param": {
+          "_StartType": "NONE",
+          "_EndType": "NONE",
+          "_CanAimWpOff": false,
+          "_UseParabora": "NONE",
+          "_NoUseFlickAim": false,
+          "_TraceAimType": "DEFAULT",
+          "_StartActionSelector": {
+            "_Category": 773579456,
+            "_Action": 0
+          },
+          "_EndActionSelector": {
+            "_Category": 773579456,
+            "_Action": 0
+          },
+          "_UseAxisXZ": true,
+          "_Offset": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "_EvaluatorParams": []
+    }
+  ]
+}

@@ -1,0 +1,267 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 2461972550,
+      "name": "GameDesign/Facility/GrillData.user"
+    },
+    {
+      "hash": 2461972550,
+      "name": "GameDesign/Facility/GrillData_MR.user"
+    },
+    {
+      "hash": 1352642163,
+      "name": "GameDesign/Facility/MoriverSharingData.user"
+    },
+    {
+      "hash": 1352642163,
+      "name": "GameDesign/Facility/MoriverSharingData_MR.user"
+    },
+    {
+      "hash": 1653885640,
+      "name": "GameDesign/Facility/MoriverSwopRequire.user"
+    },
+    {
+      "hash": 1653885640,
+      "name": "GameDesign/Facility/MoriverSwopRequire_MR.user"
+    },
+    {
+      "hash": 1653885640,
+      "name": "GameDesign/Facility/MoriverSwopReward.user"
+    },
+    {
+      "hash": 1653885640,
+      "name": "GameDesign/Facility/MoriverSwopReward_MR.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_GrillData": {
+        "index": 1,
+        "type": "app.user_data.GrillData",
+        "path": "GameDesign/Facility/GrillData.user"
+      },
+      "_GrillDataMR": {
+        "index": 2,
+        "type": "app.user_data.GrillData",
+        "path": "GameDesign/Facility/GrillData_MR.user"
+      },
+      "_MoriverSharingData": {
+        "index": 3,
+        "type": "app.user_data.MoriverSharingData",
+        "path": "GameDesign/Facility/MoriverSharingData.user"
+      },
+      "_MoriverSharingDataMR": {
+        "index": 4,
+        "type": "app.user_data.MoriverSharingData",
+        "path": "GameDesign/Facility/MoriverSharingData_MR.user"
+      },
+      "_MoriverSwopReqireData": {
+        "index": 5,
+        "type": "app.user_data.MoriverSwopData",
+        "path": "GameDesign/Facility/MoriverSwopRequire.user"
+      },
+      "_MoriverSwopReqireDataMR": {
+        "index": 6,
+        "type": "app.user_data.MoriverSwopData",
+        "path": "GameDesign/Facility/MoriverSwopRequire_MR.user"
+      },
+      "_MoriverSwopRewardData": {
+        "index": 7,
+        "type": "app.user_data.MoriverSwopData",
+        "path": "GameDesign/Facility/MoriverSwopReward.user"
+      },
+      "_MoriverSwopRewardDataMR": {
+        "index": 8,
+        "type": "app.user_data.MoriverSwopData",
+        "path": "GameDesign/Facility/MoriverSwopReward_MR.user"
+      },
+      "_MoriverCampStartTime": 2050.0,
+      "_MoriverCampEndTime": 350.0,
+      "_EventMoriverNum": [
+        {
+          "MemberNum": 5,
+          "Rate": 30
+        },
+        {
+          "MemberNum": 7,
+          "Rate": 40
+        },
+        {
+          "MemberNum": 9,
+          "Rate": 20
+        },
+        {
+          "MemberNum": 11,
+          "Rate": 10
+        }
+      ],
+      "_MoriverType": [
+        {
+          "NpcIdFixed": "NPC320_12_002",
+          "Type": "TALK"
+        },
+        {
+          "NpcIdFixed": "NPC320_12_003",
+          "Type": "TALK"
+        },
+        {
+          "NpcIdFixed": "NPC320_12_007",
+          "Type": "TALK"
+        },
+        {
+          "NpcIdFixed": "NPC320_12_021",
+          "Type": "TALK"
+        },
+        {
+          "NpcIdFixed": "NPC320_12_016",
+          "Type": "DEFAULT"
+        },
+        {
+          "NpcIdFixed": "NPC320_12_019",
+          "Type": "DEFAULT"
+        },
+        {
+          "NpcIdFixed": "NPC320_12_008",
+          "Type": "DEFAULT"
+        },
+        {
+          "NpcIdFixed": "NPC320_12_010",
+          "Type": "DEFAULT"
+        },
+        {
+          "NpcIdFixed": "NPC320_12_013",
+          "Type": "DEFAULT"
+        },
+        {
+          "NpcIdFixed": "NPC320_12_014",
+          "Type": "DEFAULT"
+        }
+      ],
+      "_MoriverTypeMR": [
+        {
+          "NpcIdFixed": "NPC320_12_002",
+          "Type": "TALK"
+        },
+        {
+          "NpcIdFixed": "NPC320_12_003",
+          "Type": "TALK"
+        },
+        {
+          "NpcIdFixed": "NPC320_12_007",
+          "Type": "TALK"
+        },
+        {
+          "NpcIdFixed": "NPC320_12_021",
+          "Type": "TALK"
+        },
+        {
+          "NpcIdFixed": "NPC320_12_023",
+          "Type": "DEFAULT"
+        },
+        {
+          "NpcIdFixed": "NPC320_12_019",
+          "Type": "DEFAULT"
+        },
+        {
+          "NpcIdFixed": "NPC320_12_008",
+          "Type": "DEFAULT"
+        },
+        {
+          "NpcIdFixed": "NPC320_12_010",
+          "Type": "DEFAULT"
+        },
+        {
+          "NpcIdFixed": "NPC320_12_013",
+          "Type": "DEFAULT"
+        },
+        {
+          "NpcIdFixed": "NPC320_12_014",
+          "Type": "DEFAULT"
+        }
+      ],
+      "_MoriverRateDefault": 20,
+      "_MoriverRateTalk": 80,
+      "_MoriverTalkRateSharing": 25,
+      "_MoriverTalkRateSwop": 75,
+      "_MoriverRateDefaultMR": 20,
+      "_MoriverRateTalkMR": 80,
+      "_MoriverTalkRateSharingMR": 30,
+      "_MoriverTalkRateSwopMR": 70,
+      "_MoriverDialogueData": [
+        {
+          "_NpcID": "NPC320_12_004",
+          "_SharingDialogueID": "INVALID",
+          "_SwopDialogueID": "INVALID",
+          "_GrillDialogueID": "Dia_NPC320_12_004_Facility_002"
+        },
+        {
+          "_NpcID": "NPC320_12_002",
+          "_SharingDialogueID": "Dia_NPC320_12_002_Facility_002",
+          "_SwopDialogueID": "Dia_NPC320_12_003_Facility_001",
+          "_GrillDialogueID": "INVALID"
+        },
+        {
+          "_NpcID": "NPC320_12_003",
+          "_SharingDialogueID": "Dia_NPC320_12_003_Facility_002",
+          "_SwopDialogueID": "Dia_NPC320_12_003_Facility_001",
+          "_GrillDialogueID": "INVALID"
+        },
+        {
+          "_NpcID": "NPC320_12_007",
+          "_SharingDialogueID": "Dia_NPC320_12_003_Facility_022",
+          "_SwopDialogueID": "Dia_NPC320_12_003_Facility_021",
+          "_GrillDialogueID": "INVALID"
+        },
+        {
+          "_NpcID": "NPC320_12_021",
+          "_SharingDialogueID": "Dia_NPC320_12_003_Facility_052",
+          "_SwopDialogueID": "Dia_NPC320_12_003_Facility_051",
+          "_GrillDialogueID": "INVALID"
+        },
+        {
+          "_NpcID": "NPC320_12_016",
+          "_SharingDialogueID": "Dia_NPC320_12_016_MRFacility_001",
+          "_SwopDialogueID": "INVALID",
+          "_GrillDialogueID": "INVALID"
+        },
+        {
+          "_NpcID": "NPC320_12_019",
+          "_SharingDialogueID": "Dia_NPC320_12_003_Facility_003",
+          "_SwopDialogueID": "INVALID",
+          "_GrillDialogueID": "INVALID"
+        },
+        {
+          "_NpcID": "NPC320_12_008",
+          "_SharingDialogueID": "Dia_NPC320_12_003_Facility_022",
+          "_SwopDialogueID": "INVALID",
+          "_GrillDialogueID": "INVALID"
+        },
+        {
+          "_NpcID": "NPC320_12_010",
+          "_SharingDialogueID": "Dia_NPC320_12_003_Facility_022",
+          "_SwopDialogueID": "INVALID",
+          "_GrillDialogueID": "INVALID"
+        },
+        {
+          "_NpcID": "NPC320_12_013",
+          "_SharingDialogueID": "Dia_NPC320_12_003_Facility_032",
+          "_SwopDialogueID": "INVALID",
+          "_GrillDialogueID": "INVALID"
+        },
+        {
+          "_NpcID": "NPC320_12_014",
+          "_SharingDialogueID": "Dia_NPC320_12_003_Facility_052",
+          "_SwopDialogueID": "INVALID",
+          "_GrillDialogueID": "INVALID"
+        },
+        {
+          "_NpcID": "NPC320_12_023",
+          "_SharingDialogueID": "Dia_NPC320_12_003_Facility_012",
+          "_SwopDialogueID": "INVALID",
+          "_GrillDialogueID": "INVALID"
+        }
+      ]
+    }
+  ]
+}

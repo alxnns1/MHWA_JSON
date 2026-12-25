@@ -1,0 +1,209 @@
+{
+  "resource_names": [],
+  "children": [],
+  "rsz": [
+    {
+      "_UpstreamActionParam": {
+        "_ActionParamList": [
+          {
+            "_PointSelectType": "NEAR",
+            "_PointSearcher": {
+              "_TargetType": "POS",
+              "_DestList": [
+                {
+                  "_Pos": [
+                    382.82928,
+                    14.579229,
+                    -142.41785,
+                    0.0
+                  ],
+                  "_DegY": 130
+                }
+              ],
+              "_PointSelector": {
+                "_Category": "NPC_GIMMICK",
+                "_PointType": 0
+              },
+              "STRUCT__IsOnOff__HasValue": false,
+              "STRUCT__IsOnOff__Value": false,
+              "_Pos": [
+                128.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "_Range": 5.0,
+              "_GroupAIType": "INVALID",
+              "_FieldUnitType": "INVALID"
+            },
+            "_GoalActionSelector": {
+              "_Category": -1369853952,
+              "_MoveID": 1781073152,
+              "_ActionID": 471899168,
+              "_HoldMotionPackID": -1675052800,
+              "_Variation": -663541696
+            },
+            "_InfiniteActionTime": false,
+            "_ActionTime": {
+              "start": 3.0,
+              "end": 2.0
+            },
+            "_InterruptTime": {
+              "start": 0.0,
+              "end": 0.0
+            },
+            "_InterruptProbability": 100,
+            "_InterruptActionParamList": [],
+            "_TaskColliderID": "INVALID",
+            "_TaskDialogueID": "INVALID",
+            "_DisableStreet": false
+          }
+        ]
+      },
+      "_IsLoopMainstream": true,
+      "_MainstreamActionParam": {
+        "_ActionParamList": [
+          {
+            "_PointSelectType": "RANDOM_ALL",
+            "_PointSearcher": {
+              "_TargetType": "POS",
+              "_DestList": [
+                {
+                  "_Pos": [
+                    385.54388,
+                    14.589558,
+                    -143.10406,
+                    0.0
+                  ],
+                  "_DegY": 140
+                },
+                {
+                  "_Pos": [
+                    383.93542,
+                    14.578352,
+                    -146.97841,
+                    0.0
+                  ],
+                  "_DegY": 110
+                },
+                {
+                  "_Pos": [
+                    384.8073,
+                    14.587778,
+                    -140.97401,
+                    0.0
+                  ],
+                  "_DegY": 55
+                }
+              ],
+              "_PointSelector": {
+                "_Category": "NPC_GIMMICK",
+                "_PointType": 0
+              },
+              "STRUCT__IsOnOff__HasValue": false,
+              "STRUCT__IsOnOff__Value": false,
+              "_Pos": [
+                128.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "_Range": 5.0,
+              "_GroupAIType": "INVALID",
+              "_FieldUnitType": "INVALID"
+            },
+            "_GoalActionSelector": {
+              "_Category": -1369853952,
+              "_MoveID": -144299280,
+              "_ActionID": -2056594048,
+              "_HoldMotionPackID": -1675052800,
+              "_Variation": -663541696
+            },
+            "_InfiniteActionTime": false,
+            "_ActionTime": {
+              "start": 10.0,
+              "end": 5.0
+            },
+            "_InterruptTime": {
+              "start": 8.0,
+              "end": 4.0
+            },
+            "_InterruptProbability": 40,
+            "_InterruptActionParamList": [
+              {
+                "_DestData": {
+                  "_Pos": [
+                    385.54388,
+                    14.589558,
+                    -143.10406,
+                    0.0
+                  ],
+                  "_DegY": 140
+                },
+                "_GoalActionSelector": {
+                  "_Category": -1369853952,
+                  "_MoveID": 1781073152,
+                  "_ActionID": 828693440,
+                  "_HoldMotionPackID": 666361728,
+                  "_Variation": -663541696
+                },
+                "_ActionTime": {
+                  "start": 10.0,
+                  "end": 5.0
+                }
+              },
+              {
+                "_DestData": {
+                  "_Pos": [
+                    383.93542,
+                    14.578352,
+                    -146.97841,
+                    0.0
+                  ],
+                  "_DegY": 110
+                },
+                "_GoalActionSelector": {
+                  "_Category": -1369853952,
+                  "_MoveID": 1781073152,
+                  "_ActionID": 828693440,
+                  "_HoldMotionPackID": 666361728,
+                  "_Variation": -663541696
+                },
+                "_ActionTime": {
+                  "start": 10.0,
+                  "end": 5.0
+                }
+              }
+            ],
+            "_TaskColliderID": "INVALID",
+            "_TaskDialogueID": "INVALID",
+            "_DisableStreet": false
+          }
+        ]
+      },
+      "_DownstreamActionParam": {
+        "_ActionParamList": []
+      },
+      "_VariousData": {
+        "_SkeletonType": "JYUJIN_MRV",
+        "_OnlyDefaultBodyScale": false,
+        "_Gender": "NOTHING",
+        "_VisualType": {
+          "_Species": 3,
+          "_ModelKindFixedID": -1
+        },
+        "_NeedRunTimerByMove": false,
+        "_CanInterrupt_Rest": true,
+        "_CanInterrupt_Combi": true,
+        "_NotSkipUpstream": false,
+        "_PtJackVisualChecker": {
+          "_ScaleType": "NOT_SUPPORTED"
+        },
+        "_EmJackVisualChecker": {
+          "STRUCT__IsChild__HasValue": false,
+          "STRUCT__IsChild__Value": false
+        }
+      }
+    }
+  ]
+}

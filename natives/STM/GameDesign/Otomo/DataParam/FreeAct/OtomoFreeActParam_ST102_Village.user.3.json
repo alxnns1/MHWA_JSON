@@ -1,0 +1,810 @@
+{
+  "resource_names": [],
+  "children": [],
+  "rsz": [
+    {
+      "_SpaceID": "ST102_VILLAGE",
+      "_CoolTime": 100.0,
+      "_BaseCampParam": {
+        "_ActStartIntervalSec": 10.0,
+        "_SelectionDistanceLimit": 15.0,
+        "_LocationForSideQuestOrder": [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "_ActPoints": []
+      },
+      "_VillageParam": {
+        "_ActPointsDaytime": [
+          {
+            "_PointID": 0,
+            "_IsDefaultActPoint": true,
+            "_IsOnTheSpotAct": false,
+            "_IsInterruptActPoint": false,
+            "_ActLocationForHost": [
+              191.35919,
+              113.87759,
+              -194.83473,
+              0.0
+            ],
+            "_ActLocationForGuest": [
+              192.69235,
+              113.65193,
+              -194.12042,
+              0.0
+            ],
+            "_SecondaryActLocationForHost": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "_SecondaryActLocationForGuest": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "_TertiaryActLocationForHost": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "_TertiaryActLocationForGuest": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "_ActionID": "52c25199-25d0-40d6-9e00-c4dc0ba06e80",
+            "_AppendDataType": "DEFAULT",
+            "_FreeActTarget": "BACKGROUND",
+            "_TargetNpcIDs": [],
+            "_TargetPorterParams": [],
+            "_TargetAnimalIDs": [],
+            "_TargetOtomoParams": [],
+            "_TargetBackgroundPositions": [
+              [
+                192.4653,
+                113.84401,
+                -194.8523,
+                0.0
+              ]
+            ],
+            "_UseHostTargetBackgroundPosition": true,
+            "_TargetBackgroundPositionsForGuest": [],
+            "_ConditionPack": {
+              "_ConditionHolders": []
+            },
+            "_MinLoopCount": 1,
+            "_SelectionProbability": 30,
+            "_ActEndProbability": 50,
+            "_ActEndAdditionalProbability": 25
+          },
+          {
+            "_PointID": 1,
+            "_IsDefaultActPoint": false,
+            "_IsOnTheSpotAct": false,
+            "_IsInterruptActPoint": false,
+            "_ActLocationForHost": [
+              186.66371,
+              113.73202,
+              -190.97719,
+              0.0
+            ],
+            "_ActLocationForGuest": [
+              184.18924,
+              114.07251,
+              -191.25555,
+              0.0
+            ],
+            "_SecondaryActLocationForHost": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "_SecondaryActLocationForGuest": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "_TertiaryActLocationForHost": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "_TertiaryActLocationForGuest": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "_ActionID": "00852fd2-ad8b-4682-ba8d-dbb5155ce368",
+            "_AppendDataType": "DEFAULT",
+            "_FreeActTarget": "BACKGROUND",
+            "_TargetNpcIDs": [],
+            "_TargetPorterParams": [],
+            "_TargetAnimalIDs": [],
+            "_TargetOtomoParams": [],
+            "_TargetBackgroundPositions": [
+              [
+                197.58888,
+                113.99345,
+                -189.46306,
+                0.0
+              ]
+            ],
+            "_UseHostTargetBackgroundPosition": false,
+            "_TargetBackgroundPositionsForGuest": [
+              [
+                183.28622,
+                114.14018,
+                -191.62558,
+                0.0
+              ]
+            ],
+            "_ConditionPack": {
+              "_ConditionHolders": [
+                {
+                  "_Param": {
+                    "_Flag": "STORY_000003",
+                    "_InverseFlag": false
+                  }
+                }
+              ]
+            },
+            "_MinLoopCount": 6,
+            "_SelectionProbability": 40,
+            "_ActEndProbability": 20,
+            "_ActEndAdditionalProbability": 5
+          },
+          {
+            "_PointID": 2,
+            "_IsDefaultActPoint": false,
+            "_IsOnTheSpotAct": false,
+            "_IsInterruptActPoint": false,
+            "_ActLocationForHost": [
+              195.97955,
+              113.0103,
+              -204.48366,
+              0.0
+            ],
+            "_ActLocationForGuest": [
+              195.01636,
+              113.00506,
+              -206.4662,
+              0.0
+            ],
+            "_SecondaryActLocationForHost": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "_SecondaryActLocationForGuest": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "_TertiaryActLocationForHost": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "_TertiaryActLocationForGuest": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "_ActionID": "e7a8958b-ca70-437a-adb2-c00eb0526d8f",
+            "_AppendDataType": "DEFAULT",
+            "_FreeActTarget": "BACKGROUND",
+            "_TargetNpcIDs": [],
+            "_TargetPorterParams": [],
+            "_TargetAnimalIDs": [],
+            "_TargetOtomoParams": [],
+            "_TargetBackgroundPositions": [
+              [
+                203.24736,
+                113.86794,
+                -207.76527,
+                0.0
+              ]
+            ],
+            "_UseHostTargetBackgroundPosition": true,
+            "_TargetBackgroundPositionsForGuest": [],
+            "_ConditionPack": {
+              "_ConditionHolders": []
+            },
+            "_MinLoopCount": 3,
+            "_SelectionProbability": 20,
+            "_ActEndProbability": 20,
+            "_ActEndAdditionalProbability": 10
+          },
+          {
+            "_PointID": 3,
+            "_IsDefaultActPoint": false,
+            "_IsOnTheSpotAct": false,
+            "_IsInterruptActPoint": false,
+            "_ActLocationForHost": [
+              183.17644,
+              113.64817,
+              -163.66707,
+              0.0
+            ],
+            "_ActLocationForGuest": [
+              182.2547,
+              113.65053,
+              -164.94077,
+              0.0
+            ],
+            "_SecondaryActLocationForHost": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "_SecondaryActLocationForGuest": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "_TertiaryActLocationForHost": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "_TertiaryActLocationForGuest": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "_ActionID": "52c25199-25d0-40d6-9e00-c4dc0ba06e80",
+            "_AppendDataType": "DEFAULT",
+            "_FreeActTarget": "BACKGROUND",
+            "_TargetNpcIDs": [],
+            "_TargetPorterParams": [],
+            "_TargetAnimalIDs": [],
+            "_TargetOtomoParams": [],
+            "_TargetBackgroundPositions": [
+              [
+                184.30794,
+                113.87725,
+                -165.57089,
+                0.0
+              ]
+            ],
+            "_UseHostTargetBackgroundPosition": true,
+            "_TargetBackgroundPositionsForGuest": [],
+            "_ConditionPack": {
+              "_ConditionHolders": []
+            },
+            "_MinLoopCount": 1,
+            "_SelectionProbability": 30,
+            "_ActEndProbability": 50,
+            "_ActEndAdditionalProbability": 25
+          },
+          {
+            "_PointID": 4,
+            "_IsDefaultActPoint": false,
+            "_IsOnTheSpotAct": false,
+            "_IsInterruptActPoint": false,
+            "_ActLocationForHost": [
+              180.26746,
+              126.58569,
+              -162.09416,
+              0.0
+            ],
+            "_ActLocationForGuest": [
+              181.13861,
+              126.51953,
+              -161.49405,
+              0.0
+            ],
+            "_SecondaryActLocationForHost": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "_SecondaryActLocationForGuest": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "_TertiaryActLocationForHost": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "_TertiaryActLocationForGuest": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "_ActionID": "52c25199-25d0-40d6-9e00-c4dc0ba06e80",
+            "_AppendDataType": "DEFAULT",
+            "_FreeActTarget": "BACKGROUND",
+            "_TargetNpcIDs": [],
+            "_TargetPorterParams": [],
+            "_TargetAnimalIDs": [],
+            "_TargetOtomoParams": [],
+            "_TargetBackgroundPositions": [
+              [
+                169.69188,
+                117.99982,
+                -142.46565,
+                0.0
+              ]
+            ],
+            "_UseHostTargetBackgroundPosition": true,
+            "_TargetBackgroundPositionsForGuest": [],
+            "_ConditionPack": {
+              "_ConditionHolders": []
+            },
+            "_MinLoopCount": 1,
+            "_SelectionProbability": 30,
+            "_ActEndProbability": 50,
+            "_ActEndAdditionalProbability": 25
+          }
+        ],
+        "_ActPointsNight": [
+          {
+            "_PointID": 0,
+            "_IsDefaultActPoint": true,
+            "_IsOnTheSpotAct": false,
+            "_IsInterruptActPoint": false,
+            "_ActLocationForHost": [
+              191.30046,
+              113.75443,
+              -194.75801,
+              0.0
+            ],
+            "_ActLocationForGuest": [
+              192.69235,
+              113.65193,
+              -194.12042,
+              0.0
+            ],
+            "_SecondaryActLocationForHost": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "_SecondaryActLocationForGuest": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "_TertiaryActLocationForHost": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "_TertiaryActLocationForGuest": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "_ActionID": "52c25199-25d0-40d6-9e00-c4dc0ba06e80",
+            "_AppendDataType": "DEFAULT",
+            "_FreeActTarget": "BACKGROUND",
+            "_TargetNpcIDs": [],
+            "_TargetPorterParams": [],
+            "_TargetAnimalIDs": [],
+            "_TargetOtomoParams": [],
+            "_TargetBackgroundPositions": [
+              [
+                192.4653,
+                113.84401,
+                -194.8523,
+                0.0
+              ]
+            ],
+            "_UseHostTargetBackgroundPosition": true,
+            "_TargetBackgroundPositionsForGuest": [],
+            "_ConditionPack": {
+              "_ConditionHolders": []
+            },
+            "_MinLoopCount": 1,
+            "_SelectionProbability": 30,
+            "_ActEndProbability": 50,
+            "_ActEndAdditionalProbability": 25
+          },
+          {
+            "_PointID": 1,
+            "_IsDefaultActPoint": false,
+            "_IsOnTheSpotAct": false,
+            "_IsInterruptActPoint": false,
+            "_ActLocationForHost": [
+              186.66371,
+              113.73202,
+              -190.97719,
+              0.0
+            ],
+            "_ActLocationForGuest": [
+              186.60632,
+              113.907616,
+              -191.58563,
+              0.0
+            ],
+            "_SecondaryActLocationForHost": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "_SecondaryActLocationForGuest": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "_TertiaryActLocationForHost": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "_TertiaryActLocationForGuest": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "_ActionID": "00852fd2-ad8b-4682-ba8d-dbb5155ce368",
+            "_AppendDataType": "DEFAULT",
+            "_FreeActTarget": "BACKGROUND",
+            "_TargetNpcIDs": [],
+            "_TargetPorterParams": [],
+            "_TargetAnimalIDs": [],
+            "_TargetOtomoParams": [],
+            "_TargetBackgroundPositions": [
+              [
+                197.58888,
+                113.99345,
+                -189.46306,
+                0.0
+              ]
+            ],
+            "_UseHostTargetBackgroundPosition": true,
+            "_TargetBackgroundPositionsForGuest": [],
+            "_ConditionPack": {
+              "_ConditionHolders": [
+                {
+                  "_Param": {
+                    "_Flag": "STORY_000003",
+                    "_InverseFlag": false
+                  }
+                }
+              ]
+            },
+            "_MinLoopCount": 6,
+            "_SelectionProbability": 40,
+            "_ActEndProbability": 20,
+            "_ActEndAdditionalProbability": 5
+          },
+          {
+            "_PointID": 2,
+            "_IsDefaultActPoint": false,
+            "_IsOnTheSpotAct": false,
+            "_IsInterruptActPoint": false,
+            "_ActLocationForHost": [
+              187.93509,
+              136.57181,
+              -177.68306,
+              0.0
+            ],
+            "_ActLocationForGuest": [
+              196.00458,
+              136.4142,
+              -176.01587,
+              0.0
+            ],
+            "_SecondaryActLocationForHost": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "_SecondaryActLocationForGuest": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "_TertiaryActLocationForHost": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "_TertiaryActLocationForGuest": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "_ActionID": "83018b5b-33c8-4c0b-88b8-6141f86fae99",
+            "_AppendDataType": "DEFAULT",
+            "_FreeActTarget": "BACKGROUND",
+            "_TargetNpcIDs": [],
+            "_TargetPorterParams": [],
+            "_TargetAnimalIDs": [],
+            "_TargetOtomoParams": [],
+            "_TargetBackgroundPositions": [
+              [
+                192.14827,
+                137.07928,
+                -179.10004,
+                0.0
+              ]
+            ],
+            "_UseHostTargetBackgroundPosition": true,
+            "_TargetBackgroundPositionsForGuest": [],
+            "_ConditionPack": {
+              "_ConditionHolders": [
+                {
+                  "_Param": {
+                    "_Stage": "ST102",
+                    "_Env": "FERTILITY"
+                  }
+                },
+                {
+                  "_Param": {
+                    "STRUCT__TimeRange_STRUCT__Start__Hour": 21,
+                    "STRUCT__TimeRange_STRUCT__Start__Minute": 0,
+                    "STRUCT__TimeRange_STRUCT__Start__Second": 0,
+                    "STRUCT__TimeRange_STRUCT__End__Hour": 3,
+                    "STRUCT__TimeRange_STRUCT__End__Minute": 15,
+                    "STRUCT__TimeRange_STRUCT__End__Second": 0
+                  }
+                }
+              ]
+            },
+            "_MinLoopCount": 5,
+            "_SelectionProbability": 1000,
+            "_ActEndProbability": 20,
+            "_ActEndAdditionalProbability": 5
+          },
+          {
+            "_PointID": 3,
+            "_IsDefaultActPoint": false,
+            "_IsOnTheSpotAct": false,
+            "_IsInterruptActPoint": false,
+            "_ActLocationForHost": [
+              195.97955,
+              113.0103,
+              -204.48366,
+              0.0
+            ],
+            "_ActLocationForGuest": [
+              195.01636,
+              113.00506,
+              -206.4662,
+              0.0
+            ],
+            "_SecondaryActLocationForHost": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "_SecondaryActLocationForGuest": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "_TertiaryActLocationForHost": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "_TertiaryActLocationForGuest": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "_ActionID": "e7a8958b-ca70-437a-adb2-c00eb0526d8f",
+            "_AppendDataType": "DEFAULT",
+            "_FreeActTarget": "BACKGROUND",
+            "_TargetNpcIDs": [],
+            "_TargetPorterParams": [],
+            "_TargetAnimalIDs": [],
+            "_TargetOtomoParams": [],
+            "_TargetBackgroundPositions": [
+              [
+                203.24736,
+                113.86794,
+                -207.76527,
+                0.0
+              ]
+            ],
+            "_UseHostTargetBackgroundPosition": true,
+            "_TargetBackgroundPositionsForGuest": [],
+            "_ConditionPack": {
+              "_ConditionHolders": []
+            },
+            "_MinLoopCount": 3,
+            "_SelectionProbability": 20,
+            "_ActEndProbability": 20,
+            "_ActEndAdditionalProbability": 10
+          },
+          {
+            "_PointID": 4,
+            "_IsDefaultActPoint": false,
+            "_IsOnTheSpotAct": false,
+            "_IsInterruptActPoint": false,
+            "_ActLocationForHost": [
+              183.17644,
+              113.64817,
+              -163.66707,
+              0.0
+            ],
+            "_ActLocationForGuest": [
+              182.2547,
+              113.65053,
+              -164.94077,
+              0.0
+            ],
+            "_SecondaryActLocationForHost": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "_SecondaryActLocationForGuest": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "_TertiaryActLocationForHost": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "_TertiaryActLocationForGuest": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "_ActionID": "52c25199-25d0-40d6-9e00-c4dc0ba06e80",
+            "_AppendDataType": "DEFAULT",
+            "_FreeActTarget": "BACKGROUND",
+            "_TargetNpcIDs": [],
+            "_TargetPorterParams": [],
+            "_TargetAnimalIDs": [],
+            "_TargetOtomoParams": [],
+            "_TargetBackgroundPositions": [
+              [
+                184.30794,
+                113.87725,
+                -165.57089,
+                0.0
+              ]
+            ],
+            "_UseHostTargetBackgroundPosition": true,
+            "_TargetBackgroundPositionsForGuest": [],
+            "_ConditionPack": {
+              "_ConditionHolders": []
+            },
+            "_MinLoopCount": 1,
+            "_SelectionProbability": 30,
+            "_ActEndProbability": 50,
+            "_ActEndAdditionalProbability": 25
+          },
+          {
+            "_PointID": 5,
+            "_IsDefaultActPoint": false,
+            "_IsOnTheSpotAct": false,
+            "_IsInterruptActPoint": false,
+            "_ActLocationForHost": [
+              180.26746,
+              126.58569,
+              -162.09416,
+              0.0
+            ],
+            "_ActLocationForGuest": [
+              181.13861,
+              126.51953,
+              -161.49405,
+              0.0
+            ],
+            "_SecondaryActLocationForHost": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "_SecondaryActLocationForGuest": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "_TertiaryActLocationForHost": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "_TertiaryActLocationForGuest": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "_ActionID": "52c25199-25d0-40d6-9e00-c4dc0ba06e80",
+            "_AppendDataType": "DEFAULT",
+            "_FreeActTarget": "BACKGROUND",
+            "_TargetNpcIDs": [],
+            "_TargetPorterParams": [],
+            "_TargetAnimalIDs": [],
+            "_TargetOtomoParams": [],
+            "_TargetBackgroundPositions": [
+              [
+                169.69188,
+                117.99982,
+                -142.46565,
+                0.0
+              ]
+            ],
+            "_UseHostTargetBackgroundPosition": true,
+            "_TargetBackgroundPositionsForGuest": [],
+            "_ConditionPack": {
+              "_ConditionHolders": []
+            },
+            "_MinLoopCount": 1,
+            "_SelectionProbability": 30,
+            "_ActEndProbability": 50,
+            "_ActEndAdditionalProbability": 25
+          }
+        ]
+      },
+      "_EmoteParam": {
+        "_OffsetDataList": [],
+        "_InterruptData": {
+          "_LoopActions": []
+        },
+        "_ActPoints": []
+      }
+    }
+  ]
+}

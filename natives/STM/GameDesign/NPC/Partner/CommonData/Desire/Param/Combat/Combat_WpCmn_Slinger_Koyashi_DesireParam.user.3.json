@@ -1,0 +1,61 @@
+{
+  "resource_names": [],
+  "children": [],
+  "rsz": [
+    {
+      "_DefaultParam": {
+        "_CoolTime": {
+          "_Complete": {
+            "start": 0.0,
+            "end": 0.0
+          },
+          "_Cancel": {
+            "start": 3.0,
+            "end": 5.0
+          },
+          "_Group": {
+            "start": 0.0,
+            "end": 0.0
+          }
+        },
+        "_StartConditionParams": [
+          {
+            "_Param": {
+              "_AmmoType": "DUNG",
+              "_CheckEnableShoot": true
+            },
+            "_Inverse": false
+          },
+          {
+            "_Param": {
+              "_TargetType": "DUNG_TARGET",
+              "_IsDungTarget": true,
+              "_TargetEnemyRange": 18.0,
+              "_SlingerTargetRange": 15.0,
+              "_PlToGM039Range": {
+                "start": 0.0,
+                "end": 0.0
+              }
+            },
+            "_Inverse": false
+          },
+          {
+            "_Param": {},
+            "_Inverse": false
+          }
+        ],
+        "_EndConditionParams": [
+          {
+            "_Param": {
+              "_IsWeakAmmo": false,
+              "_AmmoType": "DUNG"
+            },
+            "_Inverse": false
+          }
+        ],
+        "_ContinueConditionParams": []
+      },
+      "_OverwriteKindParams": []
+    }
+  ]
+}

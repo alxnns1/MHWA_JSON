@@ -1,0 +1,86 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 2804663564,
+      "name": "GameDesign/Enemy/Em0027/00/Action/Em0027_00_ActionID.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_TerminateType": "ACTION_EXECUTED",
+      "_ActionEffectParam": {
+        "_Param": {
+          "_DodgeType": "TARGET_DEPART",
+          "_SpecifiedDist": 0.0,
+          "_IsEscapeDodge": true,
+          "_IsUseLongBack": false
+        }
+      },
+      "_LStickEffectParam": {
+        "_Param": {
+          "_IsDash": true,
+          "_IsStop": false,
+          "_StopDist": 25.0
+        }
+      },
+      "_AimEffectParam": {
+        "_Param": {}
+      },
+      "_EvaluatorParams": [
+        {
+          "_Param": {},
+          "_Inverse": true
+        },
+        {
+          "_Param": {},
+          "_Inverse": true
+        },
+        {
+          "_Param": {},
+          "_Inverse": false
+        },
+        {
+          "_Param": {
+            "_ActionIDSelecter": {
+              "_Value": "a14e2f50-f0e4-4a31-9289-d2e18e26e815",
+              "_EmID": "EM0027_00_0",
+              "_Holder": {
+                "_ActionID": {
+                  "index": 13,
+                  "type": "ace.user_data.ActionID",
+                  "path": "GameDesign/Enemy/Em0027/00/Action/Em0027_00_ActionID.user"
+                },
+                "_ExportGuid": "22e058ce-ffb0-0e2c-2aa7-26c1785b60d4"
+              }
+            }
+          },
+          "_Inverse": false
+        },
+        {
+          "_Param": {
+            "_ElapsedTimeSec": 2.8,
+            "_CompareType": "LESS_OR_EQUAL"
+          },
+          "_Inverse": false
+        },
+        {
+          "_Param": {
+            "_ElapsedTimeSec": 2.5,
+            "_CompareType": "GREATER_OR_EQUAL"
+          },
+          "_Inverse": false
+        },
+        {
+          "_Param": {
+            "_Range": {
+              "start": 0.0,
+              "end": 30.0
+            }
+          },
+          "_Inverse": false
+        }
+      ]
+    }
+  ]
+}

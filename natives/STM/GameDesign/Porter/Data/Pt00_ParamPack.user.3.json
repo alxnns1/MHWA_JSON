@@ -1,0 +1,244 @@
+{
+  "resource_names": [
+    "Motion/Porter/Common/pt00_common.motbank",
+    "Motion/Porter/Story/pt00_Story.motbank"
+  ],
+  "children": [
+    {
+      "hash": 171102536,
+      "name": "GameDesign/Porter/Action/PtCommon_ActionParam.user"
+    },
+    {
+      "hash": 2804663564,
+      "name": "GameDesign/Porter/Action/PtCommon_ActionID.user"
+    },
+    {
+      "hash": 171102536,
+      "name": "GameDesign/Porter/Action/PtCommonSub_ActionParam.user"
+    },
+    {
+      "hash": 2804663564,
+      "name": "GameDesign/Porter/Action/PtCommonSub_ActionID.user"
+    },
+    {
+      "hash": 4121874154,
+      "name": "Motion/Porter/Common/pt00_common_meb.user"
+    },
+    {
+      "hash": 3607999196,
+      "name": "Motion/Porter/Common/pt00_common_mcb.user"
+    },
+    {
+      "hash": 4121874154,
+      "name": "Motion/Porter/Story/pt00_Story_meb.user"
+    },
+    {
+      "hash": 3607999196,
+      "name": "Motion/Porter/Story/pt00_Story_mcb.user"
+    },
+    {
+      "hash": 1579081934,
+      "name": "Motion/Porter/Decorate/JointMap/pt00_JointGroup.user"
+    },
+    {
+      "hash": 1793435899,
+      "name": "GameDesign/Porter/SolverParam/PorterSolverParam_Climb.user"
+    },
+    {
+      "hash": 3083631360,
+      "name": "GameDesign/Porter/Animation/IkControl/PorterIkCtrlSetup.user"
+    },
+    {
+      "hash": 1409813978,
+      "name": "Motion/Porter/Decorate/AnimationLOD/PtAnimationLod.user"
+    },
+    {
+      "hash": 3036701205,
+      "name": "GameDesign/Porter/Data/PorterParamKeepOffsetMotionFilterData.user"
+    },
+    {
+      "hash": 2131785262,
+      "name": "GameDesign/Porter/Data/PorterParamCommon.user"
+    },
+    {
+      "hash": 2462081556,
+      "name": "GameDesign/Porter/BTable/Pt00BTablePack.user"
+    },
+    {
+      "hash": 1907361579,
+      "name": "Motion/Porter/Decorate/MoveBank/PtMoveBankPack.user"
+    },
+    {
+      "hash": 775458232,
+      "name": "Motion/Porter/Decorate/JointDelay/PtJointDelay_Turn.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_ActionDataSetHolder": [
+        {
+          "_DataSet": [
+            {
+              "_Param": {
+                "index": 1,
+                "type": "ace.user_data.ActionParam",
+                "path": "GameDesign/Porter/Action/PtCommon_ActionParam.user"
+              },
+              "_ID": {
+                "_ActionID": {
+                  "index": 2,
+                  "type": "ace.user_data.ActionID",
+                  "path": "GameDesign/Porter/Action/PtCommon_ActionID.user"
+                },
+                "_ExportGuid": "258a601f-0e72-498a-b37e-037d278cff2b"
+              }
+            },
+            {
+              "_Param": {},
+              "_ID": {
+                "_ActionID": {},
+                "_ExportGuid": "00000000-0000-0000-0000-000000000000"
+              }
+            },
+            {
+              "_Param": {},
+              "_ID": {
+                "_ActionID": {},
+                "_ExportGuid": "00000000-0000-0000-0000-000000000000"
+              }
+            },
+            {
+              "_Param": {},
+              "_ID": {
+                "_ActionID": {},
+                "_ExportGuid": "00000000-0000-0000-0000-000000000000"
+              }
+            }
+          ]
+        },
+        {
+          "_DataSet": [
+            {
+              "_Param": {
+                "index": 8,
+                "type": "ace.user_data.ActionParam",
+                "path": "GameDesign/Porter/Action/PtCommonSub_ActionParam.user"
+              },
+              "_ID": {
+                "_ActionID": {
+                  "index": 9,
+                  "type": "ace.user_data.ActionID",
+                  "path": "GameDesign/Porter/Action/PtCommonSub_ActionID.user"
+                },
+                "_ExportGuid": "9f2066e4-6bb3-41a8-9faf-c486233734f9"
+              }
+            },
+            {
+              "_Param": {},
+              "_ID": {
+                "_ActionID": {},
+                "_ExportGuid": "00000000-0000-0000-0000-000000000000"
+              }
+            },
+            {
+              "_Param": {},
+              "_ID": {
+                "_ActionID": {},
+                "_ExportGuid": "00000000-0000-0000-0000-000000000000"
+              }
+            },
+            {
+              "_Param": {},
+              "_ID": {
+                "_ActionID": {},
+                "_ExportGuid": "00000000-0000-0000-0000-000000000000"
+              }
+            }
+          ]
+        }
+      ],
+      "_MotionBankAssetsList": [
+        {
+          "_MotionBank": "Motion/Porter/Common/pt00_common.motbank",
+          "_MotionExtendBank": {
+            "index": 13,
+            "type": "ace.user_data.MotionExtendBank",
+            "path": "Motion/Porter/Common/pt00_common_meb.user"
+          },
+          "_MotionConnectBank": {
+            "index": 14,
+            "type": "ace.user_data.MotionConnectBank",
+            "path": "Motion/Porter/Common/pt00_common_mcb.user"
+          },
+          "_Order": 0
+        },
+        {
+          "_MotionBank": "Motion/Porter/Story/pt00_Story.motbank",
+          "_MotionExtendBank": {
+            "index": 16,
+            "type": "ace.user_data.MotionExtendBank",
+            "path": "Motion/Porter/Story/pt00_Story_meb.user"
+          },
+          "_MotionConnectBank": {
+            "index": 17,
+            "type": "ace.user_data.MotionConnectBank",
+            "path": "Motion/Porter/Story/pt00_Story_mcb.user"
+          },
+          "_Order": 0
+        }
+      ],
+      "_JointGroup": {
+        "index": 19,
+        "type": "ace.user_data.JointGroup",
+        "path": "Motion/Porter/Decorate/JointMap/pt00_JointGroup.user"
+      },
+      "_CharacterClimbParam": [
+        {
+          "_IsAutoControl": false,
+          "_ClimbParamUserData": {
+            "index": 20,
+            "type": "app.user_data.SolverParamClimb",
+            "path": "GameDesign/Porter/SolverParam/PorterSolverParam_Climb.user"
+          }
+        }
+      ],
+      "_CharacterClimbLandMoveParam": [],
+      "_JointControllerSetupParam": {},
+      "_IkControllerSetupParam": {
+        "index": 22,
+        "type": "ace.user_data.IkCtrlSetupParam",
+        "path": "GameDesign/Porter/Animation/IkControl/PorterIkCtrlSetup.user"
+      },
+      "_AnimationLodParam": {
+        "index": 23,
+        "type": "app.user_data.CharacterAnimationLodParameter",
+        "path": "Motion/Porter/Decorate/AnimationLOD/PtAnimationLod.user"
+      },
+      "_KeepOffsetFilter": {
+        "index": 24,
+        "type": "app.user_data.KeepOffsetMotionFilterData",
+        "path": "GameDesign/Porter/Data/PorterParamKeepOffsetMotionFilterData.user"
+      },
+      "_Common": {
+        "index": 25,
+        "type": "app.user_data.PorterParamCommon",
+        "path": "GameDesign/Porter/Data/PorterParamCommon.user"
+      },
+      "_BtablePack": {
+        "index": 26,
+        "type": "app.user_data.PorterBTablePack",
+        "path": "GameDesign/Porter/BTable/Pt00BTablePack.user"
+      },
+      "_MoveBankPack": {
+        "index": 27,
+        "type": "app.user_data.PorterMoveBankPack",
+        "path": "Motion/Porter/Decorate/MoveBank/PtMoveBankPack.user"
+      },
+      "_JointDelay": {
+        "index": 28,
+        "type": "app.user_data.CharacterJointDelayParam",
+        "path": "Motion/Porter/Decorate/JointDelay/PtJointDelay_Turn.user"
+      }
+    }
+  ]
+}

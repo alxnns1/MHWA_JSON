@@ -1,0 +1,423 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 4191357875,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Combat/Wp04/4_StreakAction/CbtWp04_DownMove_StreakAction.user"
+    },
+    {
+      "hash": 4191357875,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Combat/Wp04/4_StreakAction/CbtWp04_DownMoveCore_StreakAction.user"
+    },
+    {
+      "hash": 4191357875,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Combat/Wp04/4_StreakAction/CbtWp04_DownMoveFront_StreakAction.user"
+    },
+    {
+      "hash": 4191357875,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Combat/Wp04/4_StreakAction/CbtWp04_BounceAttack_StreakAction.user"
+    },
+    {
+      "hash": 4191357875,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Combat/_Common/4_StreakAction/CbtCmn_WeaponOn_Instantly_StreakAction.user"
+    },
+    {
+      "hash": 4191357875,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Combat/Wp04/4_StreakAction/CbtWp04_BounceFinish_StreakAction.user"
+    },
+    {
+      "hash": 4191357875,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Combat/Wp04/4_StreakAction/CbtWp04_BounceCharge_StreakAction.user"
+    },
+    {
+      "hash": 4191357875,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Combat/Wp04/4_StreakAction/CbtWp04_SuperChargeReleaseLv3_StreakAction.user"
+    },
+    {
+      "hash": 4191357875,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Combat/Wp04/4_StreakAction/CbtWp04_DodgeToTarget_StreakAction.user"
+    },
+    {
+      "hash": 4191357875,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Combat/Wp04/4_StreakAction/CbtWp04_DodgeFromComboEnd_StreakAction.user"
+    },
+    {
+      "hash": 4191357875,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Combat/Wp04/4_StreakAction/CbtWp04_DodgeFromComboFailed_StreakAction.user"
+    },
+    {
+      "hash": 4191357875,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Combat/Wp04/4_StreakAction/CbtWp04_BoostAddStamp_StreakAction.user"
+    },
+    {
+      "hash": 4191357875,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Combat/Wp04/4_StreakAction/CbtWp04_BoostAction_StreakAction.user"
+    },
+    {
+      "hash": 4191357875,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Combat/Wp04/4_StreakAction/CbtWp04_SuperCharge_StreakAction.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_ActionDataList": {
+        "_DataArray": [
+          {
+            "_InstanceGuid": "d16526e7-3557-4d0a-8b65-fd6a17499379",
+            "_ActionData": {
+              "index": 1,
+              "type": "app.user_data.NpcStreakActionData",
+              "path": "GameDesign/NPC/Partner/AIThinkData/Combat/Wp04/4_StreakAction/CbtWp04_DownMove_StreakAction.user"
+            },
+            "_DerivedAction_Combo": {
+              "_DerivedActionParams": [
+                {
+                  "_ActionGuid": "96d0b1ca-838e-4099-ae4d-fda4795dbad0",
+                  "_RandomWeight": -1
+                },
+                {
+                  "_ActionGuid": "87260124-acbb-4d4d-8aff-ebc78a1c12fe",
+                  "_RandomWeight": -1
+                },
+                {
+                  "_ActionGuid": "9b65f1f8-d2b5-4aac-879d-4fea630dc41e",
+                  "_RandomWeight": -1
+                }
+              ]
+            },
+            "_DerivedAction_Interrupt": {
+              "_DerivedActionParams": [
+                {
+                  "_ActionGuid": "879f6e66-54cf-4ce5-8082-dc3d05d89fe4",
+                  "_RandomWeight": -1
+                }
+              ]
+            }
+          },
+          {
+            "_InstanceGuid": "5e2bd65f-33fd-44ba-8910-d27743c82070",
+            "_ActionData": {
+              "index": 9,
+              "type": "app.user_data.NpcStreakActionData",
+              "path": "GameDesign/NPC/Partner/AIThinkData/Combat/Wp04/4_StreakAction/CbtWp04_DownMoveCore_StreakAction.user"
+            },
+            "_DerivedAction_Combo": {
+              "_DerivedActionParams": [
+                {
+                  "_ActionGuid": "96d0b1ca-838e-4099-ae4d-fda4795dbad0",
+                  "_RandomWeight": -1
+                },
+                {
+                  "_ActionGuid": "87260124-acbb-4d4d-8aff-ebc78a1c12fe",
+                  "_RandomWeight": -1
+                },
+                {
+                  "_ActionGuid": "9b65f1f8-d2b5-4aac-879d-4fea630dc41e",
+                  "_RandomWeight": -1
+                }
+              ]
+            },
+            "_DerivedAction_Interrupt": {
+              "_DerivedActionParams": [
+                {
+                  "_ActionGuid": "879f6e66-54cf-4ce5-8082-dc3d05d89fe4",
+                  "_RandomWeight": -1
+                }
+              ]
+            }
+          },
+          {
+            "_InstanceGuid": "2e8b98b0-2530-4711-a873-4a4cf5771319",
+            "_ActionData": {
+              "index": 11,
+              "type": "app.user_data.NpcStreakActionData",
+              "path": "GameDesign/NPC/Partner/AIThinkData/Combat/Wp04/4_StreakAction/CbtWp04_DownMoveFront_StreakAction.user"
+            },
+            "_DerivedAction_Combo": {
+              "_DerivedActionParams": []
+            },
+            "_DerivedAction_Interrupt": {
+              "_DerivedActionParams": [
+                {
+                  "_ActionGuid": "d16526e7-3557-4d0a-8b65-fd6a17499379",
+                  "_RandomWeight": -1
+                }
+              ]
+            }
+          },
+          {
+            "_InstanceGuid": "9b65f1f8-d2b5-4aac-879d-4fea630dc41e",
+            "_ActionData": {
+              "index": 16,
+              "type": "app.user_data.NpcStreakActionData",
+              "path": "GameDesign/NPC/Partner/AIThinkData/Combat/Wp04/4_StreakAction/CbtWp04_BounceAttack_StreakAction.user"
+            },
+            "_DerivedAction_Combo": {
+              "_DerivedActionParams": [
+                {
+                  "_ActionGuid": "dd4d303d-25e3-4596-adff-ff9d89b4f591",
+                  "_RandomWeight": -1
+                },
+                {
+                  "_ActionGuid": "7877f8db-507a-4bd2-a76e-ad5c432ac289",
+                  "_RandomWeight": -1
+                },
+                {
+                  "_ActionGuid": "b2b97208-5903-4fa8-90cb-ab4b9b66e34a",
+                  "_RandomWeight": -1
+                }
+              ]
+            },
+            "_DerivedAction_Interrupt": {
+              "_DerivedActionParams": []
+            }
+          },
+          {
+            "_InstanceGuid": "96d0b1ca-838e-4099-ae4d-fda4795dbad0",
+            "_ActionData": {
+              "index": 22,
+              "type": "app.user_data.NpcStreakActionData",
+              "path": "GameDesign/NPC/Partner/AIThinkData/Combat/_Common/4_StreakAction/CbtCmn_WeaponOn_Instantly_StreakAction.user"
+            },
+            "_DerivedAction_Combo": {
+              "_DerivedActionParams": [
+                {
+                  "_ActionGuid": "5e2bd65f-33fd-44ba-8910-d27743c82070",
+                  "_RandomWeight": -1
+                },
+                {
+                  "_ActionGuid": "d16526e7-3557-4d0a-8b65-fd6a17499379",
+                  "_RandomWeight": -1
+                },
+                {
+                  "_ActionGuid": "2e8b98b0-2530-4711-a873-4a4cf5771319",
+                  "_RandomWeight": -1
+                }
+              ]
+            },
+            "_DerivedAction_Interrupt": {
+              "_DerivedActionParams": []
+            }
+          },
+          {
+            "_InstanceGuid": "dd4d303d-25e3-4596-adff-ff9d89b4f591",
+            "_ActionData": {
+              "index": 27,
+              "type": "app.user_data.NpcStreakActionData",
+              "path": "GameDesign/NPC/Partner/AIThinkData/Combat/Wp04/4_StreakAction/CbtWp04_BounceFinish_StreakAction.user"
+            },
+            "_DerivedAction_Combo": {
+              "_DerivedActionParams": [
+                {
+                  "_ActionGuid": "f623f291-97dc-4f16-bd0a-2a41dce24860",
+                  "_RandomWeight": -1
+                },
+                {
+                  "_ActionGuid": "b2b97208-5903-4fa8-90cb-ab4b9b66e34a",
+                  "_RandomWeight": -1
+                }
+              ]
+            },
+            "_DerivedAction_Interrupt": {
+              "_DerivedActionParams": []
+            }
+          },
+          {
+            "_InstanceGuid": "f623f291-97dc-4f16-bd0a-2a41dce24860",
+            "_ActionData": {
+              "index": 31,
+              "type": "app.user_data.NpcStreakActionData",
+              "path": "GameDesign/NPC/Partner/AIThinkData/Combat/Wp04/4_StreakAction/CbtWp04_BounceCharge_StreakAction.user"
+            },
+            "_DerivedAction_Combo": {
+              "_DerivedActionParams": []
+            },
+            "_DerivedAction_Interrupt": {
+              "_DerivedActionParams": [
+                {
+                  "_ActionGuid": "b920d271-fc9d-4293-af52-cc918a04220a",
+                  "_RandomWeight": 50
+                }
+              ]
+            }
+          },
+          {
+            "_InstanceGuid": "b920d271-fc9d-4293-af52-cc918a04220a",
+            "_ActionData": {
+              "index": 35,
+              "type": "app.user_data.NpcStreakActionData",
+              "path": "GameDesign/NPC/Partner/AIThinkData/Combat/Wp04/4_StreakAction/CbtWp04_SuperChargeReleaseLv3_StreakAction.user"
+            },
+            "_DerivedAction_Combo": {
+              "_DerivedActionParams": [
+                {
+                  "_ActionGuid": "213d6a8b-ce5b-413b-87b9-9235df87a2fe",
+                  "_RandomWeight": -1
+                },
+                {
+                  "_ActionGuid": "b2b97208-5903-4fa8-90cb-ab4b9b66e34a",
+                  "_RandomWeight": -1
+                }
+              ]
+            },
+            "_DerivedAction_Interrupt": {
+              "_DerivedActionParams": []
+            }
+          },
+          {
+            "_InstanceGuid": "879f6e66-54cf-4ce5-8082-dc3d05d89fe4",
+            "_ActionData": {
+              "index": 39,
+              "type": "app.user_data.NpcStreakActionData",
+              "path": "GameDesign/NPC/Partner/AIThinkData/Combat/Wp04/4_StreakAction/CbtWp04_DodgeToTarget_StreakAction.user"
+            },
+            "_DerivedAction_Combo": {
+              "_DerivedActionParams": [
+                {
+                  "_ActionGuid": "87260124-acbb-4d4d-8aff-ebc78a1c12fe",
+                  "_RandomWeight": -1
+                },
+                {
+                  "_ActionGuid": "9b65f1f8-d2b5-4aac-879d-4fea630dc41e",
+                  "_RandomWeight": -1
+                }
+              ]
+            },
+            "_DerivedAction_Interrupt": {
+              "_DerivedActionParams": []
+            }
+          },
+          {
+            "_InstanceGuid": "b2b97208-5903-4fa8-90cb-ab4b9b66e34a",
+            "_ActionData": {
+              "index": 42,
+              "type": "app.user_data.NpcStreakActionData",
+              "path": "GameDesign/NPC/Partner/AIThinkData/Combat/Wp04/4_StreakAction/CbtWp04_DodgeFromComboEnd_StreakAction.user"
+            },
+            "_DerivedAction_Combo": {
+              "_DerivedActionParams": []
+            },
+            "_DerivedAction_Interrupt": {
+              "_DerivedActionParams": []
+            }
+          },
+          {
+            "_InstanceGuid": "7877f8db-507a-4bd2-a76e-ad5c432ac289",
+            "_ActionData": {
+              "index": 44,
+              "type": "app.user_data.NpcStreakActionData",
+              "path": "GameDesign/NPC/Partner/AIThinkData/Combat/Wp04/4_StreakAction/CbtWp04_DodgeFromComboFailed_StreakAction.user"
+            },
+            "_DerivedAction_Combo": {
+              "_DerivedActionParams": []
+            },
+            "_DerivedAction_Interrupt": {
+              "_DerivedActionParams": []
+            }
+          },
+          {
+            "_InstanceGuid": "213d6a8b-ce5b-413b-87b9-9235df87a2fe",
+            "_ActionData": {
+              "index": 46,
+              "type": "app.user_data.NpcStreakActionData",
+              "path": "GameDesign/NPC/Partner/AIThinkData/Combat/Wp04/4_StreakAction/CbtWp04_BoostAddStamp_StreakAction.user"
+            },
+            "_DerivedAction_Combo": {
+              "_DerivedActionParams": [
+                {
+                  "_ActionGuid": "9b65f1f8-d2b5-4aac-879d-4fea630dc41e",
+                  "_RandomWeight": -1
+                }
+              ]
+            },
+            "_DerivedAction_Interrupt": {
+              "_DerivedActionParams": []
+            }
+          },
+          {
+            "_InstanceGuid": "87260124-acbb-4d4d-8aff-ebc78a1c12fe",
+            "_ActionData": {
+              "index": 49,
+              "type": "app.user_data.NpcStreakActionData",
+              "path": "GameDesign/NPC/Partner/AIThinkData/Combat/Wp04/4_StreakAction/CbtWp04_BoostAction_StreakAction.user"
+            },
+            "_DerivedAction_Combo": {
+              "_DerivedActionParams": []
+            },
+            "_DerivedAction_Interrupt": {
+              "_DerivedActionParams": [
+                {
+                  "_ActionGuid": "f623f291-97dc-4f16-bd0a-2a41dce24860",
+                  "_RandomWeight": 50
+                }
+              ]
+            }
+          },
+          {
+            "_InstanceGuid": "c4fe6a45-1892-488f-aa97-3d97a70ee648",
+            "_ActionData": {
+              "index": 53,
+              "type": "app.user_data.NpcStreakActionData",
+              "path": "GameDesign/NPC/Partner/AIThinkData/Combat/Wp04/4_StreakAction/CbtWp04_SuperCharge_StreakAction.user"
+            },
+            "_DerivedAction_Combo": {
+              "_DerivedActionParams": []
+            },
+            "_DerivedAction_Interrupt": {
+              "_DerivedActionParams": [
+                {
+                  "_ActionGuid": "b920d271-fc9d-4293-af52-cc918a04220a",
+                  "_RandomWeight": 50
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "_DerivedAction_Activate": {
+        "_DerivedActionParams": [
+          {
+            "_ActionGuid": "96d0b1ca-838e-4099-ae4d-fda4795dbad0",
+            "_RandomWeight": -1
+          },
+          {
+            "_ActionGuid": "5e2bd65f-33fd-44ba-8910-d27743c82070",
+            "_RandomWeight": -1
+          },
+          {
+            "_ActionGuid": "d16526e7-3557-4d0a-8b65-fd6a17499379",
+            "_RandomWeight": -1
+          },
+          {
+            "_ActionGuid": "2e8b98b0-2530-4711-a873-4a4cf5771319",
+            "_RandomWeight": -1
+          }
+        ]
+      },
+      "_DerivedAction_Activate_WpOn": {
+        "_DerivedActionParams": [
+          {
+            "_ActionGuid": "5e2bd65f-33fd-44ba-8910-d27743c82070",
+            "_RandomWeight": -1
+          },
+          {
+            "_ActionGuid": "d16526e7-3557-4d0a-8b65-fd6a17499379",
+            "_RandomWeight": -1
+          },
+          {
+            "_ActionGuid": "2e8b98b0-2530-4711-a873-4a4cf5771319",
+            "_RandomWeight": -1
+          }
+        ]
+      },
+      "_DerivedAction_Activate_Breaked": {
+        "_DerivedActionParams": []
+      },
+      "_DerivedAction_Always": {
+        "_DerivedActionParams": []
+      },
+      "_TargetType": "COMBAT_ENEMY",
+      "_TargetPartsType": "DOWN_PARTS"
+    }
+  ]
+}

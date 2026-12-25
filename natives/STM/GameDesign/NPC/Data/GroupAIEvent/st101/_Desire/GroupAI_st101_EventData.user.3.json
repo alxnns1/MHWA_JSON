@@ -1,0 +1,86 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 2982144844,
+      "name": "GameDesign/NPC/Data/Combination/3_Direct/Combi311_025/Combi311_025_pkg.user"
+    },
+    {
+      "hash": 2982144844,
+      "name": "GameDesign/NPC/Data/Combination/3_Direct_MR/Combi311_025_MR/Combi311_025_pkg_MR.user"
+    },
+    {
+      "hash": 570898789,
+      "name": "GameDesign/NPC/Data/GroupAIEvent/st101/MainStory/_NpcCastingPackageList_st101_MainStory.user"
+    },
+    {
+      "hash": 1086757291,
+      "name": "GameDesign/NPC/Data/GroupAIEvent/st101/_Desire/GroupAI_st101_DesirePack.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_DataList": [
+        {
+          "_EndCondition": "DESIRE_END",
+          "_EventParam": {
+            "_CombiPackage": {
+              "index": 1,
+              "type": "app.user_data.NpcCombinationPackage",
+              "path": "GameDesign/NPC/Data/Combination/3_Direct/Combi311_025/Combi311_025_pkg.user"
+            },
+            "_Timer": -1.0
+          },
+          "_EnumFixedID": 514361440
+        },
+        {
+          "_EndCondition": "DESIRE_END",
+          "_EventParam": {
+            "_PorterID": "PT01_11_013",
+            "_CreatePos": [
+              -793.1989,
+              12.294974,
+              1023.90094,
+              0.0
+            ],
+            "_SubGenerateZone": "SUB_01"
+          },
+          "_EnumFixedID": 29414
+        },
+        {
+          "_EndCondition": "DESIRE_END",
+          "_EventParam": {
+            "_CombiPackage": {
+              "index": 8,
+              "type": "app.user_data.NpcCombinationPackage",
+              "path": "GameDesign/NPC/Data/Combination/3_Direct_MR/Combi311_025_MR/Combi311_025_pkg_MR.user"
+            },
+            "_Timer": -1.0
+          },
+          "_EnumFixedID": 7745
+        },
+        {
+          "_EndCondition": "DESIRE_END",
+          "_EventParam": {
+            "_CastingPackageList": {
+              "index": 11,
+              "type": "app.user_data.NpcCastingPackageList",
+              "path": "GameDesign/NPC/Data/GroupAIEvent/st101/MainStory/_NpcCastingPackageList_st101_MainStory.user"
+            },
+            "_CastingPackageList_MR": {},
+            "_ImmediateChange": true,
+            "_ForceTerminate": true,
+            "_ForceTerminateExit": true,
+            "_Layer": "EVENT"
+          },
+          "_EnumFixedID": 420692960
+        }
+      ],
+      "_DesirePack": {
+        "index": 14,
+        "type": "app.user_data.NpcDesirePack",
+        "path": "GameDesign/NPC/Data/GroupAIEvent/st101/_Desire/GroupAI_st101_DesirePack.user"
+      }
+    }
+  ]
+}

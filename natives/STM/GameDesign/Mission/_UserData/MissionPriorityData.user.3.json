@@ -1,0 +1,32 @@
+{
+  "resource_names": [],
+  "children": [],
+  "rsz": [
+    {
+      "_PriorityPackList": [
+        {
+          "_MissionID": "MISSION_700010",
+          "_Priority": "B",
+          "_TriggerPackList": [
+            {
+              "_Trigger": "ADVISER_0",
+              "_DiaID": "Dia_stCh7100_Ms700010_0010"
+            },
+            {
+              "_Trigger": "ADVISER_1",
+              "_DiaID": "Dia_stCh7100_Ms700010_0020"
+            }
+          ],
+          "_DisablePackList": [
+            {
+              "_Condition": "ACCEPT_QUEST_FLAG_ON",
+              "_IsNot": false,
+              "_MissionID": "MISSION_700015",
+              "_ObjectiveId": -1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

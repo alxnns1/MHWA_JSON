@@ -1,0 +1,508 @@
+{
+  "version": 12,
+  "hash1": 8384101467378270673,
+  "hash2": 14829735430164339081,
+  "userdata": [
+    {
+      "hash": 3372011198,
+      "crc": 3452816845,
+      "path": "GameDesign/NPC/Data/FsmLikeAction/Human_Unique_Advisor/BasicMove/HumUnq_Advisor_BasicMove_MotionPack.user"
+    },
+    {
+      "hash": 3573756684,
+      "crc": 3452816845,
+      "path": "GameDesign/NPC/CommonData/PointGraph/LinearAct/MotionPack/HumUnqSub_Accent_U00001_MotionPack.user"
+    }
+  ],
+  "points": [
+    {
+      "a": [
+        1137.6235,
+        -85.07954,
+        -167.20209,
+        0.0
+      ],
+      "b": [
+        1159.0648,
+        -84.14085,
+        -159.50006,
+        0.0
+      ],
+      "c": [
+        2,
+        1,
+        5,
+        0
+      ]
+    },
+    {
+      "a": [
+        1137.6235,
+        -85.07954,
+        -167.20209,
+        0.0
+      ],
+      "b": [
+        1151.6837,
+        -84.14085,
+        -159.50006,
+        0.0
+      ],
+      "c": [
+        1,
+        2,
+        4,
+        0
+      ]
+    },
+    {
+      "a": [
+        1137.6235,
+        -85.07954,
+        -167.20209,
+        0.0
+      ],
+      "b": [
+        1141.0754,
+        -84.14085,
+        -159.50006,
+        0.0
+      ],
+      "c": [
+        0,
+        3,
+        -1,
+        2
+      ]
+    },
+    {
+      "a": [
+        1137.6235,
+        -85.07954,
+        -167.20209,
+        0.0
+      ],
+      "b": [
+        1141.0754,
+        -84.14085,
+        -159.50006,
+        0.0
+      ],
+      "c": [
+        8,
+        -1,
+        -1,
+        0
+      ]
+    },
+    {
+      "a": [
+        1141.0754,
+        -85.07954,
+        -167.20209,
+        0.0
+      ],
+      "b": [
+        1151.6837,
+        -84.14085,
+        -159.50006,
+        0.0
+      ],
+      "c": [
+        7,
+        -1,
+        -1,
+        0
+      ]
+    },
+    {
+      "a": [
+        1151.6837,
+        -85.07954,
+        -167.20209,
+        0.0
+      ],
+      "b": [
+        1159.0648,
+        -84.14085,
+        -159.50006,
+        0.0
+      ],
+      "c": [
+        5,
+        6,
+        8,
+        0
+      ]
+    },
+    {
+      "a": [
+        1151.6837,
+        -85.07954,
+        -167.20209,
+        0.0
+      ],
+      "b": [
+        1157.6968,
+        -84.14085,
+        -159.50006,
+        0.0
+      ],
+      "c": [
+        3,
+        7,
+        -1,
+        0
+      ]
+    },
+    {
+      "a": [
+        1151.6837,
+        -85.07954,
+        -167.20209,
+        0.0
+      ],
+      "b": [
+        1157.6968,
+        -84.14085,
+        -159.50006,
+        0.0
+      ],
+      "c": [
+        6,
+        -1,
+        -1,
+        0
+      ]
+    },
+    {
+      "a": [
+        1157.6968,
+        -85.07954,
+        -167.20209,
+        0.0
+      ],
+      "b": [
+        1159.0648,
+        -84.14085,
+        -159.50006,
+        0.0
+      ],
+      "c": [
+        4,
+        -1,
+        -1,
+        0
+      ]
+    }
+  ],
+  "graph": [],
+  "nodes": [
+    {
+      "v0": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "LocalPosition": [
+        1137.6235,
+        -84.14085,
+        -159.50006,
+        0.0
+      ],
+      "Attributes": 0,
+      "STRUCT__DegY__HasValue": true,
+      "STRUCT__DegY__Value": 156.0,
+      "_MoveType": "WALK",
+      "_MoveBlendRate": 0.12,
+      "_DisableNavigation": false,
+      "_DisableAvoid": false,
+      "STRUCT__Reach__HasValue": false,
+      "STRUCT__Reach__Value": 0.0,
+      "_MaskGestureTagBit": 0,
+      "_ConditionData": {},
+      "_Param": {}
+    },
+    {
+      "v0": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "LocalPosition": [
+        1141.0754,
+        -84.406044,
+        -164.57948,
+        0.0
+      ],
+      "Attributes": 0,
+      "STRUCT__DegY__HasValue": true,
+      "STRUCT__DegY__Value": 34.0,
+      "_MoveType": "WALK",
+      "_MoveBlendRate": 0.29,
+      "_DisableNavigation": false,
+      "_DisableAvoid": false,
+      "STRUCT__Reach__HasValue": false,
+      "STRUCT__Reach__Value": 0.0,
+      "_MaskGestureTagBit": 0,
+      "_ConditionData": {},
+      "_Param": {
+        "_LoopType": "TIMER",
+        "_WaitTime": 60.0,
+        "_MissionID": "INVALID",
+        "_FlagIndex": -1,
+        "_LoopCount": 1,
+        "_HideModel": false,
+        "_ActionSelector": {
+          "_Category": 3,
+          "_ActionID": -1985095424,
+          "_UseVariation": false,
+          "_Variation": -663541696
+        }
+      }
+    },
+    {
+      "v0": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "LocalPosition": [
+        1151.6837,
+        -84.67425,
+        -167.20209,
+        0.0
+      ],
+      "Attributes": 0,
+      "STRUCT__DegY__HasValue": true,
+      "STRUCT__DegY__Value": 78.0,
+      "_MoveType": "WALK",
+      "_MoveBlendRate": 0.12,
+      "_DisableNavigation": false,
+      "_DisableAvoid": false,
+      "STRUCT__Reach__HasValue": false,
+      "STRUCT__Reach__Value": 0.0,
+      "_MaskGestureTagBit": 0,
+      "_ConditionData": {},
+      "_Param": {}
+    },
+    {
+      "v0": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "LocalPosition": [
+        1157.6968,
+        -85.07954,
+        -163.97894,
+        0.0
+      ],
+      "Attributes": 0,
+      "STRUCT__DegY__HasValue": true,
+      "STRUCT__DegY__Value": 27.0,
+      "_MoveType": "WALK",
+      "_MoveBlendRate": 0.12,
+      "_DisableNavigation": false,
+      "_DisableAvoid": false,
+      "STRUCT__Reach__HasValue": false,
+      "STRUCT__Reach__Value": 0.0,
+      "_MaskGestureTagBit": 0,
+      "_ConditionData": {},
+      "_Param": {}
+    },
+    {
+      "v0": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "LocalPosition": [
+        1159.0648,
+        -84.86584,
+        -160.46407,
+        0.0
+      ],
+      "Attributes": 0,
+      "STRUCT__DegY__HasValue": true,
+      "STRUCT__DegY__Value": -42.0,
+      "_MoveType": "WALK",
+      "_MoveBlendRate": 0.29,
+      "_DisableNavigation": false,
+      "_DisableAvoid": false,
+      "STRUCT__Reach__HasValue": false,
+      "STRUCT__Reach__Value": 0.0,
+      "_MaskGestureTagBit": 0,
+      "_ConditionData": {},
+      "_Param": {
+        "_LoopType": "TIMER",
+        "_WaitTime": 60.0,
+        "_MissionID": "INVALID",
+        "_FlagIndex": -1,
+        "_LoopCount": 1,
+        "_HideModel": false,
+        "_ActionSelector": {
+          "_Category": 3,
+          "_ActionID": -1985095424,
+          "_UseVariation": false,
+          "_Variation": -663541696
+        }
+      }
+    },
+    {
+      "v0": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "LocalPosition": [
+        1157.6968,
+        -85.07954,
+        -163.97894,
+        0.0
+      ],
+      "Attributes": 0,
+      "STRUCT__DegY__HasValue": true,
+      "STRUCT__DegY__Value": -122.0,
+      "_MoveType": "WALK",
+      "_MoveBlendRate": 0.12,
+      "_DisableNavigation": false,
+      "_DisableAvoid": false,
+      "STRUCT__Reach__HasValue": false,
+      "STRUCT__Reach__Value": 0.0,
+      "_MaskGestureTagBit": 0,
+      "_ConditionData": {},
+      "_Param": {}
+    },
+    {
+      "v0": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "LocalPosition": [
+        1151.6837,
+        -84.67425,
+        -167.20209,
+        0.0
+      ],
+      "Attributes": 0,
+      "STRUCT__DegY__HasValue": true,
+      "STRUCT__DegY__Value": -95.0,
+      "_MoveType": "WALK",
+      "_MoveBlendRate": 0.12,
+      "_DisableNavigation": false,
+      "_DisableAvoid": false,
+      "STRUCT__Reach__HasValue": false,
+      "STRUCT__Reach__Value": 0.0,
+      "_MaskGestureTagBit": 0,
+      "_ConditionData": {},
+      "_Param": {}
+    },
+    {
+      "v0": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "LocalPosition": [
+        1148.5034,
+        -84.449326,
+        -167.06271,
+        0.0
+      ],
+      "Attributes": 0,
+      "STRUCT__DegY__HasValue": true,
+      "STRUCT__DegY__Value": -22.0,
+      "_MoveType": "WALK",
+      "_MoveBlendRate": 0.29,
+      "_DisableNavigation": false,
+      "_DisableAvoid": false,
+      "STRUCT__Reach__HasValue": false,
+      "STRUCT__Reach__Value": 0.0,
+      "_MaskGestureTagBit": 0,
+      "_ConditionData": {},
+      "_Param": {
+        "_LoopType": "TIMER",
+        "_WaitTime": 45.0,
+        "_MissionID": "INVALID",
+        "_FlagIndex": -1,
+        "_LoopCount": 1,
+        "_HideModel": false,
+        "_ActionSelector": {
+          "_Category": 3,
+          "_ActionID": -755610752,
+          "_UseVariation": false,
+          "_Variation": -663541696
+        }
+      }
+    },
+    {
+      "v0": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "LocalPosition": [
+        1138.1222,
+        -84.46789,
+        -161.81564,
+        0.0
+      ],
+      "Attributes": 0,
+      "STRUCT__DegY__HasValue": false,
+      "STRUCT__DegY__Value": 78.0,
+      "_MoveType": "WALK",
+      "_MoveBlendRate": 0.12,
+      "_DisableNavigation": false,
+      "_DisableAvoid": false,
+      "STRUCT__Reach__HasValue": false,
+      "STRUCT__Reach__Value": 0.0,
+      "_MaskGestureTagBit": 0,
+      "_ConditionData": {},
+      "_Param": {}
+    },
+    {
+      "_MotionPack": {
+        "index": 1,
+        "type": "app.user_data.NpcMotionPack_Base",
+        "path": "GameDesign/NPC/Data/FsmLikeAction/Human_Unique_Advisor/BasicMove/HumUnq_Advisor_BasicMove_MotionPack.user"
+      },
+      "_MotionPack_Sub": {
+        "index": 2,
+        "type": "app.user_data.NpcMotionPack_Sub",
+        "path": "GameDesign/NPC/CommonData/PointGraph/LinearAct/MotionPack/HumUnqSub_Accent_U00001_MotionPack.user"
+      },
+      "_HoldMotionPackSelector": {
+        "_Category": 923327552,
+        "_HoldMotionPackID": -638524608
+      },
+      "_FollowParam": {
+        "_TargetNpc": "INVALID",
+        "_DefaultSpeedLv": "WALK",
+        "_MoveTypeDests": [],
+        "_StopAngle": 0.0
+      },
+      "_MaskGestureTagBit": 0,
+      "_DisableMoveStartAccent": false,
+      "_IsLoop": false,
+      "_IsFinishIdle": false,
+      "_IsFinishAction": false,
+      "_ActionSelector": {
+        "_Category": 0,
+        "_ActionID": 1116084352,
+        "_UseVariation": false,
+        "_Variation": -663541696
+      }
+    }
+  ]
+}

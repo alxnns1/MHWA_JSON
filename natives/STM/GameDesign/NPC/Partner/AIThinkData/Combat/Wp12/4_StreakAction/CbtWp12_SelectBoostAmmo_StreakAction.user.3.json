@@ -1,0 +1,63 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 3077009997,
+      "name": "GameDesign/NPC/Partner/CommonData/Param/WpGun/BulletLotteryTable_Boost_Wp12.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_TerminateType": "ACTION_EXECUTED",
+      "_ActionEffectParam": {
+        "_Param": {}
+      },
+      "_LStickEffectParam": {
+        "_Param": {}
+      },
+      "_AimEffectParam": {
+        "_Param": {
+          "_StartType": "NONE",
+          "_EndType": "NONE",
+          "_CanAimWpOff": false,
+          "_UseParabora": "NONE",
+          "_NoUseFlickAim": false,
+          "_TraceAimType": "DEFAULT",
+          "_StartActionSelector": {
+            "_Category": 773579456,
+            "_Action": 0
+          },
+          "_EndActionSelector": {
+            "_Category": 773579456,
+            "_Action": 0
+          },
+          "_LogicType": "EFFECTIVE_MEAT",
+          "_AdjustType": "TO_KEY_JOINTS",
+          "_UpdateTiming": "ALWAYS",
+          "_CheckRayCast": true,
+          "_IsDirectionAim": false
+        }
+      },
+      "_EvaluatorParams": [
+        {
+          "_Param": {},
+          "_Inverse": false
+        },
+        {
+          "_Param": {},
+          "_Inverse": false
+        },
+        {
+          "_Param": {
+            "_BulletTable": {
+              "index": 11,
+              "type": "app.user_data.NpcBulletLotteryTable",
+              "path": "GameDesign/NPC/Partner/CommonData/Param/WpGun/BulletLotteryTable_Boost_Wp12.user"
+            }
+          },
+          "_Inverse": false
+        }
+      ]
+    }
+  ]
+}

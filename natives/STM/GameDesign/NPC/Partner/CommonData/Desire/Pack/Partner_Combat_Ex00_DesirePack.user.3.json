@@ -1,0 +1,128 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 1375765233,
+      "name": "GameDesign/NPC/Partner/CommonData/Desire/Param/Combat/Combat_WpCmn_HealSelf_DesireParam.user"
+    },
+    {
+      "hash": 1375765233,
+      "name": "GameDesign/NPC/Partner/CommonData/Desire/Param/Combat/Combat_WpCmn_BadConditionRelease_DesireParam.user"
+    },
+    {
+      "hash": 1375765233,
+      "name": "GameDesign/NPC/Partner/CommonData/Desire/Param/Combat/CombatEx00_WpCmn_ChangeSlinger_DesireParam.user"
+    },
+    {
+      "hash": 1375765233,
+      "name": "GameDesign/NPC/Partner/CommonData/Desire/Param/Combat/CombatEx00_WpCmn_Slinger_DesireParam.user"
+    },
+    {
+      "hash": 1375765233,
+      "name": "GameDesign/NPC/Partner/CommonData/Desire/Param/Combat/CombatEx00_WpCmn_ClutchClaw_DesireParam.user"
+    },
+    {
+      "hash": 1375765233,
+      "name": "GameDesign/NPC/Partner/CommonData/Desire/Param/Combat/CombatEx00_WpCmn_WeakeningSlinger_DesireParam.user"
+    },
+    {
+      "hash": 1375765233,
+      "name": "GameDesign/NPC/Partner/CommonData/Desire/Param/Combat/CombatEx00_WpCmn_WeakeningClutchClaw_DesireParam.user"
+    },
+    {
+      "hash": 1959574914,
+      "name": "GameDesign/NPC/Partner/CommonData/EnumMaker/NpcDesire_Partner_Combat_Ex00.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_DataList": [
+        {
+          "_DesireParam": {
+            "index": 1,
+            "type": "app.user_data.NpcDesireParam",
+            "path": "GameDesign/NPC/Partner/CommonData/Desire/Param/Combat/Combat_WpCmn_HealSelf_DesireParam.user"
+          },
+          "_IsEnable": true,
+          "_Category": "USED_HEAL_ITEM",
+          "_RetryCount": 1,
+          "_EnumFixedID": 0
+        },
+        {
+          "_DesireParam": {
+            "index": 4,
+            "type": "app.user_data.NpcDesireParam",
+            "path": "GameDesign/NPC/Partner/CommonData/Desire/Param/Combat/Combat_WpCmn_BadConditionRelease_DesireParam.user"
+          },
+          "_IsEnable": true,
+          "_Category": "BADCONDITION_RELEASE",
+          "_RetryCount": 1,
+          "_EnumFixedID": 1
+        },
+        {
+          "_DesireParam": {
+            "index": 7,
+            "type": "app.user_data.NpcDesireParam",
+            "path": "GameDesign/NPC/Partner/CommonData/Desire/Param/Combat/CombatEx00_WpCmn_ChangeSlinger_DesireParam.user"
+          },
+          "_IsEnable": true,
+          "_Category": "SLINGER_CHANGED",
+          "_RetryCount": 1,
+          "_EnumFixedID": 2
+        },
+        {
+          "_DesireParam": {
+            "index": 10,
+            "type": "app.user_data.NpcDesireParam",
+            "path": "GameDesign/NPC/Partner/CommonData/Desire/Param/Combat/CombatEx00_WpCmn_Slinger_DesireParam.user"
+          },
+          "_IsEnable": true,
+          "_Category": "SLINGER_SHOOT_EX_EMOTE02",
+          "_RetryCount": 1,
+          "_EnumFixedID": 3
+        },
+        {
+          "_DesireParam": {
+            "index": 13,
+            "type": "app.user_data.NpcDesireParam",
+            "path": "GameDesign/NPC/Partner/CommonData/Desire/Param/Combat/CombatEx00_WpCmn_ClutchClaw_DesireParam.user"
+          },
+          "_IsEnable": true,
+          "_Category": "EX00_UNIQUE_ACTION",
+          "_RetryCount": 1,
+          "_EnumFixedID": 4
+        },
+        {
+          "_DesireParam": {
+            "index": 16,
+            "type": "app.user_data.NpcDesireParam",
+            "path": "GameDesign/NPC/Partner/CommonData/Desire/Param/Combat/CombatEx00_WpCmn_WeakeningSlinger_DesireParam.user"
+          },
+          "_IsEnable": true,
+          "_Category": "SLINGER_SHOOT_EX_EMOTE02",
+          "_RetryCount": 1,
+          "_EnumFixedID": 6
+        },
+        {
+          "_DesireParam": {
+            "index": 18,
+            "type": "app.user_data.NpcDesireParam",
+            "path": "GameDesign/NPC/Partner/CommonData/Desire/Param/Combat/CombatEx00_WpCmn_WeakeningClutchClaw_DesireParam.user"
+          },
+          "_IsEnable": true,
+          "_Category": "EX00_UNIQUE_ACTION",
+          "_RetryCount": 1,
+          "_EnumFixedID": 7
+        }
+      ],
+      "_TimerParam": {
+        "_Param": {}
+      },
+      "_DesireEnum": {
+        "index": 22,
+        "type": "ace.user_data.EnumMaker",
+        "path": "GameDesign/NPC/Partner/CommonData/EnumMaker/NpcDesire_Partner_Combat_Ex00.user"
+      }
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "resource_names": [],
+  "children": [],
+  "rsz": [
+    {
+      "_TerminateType": "ACTION_EXECUTED",
+      "_ActionEffectParam": {
+        "_Param": {}
+      },
+      "_LStickEffectParam": {
+        "_Param": {}
+      },
+      "_AimEffectParam": {
+        "_Param": {}
+      },
+      "_EvaluatorParams": [
+        {
+          "_Param": {},
+          "_Inverse": false
+        },
+        {
+          "_Param": {
+            "_AttackAABB": [
+              [
+                -2.0,
+                -0.5,
+                0.0,
+                0.0
+              ],
+              [
+                2.0,
+                2.8,
+                2.8,
+                0.0
+              ]
+            ]
+          },
+          "_Inverse": false
+        },
+        {
+          "_Param": {
+            "_Immediate": false,
+            "_Strict": true,
+            "_ActionSelector": {
+              "_Category": -90159104,
+              "_Action": 26
+            }
+          },
+          "_Inverse": false
+        }
+      ]
+    }
+  ]
+}

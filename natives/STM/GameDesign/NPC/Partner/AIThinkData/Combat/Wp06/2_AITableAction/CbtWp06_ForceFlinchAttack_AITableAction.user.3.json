@@ -1,0 +1,59 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 77626988,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Combat/Wp06/3_StreakPlan/CbtWp06_ForceFlinchAttack_StreakPlan.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_ConditionParams": [
+        {
+          "_Param": {},
+          "_Inverse": false,
+          "_IsContinue": false
+        },
+        {
+          "_Param": {},
+          "_Inverse": true,
+          "_IsContinue": false
+        },
+        {
+          "_Param": {
+            "_TargetPartsType": "NEAR_PARTS",
+            "_Range": {
+              "start": 0.0,
+              "end": 7.5
+            },
+            "_SeparateBoostMode": false,
+            "_Range_BoostOn": {
+              "start": 0.0,
+              "end": 0.0
+            },
+            "_Range_BoostOff": {
+              "start": 0.0,
+              "end": 0.0
+            },
+            "_IsOnlyXZ": false
+          },
+          "_Inverse": false,
+          "_IsContinue": false
+        }
+      ],
+      "_ActionSetting": {
+        "_ForceInterrupt": true,
+        "_TableEnd": false
+      },
+      "_Param": {
+        "_Param": {
+          "_StreakPlanData": {
+            "index": 9,
+            "type": "app.user_data.NpcStreakPlanData",
+            "path": "GameDesign/NPC/Partner/AIThinkData/Combat/Wp06/3_StreakPlan/CbtWp06_ForceFlinchAttack_StreakPlan.user"
+          }
+        }
+      }
+    }
+  ]
+}

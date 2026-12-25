@@ -1,0 +1,100 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 77626988,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Combat/Wp00/3_StreakPlan/CbtWp00_Combat_OnSpotMiniCombo_StreakPlan.user"
+    },
+    {
+      "hash": 77626988,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Combat/Wp01/3_StreakPlan/CbtWp01_Combat_OnSpotMiniCombo_StreakPlan.user"
+    },
+    {
+      "hash": 77626988,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Combat/Wp04/3_StreakPlan/CbtWp04_OnSpotMiniCombo_StreakPlan.user"
+    },
+    {
+      "hash": 77626988,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Combat/Wp05/3_StreakPlan/CbtWp05_OnSpotRecital_StreakPlan.user"
+    },
+    {
+      "hash": 77626988,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Combat/Wp06/3_StreakPlan/CbtWp06_Combat_OnSpotMiniCombo_StreakPlan.user"
+    },
+    {
+      "hash": 77626988,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Combat/Wp12/3_StreakPlan/CbtWp12_OnSpotMiniCombo_StreakPlan.user"
+    },
+    {
+      "hash": 77626988,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Combat/Wp13/3_StreakPlan/CbtWp13_OnSpotMiniCombo_StreakPlan.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_ConditionParams": [
+        {
+          "_Param": {
+            "_CombatRange": "COMBO"
+          },
+          "_Inverse": false,
+          "_IsContinue": false
+        },
+        {
+          "_Param": {
+            "_Range": {
+              "start": 0.0,
+              "end": 3.0
+            }
+          },
+          "_Inverse": false,
+          "_IsContinue": true
+        }
+      ],
+      "_ActionSetting": {
+        "_ForceInterrupt": false,
+        "_TableEnd": false
+      },
+      "_Param": {
+        "_Param": {
+          "_CommonData": {},
+          "_Wp00Data": {
+            "index": 6,
+            "type": "app.user_data.NpcStreakPlanData",
+            "path": "GameDesign/NPC/Partner/AIThinkData/Combat/Wp00/3_StreakPlan/CbtWp00_Combat_OnSpotMiniCombo_StreakPlan.user"
+          },
+          "_Wp01Data": {
+            "index": 7,
+            "type": "app.user_data.NpcStreakPlanData",
+            "path": "GameDesign/NPC/Partner/AIThinkData/Combat/Wp01/3_StreakPlan/CbtWp01_Combat_OnSpotMiniCombo_StreakPlan.user"
+          },
+          "_Wp04Data": {
+            "index": 8,
+            "type": "app.user_data.NpcStreakPlanData",
+            "path": "GameDesign/NPC/Partner/AIThinkData/Combat/Wp04/3_StreakPlan/CbtWp04_OnSpotMiniCombo_StreakPlan.user"
+          },
+          "_Wp05Data": {
+            "index": 9,
+            "type": "app.user_data.NpcStreakPlanData",
+            "path": "GameDesign/NPC/Partner/AIThinkData/Combat/Wp05/3_StreakPlan/CbtWp05_OnSpotRecital_StreakPlan.user"
+          },
+          "_Wp06Data": {
+            "index": 10,
+            "type": "app.user_data.NpcStreakPlanData",
+            "path": "GameDesign/NPC/Partner/AIThinkData/Combat/Wp06/3_StreakPlan/CbtWp06_Combat_OnSpotMiniCombo_StreakPlan.user"
+          },
+          "_Wp12Data": {
+            "index": 11,
+            "type": "app.user_data.NpcStreakPlanData",
+            "path": "GameDesign/NPC/Partner/AIThinkData/Combat/Wp12/3_StreakPlan/CbtWp12_OnSpotMiniCombo_StreakPlan.user"
+          },
+          "_Wp13Data": {
+            "index": 12,
+            "type": "app.user_data.NpcStreakPlanData",
+            "path": "GameDesign/NPC/Partner/AIThinkData/Combat/Wp13/3_StreakPlan/CbtWp13_OnSpotMiniCombo_StreakPlan.user"
+          }
+        }
+      }
+    }
+  ]
+}

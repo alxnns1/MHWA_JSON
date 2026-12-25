@@ -1,0 +1,144 @@
+{
+  "resource_names": [],
+  "children": [],
+  "rsz": [
+    {
+      "ScarStandardSize": 1.0,
+      "ReactionPer": [],
+      "_BaseHealth": 70,
+      "FieldPitfallThreshold_Scar": 0,
+      "FieldPitfallThreshold_LegendaryScar": 0,
+      "_PartsArray": {
+        "_DataArray": [
+          {
+            "_InstanceGuid": "fa102539-31fd-40e4-a88a-61d5e022193d",
+            "_Vital": [
+              {
+                "_Value": 15.0
+              }
+            ],
+            "_RodExtract": "WHITE",
+            "_MeatGuidNormal": "796eacb3-5608-4f7c-9798-d86ef7ab4a78",
+            "_MeatGuidBreak": "00000000-0000-0000-0000-000000000000",
+            "_MeatGuidCustom1": "00000000-0000-0000-0000-000000000000",
+            "_MeatGuidCustom2": "00000000-0000-0000-0000-000000000000",
+            "_MeatGuidCustom3": "00000000-0000-0000-0000-000000000000",
+            "_MeatGuidCustom4": "00000000-0000-0000-0000-000000000000",
+            "_MeatGuidCustom5": "00000000-0000-0000-0000-000000000000",
+            "_PartsType": "BODY",
+            "_IsEnablePartsVital": true,
+            "_VitalMR": [
+              {
+                "_Value": -1.0
+              }
+            ]
+          },
+          {
+            "_InstanceGuid": "a701ac38-3d02-4f68-9e92-776cc389c28c",
+            "_Vital": [
+              {
+                "_Value": 15.0
+              }
+            ],
+            "_RodExtract": "WHITE",
+            "_MeatGuidNormal": "29629b25-77d4-4277-a1c2-e21370ffad4a",
+            "_MeatGuidBreak": "00000000-0000-0000-0000-000000000000",
+            "_MeatGuidCustom1": "00000000-0000-0000-0000-000000000000",
+            "_MeatGuidCustom2": "00000000-0000-0000-0000-000000000000",
+            "_MeatGuidCustom3": "00000000-0000-0000-0000-000000000000",
+            "_MeatGuidCustom4": "00000000-0000-0000-0000-000000000000",
+            "_MeatGuidCustom5": "00000000-0000-0000-0000-000000000000",
+            "_PartsType": "HEAD",
+            "_IsEnablePartsVital": true,
+            "_VitalMR": [
+              {
+                "_Value": -1.0
+              }
+            ]
+          }
+        ]
+      },
+      "_MeatArray": {
+        "_DataArray": [
+          {
+            "_InstanceGuid": "796eacb3-5608-4f7c-9798-d86ef7ab4a78",
+            "_Slash": 80,
+            "_Blow": 80,
+            "_Shot": 80,
+            "_Fire": 50,
+            "_Water": 50,
+            "_Thunder": 50,
+            "_Ice": 50,
+            "_Dragon": 10,
+            "_Stun": 0,
+            "_LightPlant": 0
+          },
+          {
+            "_InstanceGuid": "29629b25-77d4-4277-a1c2-e21370ffad4a",
+            "_Slash": 80,
+            "_Blow": 80,
+            "_Shot": 80,
+            "_Fire": 50,
+            "_Water": 50,
+            "_Thunder": 50,
+            "_Ice": 50,
+            "_Dragon": 10,
+            "_Stun": 100,
+            "_LightPlant": 0
+          }
+        ]
+      },
+      "_MultiPartsArray": {
+        "_DataArray": [
+          {
+            "_InstanceGuid": "8b9d1641-982e-4b65-b873-8690b5ed1ea1",
+            "_Vital": [
+              {
+                "_Value": 1.0
+              }
+            ],
+            "_DefaultEnable": "ENABLE",
+            "_MaxCount": 1,
+            "_Action": "NONE",
+            "_Attr": "NONE",
+            "_IsSkipUpdateLinkPartsWhenBroken": false,
+            "_LinkAll": true,
+            "_LinkPartsGuids": [],
+            "_IsCustomizePriority": true,
+            "_PriorityConditions": "PARTS_LOST|QUICKSAND|TRAP_FALL|TRAP_PARALYSE|TRAP_PARALYSE_ANIMAL|TRAP_IVY|FALLING_ROCK_LARGE|WATER_FLOW|GIMMICK_DOWN|COMBAT_EM_VITAL0|COMBAT_EM_DOWN|COMBAT_EM_L|COMBAT_EM_M|COMBAT_EM_S|GIMMICK_L|RIDE_FINISH_WAIT_SCAR|RIDE_FINISH_SCAR|PARRY|SCAR_POINT_DOWN|MAX|TRAP_PARALYSE_OTOMO|TRAP_BOUND_NPC|HIGH_GROUND|SLEEP|STUN|DEPLETION_DOWN|LEGENDARY_SCAR_DOWN|WEAK_ATTR_BOOST|KOYASI_LARGE|PARTS_BREAK|WEAK_POINT|PRE_POINT_HIT|LASER_COUNTER_L|RIDE_ACCEPT|ZAKO_FORCE_DOWN|FLASH_L|FLASH_S|LIGHT_PLANT|BLOCK|SKILL_RYUKI|BLAST|STAMINA|EAR|PARTS_DOWN|LEGENDARY_SCAR_POINT|PARTS_BREAK_DOWN|EM1167_DAMAGE|BARRIER_SEALED",
+            "_IsEnableLimitStop": false
+          },
+          {
+            "_InstanceGuid": "592b3e82-d28f-47b2-ad82-9fe7fa46d083",
+            "_Vital": [
+              {
+                "_Value": 9999.0
+              }
+            ],
+            "_DefaultEnable": "ENABLE",
+            "_MaxCount": 1,
+            "_Action": "NONE",
+            "_Attr": "NONE",
+            "_IsSkipUpdateLinkPartsWhenBroken": false,
+            "_LinkAll": false,
+            "_LinkPartsGuids": [],
+            "_IsCustomizePriority": false,
+            "_PriorityConditions": 0,
+            "_IsEnableLimitStop": false
+          }
+        ]
+      },
+      "_PartsBreakArray": {
+        "_DataArray": []
+      },
+      "_WeakPointArray": {
+        "_DataArray": []
+      },
+      "_ScarPointArray": {
+        "_DataArray": []
+      },
+      "_LegendaryScarNumArray": [],
+      "_BaseHealth_MR": -1
+    }
+  ]
+}

@@ -1,0 +1,903 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 1579081934,
+      "name": "Motion/Player/Decorate/JointGroup/PlJointGroup.user"
+    },
+    {
+      "hash": 4041340892,
+      "name": "Motion/NPC/Male/Desert/npc_Stand_Male_tree/npc_Stand_Male_tree_mct.user"
+    },
+    {
+      "hash": 4121874154,
+      "name": "Motion/NPC/RyujinM/NPC_RyujinM_meb.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_DataList": [
+        {
+          "_MotionID": 1,
+          "_IsOverride": false,
+          "_IsRedirect": false,
+          "_IsMirroringRedirect": false,
+          "_RedirectMotionID": 4294967295,
+          "_InterpolationSteps": -1,
+          "_MotionEndFrame": -1,
+          "_MotionEndType": "FRAME_FROM_END",
+          "_ChangeParamList": [
+            {
+              "_MotionListName": "_Default_",
+              "_MotionID": 0,
+              "_StartFrame": 0,
+              "_InterpolationFrame": 10,
+              "_InterpolationMode": "FrontFade",
+              "_InterpolationCurve": "Linear",
+              "_ContinueFromPrevEnd": "NONE",
+              "_CrossFadeRootBlendType": "Normal",
+              "_EnableStepInterpolation": false,
+              "_ExpireFrame": -1,
+              "_OverrideLayer": -1,
+              "_SyncStartFrame": false,
+              "_EnabledGroupInterpolation": true,
+              "_GroupInterpolations": [],
+              "_ReferenceGroupInterpolations": {
+                "_Interpolations": []
+              }
+            }
+          ],
+          "_ChangeToParamList": [],
+          "_ToEmptyParamList": [
+            {
+              "_MotionListName": "",
+              "_MotionID": 0,
+              "_StartFrame": 0,
+              "_InterpolationFrame": 0,
+              "_InterpolationMode": "FrontFade",
+              "_InterpolationCurve": "Linear",
+              "_ContinueFromPrevEnd": "NONE",
+              "_CrossFadeRootBlendType": "Normal",
+              "_EnableStepInterpolation": false,
+              "_ExpireFrame": -1,
+              "_OverrideLayer": -1,
+              "_SyncStartFrame": false,
+              "_EnabledGroupInterpolation": true,
+              "_GroupInterpolations": [],
+              "_ReferenceGroupInterpolations": {
+                "_Interpolations": []
+              }
+            }
+          ],
+          "_LinkMotionList": [],
+          "_AddOn": {
+            "_FadeInFrame": 0,
+            "_FadeInCurve": "Linear",
+            "_FadeOutFrame": 0,
+            "_FadeOutCurve": "Linear"
+          }
+        },
+        {
+          "_MotionID": 2,
+          "_IsOverride": false,
+          "_IsRedirect": false,
+          "_IsMirroringRedirect": false,
+          "_RedirectMotionID": 1,
+          "_InterpolationSteps": -1,
+          "_MotionEndFrame": -1,
+          "_MotionEndType": "FRAME_FROM_END",
+          "_ChangeParamList": [
+            {
+              "_MotionListName": "_Default_",
+              "_MotionID": 0,
+              "_StartFrame": 0,
+              "_InterpolationFrame": 10,
+              "_InterpolationMode": "FrontFade",
+              "_InterpolationCurve": "Linear",
+              "_ContinueFromPrevEnd": "NONE",
+              "_CrossFadeRootBlendType": "Normal",
+              "_EnableStepInterpolation": false,
+              "_ExpireFrame": -1,
+              "_OverrideLayer": -1,
+              "_SyncStartFrame": false,
+              "_EnabledGroupInterpolation": true,
+              "_GroupInterpolations": [],
+              "_ReferenceGroupInterpolations": {
+                "_Interpolations": []
+              }
+            }
+          ],
+          "_ChangeToParamList": [],
+          "_ToEmptyParamList": [
+            {
+              "_MotionListName": "",
+              "_MotionID": 0,
+              "_StartFrame": 0,
+              "_InterpolationFrame": 0,
+              "_InterpolationMode": "FrontFade",
+              "_InterpolationCurve": "Linear",
+              "_ContinueFromPrevEnd": "NONE",
+              "_CrossFadeRootBlendType": "Normal",
+              "_EnableStepInterpolation": false,
+              "_ExpireFrame": -1,
+              "_OverrideLayer": -1,
+              "_SyncStartFrame": false,
+              "_EnabledGroupInterpolation": true,
+              "_GroupInterpolations": [],
+              "_ReferenceGroupInterpolations": {
+                "_Interpolations": []
+              }
+            }
+          ],
+          "_LinkMotionList": [],
+          "_AddOn": {
+            "_FadeInFrame": 0,
+            "_FadeInCurve": "Linear",
+            "_FadeOutFrame": 0,
+            "_FadeOutCurve": "Linear"
+          }
+        },
+        {
+          "_MotionID": 101,
+          "_IsOverride": false,
+          "_IsRedirect": false,
+          "_IsMirroringRedirect": false,
+          "_RedirectMotionID": 4294967295,
+          "_InterpolationSteps": -1,
+          "_MotionEndFrame": -1,
+          "_MotionEndType": "FRAME_FROM_END",
+          "_ChangeParamList": [
+            {
+              "_MotionListName": "_Default_",
+              "_MotionID": 0,
+              "_StartFrame": 20,
+              "_InterpolationFrame": 60,
+              "_InterpolationMode": "CrossFade",
+              "_InterpolationCurve": "Smooth",
+              "_ContinueFromPrevEnd": "NONE",
+              "_CrossFadeRootBlendType": "Normal",
+              "_EnableStepInterpolation": false,
+              "_ExpireFrame": -1,
+              "_OverrideLayer": -1,
+              "_SyncStartFrame": false,
+              "_EnabledGroupInterpolation": true,
+              "_GroupInterpolations": [],
+              "_ReferenceGroupInterpolations": {
+                "_Interpolations": [
+                  {
+                    "_StartFrame": 0,
+                    "_InterpolationFrame": 0,
+                    "_InterpolationCurve": "Linear",
+                    "_GroupGuid": [
+                      "f970d731-2486-0349-2af0-6aa98d383300"
+                    ]
+                  }
+                ]
+              }
+            },
+            {
+              "_MotionListName": "npc_Stand_RyujinM",
+              "_MotionID": 1,
+              "_StartFrame": 0,
+              "_InterpolationFrame": 30,
+              "_InterpolationMode": "CrossFade",
+              "_InterpolationCurve": "Smooth",
+              "_ContinueFromPrevEnd": "NONE",
+              "_CrossFadeRootBlendType": "Normal",
+              "_EnableStepInterpolation": false,
+              "_ExpireFrame": -1,
+              "_OverrideLayer": -1,
+              "_SyncStartFrame": false,
+              "_EnabledGroupInterpolation": true,
+              "_GroupInterpolations": [],
+              "_ReferenceGroupInterpolations": {
+                "_Interpolations": [
+                  {
+                    "_StartFrame": 0,
+                    "_InterpolationFrame": 0,
+                    "_InterpolationCurve": "Linear",
+                    "_GroupGuid": [
+                      "f970d731-2486-0349-2af0-6aa98d383300"
+                    ]
+                  }
+                ]
+              }
+            },
+            {
+              "_MotionListName": "npc_Stand_RyujinF",
+              "_MotionID": 1,
+              "_StartFrame": 0,
+              "_InterpolationFrame": 30,
+              "_InterpolationMode": "CrossFade",
+              "_InterpolationCurve": "Smooth",
+              "_ContinueFromPrevEnd": "NONE",
+              "_CrossFadeRootBlendType": "Normal",
+              "_EnableStepInterpolation": false,
+              "_ExpireFrame": -1,
+              "_OverrideLayer": -1,
+              "_SyncStartFrame": false,
+              "_EnabledGroupInterpolation": true,
+              "_GroupInterpolations": [],
+              "_ReferenceGroupInterpolations": {
+                "_Interpolations": [
+                  {
+                    "_StartFrame": 0,
+                    "_InterpolationFrame": 0,
+                    "_InterpolationCurve": "Linear",
+                    "_GroupGuid": [
+                      "f970d731-2486-0349-2af0-6aa98d383300"
+                    ]
+                  }
+                ]
+              }
+            }
+          ],
+          "_ChangeToParamList": [],
+          "_ToEmptyParamList": [
+            {
+              "_MotionListName": "",
+              "_MotionID": 0,
+              "_StartFrame": 0,
+              "_InterpolationFrame": 0,
+              "_InterpolationMode": "FrontFade",
+              "_InterpolationCurve": "Linear",
+              "_ContinueFromPrevEnd": "NONE",
+              "_CrossFadeRootBlendType": "Normal",
+              "_EnableStepInterpolation": false,
+              "_ExpireFrame": -1,
+              "_OverrideLayer": -1,
+              "_SyncStartFrame": false,
+              "_EnabledGroupInterpolation": true,
+              "_GroupInterpolations": [],
+              "_ReferenceGroupInterpolations": {
+                "_Interpolations": []
+              }
+            }
+          ],
+          "_LinkMotionList": [],
+          "_AddOn": {
+            "_FadeInFrame": 0,
+            "_FadeInCurve": "Linear",
+            "_FadeOutFrame": 0,
+            "_FadeOutCurve": "Linear"
+          }
+        },
+        {
+          "_MotionID": 102,
+          "_IsOverride": false,
+          "_IsRedirect": false,
+          "_IsMirroringRedirect": false,
+          "_RedirectMotionID": 101,
+          "_InterpolationSteps": -1,
+          "_MotionEndFrame": -1,
+          "_MotionEndType": "FRAME_FROM_END",
+          "_ChangeParamList": [
+            {
+              "_MotionListName": "_Default_",
+              "_MotionID": 0,
+              "_StartFrame": 0,
+              "_InterpolationFrame": 10,
+              "_InterpolationMode": "FrontFade",
+              "_InterpolationCurve": "Linear",
+              "_ContinueFromPrevEnd": "NONE",
+              "_CrossFadeRootBlendType": "Normal",
+              "_EnableStepInterpolation": false,
+              "_ExpireFrame": -1,
+              "_OverrideLayer": -1,
+              "_SyncStartFrame": false,
+              "_EnabledGroupInterpolation": true,
+              "_GroupInterpolations": [],
+              "_ReferenceGroupInterpolations": {
+                "_Interpolations": [
+                  {
+                    "_StartFrame": 0,
+                    "_InterpolationFrame": 0,
+                    "_InterpolationCurve": "Linear",
+                    "_GroupGuid": [
+                      "f970d731-2486-0349-2af0-6aa98d383300"
+                    ]
+                  }
+                ]
+              }
+            },
+            {
+              "_MotionListName": "npc_Stand_RyujinM",
+              "_MotionID": 1,
+              "_StartFrame": 0,
+              "_InterpolationFrame": 30,
+              "_InterpolationMode": "CrossFade",
+              "_InterpolationCurve": "Smooth",
+              "_ContinueFromPrevEnd": "NONE",
+              "_CrossFadeRootBlendType": "Normal",
+              "_EnableStepInterpolation": false,
+              "_ExpireFrame": -1,
+              "_OverrideLayer": -1,
+              "_SyncStartFrame": false,
+              "_EnabledGroupInterpolation": true,
+              "_GroupInterpolations": [],
+              "_ReferenceGroupInterpolations": {
+                "_Interpolations": [
+                  {
+                    "_StartFrame": 0,
+                    "_InterpolationFrame": 0,
+                    "_InterpolationCurve": "Linear",
+                    "_GroupGuid": [
+                      "f970d731-2486-0349-2af0-6aa98d383300"
+                    ]
+                  }
+                ]
+              }
+            },
+            {
+              "_MotionListName": "npc_Stand_RyujinF",
+              "_MotionID": 1,
+              "_StartFrame": 0,
+              "_InterpolationFrame": 30,
+              "_InterpolationMode": "CrossFade",
+              "_InterpolationCurve": "Smooth",
+              "_ContinueFromPrevEnd": "NONE",
+              "_CrossFadeRootBlendType": "Normal",
+              "_EnableStepInterpolation": false,
+              "_ExpireFrame": -1,
+              "_OverrideLayer": -1,
+              "_SyncStartFrame": false,
+              "_EnabledGroupInterpolation": true,
+              "_GroupInterpolations": [],
+              "_ReferenceGroupInterpolations": {
+                "_Interpolations": [
+                  {
+                    "_StartFrame": 0,
+                    "_InterpolationFrame": 0,
+                    "_InterpolationCurve": "Linear",
+                    "_GroupGuid": [
+                      "f970d731-2486-0349-2af0-6aa98d383300"
+                    ]
+                  }
+                ]
+              }
+            }
+          ],
+          "_ChangeToParamList": [],
+          "_ToEmptyParamList": [
+            {
+              "_MotionListName": "",
+              "_MotionID": 0,
+              "_StartFrame": 0,
+              "_InterpolationFrame": 0,
+              "_InterpolationMode": "FrontFade",
+              "_InterpolationCurve": "Linear",
+              "_ContinueFromPrevEnd": "NONE",
+              "_CrossFadeRootBlendType": "Normal",
+              "_EnableStepInterpolation": false,
+              "_ExpireFrame": -1,
+              "_OverrideLayer": -1,
+              "_SyncStartFrame": false,
+              "_EnabledGroupInterpolation": true,
+              "_GroupInterpolations": [],
+              "_ReferenceGroupInterpolations": {
+                "_Interpolations": []
+              }
+            }
+          ],
+          "_LinkMotionList": [],
+          "_AddOn": {
+            "_FadeInFrame": 0,
+            "_FadeInCurve": "Linear",
+            "_FadeOutFrame": 0,
+            "_FadeOutCurve": "Linear"
+          }
+        },
+        {
+          "_MotionID": 121,
+          "_IsOverride": false,
+          "_IsRedirect": false,
+          "_IsMirroringRedirect": false,
+          "_RedirectMotionID": 4294967295,
+          "_InterpolationSteps": -1,
+          "_MotionEndFrame": -1,
+          "_MotionEndType": "FRAME_FROM_END",
+          "_ChangeParamList": [
+            {
+              "_MotionListName": "_Default_",
+              "_MotionID": 0,
+              "_StartFrame": 0,
+              "_InterpolationFrame": 30,
+              "_InterpolationMode": "CrossFade",
+              "_InterpolationCurve": "EaseIn",
+              "_ContinueFromPrevEnd": "NONE",
+              "_CrossFadeRootBlendType": "Normal",
+              "_EnableStepInterpolation": false,
+              "_ExpireFrame": -1,
+              "_OverrideLayer": -1,
+              "_SyncStartFrame": true,
+              "_EnabledGroupInterpolation": true,
+              "_GroupInterpolations": [],
+              "_ReferenceGroupInterpolations": {
+                "_Interpolations": [
+                  {
+                    "_StartFrame": 0,
+                    "_InterpolationFrame": 0,
+                    "_InterpolationCurve": "Linear",
+                    "_GroupGuid": [
+                      "f970d731-2486-0349-2af0-6aa98d383300"
+                    ]
+                  }
+                ]
+              }
+            }
+          ],
+          "_ChangeToParamList": [],
+          "_ToEmptyParamList": [
+            {
+              "_MotionListName": "",
+              "_MotionID": 0,
+              "_StartFrame": 0,
+              "_InterpolationFrame": 0,
+              "_InterpolationMode": "FrontFade",
+              "_InterpolationCurve": "Linear",
+              "_ContinueFromPrevEnd": "NONE",
+              "_CrossFadeRootBlendType": "Normal",
+              "_EnableStepInterpolation": false,
+              "_ExpireFrame": -1,
+              "_OverrideLayer": -1,
+              "_SyncStartFrame": false,
+              "_EnabledGroupInterpolation": true,
+              "_GroupInterpolations": [],
+              "_ReferenceGroupInterpolations": {
+                "_Interpolations": []
+              }
+            }
+          ],
+          "_LinkMotionList": [],
+          "_AddOn": {
+            "_FadeInFrame": 0,
+            "_FadeInCurve": "Linear",
+            "_FadeOutFrame": 0,
+            "_FadeOutCurve": "Linear"
+          }
+        },
+        {
+          "_MotionID": 122,
+          "_IsOverride": false,
+          "_IsRedirect": false,
+          "_IsMirroringRedirect": false,
+          "_RedirectMotionID": 121,
+          "_InterpolationSteps": -1,
+          "_MotionEndFrame": -1,
+          "_MotionEndType": "FRAME_FROM_END",
+          "_ChangeParamList": [
+            {
+              "_MotionListName": "_Default_",
+              "_MotionID": 0,
+              "_StartFrame": 0,
+              "_InterpolationFrame": 30,
+              "_InterpolationMode": "CrossFade",
+              "_InterpolationCurve": "EaseIn",
+              "_ContinueFromPrevEnd": "NONE",
+              "_CrossFadeRootBlendType": "Normal",
+              "_EnableStepInterpolation": false,
+              "_ExpireFrame": -1,
+              "_OverrideLayer": -1,
+              "_SyncStartFrame": true,
+              "_EnabledGroupInterpolation": true,
+              "_GroupInterpolations": [],
+              "_ReferenceGroupInterpolations": {
+                "_Interpolations": [
+                  {
+                    "_StartFrame": 0,
+                    "_InterpolationFrame": 0,
+                    "_InterpolationCurve": "Linear",
+                    "_GroupGuid": [
+                      "f970d731-2486-0349-2af0-6aa98d383300"
+                    ]
+                  }
+                ]
+              }
+            }
+          ],
+          "_ChangeToParamList": [],
+          "_ToEmptyParamList": [
+            {
+              "_MotionListName": "",
+              "_MotionID": 0,
+              "_StartFrame": 0,
+              "_InterpolationFrame": 0,
+              "_InterpolationMode": "FrontFade",
+              "_InterpolationCurve": "Linear",
+              "_ContinueFromPrevEnd": "NONE",
+              "_CrossFadeRootBlendType": "Normal",
+              "_EnableStepInterpolation": false,
+              "_ExpireFrame": -1,
+              "_OverrideLayer": -1,
+              "_SyncStartFrame": false,
+              "_EnabledGroupInterpolation": true,
+              "_GroupInterpolations": [],
+              "_ReferenceGroupInterpolations": {
+                "_Interpolations": []
+              }
+            }
+          ],
+          "_LinkMotionList": [],
+          "_AddOn": {
+            "_FadeInFrame": 0,
+            "_FadeInCurve": "Linear",
+            "_FadeOutFrame": 0,
+            "_FadeOutCurve": "Linear"
+          }
+        },
+        {
+          "_MotionID": 146,
+          "_IsOverride": false,
+          "_IsRedirect": false,
+          "_IsMirroringRedirect": false,
+          "_RedirectMotionID": 4294967295,
+          "_InterpolationSteps": -1,
+          "_MotionEndFrame": -1,
+          "_MotionEndType": "FRAME_FROM_END",
+          "_ChangeParamList": [
+            {
+              "_MotionListName": "_Default_",
+              "_MotionID": 0,
+              "_StartFrame": 0,
+              "_InterpolationFrame": 30,
+              "_InterpolationMode": "SyncCrossFade",
+              "_InterpolationCurve": "Smooth",
+              "_ContinueFromPrevEnd": "NONE",
+              "_CrossFadeRootBlendType": "Normal",
+              "_EnableStepInterpolation": false,
+              "_ExpireFrame": -1,
+              "_OverrideLayer": -1,
+              "_SyncStartFrame": false,
+              "_EnabledGroupInterpolation": true,
+              "_GroupInterpolations": [],
+              "_ReferenceGroupInterpolations": {
+                "_Interpolations": []
+              }
+            }
+          ],
+          "_ChangeToParamList": [],
+          "_ToEmptyParamList": [
+            {
+              "_MotionListName": "",
+              "_MotionID": 0,
+              "_StartFrame": 0,
+              "_InterpolationFrame": 0,
+              "_InterpolationMode": "FrontFade",
+              "_InterpolationCurve": "Linear",
+              "_ContinueFromPrevEnd": "NONE",
+              "_CrossFadeRootBlendType": "Normal",
+              "_EnableStepInterpolation": false,
+              "_ExpireFrame": -1,
+              "_OverrideLayer": -1,
+              "_SyncStartFrame": false,
+              "_EnabledGroupInterpolation": true,
+              "_GroupInterpolations": [],
+              "_ReferenceGroupInterpolations": {
+                "_Interpolations": []
+              }
+            }
+          ],
+          "_LinkMotionList": [],
+          "_AddOn": {
+            "_FadeInFrame": 0,
+            "_FadeInCurve": "Linear",
+            "_FadeOutFrame": 0,
+            "_FadeOutCurve": "Linear"
+          }
+        },
+        {
+          "_MotionID": 147,
+          "_IsOverride": false,
+          "_IsRedirect": false,
+          "_IsMirroringRedirect": false,
+          "_RedirectMotionID": 4294967295,
+          "_InterpolationSteps": -1,
+          "_MotionEndFrame": -1,
+          "_MotionEndType": "FRAME_FROM_END",
+          "_ChangeParamList": [
+            {
+              "_MotionListName": "_Default_",
+              "_MotionID": 0,
+              "_StartFrame": 0,
+              "_InterpolationFrame": 10,
+              "_InterpolationMode": "FrontFade",
+              "_InterpolationCurve": "Linear",
+              "_ContinueFromPrevEnd": "NONE",
+              "_CrossFadeRootBlendType": "Normal",
+              "_EnableStepInterpolation": false,
+              "_ExpireFrame": -1,
+              "_OverrideLayer": -1,
+              "_SyncStartFrame": false,
+              "_EnabledGroupInterpolation": false,
+              "_GroupInterpolations": [],
+              "_ReferenceGroupInterpolations": {
+                "_Interpolations": []
+              }
+            }
+          ],
+          "_ChangeToParamList": [],
+          "_ToEmptyParamList": [
+            {
+              "_MotionListName": "",
+              "_MotionID": 0,
+              "_StartFrame": 0,
+              "_InterpolationFrame": 0,
+              "_InterpolationMode": "FrontFade",
+              "_InterpolationCurve": "Linear",
+              "_ContinueFromPrevEnd": "NONE",
+              "_CrossFadeRootBlendType": "Normal",
+              "_EnableStepInterpolation": false,
+              "_ExpireFrame": -1,
+              "_OverrideLayer": -1,
+              "_SyncStartFrame": false,
+              "_EnabledGroupInterpolation": false,
+              "_GroupInterpolations": [],
+              "_ReferenceGroupInterpolations": {
+                "_Interpolations": []
+              }
+            }
+          ],
+          "_LinkMotionList": [],
+          "_AddOn": {
+            "_FadeInFrame": 0,
+            "_FadeInCurve": "Linear",
+            "_FadeOutFrame": 0,
+            "_FadeOutCurve": "Linear"
+          }
+        },
+        {
+          "_MotionID": 621,
+          "_IsOverride": false,
+          "_IsRedirect": false,
+          "_IsMirroringRedirect": false,
+          "_RedirectMotionID": 121,
+          "_InterpolationSteps": -1,
+          "_MotionEndFrame": -1,
+          "_MotionEndType": "FRAME_FROM_END",
+          "_ChangeParamList": [
+            {
+              "_MotionListName": "_Default_",
+              "_MotionID": 0,
+              "_StartFrame": 0,
+              "_InterpolationFrame": 10,
+              "_InterpolationMode": "FrontFade",
+              "_InterpolationCurve": "Linear",
+              "_ContinueFromPrevEnd": "NONE",
+              "_CrossFadeRootBlendType": "Normal",
+              "_EnableStepInterpolation": false,
+              "_ExpireFrame": -1,
+              "_OverrideLayer": -1,
+              "_SyncStartFrame": false,
+              "_EnabledGroupInterpolation": true,
+              "_GroupInterpolations": [],
+              "_ReferenceGroupInterpolations": {
+                "_Interpolations": [
+                  {
+                    "_StartFrame": 0,
+                    "_InterpolationFrame": 0,
+                    "_InterpolationCurve": "Linear",
+                    "_GroupGuid": [
+                      "f970d731-2486-0349-2af0-6aa98d383300"
+                    ]
+                  }
+                ]
+              }
+            }
+          ],
+          "_ChangeToParamList": [],
+          "_ToEmptyParamList": [
+            {
+              "_MotionListName": "",
+              "_MotionID": 0,
+              "_StartFrame": 0,
+              "_InterpolationFrame": 0,
+              "_InterpolationMode": "FrontFade",
+              "_InterpolationCurve": "Linear",
+              "_ContinueFromPrevEnd": "NONE",
+              "_CrossFadeRootBlendType": "Normal",
+              "_EnableStepInterpolation": false,
+              "_ExpireFrame": -1,
+              "_OverrideLayer": -1,
+              "_SyncStartFrame": false,
+              "_EnabledGroupInterpolation": true,
+              "_GroupInterpolations": [],
+              "_ReferenceGroupInterpolations": {
+                "_Interpolations": []
+              }
+            }
+          ],
+          "_LinkMotionList": [],
+          "_AddOn": {
+            "_FadeInFrame": 0,
+            "_FadeInCurve": "Linear",
+            "_FadeOutFrame": 0,
+            "_FadeOutCurve": "Linear"
+          }
+        },
+        {
+          "_MotionID": 622,
+          "_IsOverride": false,
+          "_IsRedirect": false,
+          "_IsMirroringRedirect": false,
+          "_RedirectMotionID": 121,
+          "_InterpolationSteps": -1,
+          "_MotionEndFrame": -1,
+          "_MotionEndType": "FRAME_FROM_END",
+          "_ChangeParamList": [
+            {
+              "_MotionListName": "_Default_",
+              "_MotionID": 0,
+              "_StartFrame": 0,
+              "_InterpolationFrame": 10,
+              "_InterpolationMode": "FrontFade",
+              "_InterpolationCurve": "Linear",
+              "_ContinueFromPrevEnd": "NONE",
+              "_CrossFadeRootBlendType": "Normal",
+              "_EnableStepInterpolation": false,
+              "_ExpireFrame": -1,
+              "_OverrideLayer": -1,
+              "_SyncStartFrame": false,
+              "_EnabledGroupInterpolation": true,
+              "_GroupInterpolations": [],
+              "_ReferenceGroupInterpolations": {
+                "_Interpolations": [
+                  {
+                    "_StartFrame": 0,
+                    "_InterpolationFrame": 0,
+                    "_InterpolationCurve": "Linear",
+                    "_GroupGuid": [
+                      "f970d731-2486-0349-2af0-6aa98d383300"
+                    ]
+                  }
+                ]
+              }
+            }
+          ],
+          "_ChangeToParamList": [],
+          "_ToEmptyParamList": [
+            {
+              "_MotionListName": "",
+              "_MotionID": 0,
+              "_StartFrame": 0,
+              "_InterpolationFrame": 0,
+              "_InterpolationMode": "FrontFade",
+              "_InterpolationCurve": "Linear",
+              "_ContinueFromPrevEnd": "NONE",
+              "_CrossFadeRootBlendType": "Normal",
+              "_EnableStepInterpolation": false,
+              "_ExpireFrame": -1,
+              "_OverrideLayer": -1,
+              "_SyncStartFrame": false,
+              "_EnabledGroupInterpolation": true,
+              "_GroupInterpolations": [],
+              "_ReferenceGroupInterpolations": {
+                "_Interpolations": []
+              }
+            }
+          ],
+          "_LinkMotionList": [],
+          "_AddOn": {
+            "_FadeInFrame": 0,
+            "_FadeInCurve": "Linear",
+            "_FadeOutFrame": 0,
+            "_FadeOutCurve": "Linear"
+          }
+        },
+        {
+          "_MotionID": 647,
+          "_IsOverride": false,
+          "_IsRedirect": false,
+          "_IsMirroringRedirect": false,
+          "_RedirectMotionID": 4294967295,
+          "_InterpolationSteps": -1,
+          "_MotionEndFrame": -1,
+          "_MotionEndType": "FRAME_FROM_END",
+          "_ChangeParamList": [
+            {
+              "_MotionListName": "_Default_",
+              "_MotionID": 0,
+              "_StartFrame": 0,
+              "_InterpolationFrame": 10,
+              "_InterpolationMode": "FrontFade",
+              "_InterpolationCurve": "Linear",
+              "_ContinueFromPrevEnd": "NONE",
+              "_CrossFadeRootBlendType": "Normal",
+              "_EnableStepInterpolation": false,
+              "_ExpireFrame": -1,
+              "_OverrideLayer": -1,
+              "_SyncStartFrame": false,
+              "_EnabledGroupInterpolation": false,
+              "_GroupInterpolations": [],
+              "_ReferenceGroupInterpolations": {
+                "_Interpolations": []
+              }
+            }
+          ],
+          "_ChangeToParamList": [],
+          "_ToEmptyParamList": [
+            {
+              "_MotionListName": "",
+              "_MotionID": 0,
+              "_StartFrame": 0,
+              "_InterpolationFrame": 0,
+              "_InterpolationMode": "FrontFade",
+              "_InterpolationCurve": "Linear",
+              "_ContinueFromPrevEnd": "NONE",
+              "_CrossFadeRootBlendType": "Normal",
+              "_EnableStepInterpolation": false,
+              "_ExpireFrame": -1,
+              "_OverrideLayer": -1,
+              "_SyncStartFrame": false,
+              "_EnabledGroupInterpolation": false,
+              "_GroupInterpolations": [],
+              "_ReferenceGroupInterpolations": {
+                "_Interpolations": []
+              }
+            }
+          ],
+          "_LinkMotionList": [],
+          "_AddOn": {
+            "_FadeInFrame": 0,
+            "_FadeInCurve": "Linear",
+            "_FadeOutFrame": 0,
+            "_FadeOutCurve": "Linear"
+          }
+        }
+      ],
+      "_JointGroup": {
+        "index": 26,
+        "type": "ace.user_data.JointGroup",
+        "path": "Motion/Player/Decorate/JointGroup/PlJointGroup.user"
+      },
+      "_MotionListConvertTable": [
+        {
+          "_SrcListNameHash": 2827754740,
+          "_DstListName": "npc_Stand_RyujinM_tree"
+        },
+        {
+          "_SrcListNameHash": 3714677256,
+          "_DstListName": "npc_Stand_RyujinM"
+        },
+        {
+          "_SrcListNameHash": 2604609921,
+          "_DstListName": "npc_Stand_RyujinF"
+        },
+        {
+          "_SrcListNameHash": 1983168338,
+          "_DstListName": ""
+        },
+        {
+          "_SrcListNameHash": 2077067365,
+          "_DstListName": ""
+        },
+        {
+          "_SrcListNameHash": 3535589770,
+          "_DstListName": ""
+        },
+        {
+          "_SrcListNameHash": 157857778,
+          "_DstListName": ""
+        },
+        {
+          "_SrcListNameHash": 542568683,
+          "_DstListName": ""
+        },
+        {
+          "_SrcListNameHash": 3548690952,
+          "_DstListName": ""
+        }
+      ],
+      "_InheritMct": {
+        "index": 36,
+        "type": "ace.user_data.MotionConnect",
+        "path": "Motion/NPC/Male/Desert/npc_Stand_Male_tree/npc_Stand_Male_tree_mct.user"
+      },
+      "_MotionExtendBank": {
+        "index": 37,
+        "type": "ace.user_data.MotionExtendBank",
+        "path": "Motion/NPC/RyujinM/NPC_RyujinM_meb.user"
+      },
+      "_AddOn": {}
+    }
+  ]
+}

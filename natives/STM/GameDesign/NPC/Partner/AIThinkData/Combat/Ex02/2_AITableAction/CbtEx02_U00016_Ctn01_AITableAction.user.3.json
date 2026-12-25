@@ -1,0 +1,42 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 77626988,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Combat/Ex02/3_StreakPlan/CbtEx02_U00016_Act04_StreakPlan.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_ConditionParams": [
+        {
+          "_Param": {
+            "_CheckNeglect": true
+          },
+          "_Inverse": true,
+          "_IsContinue": true
+        },
+        {
+          "_Param": {
+            "_NpcFixedID": "NPC101_00_006"
+          },
+          "_Inverse": false,
+          "_IsContinue": false
+        }
+      ],
+      "_ActionSetting": {
+        "_ForceInterrupt": false,
+        "_TableEnd": false
+      },
+      "_Param": {
+        "_Param": {
+          "_StreakPlanData": {
+            "index": 6,
+            "type": "app.user_data.NpcStreakPlanData",
+            "path": "GameDesign/NPC/Partner/AIThinkData/Combat/Ex02/3_StreakPlan/CbtEx02_U00016_Act04_StreakPlan.user"
+          }
+        }
+      }
+    }
+  ]
+}

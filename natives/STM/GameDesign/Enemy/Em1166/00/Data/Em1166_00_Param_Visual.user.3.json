@@ -1,0 +1,68 @@
+{
+  "resource_names": [],
+  "children": [],
+  "rsz": [
+    {
+      "_IsBossZakoParam": true,
+      "_BlendShapeType": "DYNAMIC",
+      "_EyeBlinkParam": {
+        "_BlinkType": "MOTION",
+        "_MotionSetIDOneShot": 24577,
+        "_MotionSetIDClose": 24578,
+        "_MotionSetIDCloseLoop": 24579,
+        "_MotionSetIDOpen": 24580,
+        "_BlinkSpanMin": 3.0,
+        "_BlinkSpanMax": 8.0,
+        "_FastBlinkRate": 1
+      },
+      "_FacialParam": {
+        "_MotionSetIDLife": 4294967295,
+        "_MotionSetIDCombatBegin": 4294967295,
+        "_MotionSetIDCombatLoop": 4294967295,
+        "_MotionSetIDCombatEnd": 4294967295
+      },
+      "_PredictionIKParam": {},
+      "_GrassPressParam": {
+        "_CollisionType": "ROOT",
+        "_JointArray": [],
+        "_FootSizeType": "BIG",
+        "_FootSize": 1.5,
+        "_FootPowerType": "WEAK",
+        "_FootPower": 0.5
+      },
+      "_SnowPressParam": {
+        "_CollisionType": "ADD_JOINT_ONLY",
+        "_Extent": [
+          0.15,
+          0.2,
+          0.2,
+          0.0
+        ],
+        "_TextureIndex": 0,
+        "_JointArray": []
+      },
+      "_TurnFootParam": {
+        "_footLockOffDistanceXZ": 2.0,
+        "_footLockOnDistanceXZ": 1.0,
+        "_footLockOffDistanceX": 0.3
+      },
+      "_RotateTwoFootsParam": {
+        "_ChangeRotationBorderAngle": 45.0,
+        "_ChangeStopBorderAngle": 30.0,
+        "_RotationLerpFrame": 10.0,
+        "_StopRotationLerpFrame": 10.0,
+        "_ChangeFootRollLimit": 1.0,
+        "_ChangeHealRollLimit": 1.0
+      },
+      "_SandSinkParam": {
+        "_SandSinkSettingPattern": "PATTERN_03_S"
+      },
+      "_FieldPitfallParam": {
+        "_ConstJointNameHash": 1549972489
+      },
+      "_ZivaParams": [],
+      "STRUCT_Spine3DBlendTime__HasValue": false,
+      "STRUCT_Spine3DBlendTime__Value": 0.0
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 827657472,
+      "name": "GameDesign/NPC/Data/Gesture/Human/SubAction/PackageList/HumU00001_Sub_BasicIdle.user"
+    },
+    {
+      "hash": 827657472,
+      "name": "GameDesign/NPC/Data/Gesture/Human/LookAt/PackageList/HumU00001_LookAt_Idle.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_TerminateType": "ACTION_EXECUTED",
+      "_ActionEffectParam": {
+        "_Param": {
+          "STRUCT__ActionTime__HasValue": false,
+          "STRUCT__ActionTime__Value": 0.0,
+          "_ImmediateActionSet": false,
+          "_UseVariation": false,
+          "_VariIntervalTime": {
+            "start": 20.0,
+            "end": 20.0
+          },
+          "_VariProbability": {
+            "start": 50.0,
+            "end": 0.0
+          },
+          "_IsContinue": true,
+          "_DisableGesture": false,
+          "_DisableIdleStanceChange": false
+        }
+      },
+      "_LStickEffectParam": {
+        "_Param": {}
+      },
+      "_AimEffectParam": {
+        "_Param": {
+          "_SubGesturePackageList": {
+            "index": 5,
+            "type": "app.user_data.NpcGesturePackageList",
+            "path": "GameDesign/NPC/Data/Gesture/Human/SubAction/PackageList/HumU00001_Sub_BasicIdle.user"
+          },
+          "_LookAtGesturePackageList": {
+            "index": 6,
+            "type": "app.user_data.NpcGesturePackageList",
+            "path": "GameDesign/NPC/Data/Gesture/Human/LookAt/PackageList/HumU00001_LookAt_Idle.user"
+          }
+        }
+      },
+      "_EvaluatorParams": []
+    }
+  ]
+}

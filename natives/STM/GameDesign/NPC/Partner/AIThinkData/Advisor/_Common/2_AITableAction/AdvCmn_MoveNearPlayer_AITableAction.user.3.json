@@ -1,0 +1,38 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 77626988,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Advisor/_Common/3_StreakPlan/AdvCmn_MoveNearPlayer_StreakPlan.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_ConditionParams": [
+        {
+          "_Param": {
+            "_Range": {
+              "start": 0.0,
+              "end": 24.0
+            }
+          },
+          "_Inverse": true,
+          "_IsContinue": true
+        }
+      ],
+      "_ActionSetting": {
+        "_ForceInterrupt": false,
+        "_TableEnd": false
+      },
+      "_Param": {
+        "_Param": {
+          "_StreakPlanData": {
+            "index": 4,
+            "type": "app.user_data.NpcStreakPlanData",
+            "path": "GameDesign/NPC/Partner/AIThinkData/Advisor/_Common/3_StreakPlan/AdvCmn_MoveNearPlayer_StreakPlan.user"
+          }
+        }
+      }
+    }
+  ]
+}

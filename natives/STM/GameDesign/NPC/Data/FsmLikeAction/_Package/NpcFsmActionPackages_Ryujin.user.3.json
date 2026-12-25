@@ -1,0 +1,2807 @@
+{
+  "resource_names": [
+    "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/BasicIdle/RyuNml_BasicIdle_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/_TalkFSM/Idle/Idle_Talk.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/BasicTurn/RyuNml_BasicTurn_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/BasicMove/RyuNml_BasicMove_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/_TalkFSM/Move/Move_Talk.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/AvoidMove/RyuNml_AvoidMove_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/_TalkFSM/AvoidMove/AvoidMove_Talk.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/BumpedMove/RyuNml_BumpedMove_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/BumpedWait/RyuNml_BumpedWait_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/ReadBook/RyuNml_ReadBook_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/_TalkFSM/ReadBook/ReadBook_RyuNml_Talk.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/SitReadBook/RyuNml_SitReadBook_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/_TalkFSM/SitReadBook/SitReadBook_RyuNml_Talk.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/SitGround/RyuNml_SitGround_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/_TalkFSM/SitGround/SitGround_Talk.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/Mediation/RyuNml_Mediation_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/_TalkFSM/Mediation/Mediation_Talk.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/EggBasketTake/RyuNml_EggBasketTake_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/EggBasketPut/RyuNml_EggBasketPut_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/MangosteenBasketTake/RyuNml_MangosteenBasketTake_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/MangosteenBasketPut/RyuNml_MangosteenBasketPut_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/EggCollect/RyuNml_EggCollect_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/Gatekeeper/RyuNml_Gatekeeper_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/_TalkFSM/Gatekeeper/Gatekeeper_RyuNml_Talk.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/StickTake/RyuNml_StickTake_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/StickPut/RyuNml_StickPut_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/Bench/RyuNml_Bench_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/_TalkFSM/Bench/Bench_Talk.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/LeanBack/RyuNml_LeanBack_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/_TalkFSM/LeanBack/LeanBack_Talk.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/CheckLugagge/RyuNml_CheckLugagge_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/LivelyIdle/RyuNml_LivelyIdle_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/FastTravelDeparture/RyuNml_FastTravelDeparture_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/FastTravelReturn/RyuNml_FastTravelReturn_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/BoxTake/RyuNml_BoxTake_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/BoxPut/RyuNml_BoxPut_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/MangosteenCollect/RyuNml_MangosteenCollect_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/MangosteenPour/RyuNml_MangosteenPour_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/MangosteenSorting/RyuNml_MangosteenSorting_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/MangosteenLamp/RyuNml_MangosteenLamp_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/_TalkFSM/MangosteenLamp/MangosteenLamp_Talk.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/Lie/RyuNml_Lie_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/ShelterIdle/RyuNml_ShelterIdle_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/FollowIdle/RyuNml_FollowIdle_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/StoryU14002Mangosteen/RyuNml_StoryU14002Mangosteen_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/StoryU14012SitGround/RyuNml_StoryU14012SitGround_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/RecitalIdle/RyuNml_RecitalIdle_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/RecitalEntry/RyuNml_RecitalEntry_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/RecitalExit/RyuNml_RecitalExit_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/RecitalMain/RyuNml_RecitalMain_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/RecitalMainVari2/RyuNml_RecitalMainVari2_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/RecitalMainVari3/RyuNml_RecitalMainVari3_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/RecitalMainVari4/RyuNml_RecitalMainVari4_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/RecitalMainVari5/RyuNml_RecitalMainVari5_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/RecitalStandby/RyuNml_RecitalStandby_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/ViewingRecital/RyuNml_ViewingRecital_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/DiningStand/RyuNml_DiningStand_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/_TalkFSM/DiningStand/DiningStand_Talk.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/DiningBench/RyuNml_DiningBench_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/_TalkFSM/DiningBench/DiningBench_Talk.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/JugTake/RyuNml_JugTake_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/JugPut/RyuNml_JugPut_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/ViewingFireworks/RyuNml_ViewingFireworks_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/SitGroundLobby/RyuNml_SitGroundLobby_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/_TalkFSM/SitGround/SitGround_Lobby_Talk.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/Viewing/RyuNml_Viewing_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/StareDollCombi/RyuNml_StareDollCombi_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/BookTake/RyuNml_BookTake_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/BookPut/RyuNml_BookPut_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/BookVari2Take/RyuNml_BookVari2Take_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/BookVari2Put/RyuNml_BookVari2Put_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/ReadBookShelf/RyuNml_ReadBookShelf_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/ReadBookShelfVari2/RyuNml_ReadBookShelfVari2_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/CarrierFalconReceive/RyuNml_CarrierFalconReceive_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/GuardRun/RyuNml_GuardRun_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/ObservatoryAssistant/RyuNml_ObservatoryAssistant_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Small/BasicIdle/RyuSml_BasicIdle_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Small/BasicTurn/RyuSml_BasicTurn_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Small/BasicMove/RyuSml_BasicMove_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Small/AvoidMove/RyuSml_AvoidMove_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Small/BumpedMove/RyuSml_BumpedMove_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Small/BumpedWait/RyuSml_BumpedWait_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Small/SitReadBook/RyuSml_SitReadBook_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/_TalkFSM/SitReadBook/SitReadBook_RyuSml_Talk.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Small/SitGround/RyuSml_SitGround_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Small/MeldingPot/RyuSml_MeldingPot_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/_TalkFSM/MeldingPot/MeldingPot_RyuSml_Talk.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Small/CheckLuggage/RyuSml_CheckLuggage_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Small/MangosteenSorting/RyuSml_MangosteenSorting_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Small/HerbPick/RyuSml_HerbPick_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Small/HerbBasketTake/RyuSml_HerbBasketTake_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Small/HerbBasketPut/RyuSml_HerbBasketPut_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Small/Sleep/RyuSml_Sleep_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Small/HugeBench/RyuSml_HugeBench_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/_TalkFSM/Bench/Bench_RyuSml_Huge_Talk.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Small/ShelterIdle/RyuSml_ShelterIdle_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Small/FollowIdle/RyuSml_FollowIdle_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Small/U01008Lobby/RyuSml_U01008Lobby_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Small/U01008LobbyFacilityIdle/RyuSml_U01008LobbyFacilityIdle_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Small/SitGroundLobby/RyuSml_SitGroundLobby_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Small/ObservatoryIdle/RyuSml_ObservatoryIdle_Action.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/_TalkFSM/Observatory_Counter/ObservatoryIdle_Talk.fsmv2",
+    "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Small/HugeBenchCombi/RyuSml_HugeBenchCombi_Action.fsmv2"
+  ],
+  "children": [
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/BasicIdle/RyuNml_BasicIdle_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/BasicTurn/RyuNml_BasicTurn_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/BasicMove/RyuNml_BasicMove_MotionPack.user"
+    },
+    {
+      "hash": 1974609106,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/_VariousData/ReachParam/RyuNml_BasicMove_ReachParam.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/AvoidMove/RyuNml_AvoidMove_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/BumpedMove/RyuNml_BumpedMove_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/BumpedWait/RyuNml_BumpedWait_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/ReadBook/RyuNml_ReadBook_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/SitReadBook/RyuNml_SitReadBook_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/SitGround/RyuNml_SitGround_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/Mediation/RyuNml_Mediation_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/EggBasketTake/RyuNml_EggBasketTake_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/EggBasketPut/RyuNml_EggBasketPut_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/MangosteenBasketTake/RyuNml_MangosteenBasketTake_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/MangosteenBasketPut/RyuNml_MangosteenBasketPut_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/EggCollect/RyuNml_EggCollect_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/Gatekeeper/RyuNml_Gatekeeper_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/StickTake/RyuNml_StickTake_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/StickPut/RyuNml_StickPut_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/Bench/RyuNml_Bench_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/LeanBack/RyuNml_LeanBack_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/CheckLugagge/RyuNml_CheckLugagge_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/LivelyIdle/RyuNml_LivelyIdle_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/FastTravelDeparture/RyuNml_FastTravelDeparture_MotionPack.user"
+    },
+    {
+      "hash": 2488927324,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/_VariousData/ActionEffectData/RyuNml_FastTravelDeparture.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/FastTravelReturn/RyuNml_FastTravelReturn_MotionPack.user"
+    },
+    {
+      "hash": 2488927324,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/_VariousData/ActionEffectData/RyuNml_FastTravelReturn.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/BoxTake/RyuNml_BoxTake_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/BoxPut/RyuNml_BoxPut_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/MangosteenCollect/RyuNml_MangosteenCollect_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/MangosteenPour/RyuNml_MangosteenPour_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/MangosteenSorting/RyuNml_MangosteenSorting_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/MangosteenLamp/RyuNml_MangosteenLamp_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/Lie/RyuNml_Lie_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/ShelterIdle/RyuNml_ShelterIdle_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/FollowIdle/RyuNml_FollowIdle_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/StoryU14002Mangosteen/RyuNml_StoryU14002Mangosteen_MotionPack.user"
+    },
+    {
+      "hash": 2488927324,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/_VariousData/ActionEffectData/RyuNml_StoryU14002Mangosteen.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/StoryU14012SitGround/RyuNml_StoryU14012SitGround_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/RecitalIdle/RyuNml_RecitalIdle_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/RecitalEntry/RyuNml_RecitalEntry_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/RecitalExit/RyuNml_RecitalExit_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/RecitalMain/RyuNml_RecitalMain_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/RecitalMainVari2/RyuNml_RecitalMainVari2_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/RecitalMainVari3/RyuNml_RecitalMainVari3_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/RecitalMainVari4/RyuNml_RecitalMainVari4_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/RecitalMainVari5/RyuNml_RecitalMainVari5_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/RecitalStandby/RyuNml_RecitalStandby_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/ViewingRecital/RyuNml_ViewingRecital_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/DiningStand/RyuNml_DiningStand_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/DiningBench/RyuNml_DiningBench_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/JugTake/RyuNml_JugTake_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/JugPut/RyuNml_JugPut_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/ViewingFireworks/RyuNml_ViewingFireworks_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/SitGroundLobby/RyuNml_SitGroundLobby_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/Viewing/RyuNml_Viewing_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/StareDollCombi/RyuNml_StareDollCombi_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/BookTake/RyuNml_BookTake_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/BookPut/RyuNml_BookPut_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/BookVari2Take/RyuNml_BookVari2Take_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/BookVari2Put/RyuNml_BookVari2Put_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/ReadBookShelf/RyuNml_ReadBookShelf_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/ReadBookShelfVari2/RyuNml_ReadBookShelfVari2_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/CarrierFalconReceive/RyuNml_CarrierFalconReceive_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/GuardRun/RyuNml_GuardRun_MotionPack.user"
+    },
+    {
+      "hash": 1974609106,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/_VariousData/ReachParam/RyuNml_GuardRun_ReachParam.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/ObservatoryAssistant/RyuNml_ObservatoryAssistant_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Small/BasicIdle/RyuSml_BasicIdle_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Small/BasicTurn/RyuSml_BasicTurn_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Small/BasicMove/RyuSml_BasicMove_MotionPack.user"
+    },
+    {
+      "hash": 1974609106,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/_VariousData/ReachParam/RyuSml_BasicMove_ReachParam.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Small/AvoidMove/RyuSml_AvoidMove_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Small/BumpedMove/RyuSml_BumpedMove_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Small/BumpedWait/RyuSml_BumpedWait_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Small/SitReadBook/RyuSml_SitReadBook_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Small/SitGround/RyuSml_SitGround_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Small/MeldingPot/RyuSml_MeldingPot_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Small/CheckLuggage/RyuSml_CheckLuggage_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Small/MangosteenSorting/RyuSml_MangosteenSorting_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Small/HerbPick/RyuSml_HerbPick_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Small/HerbBasketTake/RyuSml_HerbBasketTake_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Small/HerbBasketPut/RyuSml_HerbBasketPut_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Small/Sleep/RyuSml_Sleep_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Small/HugeBench/RyuSml_HugeBench_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Small/ShelterIdle/RyuSml_ShelterIdle_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Small/FollowIdle/RyuSml_FollowIdle_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Small/U01008Lobby/RyuSml_U01008Lobby_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Small/U01008LobbyFacilityIdle/RyuSml_U01008LobbyFacilityIdle_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Small/SitGroundLobby/RyuSml_SitGroundLobby_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Small/ObservatoryIdle/RyuSml_ObservatoryIdle_MotionPack.user"
+    },
+    {
+      "hash": 3372011198,
+      "name": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Small/HugeBenchCombi/RyuSml_HugeBenchCombi_MotionPack.user"
+    },
+    {
+      "hash": 1959574914,
+      "name": "GameDesign/NPC/EnumMaker/NpcFsmLikeAction_Ryujin.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_DataList": [
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/BasicIdle/RyuNml_BasicIdle_Action.fsmv2",
+          "_TalkFsm": "GameDesign/NPC/Data/FsmLikeAction/_TalkFSM/Idle/Idle_Talk.fsmv2",
+          "_MotionPack": {
+            "index": 1,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/BasicIdle/RyuNml_BasicIdle_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": true,
+          "_AccessoryTypes": [
+            65535,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": "IDLE",
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/BasicTurn/RyuNml_BasicTurn_Action.fsmv2",
+          "_TalkFsm": "",
+          "_MotionPack": {
+            "index": 6,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/BasicTurn/RyuNml_BasicTurn_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": false,
+          "_PlayStartMotion_Of_NextMoveAction": false,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": true,
+          "_AccessoryTypes": [
+            65535,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": "TURN",
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/BasicMove/RyuNml_BasicMove_Action.fsmv2",
+          "_TalkFsm": "GameDesign/NPC/Data/FsmLikeAction/_TalkFSM/Move/Move_Talk.fsmv2",
+          "_MotionPack": {
+            "index": 9,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/BasicMove/RyuNml_BasicMove_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": false,
+          "_PlayStartMotion_Of_NextMoveAction": false,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": true,
+          "_SelectedAccessory": true,
+          "_AccessoryTypes": [
+            65535,
+            65535,
+            65535
+          ],
+          "_ReachParam": {
+            "index": 10,
+            "type": "app.user_data.NpcReachCurveParam",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/_VariousData/ReachParam/RyuNml_BasicMove_ReachParam.user"
+          },
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": "MOVE|WALK",
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/AvoidMove/RyuNml_AvoidMove_Action.fsmv2",
+          "_TalkFsm": "GameDesign/NPC/Data/FsmLikeAction/_TalkFSM/AvoidMove/AvoidMove_Talk.fsmv2",
+          "_MotionPack": {
+            "index": 13,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/AvoidMove/RyuNml_AvoidMove_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": false,
+          "_PlayStartMotion_Of_NextMoveAction": false,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": true,
+          "_SelectedAccessory": true,
+          "_AccessoryTypes": [
+            65535,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": "WALK|AVOID",
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/BumpedMove/RyuNml_BumpedMove_Action.fsmv2",
+          "_TalkFsm": "GameDesign/NPC/Data/FsmLikeAction/_TalkFSM/AvoidMove/AvoidMove_Talk.fsmv2",
+          "_MotionPack": {
+            "index": 16,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/BumpedMove/RyuNml_BumpedMove_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": false,
+          "_PlayStartMotion_Of_NextMoveAction": false,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": true,
+          "_SelectedAccessory": true,
+          "_AccessoryTypes": [
+            65535,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": "WALK|AVOID",
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/BumpedWait/RyuNml_BumpedWait_Action.fsmv2",
+          "_TalkFsm": "GameDesign/NPC/Data/FsmLikeAction/_TalkFSM/Idle/Idle_Talk.fsmv2",
+          "_MotionPack": {
+            "index": 18,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/BumpedWait/RyuNml_BumpedWait_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": true,
+          "_AccessoryTypes": [
+            65535,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": "AVOID",
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/ReadBook/RyuNml_ReadBook_Action.fsmv2",
+          "_TalkFsm": "GameDesign/NPC/Data/FsmLikeAction/_TalkFSM/ReadBook/ReadBook_RyuNml_Talk.fsmv2",
+          "_MotionPack": {
+            "index": 21,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/ReadBook/RyuNml_ReadBook_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            2040865536,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/SitReadBook/RyuNml_SitReadBook_Action.fsmv2",
+          "_TalkFsm": "GameDesign/NPC/Data/FsmLikeAction/_TalkFSM/SitReadBook/SitReadBook_RyuNml_Talk.fsmv2",
+          "_MotionPack": {
+            "index": 24,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/SitReadBook/RyuNml_SitReadBook_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            2040865536,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": "BENCH",
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/SitGround/RyuNml_SitGround_Action.fsmv2",
+          "_TalkFsm": "GameDesign/NPC/Data/FsmLikeAction/_TalkFSM/SitGround/SitGround_Talk.fsmv2",
+          "_MotionPack": {
+            "index": 27,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/SitGround/RyuNml_SitGround_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": true,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            65535,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": "BENCH",
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/Mediation/RyuNml_Mediation_Action.fsmv2",
+          "_TalkFsm": "GameDesign/NPC/Data/FsmLikeAction/_TalkFSM/Mediation/Mediation_Talk.fsmv2",
+          "_MotionPack": {
+            "index": 29,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/Mediation/RyuNml_Mediation_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": true,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": true,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            65535,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": "PRAY",
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/EggBasketTake/RyuNml_EggBasketTake_Action.fsmv2",
+          "_TalkFsm": "GameDesign/NPC/Data/FsmLikeAction/_TalkFSM/Idle/Idle_Talk.fsmv2",
+          "_MotionPack": {
+            "index": 32,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/EggBasketTake/RyuNml_EggBasketTake_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            95345840,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/EggBasketPut/RyuNml_EggBasketPut_Action.fsmv2",
+          "_TalkFsm": "GameDesign/NPC/Data/FsmLikeAction/_TalkFSM/Idle/Idle_Talk.fsmv2",
+          "_MotionPack": {
+            "index": 34,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/EggBasketPut/RyuNml_EggBasketPut_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            95345840,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/MangosteenBasketTake/RyuNml_MangosteenBasketTake_Action.fsmv2",
+          "_TalkFsm": "GameDesign/NPC/Data/FsmLikeAction/_TalkFSM/Idle/Idle_Talk.fsmv2",
+          "_MotionPack": {
+            "index": 36,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/MangosteenBasketTake/RyuNml_MangosteenBasketTake_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            583765760,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/MangosteenBasketPut/RyuNml_MangosteenBasketPut_Action.fsmv2",
+          "_TalkFsm": "GameDesign/NPC/Data/FsmLikeAction/_TalkFSM/Idle/Idle_Talk.fsmv2",
+          "_MotionPack": {
+            "index": 38,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/MangosteenBasketPut/RyuNml_MangosteenBasketPut_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            583765760,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/EggCollect/RyuNml_EggCollect_Action.fsmv2",
+          "_TalkFsm": "GameDesign/NPC/Data/FsmLikeAction/_TalkFSM/Idle/Idle_Talk.fsmv2",
+          "_MotionPack": {
+            "index": 40,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/EggCollect/RyuNml_EggCollect_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            95345840,
+            308299712,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/Gatekeeper/RyuNml_Gatekeeper_Action.fsmv2",
+          "_TalkFsm": "GameDesign/NPC/Data/FsmLikeAction/_TalkFSM/Gatekeeper/Gatekeeper_RyuNml_Talk.fsmv2",
+          "_MotionPack": {
+            "index": 42,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/Gatekeeper/RyuNml_Gatekeeper_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": true,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            751783232,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/StickTake/RyuNml_StickTake_Action.fsmv2",
+          "_TalkFsm": "GameDesign/NPC/Data/FsmLikeAction/_TalkFSM/Idle/Idle_Talk.fsmv2",
+          "_MotionPack": {
+            "index": 44,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/StickTake/RyuNml_StickTake_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            751783232,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/StickPut/RyuNml_StickPut_Action.fsmv2",
+          "_TalkFsm": "GameDesign/NPC/Data/FsmLikeAction/_TalkFSM/Idle/Idle_Talk.fsmv2",
+          "_MotionPack": {
+            "index": 46,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/StickPut/RyuNml_StickPut_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            751783232,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/Bench/RyuNml_Bench_Action.fsmv2",
+          "_TalkFsm": "GameDesign/NPC/Data/FsmLikeAction/_TalkFSM/Bench/Bench_Talk.fsmv2",
+          "_MotionPack": {
+            "index": 48,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/Bench/RyuNml_Bench_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": true,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            65535,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": "BENCH",
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/LeanBack/RyuNml_LeanBack_Action.fsmv2",
+          "_TalkFsm": "GameDesign/NPC/Data/FsmLikeAction/_TalkFSM/LeanBack/LeanBack_Talk.fsmv2",
+          "_MotionPack": {
+            "index": 50,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/LeanBack/RyuNml_LeanBack_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": true,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            65535,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/CheckLugagge/RyuNml_CheckLugagge_Action.fsmv2",
+          "_TalkFsm": "GameDesign/NPC/Data/FsmLikeAction/_TalkFSM/Idle/Idle_Talk.fsmv2",
+          "_MotionPack": {
+            "index": 52,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/CheckLugagge/RyuNml_CheckLugagge_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": true,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": true,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            65535,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/LivelyIdle/RyuNml_LivelyIdle_Action.fsmv2",
+          "_TalkFsm": "",
+          "_MotionPack": {
+            "index": 54,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/LivelyIdle/RyuNml_LivelyIdle_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": true,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            65535,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/FastTravelDeparture/RyuNml_FastTravelDeparture_Action.fsmv2",
+          "_TalkFsm": "",
+          "_MotionPack": {
+            "index": 56,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/FastTravelDeparture/RyuNml_FastTravelDeparture_MotionPack.user"
+          },
+          "_ActionEffectData": {
+            "index": 57,
+            "type": "app.user_data.NpcFsmLikeActionEffectData",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/_VariousData/ActionEffectData/RyuNml_FastTravelDeparture.user"
+          },
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            1336747136,
+            31529,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/FastTravelReturn/RyuNml_FastTravelReturn_Action.fsmv2",
+          "_TalkFsm": "",
+          "_MotionPack": {
+            "index": 59,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/FastTravelReturn/RyuNml_FastTravelReturn_MotionPack.user"
+          },
+          "_ActionEffectData": {
+            "index": 60,
+            "type": "app.user_data.NpcFsmLikeActionEffectData",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/_VariousData/ActionEffectData/RyuNml_FastTravelReturn.user"
+          },
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            1336747136,
+            31529,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/BoxTake/RyuNml_BoxTake_Action.fsmv2",
+          "_TalkFsm": "GameDesign/NPC/Data/FsmLikeAction/_TalkFSM/Idle/Idle_Talk.fsmv2",
+          "_MotionPack": {
+            "index": 62,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/BoxTake/RyuNml_BoxTake_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            1305288192,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/BoxPut/RyuNml_BoxPut_Action.fsmv2",
+          "_TalkFsm": "GameDesign/NPC/Data/FsmLikeAction/_TalkFSM/Idle/Idle_Talk.fsmv2",
+          "_MotionPack": {
+            "index": 64,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/BoxPut/RyuNml_BoxPut_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            1305288192,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/MangosteenCollect/RyuNml_MangosteenCollect_Action.fsmv2",
+          "_TalkFsm": "GameDesign/NPC/Data/FsmLikeAction/_TalkFSM/Idle/Idle_Talk.fsmv2",
+          "_MotionPack": {
+            "index": 66,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/MangosteenCollect/RyuNml_MangosteenCollect_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            583765760,
+            1941298944,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/MangosteenPour/RyuNml_MangosteenPour_Action.fsmv2",
+          "_TalkFsm": "GameDesign/NPC/Data/FsmLikeAction/_TalkFSM/Idle/Idle_Talk.fsmv2",
+          "_MotionPack": {
+            "index": 68,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/MangosteenPour/RyuNml_MangosteenPour_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            583765760,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/MangosteenSorting/RyuNml_MangosteenSorting_Action.fsmv2",
+          "_TalkFsm": "GameDesign/NPC/Data/FsmLikeAction/_TalkFSM/Idle/Idle_Talk.fsmv2",
+          "_MotionPack": {
+            "index": 70,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/MangosteenSorting/RyuNml_MangosteenSorting_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": true,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            1941298944,
+            1941298944,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/MangosteenLamp/RyuNml_MangosteenLamp_Action.fsmv2",
+          "_TalkFsm": "GameDesign/NPC/Data/FsmLikeAction/_TalkFSM/MangosteenLamp/MangosteenLamp_Talk.fsmv2",
+          "_MotionPack": {
+            "index": 72,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/MangosteenLamp/RyuNml_MangosteenLamp_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            1163038848,
+            -1357608448,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/Lie/RyuNml_Lie_Action.fsmv2",
+          "_TalkFsm": "",
+          "_MotionPack": {
+            "index": 74,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/Lie/RyuNml_Lie_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": true,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": true,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            65535,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": "SLEEP",
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/ShelterIdle/RyuNml_ShelterIdle_Action.fsmv2",
+          "_TalkFsm": "",
+          "_MotionPack": {
+            "index": 77,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/ShelterIdle/RyuNml_ShelterIdle_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            65535,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/FollowIdle/RyuNml_FollowIdle_Action.fsmv2",
+          "_TalkFsm": "",
+          "_MotionPack": {
+            "index": 79,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/FollowIdle/RyuNml_FollowIdle_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": false,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": true,
+          "_AccessoryTypes": [
+            65535,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "IDLE",
+          "_ActionAttr": "IDLE",
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/StoryU14002Mangosteen/RyuNml_StoryU14002Mangosteen_Action.fsmv2",
+          "_TalkFsm": "",
+          "_MotionPack": {
+            "index": 82,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/StoryU14002Mangosteen/RyuNml_StoryU14002Mangosteen_MotionPack.user"
+          },
+          "_ActionEffectData": {
+            "index": 83,
+            "type": "app.user_data.NpcFsmLikeActionEffectData",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/_VariousData/ActionEffectData/RyuNml_StoryU14002Mangosteen.user"
+          },
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            1941298944,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/StoryU14012SitGround/RyuNml_StoryU14012SitGround_Action.fsmv2",
+          "_TalkFsm": "GameDesign/NPC/Data/FsmLikeAction/_TalkFSM/SitGround/SitGround_Talk.fsmv2",
+          "_MotionPack": {
+            "index": 85,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/StoryU14012SitGround/RyuNml_StoryU14012SitGround_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            65535,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": "BENCH",
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/RecitalIdle/RyuNml_RecitalIdle_Action.fsmv2",
+          "_TalkFsm": "",
+          "_MotionPack": {
+            "index": 87,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/RecitalIdle/RyuNml_RecitalIdle_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": true,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            65535,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/RecitalEntry/RyuNml_RecitalEntry_Action.fsmv2",
+          "_TalkFsm": "",
+          "_MotionPack": {
+            "index": 89,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/RecitalEntry/RyuNml_RecitalEntry_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": true,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            65535,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/RecitalExit/RyuNml_RecitalExit_Action.fsmv2",
+          "_TalkFsm": "",
+          "_MotionPack": {
+            "index": 91,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/RecitalExit/RyuNml_RecitalExit_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": true,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            65535,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/RecitalMain/RyuNml_RecitalMain_Action.fsmv2",
+          "_TalkFsm": "",
+          "_MotionPack": {
+            "index": 93,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/RecitalMain/RyuNml_RecitalMain_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": true,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            65535,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/RecitalMainVari2/RyuNml_RecitalMainVari2_Action.fsmv2",
+          "_TalkFsm": "",
+          "_MotionPack": {
+            "index": 95,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/RecitalMainVari2/RyuNml_RecitalMainVari2_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": true,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            65535,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/RecitalMainVari3/RyuNml_RecitalMainVari3_Action.fsmv2",
+          "_TalkFsm": "",
+          "_MotionPack": {
+            "index": 97,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/RecitalMainVari3/RyuNml_RecitalMainVari3_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": true,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            65535,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/RecitalMainVari4/RyuNml_RecitalMainVari4_Action.fsmv2",
+          "_TalkFsm": "",
+          "_MotionPack": {
+            "index": 99,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/RecitalMainVari4/RyuNml_RecitalMainVari4_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": true,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            65535,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/RecitalMainVari5/RyuNml_RecitalMainVari5_Action.fsmv2",
+          "_TalkFsm": "",
+          "_MotionPack": {
+            "index": 101,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/RecitalMainVari5/RyuNml_RecitalMainVari5_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": true,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            65535,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/RecitalStandby/RyuNml_RecitalStandby_Action.fsmv2",
+          "_TalkFsm": "",
+          "_MotionPack": {
+            "index": 103,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/RecitalStandby/RyuNml_RecitalStandby_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": true,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            65535,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/ViewingRecital/RyuNml_ViewingRecital_Action.fsmv2",
+          "_TalkFsm": "GameDesign/NPC/Data/FsmLikeAction/_TalkFSM/Idle/Idle_Talk.fsmv2",
+          "_MotionPack": {
+            "index": 105,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/ViewingRecital/RyuNml_ViewingRecital_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": true,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": true,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            65535,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/DiningStand/RyuNml_DiningStand_Action.fsmv2",
+          "_TalkFsm": "GameDesign/NPC/Data/FsmLikeAction/_TalkFSM/DiningStand/DiningStand_Talk.fsmv2",
+          "_MotionPack": {
+            "index": 107,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/DiningStand/RyuNml_DiningStand_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            31868,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/DiningBench/RyuNml_DiningBench_Action.fsmv2",
+          "_TalkFsm": "GameDesign/NPC/Data/FsmLikeAction/_TalkFSM/DiningBench/DiningBench_Talk.fsmv2",
+          "_MotionPack": {
+            "index": 109,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/DiningBench/RyuNml_DiningBench_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            31868,
+            10585,
+            11689
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/JugTake/RyuNml_JugTake_Action.fsmv2",
+          "_TalkFsm": "GameDesign/NPC/Data/FsmLikeAction/_TalkFSM/Idle/Idle_Talk.fsmv2",
+          "_MotionPack": {
+            "index": 111,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/JugTake/RyuNml_JugTake_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            31868,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/JugPut/RyuNml_JugPut_Action.fsmv2",
+          "_TalkFsm": "GameDesign/NPC/Data/FsmLikeAction/_TalkFSM/Idle/Idle_Talk.fsmv2",
+          "_MotionPack": {
+            "index": 113,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/JugPut/RyuNml_JugPut_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            31868,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/ViewingFireworks/RyuNml_ViewingFireworks_Action.fsmv2",
+          "_TalkFsm": "GameDesign/NPC/Data/FsmLikeAction/_TalkFSM/Idle/Idle_Talk.fsmv2",
+          "_MotionPack": {
+            "index": 115,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/ViewingFireworks/RyuNml_ViewingFireworks_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": true,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            65535,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/SitGroundLobby/RyuNml_SitGroundLobby_Action.fsmv2",
+          "_TalkFsm": "GameDesign/NPC/Data/FsmLikeAction/_TalkFSM/SitGround/SitGround_Lobby_Talk.fsmv2",
+          "_MotionPack": {
+            "index": 117,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/SitGroundLobby/RyuNml_SitGroundLobby_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            65535,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": "BENCH",
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/Viewing/RyuNml_Viewing_Action.fsmv2",
+          "_TalkFsm": "GameDesign/NPC/Data/FsmLikeAction/_TalkFSM/Idle/Idle_Talk.fsmv2",
+          "_MotionPack": {
+            "index": 119,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/Viewing/RyuNml_Viewing_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": true,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            65535,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/StareDollCombi/RyuNml_StareDollCombi_Action.fsmv2",
+          "_TalkFsm": "",
+          "_MotionPack": {
+            "index": 121,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/StareDollCombi/RyuNml_StareDollCombi_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": true,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            65535,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/BookTake/RyuNml_BookTake_Action.fsmv2",
+          "_TalkFsm": "GameDesign/NPC/Data/FsmLikeAction/_TalkFSM/Idle/Idle_Talk.fsmv2",
+          "_MotionPack": {
+            "index": 123,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/BookTake/RyuNml_BookTake_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            2040865536,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/BookPut/RyuNml_BookPut_Action.fsmv2",
+          "_TalkFsm": "GameDesign/NPC/Data/FsmLikeAction/_TalkFSM/Idle/Idle_Talk.fsmv2",
+          "_MotionPack": {
+            "index": 125,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/BookPut/RyuNml_BookPut_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            2040865536,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/BookVari2Take/RyuNml_BookVari2Take_Action.fsmv2",
+          "_TalkFsm": "GameDesign/NPC/Data/FsmLikeAction/_TalkFSM/Idle/Idle_Talk.fsmv2",
+          "_MotionPack": {
+            "index": 127,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/BookVari2Take/RyuNml_BookVari2Take_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            2040865536,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/BookVari2Put/RyuNml_BookVari2Put_Action.fsmv2",
+          "_TalkFsm": "GameDesign/NPC/Data/FsmLikeAction/_TalkFSM/Idle/Idle_Talk.fsmv2",
+          "_MotionPack": {
+            "index": 129,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/BookVari2Put/RyuNml_BookVari2Put_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            2040865536,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/ReadBookShelf/RyuNml_ReadBookShelf_Action.fsmv2",
+          "_TalkFsm": "GameDesign/NPC/Data/FsmLikeAction/_TalkFSM/Idle/Idle_Talk.fsmv2",
+          "_MotionPack": {
+            "index": 131,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/ReadBookShelf/RyuNml_ReadBookShelf_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": true,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            2040865536,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/ReadBookShelfVari2/RyuNml_ReadBookShelfVari2_Action.fsmv2",
+          "_TalkFsm": "GameDesign/NPC/Data/FsmLikeAction/_TalkFSM/Idle/Idle_Talk.fsmv2",
+          "_MotionPack": {
+            "index": 133,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/ReadBookShelfVari2/RyuNml_ReadBookShelfVari2_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": true,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            2040865536,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/CarrierFalconReceive/RyuNml_CarrierFalconReceive_Action.fsmv2",
+          "_TalkFsm": "",
+          "_MotionPack": {
+            "index": 135,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/CarrierFalconReceive/RyuNml_CarrierFalconReceive_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            8736,
+            2103977344,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/GuardRun/RyuNml_GuardRun_Action.fsmv2",
+          "_TalkFsm": "",
+          "_MotionPack": {
+            "index": 137,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/GuardRun/RyuNml_GuardRun_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": true,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            65535,
+            65535,
+            65535
+          ],
+          "_ReachParam": {
+            "index": 138,
+            "type": "app.user_data.NpcReachCurveParam",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/_VariousData/ReachParam/RyuNml_GuardRun_ReachParam.user"
+          },
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": "MOVE|RUN",
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/ObservatoryAssistant/RyuNml_ObservatoryAssistant_Action.fsmv2",
+          "_TalkFsm": "",
+          "_MotionPack": {
+            "index": 141,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Normal/ObservatoryAssistant/RyuNml_ObservatoryAssistant_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            2103977344,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Small/BasicIdle/RyuSml_BasicIdle_Action.fsmv2",
+          "_TalkFsm": "GameDesign/NPC/Data/FsmLikeAction/_TalkFSM/Idle/Idle_Talk.fsmv2",
+          "_MotionPack": {
+            "index": 143,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Small/BasicIdle/RyuSml_BasicIdle_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": true,
+          "_AccessoryTypes": [
+            65535,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": "IDLE",
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Small/BasicTurn/RyuSml_BasicTurn_Action.fsmv2",
+          "_TalkFsm": "",
+          "_MotionPack": {
+            "index": 145,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Small/BasicTurn/RyuSml_BasicTurn_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": false,
+          "_PlayStartMotion_Of_NextMoveAction": false,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": true,
+          "_AccessoryTypes": [
+            65535,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Small/BasicMove/RyuSml_BasicMove_Action.fsmv2",
+          "_TalkFsm": "GameDesign/NPC/Data/FsmLikeAction/_TalkFSM/Move/Move_Talk.fsmv2",
+          "_MotionPack": {
+            "index": 147,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Small/BasicMove/RyuSml_BasicMove_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": false,
+          "_PlayStartMotion_Of_NextMoveAction": false,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": true,
+          "_SelectedAccessory": true,
+          "_AccessoryTypes": [
+            65535,
+            65535,
+            65535
+          ],
+          "_ReachParam": {
+            "index": 148,
+            "type": "app.user_data.NpcReachCurveParam",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/_VariousData/ReachParam/RyuSml_BasicMove_ReachParam.user"
+          },
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": "MOVE|WALK",
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Small/AvoidMove/RyuSml_AvoidMove_Action.fsmv2",
+          "_TalkFsm": "GameDesign/NPC/Data/FsmLikeAction/_TalkFSM/AvoidMove/AvoidMove_Talk.fsmv2",
+          "_MotionPack": {
+            "index": 150,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Small/AvoidMove/RyuSml_AvoidMove_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": false,
+          "_PlayStartMotion_Of_NextMoveAction": false,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": true,
+          "_SelectedAccessory": true,
+          "_AccessoryTypes": [
+            65535,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": "WALK|AVOID",
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Small/BumpedMove/RyuSml_BumpedMove_Action.fsmv2",
+          "_TalkFsm": "GameDesign/NPC/Data/FsmLikeAction/_TalkFSM/AvoidMove/AvoidMove_Talk.fsmv2",
+          "_MotionPack": {
+            "index": 152,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Small/BumpedMove/RyuSml_BumpedMove_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": false,
+          "_PlayStartMotion_Of_NextMoveAction": false,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": true,
+          "_SelectedAccessory": true,
+          "_AccessoryTypes": [
+            65535,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": "WALK|AVOID",
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Small/BumpedWait/RyuSml_BumpedWait_Action.fsmv2",
+          "_TalkFsm": "GameDesign/NPC/Data/FsmLikeAction/_TalkFSM/Idle/Idle_Talk.fsmv2",
+          "_MotionPack": {
+            "index": 154,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Small/BumpedWait/RyuSml_BumpedWait_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": true,
+          "_AccessoryTypes": [
+            65535,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": "AVOID",
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Small/SitReadBook/RyuSml_SitReadBook_Action.fsmv2",
+          "_TalkFsm": "GameDesign/NPC/Data/FsmLikeAction/_TalkFSM/SitReadBook/SitReadBook_RyuSml_Talk.fsmv2",
+          "_MotionPack": {
+            "index": 156,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Small/SitReadBook/RyuSml_SitReadBook_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            2040865536,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": "BENCH",
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Small/SitGround/RyuSml_SitGround_Action.fsmv2",
+          "_TalkFsm": "GameDesign/NPC/Data/FsmLikeAction/_TalkFSM/SitGround/SitGround_Talk.fsmv2",
+          "_MotionPack": {
+            "index": 158,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Small/SitGround/RyuSml_SitGround_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": true,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            65535,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": "BENCH",
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Small/MeldingPot/RyuSml_MeldingPot_Action.fsmv2",
+          "_TalkFsm": "GameDesign/NPC/Data/FsmLikeAction/_TalkFSM/MeldingPot/MeldingPot_RyuSml_Talk.fsmv2",
+          "_MotionPack": {
+            "index": 160,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Small/MeldingPot/RyuSml_MeldingPot_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            -2143033856,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Small/CheckLuggage/RyuSml_CheckLuggage_Action.fsmv2",
+          "_TalkFsm": "GameDesign/NPC/Data/FsmLikeAction/_TalkFSM/Idle/Idle_Talk.fsmv2",
+          "_MotionPack": {
+            "index": 162,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Small/CheckLuggage/RyuSml_CheckLuggage_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": true,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": true,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            65535,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Small/MangosteenSorting/RyuSml_MangosteenSorting_Action.fsmv2",
+          "_TalkFsm": "GameDesign/NPC/Data/FsmLikeAction/_TalkFSM/Idle/Idle_Talk.fsmv2",
+          "_MotionPack": {
+            "index": 164,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Small/MangosteenSorting/RyuSml_MangosteenSorting_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": true,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            1941298944,
+            1941298944,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Small/HerbPick/RyuSml_HerbPick_Action.fsmv2",
+          "_TalkFsm": "GameDesign/NPC/Data/FsmLikeAction/_TalkFSM/Idle/Idle_Talk.fsmv2",
+          "_MotionPack": {
+            "index": 166,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Small/HerbPick/RyuSml_HerbPick_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            -32502380,
+            -1971077888,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Small/HerbBasketTake/RyuSml_HerbBasketTake_Action.fsmv2",
+          "_TalkFsm": "GameDesign/NPC/Data/FsmLikeAction/_TalkFSM/Idle/Idle_Talk.fsmv2",
+          "_MotionPack": {
+            "index": 168,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Small/HerbBasketTake/RyuSml_HerbBasketTake_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            -32502380,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Small/HerbBasketPut/RyuSml_HerbBasketPut_Action.fsmv2",
+          "_TalkFsm": "GameDesign/NPC/Data/FsmLikeAction/_TalkFSM/Idle/Idle_Talk.fsmv2",
+          "_MotionPack": {
+            "index": 170,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Small/HerbBasketPut/RyuSml_HerbBasketPut_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            -32502380,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Small/Sleep/RyuSml_Sleep_Action.fsmv2",
+          "_TalkFsm": "",
+          "_MotionPack": {
+            "index": 172,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Small/Sleep/RyuSml_Sleep_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": true,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": true,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            65535,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": "SLEEP",
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Small/HugeBench/RyuSml_HugeBench_Action.fsmv2",
+          "_TalkFsm": "GameDesign/NPC/Data/FsmLikeAction/_TalkFSM/Bench/Bench_RyuSml_Huge_Talk.fsmv2",
+          "_MotionPack": {
+            "index": 174,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Small/HugeBench/RyuSml_HugeBench_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": true,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": true,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            65535,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": "BENCH",
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Small/ShelterIdle/RyuSml_ShelterIdle_Action.fsmv2",
+          "_TalkFsm": "",
+          "_MotionPack": {
+            "index": 176,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Small/ShelterIdle/RyuSml_ShelterIdle_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            65535,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Small/FollowIdle/RyuSml_FollowIdle_Action.fsmv2",
+          "_TalkFsm": "",
+          "_MotionPack": {
+            "index": 178,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Small/FollowIdle/RyuSml_FollowIdle_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": false,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": true,
+          "_AccessoryTypes": [
+            65535,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "IDLE",
+          "_ActionAttr": "IDLE",
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Small/U01008Lobby/RyuSml_U01008Lobby_Action.fsmv2",
+          "_TalkFsm": "",
+          "_MotionPack": {
+            "index": 180,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Small/U01008Lobby/RyuSml_U01008Lobby_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": true,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            -99486568,
+            14838,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Small/U01008LobbyFacilityIdle/RyuSml_U01008LobbyFacilityIdle_Action.fsmv2",
+          "_TalkFsm": "",
+          "_MotionPack": {
+            "index": 182,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Small/U01008LobbyFacilityIdle/RyuSml_U01008LobbyFacilityIdle_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": true,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            -99486568,
+            14838,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Small/SitGroundLobby/RyuSml_SitGroundLobby_Action.fsmv2",
+          "_TalkFsm": "GameDesign/NPC/Data/FsmLikeAction/_TalkFSM/SitGround/SitGround_Lobby_Talk.fsmv2",
+          "_MotionPack": {
+            "index": 184,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Small/SitGroundLobby/RyuSml_SitGroundLobby_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            65535,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": "BENCH",
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Small/ObservatoryIdle/RyuSml_ObservatoryIdle_Action.fsmv2",
+          "_TalkFsm": "GameDesign/NPC/Data/FsmLikeAction/_TalkFSM/Observatory_Counter/ObservatoryIdle_Talk.fsmv2",
+          "_MotionPack": {
+            "index": 186,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Small/ObservatoryIdle/RyuSml_ObservatoryIdle_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": false,
+          "_IsDiffTalkStance": true,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": false,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            2040865536,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": 0,
+          "_LookAtAdjustType": "HEAD"
+        },
+        {
+          "_Action": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Small/HugeBenchCombi/RyuSml_HugeBenchCombi_Action.fsmv2",
+          "_TalkFsm": "GameDesign/NPC/Data/FsmLikeAction/_TalkFSM/Bench/Bench_RyuSml_Huge_Talk.fsmv2",
+          "_MotionPack": {
+            "index": 188,
+            "type": "app.user_data.NpcMotionPack_Base",
+            "path": "GameDesign/NPC/Data/FsmLikeAction/Ryujin_Small/HugeBenchCombi/RyuSml_HugeBenchCombi_MotionPack.user"
+          },
+          "_ActionEffectData": {},
+          "_IsMotionPackFullLoad": true,
+          "_IsFacialAlwaysEnable": true,
+          "_IsDiffTalkStance": false,
+          "_PlayStopMotion_Of_PrevMoveAction": true,
+          "_PlayStartMotion_Of_NextMoveAction": true,
+          "_SkipUpstream_FirstAction": true,
+          "_IsPressed": false,
+          "_SelectedAccessory": false,
+          "_AccessoryTypes": [
+            65535,
+            65535,
+            65535
+          ],
+          "_ReachParam": {},
+          "_RetargetApplyType": "INVALID",
+          "_ActionAttr": "BENCH",
+          "_LookAtAdjustType": "HEAD"
+        }
+      ],
+      "_ActionEnum": {
+        "index": 190,
+        "type": "ace.user_data.EnumMaker",
+        "path": "GameDesign/NPC/EnumMaker/NpcFsmLikeAction_Ryujin.user"
+      }
+    }
+  ]
+}

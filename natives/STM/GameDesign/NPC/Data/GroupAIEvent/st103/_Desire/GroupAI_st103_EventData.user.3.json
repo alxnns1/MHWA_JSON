@@ -1,0 +1,112 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 2982144844,
+      "name": "GameDesign/NPC/Data/Combination/3_Direct/Combi313_003/Combi313_003_pkg.user"
+    },
+    {
+      "hash": 570898789,
+      "name": "GameDesign/NPC/Data/GroupAIEvent/st103/OilFes_CollectPhase/_NpcCastingPackageList_st103_OilFesCollect.user"
+    },
+    {
+      "hash": 570898789,
+      "name": "GameDesign/NPC/Data/GroupAIEvent/st103/OilFes_CollectPhase/_NpcCastingPackageList_st103_OilFesCollect_MR.user"
+    },
+    {
+      "hash": 570898789,
+      "name": "GameDesign/NPC/Data/GroupAIEvent/st103/OilFes_CollectPhaseVari2/_NpcCastingPackageList_st103_OilFesCollect_Failure.user"
+    },
+    {
+      "hash": 570898789,
+      "name": "GameDesign/NPC/Data/GroupAIEvent/st103/OilFes_CollectPhaseVari2/_NpcCastingPackageList_st103_OilFesCollect_Failure_MR.user"
+    },
+    {
+      "hash": 570898789,
+      "name": "GameDesign/NPC/Data/GroupAIEvent/st103/CaravanVisit/_NpcCastingPackageList_st103_CaravanVisit.user"
+    },
+    {
+      "hash": 1086757291,
+      "name": "GameDesign/NPC/Data/GroupAIEvent/st103/_Desire/GroupAI_st103_DesirePack.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_DataList": [
+        {
+          "_EndCondition": "DESIRE_END",
+          "_EventParam": {
+            "_CombiPackage": {
+              "index": 1,
+              "type": "app.user_data.NpcCombinationPackage",
+              "path": "GameDesign/NPC/Data/Combination/3_Direct/Combi313_003/Combi313_003_pkg.user"
+            },
+            "_Timer": 60.0
+          },
+          "_EnumFixedID": 2125553280
+        },
+        {
+          "_EndCondition": "DESIRE_END",
+          "_EventParam": {
+            "_CastingPackageList": {
+              "index": 4,
+              "type": "app.user_data.NpcCastingPackageList",
+              "path": "GameDesign/NPC/Data/GroupAIEvent/st103/OilFes_CollectPhase/_NpcCastingPackageList_st103_OilFesCollect.user"
+            },
+            "_CastingPackageList_MR": {
+              "index": 5,
+              "type": "app.user_data.NpcCastingPackageList",
+              "path": "GameDesign/NPC/Data/GroupAIEvent/st103/OilFes_CollectPhase/_NpcCastingPackageList_st103_OilFesCollect_MR.user"
+            },
+            "_ImmediateChange": true,
+            "_ForceTerminate": false,
+            "_ForceTerminateExit": true,
+            "_Layer": "EVENT"
+          },
+          "_EnumFixedID": 155108416
+        },
+        {
+          "_EndCondition": "DESIRE_END",
+          "_EventParam": {
+            "_CastingPackageList": {
+              "index": 8,
+              "type": "app.user_data.NpcCastingPackageList",
+              "path": "GameDesign/NPC/Data/GroupAIEvent/st103/OilFes_CollectPhaseVari2/_NpcCastingPackageList_st103_OilFesCollect_Failure.user"
+            },
+            "_CastingPackageList_MR": {
+              "index": 9,
+              "type": "app.user_data.NpcCastingPackageList",
+              "path": "GameDesign/NPC/Data/GroupAIEvent/st103/OilFes_CollectPhaseVari2/_NpcCastingPackageList_st103_OilFesCollect_Failure_MR.user"
+            },
+            "_ImmediateChange": true,
+            "_ForceTerminate": false,
+            "_ForceTerminateExit": true,
+            "_Layer": "EVENT"
+          },
+          "_EnumFixedID": -1233639296
+        },
+        {
+          "_EndCondition": "DESIRE_END",
+          "_EventParam": {
+            "_CastingPackageList": {
+              "index": 12,
+              "type": "app.user_data.NpcCastingPackageList",
+              "path": "GameDesign/NPC/Data/GroupAIEvent/st103/CaravanVisit/_NpcCastingPackageList_st103_CaravanVisit.user"
+            },
+            "_CastingPackageList_MR": {},
+            "_ImmediateChange": true,
+            "_ForceTerminate": true,
+            "_ForceTerminateExit": false,
+            "_Layer": "EVENT"
+          },
+          "_EnumFixedID": -2081456128
+        }
+      ],
+      "_DesirePack": {
+        "index": 15,
+        "type": "app.user_data.NpcDesirePack",
+        "path": "GameDesign/NPC/Data/GroupAIEvent/st103/_Desire/GroupAI_st103_DesirePack.user"
+      }
+    }
+  ]
+}

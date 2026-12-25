@@ -1,0 +1,112 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 1830313995,
+      "name": "GameDesign/NPC/Partner/CommonData/Param/EnemyList/NpcPartner_UseBombIgnore_EmList.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_DefaultParam": {
+        "_CoolTime": {
+          "_Complete": {
+            "start": 0.0,
+            "end": 0.0
+          },
+          "_Cancel": {
+            "start": 0.0,
+            "end": 0.0
+          },
+          "_Group": {
+            "start": 0.0,
+            "end": 0.0
+          }
+        },
+        "_StartConditionParams": [
+          {
+            "_Param": {},
+            "_Inverse": false
+          }
+        ],
+        "_EndConditionParams": [],
+        "_ContinueConditionParams": []
+      },
+      "_OverwriteKindParams": [
+        {
+          "_Param": {
+            "_CoolTime": {
+              "_Complete": {
+                "start": 15.0,
+                "end": 15.0
+              },
+              "_Cancel": {
+                "start": 5.0,
+                "end": 5.0
+              },
+              "_Group": {
+                "start": 0.0,
+                "end": 0.0
+              }
+            },
+            "_StartConditionParams": [
+              {
+                "_Param": {
+                  "_Condition": "SLEEP"
+                },
+                "_Inverse": false
+              },
+              {
+                "_Param": {},
+                "_Inverse": true
+              },
+              {
+                "_Param": {
+                  "_IsSelfSet": true,
+                  "_EmToBombRange": 3.0,
+                  "_ToBombRange": 15.0
+                },
+                "_Inverse": false
+              },
+              {
+                "_Param": {
+                  "_ItemID": "ITEM_0223"
+                },
+                "_Inverse": false
+              },
+              {
+                "_Param": {
+                  "_Range": {
+                    "start": 0.0,
+                    "end": 80.0
+                  },
+                  "_IgnoreEmListData": {
+                    "index": 15,
+                    "type": "app.user_data.NpcCmnEnemyListData",
+                    "path": "GameDesign/NPC/Partner/CommonData/Param/EnemyList/NpcPartner_UseBombIgnore_EmList.user"
+                  }
+                },
+                "_Inverse": true
+              }
+            ],
+            "_EndConditionParams": [
+              {
+                "_Param": {
+                  "_ItemID": "ITEM_0223"
+                },
+                "_Inverse": true
+              },
+              {
+                "_Param": {},
+                "_Inverse": false
+              }
+            ],
+            "_ContinueConditionParams": []
+          },
+          "_KindType": "UTILITY_ITEM",
+          "_KindLv": "LV2"
+        }
+      ]
+    }
+  ]
+}

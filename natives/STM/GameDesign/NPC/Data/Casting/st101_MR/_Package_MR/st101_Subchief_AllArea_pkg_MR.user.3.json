@@ -1,0 +1,216 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 2982144844,
+      "name": "GameDesign/NPC/Data/Combination/3_Direct/Combi311_013/NpcCombi311_013_pkg_Raptor_Area_No069.user"
+    },
+    {
+      "hash": 3955274629,
+      "name": "GameDesign/NPC/Data/Casting/st101/Raptor_Area/HumAdl_st101_Raptor_Area_Give_Directions.user"
+    },
+    {
+      "hash": 2982144844,
+      "name": "GameDesign/NPC/Data/Combination/3_Direct_MR/Combi311_021_MR/Combi311_021_pkg_MR.user"
+    },
+    {
+      "hash": 2982144844,
+      "name": "GameDesign/NPC/Data/Combination/3_Direct_MR/Combi311_022_MR/Combi311_022_pkg_MR.user"
+    },
+    {
+      "hash": 2982144844,
+      "name": "GameDesign/NPC/Data/Combination/3_Direct_MR/Combi311_026_MR/Combi311_026_pkg_MR.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_DataList": [
+        {
+          "_IsTaskAsset": false,
+          "_TaskAsset": {},
+          "_CombiAsset": {
+            "index": 1,
+            "type": "app.user_data.NpcCombinationPackage",
+            "path": "GameDesign/NPC/Data/Combination/3_Direct/Combi311_013/NpcCombi311_013_pkg_Raptor_Area_No069.user"
+          },
+          "_TargetFixed": {
+            "_FixedID": -1
+          },
+          "_EnvironmentBit": {
+            "_Ruin": true,
+            "_BeforeAbnormal": false,
+            "_Abnormal": false,
+            "_AfterAbnormal": false,
+            "_Fertility": false
+          },
+          "_Schedule": "MORNING",
+          "_RandomWeight": 50,
+          "_ActionTime": {
+            "start": 200.0,
+            "end": 0.0
+          },
+          "_IsOnceDay": false,
+          "_MediatorKey_Place": "TYPE_25"
+        },
+        {
+          "_IsTaskAsset": true,
+          "_TaskAsset": {
+            "index": 7,
+            "type": "app.user_data.NpcTaskData",
+            "path": "GameDesign/NPC/Data/Casting/st101/Raptor_Area/HumAdl_st101_Raptor_Area_Give_Directions.user"
+          },
+          "_CombiAsset": {},
+          "_TargetFixed": {
+            "_FixedID": -771758592
+          },
+          "_EnvironmentBit": {
+            "_Ruin": true,
+            "_BeforeAbnormal": true,
+            "_Abnormal": false,
+            "_AfterAbnormal": true,
+            "_Fertility": true
+          },
+          "_Schedule": "DAYTIME",
+          "_RandomWeight": 50,
+          "_ActionTime": {
+            "start": 0.0,
+            "end": 0.0
+          },
+          "_IsOnceDay": false,
+          "_MediatorKey_Place": "INVALID"
+        },
+        {
+          "_IsTaskAsset": false,
+          "_TaskAsset": {},
+          "_CombiAsset": {
+            "index": 13,
+            "type": "app.user_data.NpcCombinationPackage",
+            "path": "GameDesign/NPC/Data/Combination/3_Direct_MR/Combi311_021_MR/Combi311_021_pkg_MR.user"
+          },
+          "_TargetFixed": {
+            "_FixedID": -1
+          },
+          "_EnvironmentBit": {
+            "_Ruin": true,
+            "_BeforeAbnormal": false,
+            "_Abnormal": false,
+            "_AfterAbnormal": false,
+            "_Fertility": true
+          },
+          "_Schedule": "EVENING",
+          "_RandomWeight": 50,
+          "_ActionTime": {
+            "start": 100.0,
+            "end": 100.0
+          },
+          "_IsOnceDay": false,
+          "_MediatorKey_Place": "INVALID"
+        },
+        {
+          "_IsTaskAsset": false,
+          "_TaskAsset": {},
+          "_CombiAsset": {
+            "index": 17,
+            "type": "app.user_data.NpcCombinationPackage",
+            "path": "GameDesign/NPC/Data/Combination/3_Direct_MR/Combi311_022_MR/Combi311_022_pkg_MR.user"
+          },
+          "_TargetFixed": {
+            "_FixedID": -1
+          },
+          "_EnvironmentBit": {
+            "_Ruin": true,
+            "_BeforeAbnormal": false,
+            "_Abnormal": false,
+            "_AfterAbnormal": false,
+            "_Fertility": true
+          },
+          "_Schedule": "EVENING",
+          "_RandomWeight": 50,
+          "_ActionTime": {
+            "start": 100.0,
+            "end": 100.0
+          },
+          "_IsOnceDay": false,
+          "_MediatorKey_Place": "INVALID"
+        },
+        {
+          "_IsTaskAsset": false,
+          "_TaskAsset": {},
+          "_CombiAsset": {
+            "index": 19,
+            "type": "app.user_data.NpcCombinationPackage",
+            "path": "GameDesign/NPC/Data/Combination/3_Direct_MR/Combi311_026_MR/Combi311_026_pkg_MR.user"
+          },
+          "_TargetFixed": {
+            "_FixedID": -1
+          },
+          "_EnvironmentBit": {
+            "_Ruin": true,
+            "_BeforeAbnormal": false,
+            "_Abnormal": false,
+            "_AfterAbnormal": false,
+            "_Fertility": true
+          },
+          "_Schedule": "EVENING",
+          "_RandomWeight": 50,
+          "_ActionTime": {
+            "start": 100.0,
+            "end": 100.0
+          },
+          "_IsOnceDay": false,
+          "_MediatorKey_Place": "INVALID"
+        }
+      ],
+      "_SettingData": {
+        "_TargetList": [
+          {
+            "_FixedID": -771758592
+          },
+          {
+            "_FixedID": 16
+          },
+          {
+            "_FixedID": 25
+          },
+          {
+            "_FixedID": 27
+          },
+          {
+            "_FixedID": 26
+          },
+          {
+            "_FixedID": 27795
+          },
+          {
+            "_FixedID": 49
+          },
+          {
+            "_FixedID": 28
+          },
+          {
+            "_FixedID": 47
+          },
+          {
+            "_FixedID": 7579
+          },
+          {
+            "_FixedID": 18814
+          },
+          {
+            "_FixedID": 16300
+          },
+          {
+            "_FixedID": 7490
+          },
+          {
+            "_FixedID": 19576
+          },
+          {
+            "_FixedID": 20939
+          }
+        ],
+        "_Priority": -1
+      }
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "resource_names": [],
+  "children": [],
+  "rsz": [
+    {
+      "_DefaultParam": {
+        "_CoolTime": {
+          "_Complete": {
+            "start": 30.0,
+            "end": 30.0
+          },
+          "_Cancel": {
+            "start": 5.0,
+            "end": 0.0
+          },
+          "_Group": {
+            "start": 0.0,
+            "end": 0.0
+          }
+        },
+        "_StartConditionParams": [
+          {
+            "_Param": {
+              "_TargetEmID": "EM0164_50_0"
+            },
+            "_Inverse": true
+          },
+          {
+            "_Param": {},
+            "_Inverse": false
+          },
+          {
+            "_Param": {
+              "_Condition": "WEAK_ATTR_BOOST",
+              "_ResistLevel": "ZERO"
+            },
+            "_Inverse": false
+          },
+          {
+            "_Param": {
+              "_CrystalType": "CRYSTAL",
+              "_DetectType": "PL_TO_GM",
+              "_NpcToGmRange": {
+                "start": 0.0,
+                "end": 40.0
+              },
+              "_PlToGmRange": {
+                "start": 0.0,
+                "end": 7.0
+              },
+              "_EmToGmRange": {
+                "start": 0.0,
+                "end": 4.0
+              }
+            },
+            "_Inverse": false
+          },
+          {
+            "_Param": {},
+            "_Inverse": false
+          },
+          {
+            "_Param": {
+              "_TargetType": "ENERGY_CRYSTAL",
+              "_IsDungTarget": false,
+              "_TargetEnemyRange": 0.0,
+              "_SlingerTargetRange": 0.0,
+              "_PlToGM039Range": {
+                "start": 0.0,
+                "end": 0.0
+              }
+            },
+            "_Inverse": false
+          },
+          {
+            "_Param": {
+              "_CheckHate": false
+            },
+            "_Inverse": true
+          }
+        ],
+        "_EndConditionParams": [
+          {
+            "_Param": {
+              "_IsWeakAmmo": true,
+              "_AmmoType": "NONE"
+            },
+            "_Inverse": false
+          }
+        ],
+        "_ContinueConditionParams": []
+      },
+      "_OverwriteKindParams": []
+    }
+  ]
+}

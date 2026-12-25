@@ -1,0 +1,721 @@
+{
+  "version": 12,
+  "hash1": 16318751215938111715,
+  "hash2": 14829735430164339081,
+  "userdata": [
+    {
+      "hash": 924677133,
+      "crc": 3452816845,
+      "path": "GameDesign/NPC/CommonData/PointGraph/LinearAct/ConditionData/ST101_U00001_03_Condition.user"
+    },
+    {
+      "hash": 3372011198,
+      "crc": 3452816845,
+      "path": "GameDesign/NPC/Data/FsmLikeAction/Human_Unique_Advisor/BasicMove/HumUnq_Advisor_BasicMove_MotionPack.user"
+    }
+  ],
+  "points": [
+    {
+      "a": [
+        -837.58813,
+        10.411626,
+        1005.0603,
+        0.0
+      ],
+      "b": [
+        -822.3174,
+        14.577671,
+        1034.808,
+        0.0
+      ],
+      "c": [
+        5,
+        1,
+        7,
+        2
+      ]
+    },
+    {
+      "a": [
+        -837.58813,
+        10.411626,
+        1005.0603,
+        0.0
+      ],
+      "b": [
+        -822.3174,
+        14.577671,
+        1020.6371,
+        0.0
+      ],
+      "c": [
+        2,
+        2,
+        5,
+        2
+      ]
+    },
+    {
+      "a": [
+        -837.58813,
+        10.411626,
+        1005.0603,
+        0.0
+      ],
+      "b": [
+        -822.3174,
+        14.577671,
+        1018.3602,
+        0.0
+      ],
+      "c": [
+        1,
+        3,
+        4,
+        2
+      ]
+    },
+    {
+      "a": [
+        -837.58813,
+        10.411626,
+        1005.0603,
+        0.0
+      ],
+      "b": [
+        -822.3174,
+        14.577671,
+        1016.97656,
+        0.0
+      ],
+      "c": [
+        0,
+        -1,
+        -1,
+        0
+      ]
+    },
+    {
+      "a": [
+        -837.58813,
+        10.411626,
+        1016.97656,
+        0.0
+      ],
+      "b": [
+        -822.3174,
+        14.577671,
+        1018.3602,
+        0.0
+      ],
+      "c": [
+        11,
+        -1,
+        -1,
+        0
+      ]
+    },
+    {
+      "a": [
+        -837.58813,
+        10.411626,
+        1018.3602,
+        0.0
+      ],
+      "b": [
+        -822.3174,
+        14.577671,
+        1020.6371,
+        0.0
+      ],
+      "c": [
+        4,
+        6,
+        -1,
+        0
+      ]
+    },
+    {
+      "a": [
+        -837.58813,
+        10.411626,
+        1018.3602,
+        0.0
+      ],
+      "b": [
+        -833.22144,
+        14.577671,
+        1020.6371,
+        0.0
+      ],
+      "c": [
+        3,
+        -1,
+        -1,
+        0
+      ]
+    },
+    {
+      "a": [
+        -837.58813,
+        10.411626,
+        1020.6371,
+        0.0
+      ],
+      "b": [
+        -822.3174,
+        14.577671,
+        1034.808,
+        0.0
+      ],
+      "c": [
+        9,
+        8,
+        10,
+        2
+      ]
+    },
+    {
+      "a": [
+        -837.58813,
+        10.411626,
+        1020.6371,
+        0.0
+      ],
+      "b": [
+        -822.3174,
+        14.577671,
+        1021.1306,
+        0.0
+      ],
+      "c": [
+        8,
+        9,
+        -1,
+        0
+      ]
+    },
+    {
+      "a": [
+        -837.58813,
+        10.411626,
+        1020.6371,
+        0.0
+      ],
+      "b": [
+        -833.22144,
+        14.577671,
+        1021.1306,
+        0.0
+      ],
+      "c": [
+        7,
+        -1,
+        -1,
+        0
+      ]
+    },
+    {
+      "a": [
+        -837.58813,
+        10.411626,
+        1021.1306,
+        0.0
+      ],
+      "b": [
+        -822.3174,
+        14.577671,
+        1034.808,
+        0.0
+      ],
+      "c": [
+        10,
+        11,
+        -1,
+        0
+      ]
+    },
+    {
+      "a": [
+        -837.58813,
+        10.411626,
+        1021.1306,
+        0.0
+      ],
+      "b": [
+        -822.3174,
+        14.577671,
+        1034.808,
+        0.0
+      ],
+      "c": [
+        6,
+        -1,
+        -1,
+        0
+      ]
+    }
+  ],
+  "graph": [],
+  "nodes": [
+    {
+      "v0": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "LocalPosition": [
+        -825.60443,
+        10.411626,
+        1005.0603,
+        0.0
+      ],
+      "Attributes": 0,
+      "STRUCT__DegY__HasValue": true,
+      "STRUCT__DegY__Value": 150.0,
+      "_MoveType": "WALK",
+      "_MoveBlendRate": 0.27,
+      "_DisableNavigation": false,
+      "_DisableAvoid": false,
+      "STRUCT__Reach__HasValue": false,
+      "STRUCT__Reach__Value": 0.0,
+      "_MaskGestureTagBit": 0,
+      "_ConditionData": {},
+      "_Param": {
+        "_LoopType": "TIMER",
+        "_WaitTime": 45.0,
+        "_MissionID": "INVALID",
+        "_FlagIndex": -1,
+        "_LoopCount": 1,
+        "_HideModel": false,
+        "_ActionSelector": {
+          "_Category": 3,
+          "_ActionID": -538187584,
+          "_UseVariation": false,
+          "_Variation": -663541696
+        }
+      }
+    },
+    {
+      "v0": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "LocalPosition": [
+        -837.58813,
+        11.690141,
+        1016.97656,
+        0.0
+      ],
+      "Attributes": 0,
+      "STRUCT__DegY__HasValue": true,
+      "STRUCT__DegY__Value": -67.0,
+      "_MoveType": "WALK",
+      "_MoveBlendRate": 0.5,
+      "_DisableNavigation": false,
+      "_DisableAvoid": false,
+      "STRUCT__Reach__HasValue": false,
+      "STRUCT__Reach__Value": 0.0,
+      "_MaskGestureTagBit": 0,
+      "_ConditionData": {},
+      "_Param": {
+        "_LoopType": "TIMER",
+        "_WaitTime": 30.0,
+        "_MissionID": "INVALID",
+        "_FlagIndex": -1,
+        "_LoopCount": 1,
+        "_HideModel": false,
+        "_ActionSelector": {
+          "_Category": 3,
+          "_ActionID": -538187584,
+          "_UseVariation": false,
+          "_Variation": -663541696
+        }
+      }
+    },
+    {
+      "v0": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "LocalPosition": [
+        -833.2227,
+        11.289513,
+        1018.3602,
+        0.0
+      ],
+      "Attributes": 0,
+      "STRUCT__DegY__HasValue": false,
+      "STRUCT__DegY__Value": 0.0,
+      "_MoveType": "WALK",
+      "_MoveBlendRate": 0.2,
+      "_DisableNavigation": false,
+      "_DisableAvoid": false,
+      "STRUCT__Reach__HasValue": false,
+      "STRUCT__Reach__Value": 0.0,
+      "_MaskGestureTagBit": 0,
+      "_ConditionData": {},
+      "_Param": {}
+    },
+    {
+      "v0": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "LocalPosition": [
+        -833.22144,
+        11.459371,
+        1020.6371,
+        0.0
+      ],
+      "Attributes": 0,
+      "STRUCT__DegY__HasValue": true,
+      "STRUCT__DegY__Value": -55.0,
+      "_MoveType": "WALK",
+      "_MoveBlendRate": 0.17,
+      "_DisableNavigation": false,
+      "_DisableAvoid": false,
+      "STRUCT__Reach__HasValue": false,
+      "STRUCT__Reach__Value": 0.0,
+      "_MaskGestureTagBit": 0,
+      "_ConditionData": {
+        "index": 19,
+        "type": "app.user_data.NpcLinearActConditionData",
+        "path": "GameDesign/NPC/CommonData/PointGraph/LinearAct/ConditionData/ST101_U00001_03_Condition.user"
+      },
+      "_Param": {
+        "_LoopType": "TIMER",
+        "_WaitTime": 2.0,
+        "_MissionID": "INVALID",
+        "_FlagIndex": -1,
+        "_LoopCount": 1,
+        "_HideModel": false
+      }
+    },
+    {
+      "v0": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "LocalPosition": [
+        -833.22144,
+        11.459371,
+        1020.6371,
+        0.0
+      ],
+      "Attributes": 0,
+      "STRUCT__DegY__HasValue": true,
+      "STRUCT__DegY__Value": -55.0,
+      "_MoveType": "INVALID",
+      "_MoveBlendRate": 0.5,
+      "_DisableNavigation": false,
+      "_DisableAvoid": false,
+      "STRUCT__Reach__HasValue": false,
+      "STRUCT__Reach__Value": 0.0,
+      "_MaskGestureTagBit": 0,
+      "_ConditionData": {
+        "index": 19,
+        "type": "app.user_data.NpcLinearActConditionData",
+        "path": "GameDesign/NPC/CommonData/PointGraph/LinearAct/ConditionData/ST101_U00001_03_Condition.user"
+      },
+      "_Param": {
+        "_DialogueID": "Dia_NPC102_00_001_AI_110",
+        "_AISituation": "NONE",
+        "_DelayTime": 3.0
+      }
+    },
+    {
+      "v0": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "LocalPosition": [
+        -833.22144,
+        11.459371,
+        1020.6371,
+        0.0
+      ],
+      "Attributes": 0,
+      "STRUCT__DegY__HasValue": true,
+      "STRUCT__DegY__Value": -55.0,
+      "_MoveType": "INVALID",
+      "_MoveBlendRate": 0.5,
+      "_DisableNavigation": false,
+      "_DisableAvoid": false,
+      "STRUCT__Reach__HasValue": false,
+      "STRUCT__Reach__Value": 0.0,
+      "_MaskGestureTagBit": 0,
+      "_ConditionData": {
+        "index": 19,
+        "type": "app.user_data.NpcLinearActConditionData",
+        "path": "GameDesign/NPC/CommonData/PointGraph/LinearAct/ConditionData/ST101_U00001_03_Condition.user"
+      },
+      "_Param": {
+        "_LoopType": "TIMER",
+        "_WaitTime": 2.0,
+        "_MissionID": "INVALID",
+        "_FlagIndex": -1,
+        "_LoopCount": 1,
+        "_HideModel": false
+      }
+    },
+    {
+      "v0": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "LocalPosition": [
+        -835.83203,
+        11.8698,
+        1024.4307,
+        0.0
+      ],
+      "Attributes": 0,
+      "STRUCT__DegY__HasValue": true,
+      "STRUCT__DegY__Value": -39.0,
+      "_MoveType": "WALK",
+      "_MoveBlendRate": 0.5,
+      "_DisableNavigation": false,
+      "_DisableAvoid": false,
+      "STRUCT__Reach__HasValue": false,
+      "STRUCT__Reach__Value": 0.0,
+      "_MaskGestureTagBit": 0,
+      "_ConditionData": {
+        "index": 19,
+        "type": "app.user_data.NpcLinearActConditionData",
+        "path": "GameDesign/NPC/CommonData/PointGraph/LinearAct/ConditionData/ST101_U00001_03_Condition.user"
+      },
+      "_Param": {
+        "_LoopType": "TIMER",
+        "_WaitTime": 30.0,
+        "_MissionID": "INVALID",
+        "_FlagIndex": -1,
+        "_LoopCount": 1,
+        "_HideModel": false,
+        "_ActionSelector": {
+          "_Category": 3,
+          "_ActionID": -1985095424,
+          "_UseVariation": false,
+          "_Variation": -663541696
+        }
+      }
+    },
+    {
+      "v0": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "LocalPosition": [
+        -833.22144,
+        11.459371,
+        1020.6371,
+        0.0
+      ],
+      "Attributes": 0,
+      "STRUCT__DegY__HasValue": true,
+      "STRUCT__DegY__Value": -39.0,
+      "_MoveType": "INVALID",
+      "_MoveBlendRate": 0.5,
+      "_DisableNavigation": false,
+      "_DisableAvoid": false,
+      "STRUCT__Reach__HasValue": false,
+      "STRUCT__Reach__Value": 0.0,
+      "_MaskGestureTagBit": 0,
+      "_ConditionData": {
+        "index": 19,
+        "type": "app.user_data.NpcLinearActConditionData",
+        "path": "GameDesign/NPC/CommonData/PointGraph/LinearAct/ConditionData/ST101_U00001_03_Condition.user"
+      },
+      "_Param": {
+        "_DialogueID": "Dia_NPC102_00_001_AI_111",
+        "_AISituation": "NONE",
+        "_DelayTime": 5.0
+      }
+    },
+    {
+      "v0": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "LocalPosition": [
+        -833.22144,
+        11.459371,
+        1020.6371,
+        0.0
+      ],
+      "Attributes": 0,
+      "STRUCT__DegY__HasValue": true,
+      "STRUCT__DegY__Value": -39.0,
+      "_MoveType": "INVALID",
+      "_MoveBlendRate": 0.5,
+      "_DisableNavigation": false,
+      "_DisableAvoid": false,
+      "STRUCT__Reach__HasValue": false,
+      "STRUCT__Reach__Value": 0.0,
+      "_MaskGestureTagBit": 0,
+      "_ConditionData": {
+        "index": 19,
+        "type": "app.user_data.NpcLinearActConditionData",
+        "path": "GameDesign/NPC/CommonData/PointGraph/LinearAct/ConditionData/ST101_U00001_03_Condition.user"
+      },
+      "_Param": {
+        "_LoopType": "TIMER",
+        "_WaitTime": 3.0,
+        "_MissionID": "INVALID",
+        "_FlagIndex": -1,
+        "_LoopCount": 1,
+        "_HideModel": false
+      }
+    },
+    {
+      "v0": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "LocalPosition": [
+        -828.3024,
+        11.887015,
+        1021.1306,
+        0.0
+      ],
+      "Attributes": 0,
+      "STRUCT__DegY__HasValue": true,
+      "STRUCT__DegY__Value": 78.0,
+      "_MoveType": "WALK",
+      "_MoveBlendRate": 0.15,
+      "_DisableNavigation": false,
+      "_DisableAvoid": false,
+      "STRUCT__Reach__HasValue": false,
+      "STRUCT__Reach__Value": 0.0,
+      "_MaskGestureTagBit": 0,
+      "_ConditionData": {},
+      "_Param": {
+        "_LoopType": "TIMER",
+        "_WaitTime": 20.0,
+        "_MissionID": "INVALID",
+        "_FlagIndex": -1,
+        "_LoopCount": 1,
+        "_HideModel": false,
+        "_ActionSelector": {
+          "_Category": 3,
+          "_ActionID": 1222219136,
+          "_UseVariation": false,
+          "_Variation": -663541696
+        }
+      }
+    },
+    {
+      "v0": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "LocalPosition": [
+        -822.3174,
+        14.577671,
+        1034.808,
+        0.0
+      ],
+      "Attributes": 0,
+      "STRUCT__DegY__HasValue": true,
+      "STRUCT__DegY__Value": 158.0,
+      "_MoveType": "WALK",
+      "_MoveBlendRate": 0.5,
+      "_DisableNavigation": false,
+      "_DisableAvoid": false,
+      "STRUCT__Reach__HasValue": false,
+      "STRUCT__Reach__Value": 0.0,
+      "_MaskGestureTagBit": 0,
+      "_ConditionData": {},
+      "_Param": {
+        "_LoopType": "TIMER",
+        "_WaitTime": 30.0,
+        "_MissionID": "INVALID",
+        "_FlagIndex": -1,
+        "_LoopCount": 1,
+        "_HideModel": false,
+        "_ActionSelector": {
+          "_Category": 3,
+          "_ActionID": 1842151936,
+          "_UseVariation": false,
+          "_Variation": -663541696
+        }
+      }
+    },
+    {
+      "v0": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "LocalPosition": [
+        -829.2618,
+        11.497754,
+        1018.0039,
+        0.0
+      ],
+      "Attributes": 0,
+      "STRUCT__DegY__HasValue": false,
+      "STRUCT__DegY__Value": 0.0,
+      "_MoveType": "WALK",
+      "_MoveBlendRate": 0.5,
+      "_DisableNavigation": false,
+      "_DisableAvoid": false,
+      "STRUCT__Reach__HasValue": false,
+      "STRUCT__Reach__Value": 0.0,
+      "_MaskGestureTagBit": 0,
+      "_ConditionData": {},
+      "_Param": {}
+    },
+    {
+      "_MotionPack": {
+        "index": 1,
+        "type": "app.user_data.NpcMotionPack_Base",
+        "path": "GameDesign/NPC/Data/FsmLikeAction/Human_Unique_Advisor/BasicMove/HumUnq_Advisor_BasicMove_MotionPack.user"
+      },
+      "_MotionPack_Sub": {},
+      "_HoldMotionPackSelector": {
+        "_Category": 923327552,
+        "_HoldMotionPackID": -638524608
+      },
+      "_FollowParam": {
+        "_TargetNpc": "INVALID",
+        "_DefaultSpeedLv": "WALK",
+        "_MoveTypeDests": [],
+        "_StopAngle": 0.0
+      },
+      "_MaskGestureTagBit": 0,
+      "_DisableMoveStartAccent": false,
+      "_IsLoop": false,
+      "_IsFinishIdle": false,
+      "_IsFinishAction": false,
+      "_ActionSelector": {
+        "_Category": 0,
+        "_ActionID": 1116084352,
+        "_UseVariation": false,
+        "_Variation": -663541696
+      }
+    }
+  ]
+}

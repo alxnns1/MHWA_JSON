@@ -1,0 +1,50 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 1375765233,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Combat/Ex02/5_MiniDesire/CbtEx02_U00014_Act02_MiniDesire.user"
+    },
+    {
+      "hash": 77626988,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Combat/Ex02/3_StreakPlan/CbtEx02_U00014_Act02_StreakPlan.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_ConditionParams": [
+        {
+          "_Param": {
+            "_DesireParam": {
+              "index": 1,
+              "type": "app.user_data.NpcDesireParam",
+              "path": "GameDesign/NPC/Partner/AIThinkData/Combat/Ex02/5_MiniDesire/CbtEx02_U00014_Act02_MiniDesire.user"
+            }
+          },
+          "_Inverse": false,
+          "_IsContinue": false
+        },
+        {
+          "_Param": {
+            "_ItemID": "ITEM_0010"
+          },
+          "_Inverse": false,
+          "_IsContinue": false
+        }
+      ],
+      "_ActionSetting": {
+        "_ForceInterrupt": false,
+        "_TableEnd": false
+      },
+      "_Param": {
+        "_Param": {
+          "_StreakPlanData": {
+            "index": 8,
+            "type": "app.user_data.NpcStreakPlanData",
+            "path": "GameDesign/NPC/Partner/AIThinkData/Combat/Ex02/3_StreakPlan/CbtEx02_U00014_Act02_StreakPlan.user"
+          }
+        }
+      }
+    }
+  ]
+}

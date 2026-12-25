@@ -1,0 +1,137 @@
+{
+  "resource_names": [],
+  "children": [],
+  "rsz": [
+    {
+      "_Index": 0,
+      "_MissionId": "MISSION_810000",
+      "_Version": "VER_2000_00_00",
+      "_QuestType": "HUNTING",
+      "_QuestAttribute": "NORMAL",
+      "_QuestLv": 12,
+      "_ClearCondition": {
+        "_TargetType": "EM_BOSS_HUNTING",
+        "_TargetInfoArray": [
+          {
+            "_RoleID": "BOSS",
+            "_LegendaryID": "NONE",
+            "_EmTargetID": 101,
+            "_ConditionalMoveData": {
+              "_IsUse": false,
+              "_RevertOnCompleted": false,
+              "_StartAfterFirstCondition": false,
+              "_DestArray": []
+            },
+            "_TargetIDValue": 22696,
+            "_TargetValue": 1,
+            "_ShowTargetGuide": true
+          }
+        ]
+      },
+      "_IconType": "DEFAULT",
+      "_OrderCondition": {
+        "_MaxPlayerNum": 4,
+        "_OrderHR": 1,
+        "_OrderMR": 1,
+        "_PremiseMission": "INVALID",
+        "_AcceptableFieldSurvey": {
+          "_AcceptableFieldSurveyLevel_ST101": 0,
+          "_AcceptableFieldSurveyLevel_ST102": 0,
+          "_AcceptableFieldSurveyLevel_ST103": 0,
+          "_AcceptableFieldSurveyLevel_ST104": 0,
+          "_AcceptableFieldSurveyLevel_ST105": 0,
+          "_AcceptableFieldSurveyLevel_ST106": 0
+        },
+        "_AcceptableFieldSurveyLevelSummary": 0
+      },
+      "_TimeLimit": 30,
+      "_QuestLife": 3,
+      "_RemMoney": 21240,
+      "_HRPoint": 1360,
+      "_AddPoint": 297,
+      "_IsSettingSupply": true,
+      "_SupplyID": "SUPPLY_0030",
+      "_EnableGuestNpc": false,
+      "_PartnerNpc": "INVALID",
+      "_Stage": "ST106",
+      "_IsOverrideArenaFenceParam": false,
+      "_ArenaFenceStatus": "OPEN",
+      "_ArenaFenceInitWaitTime": 60,
+      "_ArenaFenceCloseTime": 60,
+      "_ArenaFenceReuseableTime": 120,
+      "_IsOverrideArenaPillarParam": false,
+      "_ArenaPillarStatus": "USE",
+      "_BattleBGM": "DEFAULT",
+      "_ClearBGM": "DEFAULT",
+      "_ExOverrideID": "INVALID",
+      "_BossRushParams": [],
+      "_SubBossInfoArray": [
+        {
+          "_RoleID": "NORMAL",
+          "_LegendaryID": "NONE",
+          "_EmTargetID": 0,
+          "_ConditionalMoveData": {
+            "_IsUse": false,
+            "_RevertOnCompleted": false,
+            "_StartAfterFirstCondition": false,
+            "_DestArray": []
+          },
+          "_EmID": "EM0167_00_0"
+        },
+        {
+          "_RoleID": "NORMAL",
+          "_LegendaryID": "NONE",
+          "_EmTargetID": 1,
+          "_ConditionalMoveData": {
+            "_IsUse": false,
+            "_RevertOnCompleted": false,
+            "_StartAfterFirstCondition": false,
+            "_DestArray": []
+          },
+          "_EmID": "EM0167_00_0"
+        },
+        {
+          "_RoleID": "NORMAL",
+          "_LegendaryID": "NONE",
+          "_EmTargetID": 2,
+          "_ConditionalMoveData": {
+            "_IsUse": false,
+            "_RevertOnCompleted": false,
+            "_StartAfterFirstCondition": false,
+            "_DestArray": []
+          },
+          "_EmID": "EM0070_00_0"
+        }
+      ],
+      "_EnableSpGimmick": false,
+      "_ST406_GimmickPatternID": "ST406_GM_NONE",
+      "_ST406_GimmickRandomTblIdx": 0,
+      "_QuestMsg": {
+        "_TitleMsg": "2c367f0e-4086-41c7-a908-26c46cacb18d",
+        "_ClientNameMsg": "f07b7c8c-f854-4c0a-8891-53a469e037ec",
+        "_DetailMsg": "70b564a7-76f8-41ae-819d-0f4d7c34aab0",
+        "_ClearConditionMsg": {
+          "_IsAuto": true,
+          "_MsgID": "00000000-0000-0000-0000-000000000000"
+        },
+        "_OrderConditionMsg": {
+          "_IsAuto": true,
+          "_MsgIDs": [
+            "00000000-0000-0000-0000-000000000000",
+            "00000000-0000-0000-0000-000000000000"
+          ]
+        },
+        "_OrderConditionMsg_StProgress": "805d701f-1af4-4025-8c08-78ab94b01533",
+        "_OrderConditionMsg_Other": "655e62ab-756c-436b-9d11-b7fc028321f8",
+        "_FailConditionMsg": {
+          "_IsAuto": true,
+          "_MsgIDs": [
+            "00000000-0000-0000-0000-000000000000",
+            "00000000-0000-0000-0000-000000000000"
+          ]
+        },
+        "_FailConditionMsg_Other": "bffe6cbf-a91d-4f49-bbda-7e38b27d65e0"
+      }
+    }
+  ]
+}

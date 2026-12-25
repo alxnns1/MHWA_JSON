@@ -1,0 +1,63 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 1375765233,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Combat/Ex02/5_MiniDesire/CbtEx02_CarryingHelpHeal_MiniDesire.user"
+    },
+    {
+      "hash": 77626988,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Support/It00/3_StreakPlan/SptIt00_UseItem_StreakPlan.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_ConditionParams": [
+        {
+          "_Param": {
+            "_HealthThreshold": 80.0,
+            "_CompareType": "LESS_OR_EQUAL"
+          },
+          "_Inverse": false,
+          "_IsContinue": false
+        },
+        {
+          "_Param": {
+            "_DesireParam": {
+              "index": 3,
+              "type": "app.user_data.NpcDesireParam",
+              "path": "GameDesign/NPC/Partner/AIThinkData/Combat/Ex02/5_MiniDesire/CbtEx02_CarryingHelpHeal_MiniDesire.user"
+            }
+          },
+          "_Inverse": false,
+          "_IsContinue": false
+        },
+        {
+          "_Param": {},
+          "_Inverse": false,
+          "_IsContinue": false
+        },
+        {
+          "_Param": {
+            "_ItemID": "ITEM_0204"
+          },
+          "_Inverse": false,
+          "_IsContinue": false
+        }
+      ],
+      "_ActionSetting": {
+        "_ForceInterrupt": false,
+        "_TableEnd": false
+      },
+      "_Param": {
+        "_Param": {
+          "_StreakPlanData": {
+            "index": 12,
+            "type": "app.user_data.NpcStreakPlanData",
+            "path": "GameDesign/NPC/Partner/AIThinkData/Support/It00/3_StreakPlan/SptIt00_UseItem_StreakPlan.user"
+          }
+        }
+      }
+    }
+  ]
+}

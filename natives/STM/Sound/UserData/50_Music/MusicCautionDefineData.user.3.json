@@ -1,0 +1,111 @@
+{
+  "resource_names": [],
+  "children": [],
+  "rsz": [
+    {
+      "_TargetDistance": 30.0,
+      "_DisableRequiredTime": 30.0,
+      "_DefinitionList": [
+        {
+          "_Type": "AI_Status",
+          "_Condition": {
+            "_Count": 2,
+            "_CautionCount": 1
+          },
+          "_ActionList": [
+            {
+              "_Action": {
+                "_Value": 1
+              },
+              "_StateGroupId": 1103400459,
+              "_StateId": 964811743,
+              "_TriggerId": 4294967295,
+              "_DelayTime": 0.0
+            }
+          ]
+        },
+        {
+          "_Type": "Distance",
+          "_Condition": {
+            "_Count": 2,
+            "_DistSq": 272.25
+          },
+          "_ActionList": [
+            {
+              "_Action": {
+                "_Value": 1
+              },
+              "_StateGroupId": 1103400459,
+              "_StateId": 964811740,
+              "_TriggerId": 4294967295,
+              "_DelayTime": 0.0
+            }
+          ]
+        }
+      ],
+      "_CautionActionList": [
+        {
+          "_ActionList": [
+            {
+              "_Action": {
+                "_Value": 0
+              },
+              "_StateGroupId": 1103400459,
+              "_StateId": 3035183446,
+              "_TriggerId": 3383992840,
+              "_DelayTime": 0.0
+            }
+          ]
+        },
+        {
+          "_ActionList": [
+            {
+              "_Action": {
+                "_Value": 1
+              },
+              "_StateGroupId": 2516002881,
+              "_StateId": 930712164,
+              "_TriggerId": 4294967295,
+              "_DelayTime": 0.0
+            }
+          ]
+        },
+        {
+          "_ActionList": [
+            {
+              "_Action": {
+                "_Value": 1
+              },
+              "_StateGroupId": 2516002881,
+              "_StateId": 1651971902,
+              "_TriggerId": 4294967295,
+              "_DelayTime": 0.0
+            }
+          ]
+        },
+        {
+          "_ActionList": [
+            {
+              "_Action": {
+                "_Value": 0
+              },
+              "_StateGroupId": 4294967295,
+              "_StateId": 4294967295,
+              "_TriggerId": 1239329317,
+              "_DelayTime": 0.0
+            },
+            {
+              "_Action": {
+                "_Value": 1
+              },
+              "_StateGroupId": 2516002881,
+              "_StateId": 1651971902,
+              "_TriggerId": 1239329317,
+              "_DelayTime": 0.0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

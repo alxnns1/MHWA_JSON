@@ -1,0 +1,123 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 3498178241,
+      "name": "Ace/Data/BTable/DefaultBTableOrderList.user"
+    },
+    {
+      "hash": 3498178241,
+      "name": "GameDesign/Player/ActionData/Common/BTable/CommonOrderList.user"
+    },
+    {
+      "hash": 3498178241,
+      "name": "GameDesign/Player/ActionData/WpCommon/BTable/WpBTableOrderList.user"
+    },
+    {
+      "hash": 3498178241,
+      "name": "GameDesign/Player/ActionData/Wp09/BTable/Wp09OderList.user"
+    },
+    {
+      "hash": 2804663564,
+      "name": "GameDesign/Player/ActionData/Wp09/Action/Wp09Sub_ActionID.user"
+    },
+    {
+      "hash": 2804663564,
+      "name": "GameDesign/Player/ActionData/WpCommon/Action/WpCommonSub_ActionID.user"
+    },
+    {
+      "hash": 2804663564,
+      "name": "GameDesign/Player/ActionData/Common/Action/PlCommonSub_ActionID.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_OperatorWorkFactory": {
+        "_WorkType": "app.cPlayerBTableOperatorWork"
+      },
+      "_CommandWorkFactory": {
+        "_WorkType": "app.cPlayerBTableCommandWork"
+      },
+      "_OrderLists": [
+        {
+          "_OrderList": {
+            "index": 3,
+            "type": "ace.btable.user_data.BTableOrderList",
+            "path": "Ace/Data/BTable/DefaultBTableOrderList.user"
+          }
+        },
+        {
+          "_OrderList": {
+            "index": 5,
+            "type": "ace.btable.user_data.BTableOrderList",
+            "path": "GameDesign/Player/ActionData/Common/BTable/CommonOrderList.user"
+          }
+        },
+        {
+          "_OrderList": {
+            "index": 7,
+            "type": "ace.btable.user_data.BTableOrderList",
+            "path": "GameDesign/Player/ActionData/WpCommon/BTable/WpBTableOrderList.user"
+          }
+        },
+        {
+          "_OrderList": {
+            "index": 9,
+            "type": "ace.btable.user_data.BTableOrderList",
+            "path": "GameDesign/Player/ActionData/Wp09/BTable/Wp09OderList.user"
+          }
+        }
+      ],
+      "_OperatorArgumentSettingList": [],
+      "_CommandArgumentSettingList": [
+        {
+          "_AssetDataList": [
+            {
+              "_Asset": {
+                "_ActionID": {
+                  "index": 11,
+                  "type": "ace.user_data.ActionID",
+                  "path": "GameDesign/Player/ActionData/Wp09/Action/Wp09Sub_ActionID.user"
+                },
+                "_ExportGuid": "740c51fc-ffc6-451c-b41c-3a39a5e0abb9"
+              },
+              "_ParamAsset": {}
+            },
+            {
+              "_Asset": {
+                "_ActionID": {
+                  "index": 14,
+                  "type": "ace.user_data.ActionID",
+                  "path": "GameDesign/Player/ActionData/WpCommon/Action/WpCommonSub_ActionID.user"
+                },
+                "_ExportGuid": "7afd3b91-329f-4793-99ca-c8f14060ebb5"
+              },
+              "_ParamAsset": {}
+            },
+            {
+              "_Asset": {
+                "_ActionID": {
+                  "index": 17,
+                  "type": "ace.user_data.ActionID",
+                  "path": "GameDesign/Player/ActionData/Common/Action/PlCommonSub_ActionID.user"
+                },
+                "_ExportGuid": "0ce16214-0076-40b6-9014-ac6eb2c1ae79"
+              },
+              "_ParamAsset": {}
+            }
+          ]
+        },
+        {
+          "_BaseAssetDataList": [],
+          "_SubAssetDataList": []
+        },
+        {
+          "_PorterAssetDataList": [],
+          "_RiderAssetDataList": []
+        }
+      ],
+      "_VariableAsset": {},
+      "_VariableListAsset": {}
+    }
+  ]
+}

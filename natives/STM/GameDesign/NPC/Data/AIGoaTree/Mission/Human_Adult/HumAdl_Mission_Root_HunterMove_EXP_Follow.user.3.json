@@ -1,0 +1,412 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 3314998623,
+      "name": "GameDesign/NPC/Data/AIGoaTree/Mission/Human_Adult/PointQuery/Mission_Follow_Short_EXP_PQSScoringData.user"
+    },
+    {
+      "hash": 3667756143,
+      "name": "GameDesign/NPC/Data/AIGoaTree/Mission/Human_Adult/PointQuery/Mission_Follow_PQSRelayingData.user"
+    },
+    {
+      "hash": 3314998623,
+      "name": "GameDesign/NPC/Data/AIGoaTree/Mission/Human_Adult/PointQuery/Mission_Follow_Normal_EXP_PQSScoringData.user"
+    },
+    {
+      "hash": 3314998623,
+      "name": "GameDesign/NPC/Data/AIGoaTree/Mission/Human_Adult/PointQuery/Mission_Follow_Long_EXP_PQSSocringData.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_SelfGuid": "ec5c8594-074d-0056-2377-4404c11029bf",
+      "_RootGoalNameHash": {
+        "_Hash": 4175418299
+      },
+      "_ParentAssetList": [],
+      "_CustomGoalList": [],
+      "_GoalList": [
+        {
+          "_GoalNameHash": {
+            "_Hash": 4175418299
+          },
+          "_BuildType": "SET",
+          "_SubGoalSelectType": "SEQUENTIAL",
+          "_EndlessLoop": false,
+          "_ParallelWhenInterrupted": false,
+          "_UseableToReferent": false,
+          "_OverridableToReferent": false,
+          "_GoalParam": {
+            "_SubGoalWrapper": {
+              "_SubGoalList": [
+                {
+                  "_AssetGuid": "ec5c8594-074d-0056-2377-4404c11029bf",
+                  "_GoalNameHash": {
+                    "_Hash": 62229336
+                  },
+                  "_JustOnce": false,
+                  "_Inverse": false,
+                  "_IgnoreInterrupt": false,
+                  "_EvaluatorParam": {}
+                },
+                {
+                  "_AssetGuid": "ec5c8594-074d-0056-2377-4404c11029bf",
+                  "_GoalNameHash": {
+                    "_Hash": 3638330834
+                  },
+                  "_JustOnce": false,
+                  "_Inverse": false,
+                  "_IgnoreInterrupt": false,
+                  "_EvaluatorParam": {}
+                },
+                {
+                  "_AssetGuid": "ec5c8594-074d-0056-2377-4404c11029bf",
+                  "_GoalNameHash": {
+                    "_Hash": 3918046225
+                  },
+                  "_JustOnce": false,
+                  "_Inverse": false,
+                  "_IgnoreInterrupt": false,
+                  "_EvaluatorParam": {}
+                }
+              ],
+              "_InterruptGoalList": []
+            }
+          },
+          "_GoalEffectParams": []
+        },
+        {
+          "_GoalNameHash": {
+            "_Hash": 62229336
+          },
+          "_BuildType": "SET",
+          "_SubGoalSelectType": "MOST_DESIRABILITY",
+          "_EndlessLoop": false,
+          "_ParallelWhenInterrupted": false,
+          "_UseableToReferent": false,
+          "_OverridableToReferent": false,
+          "_GoalParam": {
+            "_SubGoalWrapper": {
+              "_SubGoalList": [],
+              "_InterruptGoalList": []
+            }
+          },
+          "_GoalEffectParams": [
+            {
+              "_Param": {
+                "Immediate": false,
+                "NonStopDismount": false
+              }
+            }
+          ]
+        },
+        {
+          "_GoalNameHash": {
+            "_Hash": 3638330834
+          },
+          "_BuildType": "SET",
+          "_SubGoalSelectType": "MOST_DESIRABILITY",
+          "_EndlessLoop": false,
+          "_ParallelWhenInterrupted": false,
+          "_UseableToReferent": false,
+          "_OverridableToReferent": false,
+          "_GoalParam": {
+            "_SubGoalWrapper": {
+              "_SubGoalList": [],
+              "_InterruptGoalList": []
+            }
+          },
+          "_GoalEffectParams": [
+            {
+              "_Param": {
+                "Immediate": false
+              }
+            }
+          ]
+        },
+        {
+          "_GoalNameHash": {
+            "_Hash": 3918046225
+          },
+          "_BuildType": "SET",
+          "_SubGoalSelectType": "MOST_DESIRABILITY",
+          "_EndlessLoop": false,
+          "_ParallelWhenInterrupted": false,
+          "_UseableToReferent": false,
+          "_OverridableToReferent": false,
+          "_GoalParam": {
+            "_SubGoalWrapper": {
+              "_SubGoalList": [
+                {
+                  "_AssetGuid": "ec5c8594-074d-0056-2377-4404c11029bf",
+                  "_GoalNameHash": {
+                    "_Hash": 1898681928
+                  },
+                  "_JustOnce": false,
+                  "_Inverse": false,
+                  "_IgnoreInterrupt": false,
+                  "_EvaluatorParam": {
+                    "_RangeType": "SHORT"
+                  }
+                },
+                {
+                  "_AssetGuid": "ec5c8594-074d-0056-2377-4404c11029bf",
+                  "_GoalNameHash": {
+                    "_Hash": 1780956606
+                  },
+                  "_JustOnce": false,
+                  "_Inverse": false,
+                  "_IgnoreInterrupt": false,
+                  "_EvaluatorParam": {
+                    "_RangeType": "LONG"
+                  }
+                },
+                {
+                  "_AssetGuid": "ec5c8594-074d-0056-2377-4404c11029bf",
+                  "_GoalNameHash": {
+                    "_Hash": 1940183377
+                  },
+                  "_JustOnce": false,
+                  "_Inverse": false,
+                  "_IgnoreInterrupt": false,
+                  "_EvaluatorParam": {}
+                }
+              ],
+              "_InterruptGoalList": []
+            }
+          },
+          "_GoalEffectParams": [
+            {
+              "_Param": {
+                "_TargetType": "MASTER_PL",
+                "STRUCT__Reach__HasValue": true,
+                "STRUCT__Reach__Value": 3.0,
+                "_DisableStreet": true,
+                "_IsUseHunterNavFilter": true,
+                "_IsUseAdjuster": true,
+                "_AdjustParam": {
+                  "_AheadDist": 1.5,
+                  "_DetectDist": 6.0,
+                  "_AvoidRate": 1.0,
+                  "_IsAvoidPlayer": true,
+                  "_IsAvoidNpc": true,
+                  "_IsAvoidPoint": true,
+                  "_IsAvoidPorter": true,
+                  "_IsAvoidOtomo": true,
+                  "_IsAvoidEmZako": true,
+                  "_IsAvoidEmBoss": false,
+                  "_IsAvoidGimmick": true
+                }
+              }
+            },
+            {
+              "_Param": {
+                "_SpeedCalcParam": {
+                  "_MoveTypeDests": [
+                    {
+                      "_Dest": 5.0,
+                      "_SpeedLv": "STOP"
+                    },
+                    {
+                      "_Dest": 9.0,
+                      "_SpeedLv": "WALK"
+                    },
+                    {
+                      "_Dest": 12.0,
+                      "_SpeedLv": "RUN"
+                    },
+                    {
+                      "_Dest": 9999.0,
+                      "_SpeedLv": "DASH"
+                    }
+                  ],
+                  "_Threshold": 2.0
+                },
+                "STRUCT__OverwriteMoveBlendRate__HasValue": false,
+                "STRUCT__OverwriteMoveBlendRate__Value": 0.0
+              }
+            },
+            {
+              "_Param": {}
+            }
+          ]
+        },
+        {
+          "_GoalNameHash": {
+            "_Hash": 1898681928
+          },
+          "_BuildType": "SET",
+          "_SubGoalSelectType": "MOST_DESIRABILITY",
+          "_EndlessLoop": false,
+          "_ParallelWhenInterrupted": false,
+          "_UseableToReferent": false,
+          "_OverridableToReferent": false,
+          "_GoalParam": {
+            "_SubGoalWrapper": {
+              "_SubGoalList": [],
+              "_InterruptGoalList": []
+            }
+          },
+          "_GoalEffectParams": [
+            {
+              "_Param": {
+                "_TargetType": "MASTER_PL",
+                "_TargetParam": {
+                  "_ScoringData": {
+                    "index": 49,
+                    "type": "app.user_data.NpcPQSScoringData",
+                    "path": "GameDesign/NPC/Data/AIGoaTree/Mission/Human_Adult/PointQuery/Mission_Follow_Short_EXP_PQSScoringData.user"
+                  },
+                  "_VerticalData": {},
+                  "_RelayingData": {
+                    "index": 50,
+                    "type": "app.user_data.NpcPQSRelayingData",
+                    "path": "GameDesign/NPC/Data/AIGoaTree/Mission/Human_Adult/PointQuery/Mission_Follow_PQSRelayingData.user"
+                  },
+                  "_RouteType": "RELAYING_ROUTE",
+                  "_DirectionType": "INVALID",
+                  "_EnvLayer": "SHORT",
+                  "_IsEnableJointTarget": false,
+                  "_AbsolutelyOverwrite": false,
+                  "_JudgeLength": 2.0,
+                  "_IsPredictMove": false,
+                  "STRUCT__UseRootPointWhenTargetFar__HasValue": false,
+                  "STRUCT__UseRootPointWhenTargetFar__Value": 0.0
+                }
+              }
+            },
+            {
+              "_Param": {
+                "STRUCT__OverwriteSpeedLv__HasValue": false,
+                "STRUCT__OverwriteSpeedLv__Value": "INVALID",
+                "_IsTurn": false,
+                "_IsWarp": false,
+                "_TurnTarget": "COMBAT_ENEMY",
+                "_TurnRange": 90.0,
+                "_ShieldRange": 90.0,
+                "_StickMagunitude": 0.5
+              }
+            }
+          ]
+        },
+        {
+          "_GoalNameHash": {
+            "_Hash": 1940183377
+          },
+          "_BuildType": "SET",
+          "_SubGoalSelectType": "MOST_DESIRABILITY",
+          "_EndlessLoop": false,
+          "_ParallelWhenInterrupted": false,
+          "_UseableToReferent": false,
+          "_OverridableToReferent": false,
+          "_GoalParam": {
+            "_SubGoalWrapper": {
+              "_SubGoalList": [],
+              "_InterruptGoalList": []
+            }
+          },
+          "_GoalEffectParams": [
+            {
+              "_Param": {
+                "_TargetType": "MASTER_PL",
+                "_TargetParam": {
+                  "_ScoringData": {
+                    "index": 57,
+                    "type": "app.user_data.NpcPQSScoringData",
+                    "path": "GameDesign/NPC/Data/AIGoaTree/Mission/Human_Adult/PointQuery/Mission_Follow_Normal_EXP_PQSScoringData.user"
+                  },
+                  "_VerticalData": {},
+                  "_RelayingData": {
+                    "index": 50,
+                    "type": "app.user_data.NpcPQSRelayingData",
+                    "path": "GameDesign/NPC/Data/AIGoaTree/Mission/Human_Adult/PointQuery/Mission_Follow_PQSRelayingData.user"
+                  },
+                  "_RouteType": "RELAYING_ROUTE",
+                  "_DirectionType": "INVALID",
+                  "_EnvLayer": "SHORT",
+                  "_IsEnableJointTarget": false,
+                  "_AbsolutelyOverwrite": false,
+                  "_JudgeLength": 2.0,
+                  "_IsPredictMove": false,
+                  "STRUCT__UseRootPointWhenTargetFar__HasValue": false,
+                  "STRUCT__UseRootPointWhenTargetFar__Value": 0.0
+                }
+              }
+            },
+            {
+              "_Param": {
+                "STRUCT__OverwriteSpeedLv__HasValue": false,
+                "STRUCT__OverwriteSpeedLv__Value": "INVALID",
+                "_IsTurn": false,
+                "_IsWarp": false,
+                "_TurnTarget": "COMBAT_ENEMY",
+                "_TurnRange": 90.0,
+                "_ShieldRange": 90.0,
+                "_StickMagunitude": 0.5
+              }
+            }
+          ]
+        },
+        {
+          "_GoalNameHash": {
+            "_Hash": 1780956606
+          },
+          "_BuildType": "SET",
+          "_SubGoalSelectType": "MOST_DESIRABILITY",
+          "_EndlessLoop": false,
+          "_ParallelWhenInterrupted": false,
+          "_UseableToReferent": false,
+          "_OverridableToReferent": false,
+          "_GoalParam": {
+            "_SubGoalWrapper": {
+              "_SubGoalList": [],
+              "_InterruptGoalList": []
+            }
+          },
+          "_GoalEffectParams": [
+            {
+              "_Param": {
+                "_TargetType": "MASTER_PL",
+                "_TargetParam": {
+                  "_ScoringData": {
+                    "index": 62,
+                    "type": "app.user_data.NpcPQSScoringData",
+                    "path": "GameDesign/NPC/Data/AIGoaTree/Mission/Human_Adult/PointQuery/Mission_Follow_Long_EXP_PQSSocringData.user"
+                  },
+                  "_VerticalData": {},
+                  "_RelayingData": {
+                    "index": 50,
+                    "type": "app.user_data.NpcPQSRelayingData",
+                    "path": "GameDesign/NPC/Data/AIGoaTree/Mission/Human_Adult/PointQuery/Mission_Follow_PQSRelayingData.user"
+                  },
+                  "_RouteType": "RELAYING_ROUTE",
+                  "_DirectionType": "INVALID",
+                  "_EnvLayer": "SHORT",
+                  "_IsEnableJointTarget": false,
+                  "_AbsolutelyOverwrite": false,
+                  "_JudgeLength": 2.0,
+                  "_IsPredictMove": false,
+                  "STRUCT__UseRootPointWhenTargetFar__HasValue": false,
+                  "STRUCT__UseRootPointWhenTargetFar__Value": 0.0
+                }
+              }
+            },
+            {
+              "_Param": {
+                "STRUCT__OverwriteSpeedLv__HasValue": false,
+                "STRUCT__OverwriteSpeedLv__Value": "INVALID",
+                "_IsTurn": false,
+                "_IsWarp": false,
+                "_TurnTarget": "COMBAT_ENEMY",
+                "_TurnRange": 90.0,
+                "_ShieldRange": 90.0,
+                "_StickMagunitude": 0.5
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

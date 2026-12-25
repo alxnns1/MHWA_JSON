@@ -1,0 +1,76 @@
+{
+  "resource_names": [],
+  "children": [],
+  "rsz": [
+    {
+      "_TerminateType": "LSTICK_EXECUTED",
+      "_ActionEffectParam": {
+        "_Param": {}
+      },
+      "_LStickEffectParam": {
+        "_Param": {
+          "_Reach": 3.5,
+          "_ContinueMove": true,
+          "_StopWhenReached": true,
+          "_MoveType": "COMBAT",
+          "_UseAIMoveEnd": false,
+          "_FixedSpeedLv": "WALK",
+          "_IsMoveStopTurn": false,
+          "_StopTurnDir": "PL_AXIS_Z",
+          "_DegRange": {
+            "start": 0.0,
+            "end": 180.0
+          },
+          "_TargetType": "CURRENT",
+          "_IsOverwritePartsType": false,
+          "_OverwritePartsType": "NEAR_PARTS"
+        }
+      },
+      "_AimEffectParam": {
+        "_Param": {
+          "_StartType": "NONE",
+          "_EndType": "NONE",
+          "_CanAimWpOff": false,
+          "_UseParabora": "NONE",
+          "_NoUseFlickAim": false,
+          "_TraceAimType": "DEFAULT",
+          "_StartActionSelector": {
+            "_Category": 773579456,
+            "_Action": 0
+          },
+          "_EndActionSelector": {
+            "_Category": 773579456,
+            "_Action": 0
+          },
+          "_LogicType": "NEAR_COLLIDER",
+          "_AdjustType": "TO_CENTER",
+          "_UpdateTiming": "ALWAYS",
+          "_CheckRayCast": false,
+          "_IsDirectionAim": false
+        }
+      },
+      "_EvaluatorParams": [
+        {
+          "_Param": {
+            "_Range": {
+              "start": 0.0,
+              "end": 13.25
+            },
+            "_IsOverwritePartsType": true,
+            "_OverwritePartsType": "NEAR_PARTS",
+            "_IsIgnoreY": true
+          },
+          "_Inverse": false
+        },
+        {
+          "_Param": {
+            "_StartType": "SELF",
+            "_EndType": "ENEMY_TARGET",
+            "_FrameDispersion": 0
+          },
+          "_Inverse": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "resource_names": [
+    "System/AIMap/Attribute/AIMapAttribute.aimapattr"
+  ],
+  "children": [],
+  "rsz": [
+    {
+      "_NavData": [
+        {
+          "_Filters": {
+            "_AttributeAsset": {
+              "MapAttributeResourceHandle": "System/AIMap/Attribute/AIMapAttribute.aimapattr"
+            },
+            "_Filters": [
+              {
+                "_Enabled": true,
+                "_Bit": 23,
+                "_FilterType": "Cost",
+                "_Cost": 5.0,
+                "_NotifyAround": false,
+                "_NotifyContainsLink": false,
+                "_NotifyDistance": 0.0,
+                "_TraceDestination": "Optimize"
+              },
+              {
+                "_Enabled": true,
+                "_Bit": 25,
+                "_FilterType": "NotWalkable",
+                "_Cost": 1.0,
+                "_NotifyAround": false,
+                "_NotifyContainsLink": false,
+                "_NotifyDistance": 0.0,
+                "_TraceDestination": "Optimize"
+              },
+              {
+                "_Enabled": true,
+                "_Bit": 43,
+                "_FilterType": "Cost",
+                "_Cost": 10.0,
+                "_NotifyAround": false,
+                "_NotifyContainsLink": false,
+                "_NotifyDistance": 0.0,
+                "_TraceDestination": "Optimize"
+              },
+              {
+                "_Enabled": true,
+                "_Bit": 24,
+                "_FilterType": "Cost",
+                "_Cost": 5.0,
+                "_NotifyAround": false,
+                "_NotifyContainsLink": false,
+                "_NotifyDistance": 0.0,
+                "_TraceDestination": "Optimize"
+              }
+            ],
+            "_CostValueType": "Multiple"
+          },
+          "_Type": "NAVMESH"
+        }
+      ]
+    }
+  ]
+}

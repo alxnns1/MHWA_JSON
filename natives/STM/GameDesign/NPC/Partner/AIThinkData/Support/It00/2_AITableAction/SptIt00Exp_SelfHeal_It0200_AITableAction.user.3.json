@@ -1,0 +1,67 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 77626988,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Support/It00/3_StreakPlan/SptIt00_Exp_UseItem_StreakPlan.user"
+    },
+    {
+      "hash": 77626988,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Support/It00/3_StreakPlan/SptIt00_Wp01_Exp_UseItem_StreakPlan.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_ConditionParams": [
+        {
+          "_Param": {
+            "BadConditions": [
+              "POISON"
+            ]
+          },
+          "_Inverse": false,
+          "_IsContinue": false
+        },
+        {
+          "_Param": {
+            "_HealthThreshold": 70.0,
+            "_CompareType": "GREATER"
+          },
+          "_Inverse": false,
+          "_IsContinue": false
+        },
+        {
+          "_Param": {
+            "_ItemID": "ITEM_0200"
+          },
+          "_Inverse": false,
+          "_IsContinue": false
+        }
+      ],
+      "_ActionSetting": {
+        "_ForceInterrupt": false,
+        "_TableEnd": false
+      },
+      "_Param": {
+        "_Param": {
+          "_CommonData": {
+            "index": 9,
+            "type": "app.user_data.NpcStreakPlanData",
+            "path": "GameDesign/NPC/Partner/AIThinkData/Support/It00/3_StreakPlan/SptIt00_Exp_UseItem_StreakPlan.user"
+          },
+          "_Wp00Data": {},
+          "_Wp01Data": {
+            "index": 10,
+            "type": "app.user_data.NpcStreakPlanData",
+            "path": "GameDesign/NPC/Partner/AIThinkData/Support/It00/3_StreakPlan/SptIt00_Wp01_Exp_UseItem_StreakPlan.user"
+          },
+          "_Wp04Data": {},
+          "_Wp05Data": {},
+          "_Wp06Data": {},
+          "_Wp12Data": {},
+          "_Wp13Data": {}
+        }
+      }
+    }
+  ]
+}

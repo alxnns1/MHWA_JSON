@@ -1,0 +1,92 @@
+{
+  "resource_names": [],
+  "children": [],
+  "rsz": [
+    {
+      "_TerminateType": "ACTION_EXECUTED",
+      "_ActionEffectParam": {
+        "_Param": {
+          "_ActionSelector": {
+            "_Category": -1974898176,
+            "_Action": 91
+          },
+          "_ActionEnd": false,
+          "_IgnoreError": true,
+          "_RetryCommad": false,
+          "_UseNormalCommad": false
+        }
+      },
+      "_LStickEffectParam": {
+        "_Param": {
+          "_Reach": 0.05,
+          "_ContinueMove": true,
+          "_StopWhenReached": true,
+          "_MoveType": "COMBAT",
+          "_UseAIMoveEnd": false,
+          "_FixedSpeedLv": "RUN",
+          "_IsMoveStopTurn": false,
+          "_StopTurnDir": "PL_AXIS_Z",
+          "_DegRange": {
+            "start": 0.0,
+            "end": 180.0
+          },
+          "_TargetType": "CURRENT",
+          "_IsOverwritePartsType": true,
+          "_OverwritePartsType": "HEAD"
+        }
+      },
+      "_AimEffectParam": {
+        "_Param": {
+          "_StartType": "NONE",
+          "_EndType": "NONE",
+          "_CanAimWpOff": false,
+          "_UseParabora": "NONE",
+          "_NoUseFlickAim": false,
+          "_TraceAimType": "DEFAULT",
+          "_StartActionSelector": {
+            "_Category": 773579456,
+            "_Action": 0
+          },
+          "_EndActionSelector": {
+            "_Category": 773579456,
+            "_Action": 0
+          },
+          "_IsOverwritePartsType": true,
+          "_OverwritePartsType": "HEAD"
+        }
+      },
+      "_EvaluatorParams": [
+        {
+          "_Param": {
+            "_Immediate": false,
+            "_Strict": false,
+            "_ActionSelector": {
+              "_Category": -1974898176,
+              "_Action": 91
+            }
+          },
+          "_Inverse": false
+        },
+        {
+          "_Param": {
+            "_AttackAABB": [
+              [
+                -2.5,
+                3.5,
+                4.3,
+                0.0
+              ],
+              [
+                2.5,
+                0.0,
+                0.0,
+                0.0
+              ]
+            ]
+          },
+          "_Inverse": false
+        }
+      ]
+    }
+  ]
+}

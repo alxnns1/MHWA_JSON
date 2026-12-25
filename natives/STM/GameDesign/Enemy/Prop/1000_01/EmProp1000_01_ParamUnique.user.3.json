@@ -1,0 +1,416 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 2804663564,
+      "name": "GameDesign/Enemy/Prop/1000_00/EmProp1000_00ActionID.user"
+    },
+    {
+      "hash": 171102536,
+      "name": "GameDesign/Enemy/Prop/1000_00/EmProp1000_00_ActionParam.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_Info": {
+        "DecoParam": {
+          "RoutinePackList": [
+            {
+              "Comment": "通常",
+              "ActionLotteryTiming": {
+                "LeastPointNum": 1,
+                "Prob": 90.0
+              },
+              "_ActionPackList": {
+                "_ParamList": [
+                  {
+                    "EnumValue": "RUIN",
+                    "Enable": true,
+                    "ActionList": [
+                      {
+                        "ActionName": "索敵(空中)",
+                        "ActionGuid": "2c842d27-5d17-4a2b-b361-8f2bac56a77f",
+                        "Prob": 30
+                      },
+                      {
+                        "ActionName": "空中待機",
+                        "ActionGuid": "399bc6f1-9915-4171-baec-df4e8f1211d7",
+                        "Prob": 20
+                      },
+                      {
+                        "ActionName": "滑空移動",
+                        "ActionGuid": "0168f574-50da-495a-8be5-ebd176603314",
+                        "Prob": 50
+                      }
+                    ]
+                  },
+                  {
+                    "EnumValue": "ABNORMAL",
+                    "Enable": false,
+                    "ActionList": [
+                      {
+                        "ActionName": "滑空移動",
+                        "ActionGuid": "0168f574-50da-495a-8be5-ebd176603314",
+                        "Prob": 20
+                      }
+                    ]
+                  },
+                  {
+                    "EnumValue": "FERTILITY",
+                    "Enable": true,
+                    "ActionList": [
+                      {
+                        "ActionName": "索敵(空中)",
+                        "ActionGuid": "2c842d27-5d17-4a2b-b361-8f2bac56a77f",
+                        "Prob": 30
+                      },
+                      {
+                        "ActionName": "空中待機",
+                        "ActionGuid": "399bc6f1-9915-4171-baec-df4e8f1211d7",
+                        "Prob": 20
+                      },
+                      {
+                        "ActionName": "滑空移動",
+                        "ActionGuid": "0168f574-50da-495a-8be5-ebd176603314",
+                        "Prob": 50
+                      }
+                    ]
+                  }
+                ]
+              }
+            },
+            {
+              "Comment": "走り屋",
+              "ActionLotteryTiming": {
+                "LeastPointNum": 10,
+                "Prob": 50.0
+              },
+              "_ActionPackList": {
+                "_ParamList": [
+                  {
+                    "EnumValue": "RUIN",
+                    "Enable": true,
+                    "ActionList": [
+                      {
+                        "ActionName": "滑空移動",
+                        "ActionGuid": "0168f574-50da-495a-8be5-ebd176603314",
+                        "Prob": 70
+                      },
+                      {
+                        "ActionName": "索敵(空中)",
+                        "ActionGuid": "2c842d27-5d17-4a2b-b361-8f2bac56a77f",
+                        "Prob": 10
+                      },
+                      {
+                        "ActionName": "空中待機",
+                        "ActionGuid": "399bc6f1-9915-4171-baec-df4e8f1211d7",
+                        "Prob": 20
+                      }
+                    ]
+                  },
+                  {
+                    "EnumValue": "ABNORMAL",
+                    "Enable": false,
+                    "ActionList": []
+                  },
+                  {
+                    "EnumValue": "FERTILITY",
+                    "Enable": true,
+                    "ActionList": [
+                      {
+                        "ActionName": "滑空移動",
+                        "ActionGuid": "0168f574-50da-495a-8be5-ebd176603314",
+                        "Prob": 70
+                      },
+                      {
+                        "ActionName": "索敵(空中)",
+                        "ActionGuid": "2c842d27-5d17-4a2b-b361-8f2bac56a77f",
+                        "Prob": 20
+                      },
+                      {
+                        "ActionName": "空中待機",
+                        "ActionGuid": "399bc6f1-9915-4171-baec-df4e8f1211d7",
+                        "Prob": 10
+                      }
+                    ]
+                  }
+                ]
+              }
+            },
+            {
+              "Comment": "滑空少なめ",
+              "ActionLotteryTiming": {
+                "LeastPointNum": 1,
+                "Prob": 100.0
+              },
+              "_ActionPackList": {
+                "_ParamList": [
+                  {
+                    "EnumValue": "RUIN",
+                    "Enable": true,
+                    "ActionList": [
+                      {
+                        "ActionName": "空中待機",
+                        "ActionGuid": "399bc6f1-9915-4171-baec-df4e8f1211d7",
+                        "Prob": 50
+                      },
+                      {
+                        "ActionName": "索敵(空中)",
+                        "ActionGuid": "2c842d27-5d17-4a2b-b361-8f2bac56a77f",
+                        "Prob": 30
+                      },
+                      {
+                        "ActionName": "滑空移動",
+                        "ActionGuid": "0168f574-50da-495a-8be5-ebd176603314",
+                        "Prob": 20
+                      }
+                    ]
+                  },
+                  {
+                    "EnumValue": "ABNORMAL",
+                    "Enable": false,
+                    "ActionList": []
+                  },
+                  {
+                    "EnumValue": "FERTILITY",
+                    "Enable": true,
+                    "ActionList": [
+                      {
+                        "ActionName": "空中待機",
+                        "ActionGuid": "399bc6f1-9915-4171-baec-df4e8f1211d7",
+                        "Prob": 30
+                      },
+                      {
+                        "ActionName": "索敵(空中)",
+                        "ActionGuid": "2c842d27-5d17-4a2b-b361-8f2bac56a77f",
+                        "Prob": 50
+                      },
+                      {
+                        "ActionName": "滑空移動",
+                        "ActionGuid": "0168f574-50da-495a-8be5-ebd176603314",
+                        "Prob": 20
+                      }
+                    ]
+                  }
+                ]
+              }
+            },
+            {
+              "Comment": "通常_豊穣期",
+              "ActionLotteryTiming": {
+                "LeastPointNum": 1,
+                "Prob": 90.0
+              },
+              "_ActionPackList": {
+                "_ParamList": [
+                  {
+                    "EnumValue": "RUIN",
+                    "Enable": false,
+                    "ActionList": []
+                  },
+                  {
+                    "EnumValue": "ABNORMAL",
+                    "Enable": false,
+                    "ActionList": []
+                  },
+                  {
+                    "EnumValue": "FERTILITY",
+                    "Enable": true,
+                    "ActionList": [
+                      {
+                        "ActionName": "索敵(空中)",
+                        "ActionGuid": "2c842d27-5d17-4a2b-b361-8f2bac56a77f",
+                        "Prob": 30
+                      },
+                      {
+                        "ActionName": "空中待機",
+                        "ActionGuid": "399bc6f1-9915-4171-baec-df4e8f1211d7",
+                        "Prob": 20
+                      },
+                      {
+                        "ActionName": "滑空移動",
+                        "ActionGuid": "0168f574-50da-495a-8be5-ebd176603314",
+                        "Prob": 50
+                      }
+                    ]
+                  }
+                ]
+              }
+            },
+            {
+              "Comment": "走り屋_豊穣期",
+              "ActionLotteryTiming": {
+                "LeastPointNum": 10,
+                "Prob": 50.0
+              },
+              "_ActionPackList": {
+                "_ParamList": [
+                  {
+                    "EnumValue": "RUIN",
+                    "Enable": false,
+                    "ActionList": []
+                  },
+                  {
+                    "EnumValue": "ABNORMAL",
+                    "Enable": false,
+                    "ActionList": []
+                  },
+                  {
+                    "EnumValue": "FERTILITY",
+                    "Enable": true,
+                    "ActionList": [
+                      {
+                        "ActionName": "滑空移動",
+                        "ActionGuid": "0168f574-50da-495a-8be5-ebd176603314",
+                        "Prob": 70
+                      },
+                      {
+                        "ActionName": "索敵(空中)",
+                        "ActionGuid": "2c842d27-5d17-4a2b-b361-8f2bac56a77f",
+                        "Prob": 20
+                      },
+                      {
+                        "ActionName": "空中待機",
+                        "ActionGuid": "399bc6f1-9915-4171-baec-df4e8f1211d7",
+                        "Prob": 10
+                      }
+                    ]
+                  }
+                ]
+              }
+            },
+            {
+              "Comment": "滑空少なめ_豊穣期",
+              "ActionLotteryTiming": {
+                "LeastPointNum": 1,
+                "Prob": 100.0
+              },
+              "_ActionPackList": {
+                "_ParamList": [
+                  {
+                    "EnumValue": "RUIN",
+                    "Enable": false,
+                    "ActionList": []
+                  },
+                  {
+                    "EnumValue": "ABNORMAL",
+                    "Enable": false,
+                    "ActionList": []
+                  },
+                  {
+                    "EnumValue": "FERTILITY",
+                    "Enable": true,
+                    "ActionList": [
+                      {
+                        "ActionName": "空中待機",
+                        "ActionGuid": "399bc6f1-9915-4171-baec-df4e8f1211d7",
+                        "Prob": 30
+                      },
+                      {
+                        "ActionName": "索敵(空中)",
+                        "ActionGuid": "2c842d27-5d17-4a2b-b361-8f2bac56a77f",
+                        "Prob": 50
+                      },
+                      {
+                        "ActionName": "滑空移動",
+                        "ActionGuid": "0168f574-50da-495a-8be5-ebd176603314",
+                        "Prob": 20
+                      }
+                    ]
+                  }
+                ]
+              }
+            },
+            {
+              "Comment": "滑空多め_豊穣期",
+              "ActionLotteryTiming": {
+                "LeastPointNum": 3,
+                "Prob": 80.0
+              },
+              "_ActionPackList": {
+                "_ParamList": [
+                  {
+                    "EnumValue": "RUIN",
+                    "Enable": false,
+                    "ActionList": []
+                  },
+                  {
+                    "EnumValue": "ABNORMAL",
+                    "Enable": false,
+                    "ActionList": []
+                  },
+                  {
+                    "EnumValue": "FERTILITY",
+                    "Enable": true,
+                    "ActionList": [
+                      {
+                        "ActionName": "空中待機",
+                        "ActionGuid": "399bc6f1-9915-4171-baec-df4e8f1211d7",
+                        "Prob": 30
+                      },
+                      {
+                        "ActionName": "索敵(空中)",
+                        "ActionGuid": "2c842d27-5d17-4a2b-b361-8f2bac56a77f",
+                        "Prob": 40
+                      },
+                      {
+                        "ActionName": "滑空移動",
+                        "ActionGuid": "0168f574-50da-495a-8be5-ebd176603314",
+                        "Prob": 30
+                      }
+                    ]
+                  }
+                ]
+              }
+            },
+            {
+              "Comment": "超滑空",
+              "ActionLotteryTiming": {
+                "LeastPointNum": 26,
+                "Prob": 0.0
+              },
+              "_ActionPackList": {
+                "_ParamList": [
+                  {
+                    "EnumValue": "RUIN",
+                    "Enable": false,
+                    "ActionList": []
+                  },
+                  {
+                    "EnumValue": "ABNORMAL",
+                    "Enable": false,
+                    "ActionList": []
+                  },
+                  {
+                    "EnumValue": "FERTILITY",
+                    "Enable": true,
+                    "ActionList": [
+                      {
+                        "ActionName": "滑空移動",
+                        "ActionGuid": "0168f574-50da-495a-8be5-ebd176603314",
+                        "Prob": 100
+                      }
+                    ]
+                  }
+                ]
+              }
+            }
+          ],
+          "ActionID": {
+            "_ActionID": {
+              "index": 47,
+              "type": "ace.user_data.ActionID",
+              "path": "GameDesign/Enemy/Prop/1000_00/EmProp1000_00ActionID.user"
+            },
+            "_ExportGuid": "81fbbace-9f23-456d-9436-54a1ac366526"
+          },
+          "ActionParam": {
+            "index": 49,
+            "type": "ace.user_data.ActionParam",
+            "path": "GameDesign/Enemy/Prop/1000_00/EmProp1000_00_ActionParam.user"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 1778747021,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Advisor/Reaction/2_AITableAction/AdvRac_Move_QuestEnd_AITableAction.user"
+    },
+    {
+      "hash": 1778747021,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Advisor/Reaction/2_AITableAction/AdvRac_Idle_AITableAction.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_ConditionParams": [
+        {
+          "_Param": {
+            "_ReactionType": "QUEST_END"
+          },
+          "_Inverse": false,
+          "_IsContinue": true
+        }
+      ],
+      "_TableHolder": {
+        "_Setting": {
+          "_LayerType": "FROM_TOP",
+          "_DisableInterrupt": false
+        },
+        "_TableList": [
+          {
+            "_InstanceGuid": "f9daa00c-d8de-49c1-9a7b-419c1f0405e1",
+            "_TableData": {
+              "index": 4,
+              "type": "app.user_data.NpcAITableActionData",
+              "path": "GameDesign/NPC/Partner/AIThinkData/Advisor/Reaction/2_AITableAction/AdvRac_Move_QuestEnd_AITableAction.user"
+            }
+          },
+          {
+            "_InstanceGuid": "f2802b1c-b513-4bd2-ac5c-b9dfbbbb7f55",
+            "_TableData": {
+              "index": 6,
+              "type": "app.user_data.NpcAITableActionData",
+              "path": "GameDesign/NPC/Partner/AIThinkData/Advisor/Reaction/2_AITableAction/AdvRac_Idle_AITableAction.user"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

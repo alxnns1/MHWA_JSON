@@ -1,0 +1,3199 @@
+{
+  "resource_names": [
+    "GameDesign/Player/ActionData/WpGunCommon/Shell/_Prefab/WpGunShell_Normal.pfb",
+    "GameDesign/Player/ActionData/WpGunCommon/Shell/_Prefab/WpGunShell_Penetrate.pfb",
+    "GameDesign/Player/ActionData/WpGunCommon/Shell/_Prefab/WpGunShell_ShotGun.pfb",
+    "GameDesign/Player/ActionData/WpGunCommon/Shell/_Prefab/WpGunShell_ElementFire.pfb",
+    "GameDesign/Player/ActionData/WpGunCommon/Shell/_Prefab/WpGunShell_ElementWater.pfb",
+    "GameDesign/Player/ActionData/WpGunCommon/Shell/_Prefab/WpGunShell_ElementElec.pfb",
+    "GameDesign/Player/ActionData/WpGunCommon/Shell/_Prefab/WpGunShell_ElementIce.pfb",
+    "GameDesign/Player/ActionData/WpGunCommon/Shell/_Prefab/WpGunShell_ElementDragon.pfb",
+    "GameDesign/Player/ActionData/WpGunCommon/Shell/_Prefab/WpGunShell_ConstBulletAttack.pfb",
+    "GameDesign/Player/ActionData/WpGunCommon/Shell/_Prefab/WpGunConstShellBase.pfb",
+    "GameDesign/Player/ActionData/WpGunCommon/Shell/_Prefab/WpGunConstShell_Slash.pfb",
+    "GameDesign/Player/ActionData/WpGunCommon/Shell/_Prefab/WpGunShell_Condition.pfb",
+    "GameDesign/Player/ActionData/WpGunCommon/Shell/_Prefab/WpGunShell_Mortar.pfb",
+    "GameDesign/Player/ActionData/WpGunCommon/Shell/_Prefab/WpGunShell_Support.pfb",
+    "GameDesign/Player/ActionData/WpGunCommon/Shell/_Prefab/WpGunShell_Ryuugeki.pfb",
+    "GameDesign/Player/ActionData/WpGunCommon/Shell/_Prefab/WpGunShell_Gatling.pfb",
+    "GameDesign/Player/ActionData/WpGunCommon/Shell/_Prefab/WpGunShell_Parry.pfb",
+    "GameDesign/Player/ActionData/WpGunCommon/Shell/_Prefab/WpGunShell_WeakPointSnipe.pfb",
+    "GameDesign/Player/ActionData/WpGunCommon/Shell/_Prefab/WpGunShell_Laser.pfb",
+    "GameDesign/Player/ActionData/WpGunCommon/Shell/_Prefab/WpGunShell_EnergyGrenade.pfb",
+    "GameDesign/Player/ActionData/WpGunCommon/Shell/_Prefab/WpGunShell_Stealth.pfb",
+    "GameDesign/Player/ActionData/Wp12/Shell/_Prefab/Wp12Shell_RideFinish.pfb",
+    "GameDesign/Player/ActionData/WpGunCommon/Shell/_Prefab/WpGunShell_Boost.pfb",
+    "GameDesign/Player/ActionData/WpGunCommon/Shell/_Prefab/WpGunShell_EnergyRailGun.pfb",
+    "GameDesign/Player/ActionData/WpGunCommon/Shell/_Prefab/WpGunConstShell_Grenade2.pfb"
+  ],
+  "children": [
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/WpGunCommon/Shell/MainParam/WpGunNormal.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/WpGunCommon/Shell/EffectParam/WpGunNormal_EffectParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/WpGunCommon/Shell/MainParam/WpGunPenetrate.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/WpGunCommon/Shell/EffectParam/WpGunPenetrate_EffectParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/WpGunCommon/Shell/MainParam/WpGunPenetrate_Lv2.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/WpGunCommon/Shell/MainParam/WpGunPenetrate_Lv3.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/WpGunCommon/Shell/MainParam/WpGunShotGun.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/WpGunCommon/Shell/EffectParam/WpGunShotGun_EffectParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/WpGunCommon/Shell/MainParam/WpGunElement.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/WpGunCommon/Shell/EffectParam/WpGunFire_EffectParam.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/WpGunCommon/Shell/EffectParam/WpGunWater_EffectParam.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/WpGunCommon/Shell/EffectParam/WpGunElec_EffectParam.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/WpGunCommon/Shell/EffectParam/WpGunIce_EffectParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/WpGunCommon/Shell/MainParam/WpGunDragon.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/WpGunCommon/Shell/EffectParam/WpGunDragon_EffectParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/WpGunCommon/Shell/MainParam/WpGunGrenade.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/WpGunCommon/Shell/EffectParam/WpGunGrenade_EffectParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/WpGunCommon/Shell/MainParam/WpGunGrenadeConst.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/WpGunCommon/Shell/EffectParam/WpGunGrenadeConst_EffectParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/WpGunCommon/Shell/MainParam/WpGunGrenadeBlast.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/WpGunCommon/Shell/EffectParam/WpGunGrenadeBlast_EffectParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/WpGunCommon/Shell/MainParam/WpGunGrenadeBlast_TerrainHit.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/WpGunCommon/Shell/EffectParam/WpGunGrenadeGroundBlast_EffectParam.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/WpGunCommon/Shell/EffectParam/WpGunGrenadeWallBlast_EffectParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/WpGunCommon/Shell/MainParam/WpGunSlash.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/WpGunCommon/Shell/EffectParam/WpGunSlash_EffectParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/WpGunCommon/Shell/MainParam/WpGunSlashConst.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/WpGunCommon/Shell/EffectParam/WpGunSlashConst_EffectParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/WpGunCommon/Shell/MainParam/WpGunSlashBlast.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/WpGunCommon/Shell/EffectParam/WpGunSlashBlast_EffectParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/WpGunCommon/Shell/MainParam/WpGunPoison.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/WpGunCommon/Shell/EffectParam/WpGunPosion_EffectParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/WpGunCommon/Shell/MainParam/WpGunParalyse.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/WpGunCommon/Shell/EffectParam/WpGunParalyse_EffectParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/WpGunCommon/Shell/MainParam/WpGunSleep.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/WpGunCommon/Shell/EffectParam/WpGunSleep_EffectParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/WpGunCommon/Shell/MainParam/WpGunMortarParent.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/WpGunCommon/Shell/EffectParam/WpGunMortarParent_EffectParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/WpGunCommon/Shell/MainParam/WpGunMortarChild.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/WpGunCommon/Shell/EffectParam/WpGunMortarChild_EffectParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/WpGunCommon/Shell/MainParam/WpGunMortarBlast.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/WpGunCommon/Shell/EffectParam/WpGunMortarBlast_EffectParam.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/WpGunCommon/Shell/EffectParam/WpGunMortarGroundBlast_EffectParam.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/WpGunCommon/Shell/EffectParam/WpGunMortarWallBlast_EffectParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/WpGunCommon/Shell/MainParam/WpGunKijin.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/WpGunCommon/Shell/EffectParam/WpGunKijin_EffectParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/WpGunCommon/Shell/MainParam/WpGunKijinHit.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/WpGunCommon/Shell/EffectParam/WpGunKijinHit_EffectParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/WpGunCommon/Shell/MainParam/WpGunKouka.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/WpGunCommon/Shell/EffectParam/WpGunKouka_EffectParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/WpGunCommon/Shell/MainParam/WpGunKoukaHit.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/WpGunCommon/Shell/EffectParam/WpGunKoukaHit_EffectParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/WpGunCommon/Shell/MainParam/WpGunHeal.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/WpGunCommon/Shell/EffectParam/WpGunHeal_EffectParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/WpGunCommon/Shell/MainParam/WpGunHealHit.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/WpGunCommon/Shell/EffectParam/WpGunHealHit_EffectParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/WpGunCommon/Shell/MainParam/WpGunStamina.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/WpGunCommon/Shell/EffectParam/WpGunStamina_EffectParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/WpGunCommon/Shell/MainParam/WpGunCapture.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/WpGunCommon/Shell/EffectParam/WpGunCapture_EffectParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/WpGunCommon/Shell/MainParam/WpGunRyuugeki.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/WpGunCommon/Shell/EffectParam/WpGunRyuugeki_EffectParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/WpGunCommon/Shell/MainParam/WpGunRyuugekiChild.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/WpGunCommon/Shell/EffectParam/WpGunRyuugekiChild_EffectParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/Wp12/Shell/MainParam/WpGunGatling.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/Wp12/Shell/EffectParam/WpGunGatling_EffectParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/Wp12/Shell/MainParam/WpGunParry.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/Wp12/Shell/EffectParam/WpGunParry_EffectParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/Wp12/Shell/MainParam/WpGunSnipeWeakPoint.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/Wp12/Shell/EffectParam/WpGunSnipeWeakPoint_EffectParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/Wp12/Shell/MainParam/WpGunSnipeWeakPointConst.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/Wp12/Shell/EffectParam/WpGunSnipeWeakPointConst_EffectParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/Wp12/Shell/MainParam/WpGunSnipeWeakPointChild.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/Wp12/Shell/EffectParam/WpGunSnipeWeakPointChild_EffectParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/Wp12/Shell/MainParam/WpGunEnergyLaser.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/Wp12/Shell/EffectParam/WpGunEnergyLaser_EffectParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/Wp12/Shell/MainParam/WpGunEnergyLaserChild.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/Wp12/Shell/EffectParam/WpGunEnergyLaserChild_EffectParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/Wp12/Shell/MainParam/WpGunEnergyGrenade.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/Wp12/Shell/EffectParam/WpGunEnergyGrenade_EffectParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/Wp12/Shell/MainParam/WpGunEnergyGrenade_R.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/Wp12/Shell/MainParam/WpGunEnergyGrenadeChild.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/Wp12/Shell/EffectParam/WpGunEnergyGrenadeChild.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/Wp12/Shell/MainParam/WpGunEnergyGrenadeBlast.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/Wp12/Shell/EffectParam/WpGunEnergyGrenadeBlast_EffectParam.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/Wp12/Shell/EffectParam/WpGunEnergyGrenadeWallBlast_EffectParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/Wp12/Shell/MainParam/WpGunEnergyGrenadeGroundBlast.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/Wp12/Shell/EffectParam/WpGunEnergyGrenadeGroundBlast.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/Wp12/Shell/MainParam/WpGunParrySuccessBlast.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/Wp12/Shell/MainParam/Wp12StealthShot.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/Wp12/Shell/MainParam/Wp12RideFinish.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/WpGunCommon/Shell/MainParam/WpGunCompressNormal.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/WpGunCommon/Shell/EffectParam/WpGunCompressNormal_EffectParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/WpGunCommon/Shell/MainParam/WpGunCompressPenetrate.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/WpGunCommon/Shell/EffectParam/WpGunCompressPenetrate_EffectParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/WpGunCommon/Shell/MainParam/WpGunCompressPenetrate_Lv2.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/WpGunCommon/Shell/MainParam/WpGunCompressPenetrate_Lv3.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/WpGunCommon/Shell/MainParam/WpGunCompressShotGun.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/WpGunCommon/Shell/EffectParam/WpGunCompressShotGun_EffectParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/WpGunCommon/Shell/MainParam/WpGunCompressElement.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/WpGunCommon/Shell/EffectParam/WpGunCompressFire_EffectParam.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/WpGunCommon/Shell/EffectParam/WpGunCompressWater_EffectParam.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/WpGunCommon/Shell/EffectParam/WpGunCompressElec_EffectParam.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/WpGunCommon/Shell/EffectParam/WpGunCompressIce_EffectParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/WpGunCommon/Shell/MainParam/WpGunCompressDragonCharge.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/WpGunCommon/Shell/EffectParam/WpGunCompressDragonCharge_EffectParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/WpGunCommon/Shell/MainParam/WpGunCompressDragonChargeBlast.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/WpGunCommon/Shell/EffectParam/WpGunCompressDragonChargeBlast_EffectParam.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/WpGunCommon/Shell/EffectParam/WpGunCompressDragonChargeGroundBlast_EffectParam.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/WpGunCommon/Shell/EffectParam/WpGunCompressDragonChargeWallBlast_EffectParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/WpGunCommon/Shell/MainParam/WpGunCompressGrenade.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/WpGunCommon/Shell/EffectParam/WpGunCompressGrenade_EffectParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/WpGunCommon/Shell/MainParam/WpGunCompressGrenadeConst.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/WpGunCommon/Shell/EffectParam/WpGunCompressGrenadeConst_EffectParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/WpGunCommon/Shell/MainParam/WpGunCompressGrenadeBlast.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/WpGunCommon/Shell/EffectParam/WpGunCompressGrenadeBlast_EffectParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/WpGunCommon/Shell/MainParam/WpGunCompressGrenadeBlast_TerrainHit.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/WpGunCommon/Shell/EffectParam/WpGunCompressGrenadeGroundBlast_EffectParam.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/WpGunCommon/Shell/EffectParam/WpGunCompressGrenadeWallBlast_EffectParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/WpGunCommon/Shell/MainParam/WpGunCompressSlash.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/WpGunCommon/Shell/EffectParam/WpGunCompressSlash_EffectParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/WpGunCommon/Shell/MainParam/WpGunCompressSlashConst.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/WpGunCommon/Shell/EffectParam/WpGunCompressSlashConst_EffectParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/WpGunCommon/Shell/MainParam/WpGunCompressSlashBlast.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/WpGunCommon/Shell/EffectParam/WpGunCompressSlashBlast_EffectParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/WpGunCommon/Shell/MainParam/WpGunCompressMortarParent.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/WpGunCommon/Shell/EffectParam/WpGunCompressMortarParent_EffectParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/WpGunCommon/Shell/MainParam/WpGunCompressMortarChild.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/WpGunCommon/Shell/EffectParam/WpGunCompressMortarChild_EffectParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/WpGunCommon/Shell/MainParam/WpGunCompressMortarBlast.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/WpGunCommon/Shell/EffectParam/WpGunCompressMortarBlast_EffectParam.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/WpGunCommon/Shell/EffectParam/WpGunCompressMortarGroundBlast_EffectParam.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/WpGunCommon/Shell/EffectParam/WpGunCompressMortarWallBlast_EffectParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/WpGunCommon/Shell/MainParam/WpGunCompressRyuugeki.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/WpGunCommon/Shell/EffectParam/WpGunCompressRyuugeki_EffectParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/WpGunCommon/Shell/MainParam/WpGunCompressRyuugekiChild.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/WpGunCommon/Shell/EffectParam/WpGunCompressRyuugekiChild_EffectParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/Wp12/Shell/MainParam/Wp12Boost.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/Wp12/Shell/EffectParam/Wp12Boost_EffectParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/Wp12/Shell/MainParam/WpGunEnergyRailGun.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/Wp12/Shell/EffectParam/WpGunEnergyRailGun_EffectParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/Wp12/Shell/MainParam/WpGunEnergyGrenade2.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/Wp12/Shell/MainParam/WpGunEnergyGrenade2_R.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/Wp12/Shell/MainParam/WpGunEnergyGrenade2Child.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/Wp12/Shell/MainParam/WpGunEnergyGrenade2Blast.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/Wp12/Shell/EffectParam/WpGunEnergyGrenade2Blast_EffectParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/Wp12/Shell/MainParam/WpGunEnergyGrenade2GroundBlast.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/Wp12/Shell/MainParam/WpGunEnergyGrenade2Const.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/Wp12/Shell/EffectParam/WpGunEnergyGrenade2Const_EffectParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/WpGunCommon/Shell/MainParam/WpGunDragonCharge.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/WpGunCommon/Shell/EffectParam/WpGunDragonCharge_EffectParam.user"
+    },
+    {
+      "hash": 3540022948,
+      "name": "GameDesign/Player/ActionData/WpGunCommon/Shell/MainParam/WpGunDragonChargeBlast.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/WpGunCommon/Shell/EffectParam/WpGunDragonChargeBlast_EffectParam.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/WpGunCommon/Shell/EffectParam/WpGunDragonChargeGroundBlast_EffectParam.user"
+    },
+    {
+      "hash": 1580208471,
+      "name": "GameDesign/Player/ActionData/WpGunCommon/Shell/EffectParam/WpGunDragonChargeWallBlast_EffectParam.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_DataList": [
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 6,
+            "_ShellPoolMax": 10,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 0,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/WpGunCommon/Shell/_Prefab/WpGunShell_Normal.pfb"
+            },
+            "_MainParam": {
+              "index": 2,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/WpGunCommon/Shell/MainParam/WpGunNormal.user"
+            },
+            "_EffectParam": {
+              "index": 3,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/WpGunCommon/Shell/EffectParam/WpGunNormal_EffectParam.user"
+            },
+            "_ShellNameHash": 3229520939
+          },
+          "_FixedID": 0
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 3,
+            "_ShellPoolMax": 10,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 0,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/WpGunCommon/Shell/_Prefab/WpGunShell_Penetrate.pfb"
+            },
+            "_MainParam": {
+              "index": 7,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/WpGunCommon/Shell/MainParam/WpGunPenetrate.user"
+            },
+            "_EffectParam": {
+              "index": 8,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/WpGunCommon/Shell/EffectParam/WpGunPenetrate_EffectParam.user"
+            },
+            "_ShellNameHash": 934110709
+          },
+          "_FixedID": 3
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 3,
+            "_ShellPoolMax": 10,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 1,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/WpGunCommon/Shell/_Prefab/WpGunShell_Penetrate.pfb"
+            },
+            "_MainParam": {
+              "index": 11,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/WpGunCommon/Shell/MainParam/WpGunPenetrate_Lv2.user"
+            },
+            "_EffectParam": {
+              "index": 8,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/WpGunCommon/Shell/EffectParam/WpGunPenetrate_EffectParam.user"
+            },
+            "_ShellNameHash": 1250056340
+          },
+          "_FixedID": 2
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 3,
+            "_ShellPoolMax": 10,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 2,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/WpGunCommon/Shell/_Prefab/WpGunShell_Penetrate.pfb"
+            },
+            "_MainParam": {
+              "index": 14,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/WpGunCommon/Shell/MainParam/WpGunPenetrate_Lv3.user"
+            },
+            "_EffectParam": {
+              "index": 8,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/WpGunCommon/Shell/EffectParam/WpGunPenetrate_EffectParam.user"
+            },
+            "_ShellNameHash": 2216609878
+          },
+          "_FixedID": 1
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 10,
+            "_ShellPoolMax": 40,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 0,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/WpGunCommon/Shell/_Prefab/WpGunShell_ShotGun.pfb"
+            },
+            "_MainParam": {
+              "index": 18,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/WpGunCommon/Shell/MainParam/WpGunShotGun.user"
+            },
+            "_EffectParam": {
+              "index": 19,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/WpGunCommon/Shell/EffectParam/WpGunShotGun_EffectParam.user"
+            },
+            "_ShellNameHash": 3683655020
+          },
+          "_FixedID": 11
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 3,
+            "_ShellPoolMax": 10,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 0,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/WpGunCommon/Shell/_Prefab/WpGunShell_ElementFire.pfb"
+            },
+            "_MainParam": {
+              "index": 23,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/WpGunCommon/Shell/MainParam/WpGunElement.user"
+            },
+            "_EffectParam": {
+              "index": 24,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/WpGunCommon/Shell/EffectParam/WpGunFire_EffectParam.user"
+            },
+            "_ShellNameHash": 2526287549
+          },
+          "_FixedID": 27
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 3,
+            "_ShellPoolMax": 10,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 0,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/WpGunCommon/Shell/_Prefab/WpGunShell_ElementWater.pfb"
+            },
+            "_MainParam": {
+              "index": 23,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/WpGunCommon/Shell/MainParam/WpGunElement.user"
+            },
+            "_EffectParam": {
+              "index": 28,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/WpGunCommon/Shell/EffectParam/WpGunWater_EffectParam.user"
+            },
+            "_ShellNameHash": 736955883
+          },
+          "_FixedID": 30
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 3,
+            "_ShellPoolMax": 10,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 0,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/WpGunCommon/Shell/_Prefab/WpGunShell_ElementElec.pfb"
+            },
+            "_MainParam": {
+              "index": 23,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/WpGunCommon/Shell/MainParam/WpGunElement.user"
+            },
+            "_EffectParam": {
+              "index": 32,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/WpGunCommon/Shell/EffectParam/WpGunElec_EffectParam.user"
+            },
+            "_ShellNameHash": 142566686
+          },
+          "_FixedID": 29
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 3,
+            "_ShellPoolMax": 10,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 0,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/WpGunCommon/Shell/_Prefab/WpGunShell_ElementIce.pfb"
+            },
+            "_MainParam": {
+              "index": 23,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/WpGunCommon/Shell/MainParam/WpGunElement.user"
+            },
+            "_EffectParam": {
+              "index": 36,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/WpGunCommon/Shell/EffectParam/WpGunIce_EffectParam.user"
+            },
+            "_ShellNameHash": 3741797103
+          },
+          "_FixedID": 28
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 3,
+            "_ShellPoolMax": 10,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 0,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/WpGunCommon/Shell/_Prefab/WpGunShell_ElementDragon.pfb"
+            },
+            "_MainParam": {
+              "index": 40,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/WpGunCommon/Shell/MainParam/WpGunDragon.user"
+            },
+            "_EffectParam": {
+              "index": 41,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/WpGunCommon/Shell/EffectParam/WpGunDragon_EffectParam.user"
+            },
+            "_ShellNameHash": 3166588246
+          },
+          "_FixedID": 32
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 3,
+            "_ShellPoolMax": 5,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 0,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/WpGunCommon/Shell/_Prefab/WpGunShell_ConstBulletAttack.pfb"
+            },
+            "_MainParam": {
+              "index": 45,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/WpGunCommon/Shell/MainParam/WpGunGrenade.user"
+            },
+            "_EffectParam": {
+              "index": 46,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/WpGunCommon/Shell/EffectParam/WpGunGrenade_EffectParam.user"
+            },
+            "_ShellNameHash": 1032107373
+          },
+          "_FixedID": 19
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 1,
+            "_ShellPoolMax": 5,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": -1,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/WpGunCommon/Shell/_Prefab/WpGunConstShellBase.pfb"
+            },
+            "_MainParam": {
+              "index": 50,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/WpGunCommon/Shell/MainParam/WpGunGrenadeConst.user"
+            },
+            "_EffectParam": {
+              "index": 51,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/WpGunCommon/Shell/EffectParam/WpGunGrenadeConst_EffectParam.user"
+            },
+            "_ShellNameHash": 1135228816
+          },
+          "_FixedID": 22
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 0,
+            "_ShellPoolMax": 2,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 1,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/WpGunCommon/Shell/_Prefab/WpGunShell_ConstBulletAttack.pfb"
+            },
+            "_MainParam": {
+              "index": 54,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/WpGunCommon/Shell/MainParam/WpGunGrenadeBlast.user"
+            },
+            "_EffectParam": {
+              "index": 55,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/WpGunCommon/Shell/EffectParam/WpGunGrenadeBlast_EffectParam.user"
+            },
+            "_ShellNameHash": 3111897510
+          },
+          "_FixedID": 20
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 0,
+            "_ShellPoolMax": 2,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 1,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/WpGunCommon/Shell/_Prefab/WpGunShell_ConstBulletAttack.pfb"
+            },
+            "_MainParam": {
+              "index": 58,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/WpGunCommon/Shell/MainParam/WpGunGrenadeBlast_TerrainHit.user"
+            },
+            "_EffectParam": {
+              "index": 59,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/WpGunCommon/Shell/EffectParam/WpGunGrenadeGroundBlast_EffectParam.user"
+            },
+            "_ShellNameHash": 2866729671
+          },
+          "_FixedID": 23
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 0,
+            "_ShellPoolMax": 2,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 1,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/WpGunCommon/Shell/_Prefab/WpGunShell_ConstBulletAttack.pfb"
+            },
+            "_MainParam": {
+              "index": 58,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/WpGunCommon/Shell/MainParam/WpGunGrenadeBlast_TerrainHit.user"
+            },
+            "_EffectParam": {
+              "index": 62,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/WpGunCommon/Shell/EffectParam/WpGunGrenadeWallBlast_EffectParam.user"
+            },
+            "_ShellNameHash": 1331871314
+          },
+          "_FixedID": 31
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 2,
+            "_ShellPoolMax": 5,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 0,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/WpGunCommon/Shell/_Prefab/WpGunShell_ConstBulletAttack.pfb"
+            },
+            "_MainParam": {
+              "index": 65,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/WpGunCommon/Shell/MainParam/WpGunSlash.user"
+            },
+            "_EffectParam": {
+              "index": 66,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/WpGunCommon/Shell/EffectParam/WpGunSlash_EffectParam.user"
+            },
+            "_ShellNameHash": 1984810035
+          },
+          "_FixedID": 18
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 1,
+            "_ShellPoolMax": 5,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": -1,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/WpGunCommon/Shell/_Prefab/WpGunConstShellBase.pfb"
+            },
+            "_MainParam": {
+              "index": 69,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/WpGunCommon/Shell/MainParam/WpGunSlashConst.user"
+            },
+            "_EffectParam": {
+              "index": 70,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/WpGunCommon/Shell/EffectParam/WpGunSlashConst_EffectParam.user"
+            },
+            "_ShellNameHash": 3833302671
+          },
+          "_FixedID": 21
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 0,
+            "_ShellPoolMax": 1,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 2,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/WpGunCommon/Shell/_Prefab/WpGunConstShell_Slash.pfb"
+            },
+            "_MainParam": {
+              "index": 74,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/WpGunCommon/Shell/MainParam/WpGunSlashBlast.user"
+            },
+            "_EffectParam": {
+              "index": 75,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/WpGunCommon/Shell/EffectParam/WpGunSlashBlast_EffectParam.user"
+            },
+            "_ShellNameHash": 63058985
+          },
+          "_FixedID": 17
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 2,
+            "_ShellPoolMax": 5,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 0,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/WpGunCommon/Shell/_Prefab/WpGunShell_Condition.pfb"
+            },
+            "_MainParam": {
+              "index": 79,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/WpGunCommon/Shell/MainParam/WpGunPoison.user"
+            },
+            "_EffectParam": {
+              "index": 80,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/WpGunCommon/Shell/EffectParam/WpGunPosion_EffectParam.user"
+            },
+            "_ShellNameHash": 2591436664
+          },
+          "_FixedID": 26
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 2,
+            "_ShellPoolMax": 5,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 1,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/WpGunCommon/Shell/_Prefab/WpGunShell_Condition.pfb"
+            },
+            "_MainParam": {
+              "index": 83,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/WpGunCommon/Shell/MainParam/WpGunParalyse.user"
+            },
+            "_EffectParam": {
+              "index": 84,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/WpGunCommon/Shell/EffectParam/WpGunParalyse_EffectParam.user"
+            },
+            "_ShellNameHash": 1186276693
+          },
+          "_FixedID": 25
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 2,
+            "_ShellPoolMax": 5,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 2,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/WpGunCommon/Shell/_Prefab/WpGunShell_Condition.pfb"
+            },
+            "_MainParam": {
+              "index": 87,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/WpGunCommon/Shell/MainParam/WpGunSleep.user"
+            },
+            "_EffectParam": {
+              "index": 88,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/WpGunCommon/Shell/EffectParam/WpGunSleep_EffectParam.user"
+            },
+            "_ShellNameHash": 346224951
+          },
+          "_FixedID": 24
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 2,
+            "_ShellPoolMax": 10,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 0,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/WpGunCommon/Shell/_Prefab/WpGunShell_Mortar.pfb"
+            },
+            "_MainParam": {
+              "index": 92,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/WpGunCommon/Shell/MainParam/WpGunMortarParent.user"
+            },
+            "_EffectParam": {
+              "index": 93,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/WpGunCommon/Shell/EffectParam/WpGunMortarParent_EffectParam.user"
+            },
+            "_ShellNameHash": 1324807255
+          },
+          "_FixedID": 40
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 0,
+            "_ShellPoolMax": 10,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 1,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/WpGunCommon/Shell/_Prefab/WpGunShell_Mortar.pfb"
+            },
+            "_MainParam": {
+              "index": 96,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/WpGunCommon/Shell/MainParam/WpGunMortarChild.user"
+            },
+            "_EffectParam": {
+              "index": 97,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/WpGunCommon/Shell/EffectParam/WpGunMortarChild_EffectParam.user"
+            },
+            "_ShellNameHash": 907191577
+          },
+          "_FixedID": 42
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 0,
+            "_ShellPoolMax": 10,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 2,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/WpGunCommon/Shell/_Prefab/WpGunShell_Mortar.pfb"
+            },
+            "_MainParam": {
+              "index": 100,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/WpGunCommon/Shell/MainParam/WpGunMortarBlast.user"
+            },
+            "_EffectParam": {
+              "index": 101,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/WpGunCommon/Shell/EffectParam/WpGunMortarBlast_EffectParam.user"
+            },
+            "_ShellNameHash": 295494038
+          },
+          "_FixedID": 43
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 0,
+            "_ShellPoolMax": 10,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 2,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/WpGunCommon/Shell/_Prefab/WpGunShell_Mortar.pfb"
+            },
+            "_MainParam": {
+              "index": 100,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/WpGunCommon/Shell/MainParam/WpGunMortarBlast.user"
+            },
+            "_EffectParam": {
+              "index": 104,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/WpGunCommon/Shell/EffectParam/WpGunMortarGroundBlast_EffectParam.user"
+            },
+            "_ShellNameHash": 3470735984
+          },
+          "_FixedID": 44
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 0,
+            "_ShellPoolMax": 10,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 2,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/WpGunCommon/Shell/_Prefab/WpGunShell_Mortar.pfb"
+            },
+            "_MainParam": {
+              "index": 100,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/WpGunCommon/Shell/MainParam/WpGunMortarBlast.user"
+            },
+            "_EffectParam": {
+              "index": 107,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/WpGunCommon/Shell/EffectParam/WpGunMortarWallBlast_EffectParam.user"
+            },
+            "_ShellNameHash": 554436252
+          },
+          "_FixedID": 45
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 1,
+            "_ShellPoolMax": 10,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 0,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/WpGunCommon/Shell/_Prefab/WpGunShell_Support.pfb"
+            },
+            "_MainParam": {
+              "index": 111,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/WpGunCommon/Shell/MainParam/WpGunKijin.user"
+            },
+            "_EffectParam": {
+              "index": 112,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/WpGunCommon/Shell/EffectParam/WpGunKijin_EffectParam.user"
+            },
+            "_ShellNameHash": 919841496
+          },
+          "_FixedID": 55
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 1,
+            "_ShellPoolMax": 10,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 1,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/WpGunCommon/Shell/_Prefab/WpGunShell_Support.pfb"
+            },
+            "_MainParam": {
+              "index": 115,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/WpGunCommon/Shell/MainParam/WpGunKijinHit.user"
+            },
+            "_EffectParam": {
+              "index": 116,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/WpGunCommon/Shell/EffectParam/WpGunKijinHit_EffectParam.user"
+            },
+            "_ShellNameHash": 538701844
+          },
+          "_FixedID": 54
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 1,
+            "_ShellPoolMax": 10,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 0,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/WpGunCommon/Shell/_Prefab/WpGunShell_Support.pfb"
+            },
+            "_MainParam": {
+              "index": 119,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/WpGunCommon/Shell/MainParam/WpGunKouka.user"
+            },
+            "_EffectParam": {
+              "index": 120,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/WpGunCommon/Shell/EffectParam/WpGunKouka_EffectParam.user"
+            },
+            "_ShellNameHash": 2779991535
+          },
+          "_FixedID": 53
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 1,
+            "_ShellPoolMax": 10,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 1,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/WpGunCommon/Shell/_Prefab/WpGunShell_Support.pfb"
+            },
+            "_MainParam": {
+              "index": 123,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/WpGunCommon/Shell/MainParam/WpGunKoukaHit.user"
+            },
+            "_EffectParam": {
+              "index": 124,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/WpGunCommon/Shell/EffectParam/WpGunKoukaHit_EffectParam.user"
+            },
+            "_ShellNameHash": 240701485
+          },
+          "_FixedID": 52
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 1,
+            "_ShellPoolMax": 10,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 0,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/WpGunCommon/Shell/_Prefab/WpGunShell_Support.pfb"
+            },
+            "_MainParam": {
+              "index": 127,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/WpGunCommon/Shell/MainParam/WpGunHeal.user"
+            },
+            "_EffectParam": {
+              "index": 128,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/WpGunCommon/Shell/EffectParam/WpGunHeal_EffectParam.user"
+            },
+            "_ShellNameHash": 4215156435
+          },
+          "_FixedID": 58
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 1,
+            "_ShellPoolMax": 10,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 1,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/WpGunCommon/Shell/_Prefab/WpGunShell_Support.pfb"
+            },
+            "_MainParam": {
+              "index": 131,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/WpGunCommon/Shell/MainParam/WpGunHealHit.user"
+            },
+            "_EffectParam": {
+              "index": 132,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/WpGunCommon/Shell/EffectParam/WpGunHealHit_EffectParam.user"
+            },
+            "_ShellNameHash": 2480137897
+          },
+          "_FixedID": 57
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 1,
+            "_ShellPoolMax": 10,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 4,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/WpGunCommon/Shell/_Prefab/WpGunShell_Condition.pfb"
+            },
+            "_MainParam": {
+              "index": 135,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/WpGunCommon/Shell/MainParam/WpGunStamina.user"
+            },
+            "_EffectParam": {
+              "index": 136,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/WpGunCommon/Shell/EffectParam/WpGunStamina_EffectParam.user"
+            },
+            "_ShellNameHash": 3687059529
+          },
+          "_FixedID": 56
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 1,
+            "_ShellPoolMax": 10,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 3,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/WpGunCommon/Shell/_Prefab/WpGunShell_Condition.pfb"
+            },
+            "_MainParam": {
+              "index": 139,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/WpGunCommon/Shell/MainParam/WpGunCapture.user"
+            },
+            "_EffectParam": {
+              "index": 140,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/WpGunCommon/Shell/EffectParam/WpGunCapture_EffectParam.user"
+            },
+            "_ShellNameHash": 1501427128
+          },
+          "_FixedID": 51
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 1,
+            "_ShellPoolMax": 10,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 0,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/WpGunCommon/Shell/_Prefab/WpGunShell_Ryuugeki.pfb"
+            },
+            "_MainParam": {
+              "index": 144,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/WpGunCommon/Shell/MainParam/WpGunRyuugeki.user"
+            },
+            "_EffectParam": {
+              "index": 145,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/WpGunCommon/Shell/EffectParam/WpGunRyuugeki_EffectParam.user"
+            },
+            "_ShellNameHash": 3177614639
+          },
+          "_FixedID": 41
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 0,
+            "_ShellPoolMax": 10,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 1,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/WpGunCommon/Shell/_Prefab/WpGunShell_Ryuugeki.pfb"
+            },
+            "_MainParam": {
+              "index": 148,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/WpGunCommon/Shell/MainParam/WpGunRyuugekiChild.user"
+            },
+            "_EffectParam": {
+              "index": 149,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/WpGunCommon/Shell/EffectParam/WpGunRyuugekiChild_EffectParam.user"
+            },
+            "_ShellNameHash": 1001017002
+          },
+          "_FixedID": 47
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 5,
+            "_ShellPoolMax": 10,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 0,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/WpGunCommon/Shell/_Prefab/WpGunShell_Gatling.pfb"
+            },
+            "_MainParam": {
+              "index": 153,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/Wp12/Shell/MainParam/WpGunGatling.user"
+            },
+            "_EffectParam": {
+              "index": 154,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/Wp12/Shell/EffectParam/WpGunGatling_EffectParam.user"
+            },
+            "_ShellNameHash": 865061307
+          },
+          "_FixedID": 7
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 1,
+            "_ShellPoolMax": 3,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 0,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/WpGunCommon/Shell/_Prefab/WpGunShell_Parry.pfb"
+            },
+            "_MainParam": {
+              "index": 158,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/Wp12/Shell/MainParam/WpGunParry.user"
+            },
+            "_EffectParam": {
+              "index": 159,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/Wp12/Shell/EffectParam/WpGunParry_EffectParam.user"
+            },
+            "_ShellNameHash": 3603835900
+          },
+          "_FixedID": 9
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 1,
+            "_ShellPoolMax": 3,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 0,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/WpGunCommon/Shell/_Prefab/WpGunShell_WeakPointSnipe.pfb"
+            },
+            "_MainParam": {
+              "index": 163,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/Wp12/Shell/MainParam/WpGunSnipeWeakPoint.user"
+            },
+            "_EffectParam": {
+              "index": 164,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/Wp12/Shell/EffectParam/WpGunSnipeWeakPoint_EffectParam.user"
+            },
+            "_ShellNameHash": 2969547414
+          },
+          "_FixedID": 8
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 1,
+            "_ShellPoolMax": 3,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": -1,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/WpGunCommon/Shell/_Prefab/WpGunConstShellBase.pfb"
+            },
+            "_MainParam": {
+              "index": 167,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/Wp12/Shell/MainParam/WpGunSnipeWeakPointConst.user"
+            },
+            "_EffectParam": {
+              "index": 168,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/Wp12/Shell/EffectParam/WpGunSnipeWeakPointConst_EffectParam.user"
+            },
+            "_ShellNameHash": 226600909
+          },
+          "_FixedID": 12
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 0,
+            "_ShellPoolMax": 2,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 2,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/WpGunCommon/Shell/_Prefab/WpGunShell_WeakPointSnipe.pfb"
+            },
+            "_MainParam": {
+              "index": 171,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/Wp12/Shell/MainParam/WpGunSnipeWeakPointChild.user"
+            },
+            "_EffectParam": {
+              "index": 172,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/Wp12/Shell/EffectParam/WpGunSnipeWeakPointChild_EffectParam.user"
+            },
+            "_ShellNameHash": 1109153385
+          },
+          "_FixedID": 10
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 2,
+            "_ShellPoolMax": 4,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 0,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/WpGunCommon/Shell/_Prefab/WpGunShell_Laser.pfb"
+            },
+            "_MainParam": {
+              "index": 176,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/Wp12/Shell/MainParam/WpGunEnergyLaser.user"
+            },
+            "_EffectParam": {
+              "index": 177,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/Wp12/Shell/EffectParam/WpGunEnergyLaser_EffectParam.user"
+            },
+            "_ShellNameHash": 3359984753
+          },
+          "_FixedID": 16
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 10,
+            "_ShellPoolMax": 15,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 0,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/WpGunCommon/Shell/_Prefab/WpGunShell_Laser.pfb"
+            },
+            "_MainParam": {
+              "index": 180,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/Wp12/Shell/MainParam/WpGunEnergyLaserChild.user"
+            },
+            "_EffectParam": {
+              "index": 181,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/Wp12/Shell/EffectParam/WpGunEnergyLaserChild_EffectParam.user"
+            },
+            "_ShellNameHash": 3052260670
+          },
+          "_FixedID": 15
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 3,
+            "_ShellPoolMax": 6,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 0,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/WpGunCommon/Shell/_Prefab/WpGunShell_EnergyGrenade.pfb"
+            },
+            "_MainParam": {
+              "index": 185,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/Wp12/Shell/MainParam/WpGunEnergyGrenade.user"
+            },
+            "_EffectParam": {
+              "index": 186,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/Wp12/Shell/EffectParam/WpGunEnergyGrenade_EffectParam.user"
+            },
+            "_ShellNameHash": 1736101714
+          },
+          "_FixedID": 36
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 3,
+            "_ShellPoolMax": 6,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 0,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/WpGunCommon/Shell/_Prefab/WpGunShell_EnergyGrenade.pfb"
+            },
+            "_MainParam": {
+              "index": 189,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/Wp12/Shell/MainParam/WpGunEnergyGrenade_R.user"
+            },
+            "_EffectParam": {
+              "index": 186,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/Wp12/Shell/EffectParam/WpGunEnergyGrenade_EffectParam.user"
+            },
+            "_ShellNameHash": 1806501606
+          },
+          "_FixedID": 38
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 0,
+            "_ShellPoolMax": 12,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 0,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/WpGunCommon/Shell/_Prefab/WpGunShell_EnergyGrenade.pfb"
+            },
+            "_MainParam": {
+              "index": 192,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/Wp12/Shell/MainParam/WpGunEnergyGrenadeChild.user"
+            },
+            "_EffectParam": {
+              "index": 193,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/Wp12/Shell/EffectParam/WpGunEnergyGrenadeChild.user"
+            },
+            "_ShellNameHash": 3311711337
+          },
+          "_FixedID": 37
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 0,
+            "_ShellPoolMax": 12,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 1,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/WpGunCommon/Shell/_Prefab/WpGunShell_EnergyGrenade.pfb"
+            },
+            "_MainParam": {
+              "index": 196,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/Wp12/Shell/MainParam/WpGunEnergyGrenadeBlast.user"
+            },
+            "_EffectParam": {
+              "index": 197,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/Wp12/Shell/EffectParam/WpGunEnergyGrenadeBlast_EffectParam.user"
+            },
+            "_ShellNameHash": 1698510237
+          },
+          "_FixedID": 35
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 0,
+            "_ShellPoolMax": 12,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 1,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/WpGunCommon/Shell/_Prefab/WpGunShell_EnergyGrenade.pfb"
+            },
+            "_MainParam": {
+              "index": 196,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/Wp12/Shell/MainParam/WpGunEnergyGrenadeBlast.user"
+            },
+            "_EffectParam": {
+              "index": 200,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/Wp12/Shell/EffectParam/WpGunEnergyGrenadeWallBlast_EffectParam.user"
+            },
+            "_ShellNameHash": 1139612632
+          },
+          "_FixedID": 34
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 0,
+            "_ShellPoolMax": 12,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 1,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/WpGunCommon/Shell/_Prefab/WpGunShell_EnergyGrenade.pfb"
+            },
+            "_MainParam": {
+              "index": 203,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/Wp12/Shell/MainParam/WpGunEnergyGrenadeGroundBlast.user"
+            },
+            "_EffectParam": {
+              "index": 204,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/Wp12/Shell/EffectParam/WpGunEnergyGrenadeGroundBlast.user"
+            },
+            "_ShellNameHash": 2365799755
+          },
+          "_FixedID": 33
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 1,
+            "_ShellPoolMax": 2,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 2,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/WpGunCommon/Shell/_Prefab/WpGunShell_Parry.pfb"
+            },
+            "_MainParam": {
+              "index": 207,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/Wp12/Shell/MainParam/WpGunParrySuccessBlast.user"
+            },
+            "_EffectParam": {},
+            "_ShellNameHash": 2329395923
+          },
+          "_FixedID": 59
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 1,
+            "_ShellPoolMax": 2,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 3,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/WpGunCommon/Shell/_Prefab/WpGunShell_Parry.pfb"
+            },
+            "_MainParam": {
+              "index": 207,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/Wp12/Shell/MainParam/WpGunParrySuccessBlast.user"
+            },
+            "_EffectParam": {},
+            "_ShellNameHash": 3217531630
+          },
+          "_FixedID": 61
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 1,
+            "_ShellPoolMax": 10,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 0,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/WpGunCommon/Shell/_Prefab/WpGunShell_Stealth.pfb"
+            },
+            "_MainParam": {
+              "index": 213,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/Wp12/Shell/MainParam/Wp12StealthShot.user"
+            },
+            "_EffectParam": {},
+            "_ShellNameHash": 738336456
+          },
+          "_FixedID": 50
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 1,
+            "_ShellPoolMax": 10,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 0,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/Wp12/Shell/_Prefab/Wp12Shell_RideFinish.pfb"
+            },
+            "_MainParam": {
+              "index": 217,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/Wp12/Shell/MainParam/Wp12RideFinish.user"
+            },
+            "_EffectParam": {},
+            "_ShellNameHash": 1210488012
+          },
+          "_FixedID": 62
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 6,
+            "_ShellPoolMax": 10,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 0,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/WpGunCommon/Shell/_Prefab/WpGunShell_Normal.pfb"
+            },
+            "_MainParam": {
+              "index": 220,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/WpGunCommon/Shell/MainParam/WpGunCompressNormal.user"
+            },
+            "_EffectParam": {
+              "index": 221,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/WpGunCommon/Shell/EffectParam/WpGunCompressNormal_EffectParam.user"
+            },
+            "_ShellNameHash": 1188368127
+          },
+          "_FixedID": 72
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 3,
+            "_ShellPoolMax": 10,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 0,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/WpGunCommon/Shell/_Prefab/WpGunShell_Penetrate.pfb"
+            },
+            "_MainParam": {
+              "index": 224,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/WpGunCommon/Shell/MainParam/WpGunCompressPenetrate.user"
+            },
+            "_EffectParam": {
+              "index": 225,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/WpGunCommon/Shell/EffectParam/WpGunCompressPenetrate_EffectParam.user"
+            },
+            "_ShellNameHash": 2512326039
+          },
+          "_FixedID": 71
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 3,
+            "_ShellPoolMax": 10,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 1,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/WpGunCommon/Shell/_Prefab/WpGunShell_Penetrate.pfb"
+            },
+            "_MainParam": {
+              "index": 228,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/WpGunCommon/Shell/MainParam/WpGunCompressPenetrate_Lv2.user"
+            },
+            "_EffectParam": {
+              "index": 225,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/WpGunCommon/Shell/EffectParam/WpGunCompressPenetrate_EffectParam.user"
+            },
+            "_ShellNameHash": 1878075465
+          },
+          "_FixedID": 70
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 3,
+            "_ShellPoolMax": 10,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 2,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/WpGunCommon/Shell/_Prefab/WpGunShell_Penetrate.pfb"
+            },
+            "_MainParam": {
+              "index": 231,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/WpGunCommon/Shell/MainParam/WpGunCompressPenetrate_Lv3.user"
+            },
+            "_EffectParam": {
+              "index": 225,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/WpGunCommon/Shell/EffectParam/WpGunCompressPenetrate_EffectParam.user"
+            },
+            "_ShellNameHash": 3505314146
+          },
+          "_FixedID": 69
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 10,
+            "_ShellPoolMax": 40,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 0,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/WpGunCommon/Shell/_Prefab/WpGunShell_ShotGun.pfb"
+            },
+            "_MainParam": {
+              "index": 234,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/WpGunCommon/Shell/MainParam/WpGunCompressShotGun.user"
+            },
+            "_EffectParam": {
+              "index": 235,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/WpGunCommon/Shell/EffectParam/WpGunCompressShotGun_EffectParam.user"
+            },
+            "_ShellNameHash": 2577861130
+          },
+          "_FixedID": 68
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 3,
+            "_ShellPoolMax": 10,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 0,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/WpGunCommon/Shell/_Prefab/WpGunShell_ElementFire.pfb"
+            },
+            "_MainParam": {
+              "index": 238,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/WpGunCommon/Shell/MainParam/WpGunCompressElement.user"
+            },
+            "_EffectParam": {
+              "index": 239,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/WpGunCommon/Shell/EffectParam/WpGunCompressFire_EffectParam.user"
+            },
+            "_ShellNameHash": 2100159447
+          },
+          "_FixedID": 67
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 3,
+            "_ShellPoolMax": 10,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 0,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/WpGunCommon/Shell/_Prefab/WpGunShell_ElementWater.pfb"
+            },
+            "_MainParam": {
+              "index": 238,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/WpGunCommon/Shell/MainParam/WpGunCompressElement.user"
+            },
+            "_EffectParam": {
+              "index": 242,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/WpGunCommon/Shell/EffectParam/WpGunCompressWater_EffectParam.user"
+            },
+            "_ShellNameHash": 319315271
+          },
+          "_FixedID": 66
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 3,
+            "_ShellPoolMax": 10,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 0,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/WpGunCommon/Shell/_Prefab/WpGunShell_ElementElec.pfb"
+            },
+            "_MainParam": {
+              "index": 238,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/WpGunCommon/Shell/MainParam/WpGunCompressElement.user"
+            },
+            "_EffectParam": {
+              "index": 245,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/WpGunCommon/Shell/EffectParam/WpGunCompressElec_EffectParam.user"
+            },
+            "_ShellNameHash": 2019810923
+          },
+          "_FixedID": 65
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 3,
+            "_ShellPoolMax": 10,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 0,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/WpGunCommon/Shell/_Prefab/WpGunShell_ElementIce.pfb"
+            },
+            "_MainParam": {
+              "index": 238,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/WpGunCommon/Shell/MainParam/WpGunCompressElement.user"
+            },
+            "_EffectParam": {
+              "index": 248,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/WpGunCommon/Shell/EffectParam/WpGunCompressIce_EffectParam.user"
+            },
+            "_ShellNameHash": 1942869252
+          },
+          "_FixedID": 64
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 3,
+            "_ShellPoolMax": 5,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 3,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/WpGunCommon/Shell/_Prefab/WpGunShell_ElementDragon.pfb"
+            },
+            "_MainParam": {
+              "index": 251,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/WpGunCommon/Shell/MainParam/WpGunCompressDragonCharge.user"
+            },
+            "_EffectParam": {
+              "index": 252,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/WpGunCommon/Shell/EffectParam/WpGunCompressDragonCharge_EffectParam.user"
+            },
+            "_ShellNameHash": 2857706383
+          },
+          "_FixedID": 110
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 0,
+            "_ShellPoolMax": 2,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 4,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/WpGunCommon/Shell/_Prefab/WpGunShell_ElementDragon.pfb"
+            },
+            "_MainParam": {
+              "index": 255,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/WpGunCommon/Shell/MainParam/WpGunCompressDragonChargeBlast.user"
+            },
+            "_EffectParam": {
+              "index": 256,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/WpGunCommon/Shell/EffectParam/WpGunCompressDragonChargeBlast_EffectParam.user"
+            },
+            "_ShellNameHash": 1405325323
+          },
+          "_FixedID": 111
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 0,
+            "_ShellPoolMax": 2,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 4,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/WpGunCommon/Shell/_Prefab/WpGunShell_ElementDragon.pfb"
+            },
+            "_MainParam": {
+              "index": 255,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/WpGunCommon/Shell/MainParam/WpGunCompressDragonChargeBlast.user"
+            },
+            "_EffectParam": {
+              "index": 259,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/WpGunCommon/Shell/EffectParam/WpGunCompressDragonChargeGroundBlast_EffectParam.user"
+            },
+            "_ShellNameHash": 2178202945
+          },
+          "_FixedID": 115
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 0,
+            "_ShellPoolMax": 2,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 4,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/WpGunCommon/Shell/_Prefab/WpGunShell_ElementDragon.pfb"
+            },
+            "_MainParam": {
+              "index": 255,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/WpGunCommon/Shell/MainParam/WpGunCompressDragonChargeBlast.user"
+            },
+            "_EffectParam": {
+              "index": 262,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/WpGunCommon/Shell/EffectParam/WpGunCompressDragonChargeWallBlast_EffectParam.user"
+            },
+            "_ShellNameHash": 1446233954
+          },
+          "_FixedID": 114
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 3,
+            "_ShellPoolMax": 5,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 0,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/WpGunCommon/Shell/_Prefab/WpGunShell_ConstBulletAttack.pfb"
+            },
+            "_MainParam": {
+              "index": 265,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/WpGunCommon/Shell/MainParam/WpGunCompressGrenade.user"
+            },
+            "_EffectParam": {
+              "index": 266,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/WpGunCommon/Shell/EffectParam/WpGunCompressGrenade_EffectParam.user"
+            },
+            "_ShellNameHash": 2142202894
+          },
+          "_FixedID": 63
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 1,
+            "_ShellPoolMax": 5,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": -1,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/WpGunCommon/Shell/_Prefab/WpGunConstShellBase.pfb"
+            },
+            "_MainParam": {
+              "index": 269,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/WpGunCommon/Shell/MainParam/WpGunCompressGrenadeConst.user"
+            },
+            "_EffectParam": {
+              "index": 270,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/WpGunCommon/Shell/EffectParam/WpGunCompressGrenadeConst_EffectParam.user"
+            },
+            "_ShellNameHash": 3092821939
+          },
+          "_FixedID": 78
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 0,
+            "_ShellPoolMax": 2,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 1,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/WpGunCommon/Shell/_Prefab/WpGunShell_ConstBulletAttack.pfb"
+            },
+            "_MainParam": {
+              "index": 273,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/WpGunCommon/Shell/MainParam/WpGunCompressGrenadeBlast.user"
+            },
+            "_EffectParam": {
+              "index": 274,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/WpGunCommon/Shell/EffectParam/WpGunCompressGrenadeBlast_EffectParam.user"
+            },
+            "_ShellNameHash": 4051874036
+          },
+          "_FixedID": 77
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 0,
+            "_ShellPoolMax": 2,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 1,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/WpGunCommon/Shell/_Prefab/WpGunShell_ConstBulletAttack.pfb"
+            },
+            "_MainParam": {
+              "index": 277,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/WpGunCommon/Shell/MainParam/WpGunCompressGrenadeBlast_TerrainHit.user"
+            },
+            "_EffectParam": {
+              "index": 278,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/WpGunCommon/Shell/EffectParam/WpGunCompressGrenadeGroundBlast_EffectParam.user"
+            },
+            "_ShellNameHash": 2150172995
+          },
+          "_FixedID": 76
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 0,
+            "_ShellPoolMax": 2,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 1,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/WpGunCommon/Shell/_Prefab/WpGunShell_ConstBulletAttack.pfb"
+            },
+            "_MainParam": {
+              "index": 277,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/WpGunCommon/Shell/MainParam/WpGunCompressGrenadeBlast_TerrainHit.user"
+            },
+            "_EffectParam": {
+              "index": 281,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/WpGunCommon/Shell/EffectParam/WpGunCompressGrenadeWallBlast_EffectParam.user"
+            },
+            "_ShellNameHash": 3144520165
+          },
+          "_FixedID": 75
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 2,
+            "_ShellPoolMax": 5,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 0,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/WpGunCommon/Shell/_Prefab/WpGunShell_ConstBulletAttack.pfb"
+            },
+            "_MainParam": {
+              "index": 284,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/WpGunCommon/Shell/MainParam/WpGunCompressSlash.user"
+            },
+            "_EffectParam": {
+              "index": 285,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/WpGunCommon/Shell/EffectParam/WpGunCompressSlash_EffectParam.user"
+            },
+            "_ShellNameHash": 167473736
+          },
+          "_FixedID": 81
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 1,
+            "_ShellPoolMax": 5,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": -1,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/WpGunCommon/Shell/_Prefab/WpGunConstShellBase.pfb"
+            },
+            "_MainParam": {
+              "index": 288,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/WpGunCommon/Shell/MainParam/WpGunCompressSlashConst.user"
+            },
+            "_EffectParam": {
+              "index": 289,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/WpGunCommon/Shell/EffectParam/WpGunCompressSlashConst_EffectParam.user"
+            },
+            "_ShellNameHash": 2370213911
+          },
+          "_FixedID": 80
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 0,
+            "_ShellPoolMax": 1,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 2,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/WpGunCommon/Shell/_Prefab/WpGunConstShell_Slash.pfb"
+            },
+            "_MainParam": {
+              "index": 292,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/WpGunCommon/Shell/MainParam/WpGunCompressSlashBlast.user"
+            },
+            "_EffectParam": {
+              "index": 293,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/WpGunCommon/Shell/EffectParam/WpGunCompressSlashBlast_EffectParam.user"
+            },
+            "_ShellNameHash": 1906418681
+          },
+          "_FixedID": 79
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 2,
+            "_ShellPoolMax": 10,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 0,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/WpGunCommon/Shell/_Prefab/WpGunShell_Mortar.pfb"
+            },
+            "_MainParam": {
+              "index": 296,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/WpGunCommon/Shell/MainParam/WpGunCompressMortarParent.user"
+            },
+            "_EffectParam": {
+              "index": 297,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/WpGunCommon/Shell/EffectParam/WpGunCompressMortarParent_EffectParam.user"
+            },
+            "_ShellNameHash": 2964296628
+          },
+          "_FixedID": 86
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 0,
+            "_ShellPoolMax": 10,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 1,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/WpGunCommon/Shell/_Prefab/WpGunShell_Mortar.pfb"
+            },
+            "_MainParam": {
+              "index": 300,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/WpGunCommon/Shell/MainParam/WpGunCompressMortarChild.user"
+            },
+            "_EffectParam": {
+              "index": 301,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/WpGunCommon/Shell/EffectParam/WpGunCompressMortarChild_EffectParam.user"
+            },
+            "_ShellNameHash": 1838322408
+          },
+          "_FixedID": 85
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 0,
+            "_ShellPoolMax": 10,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 2,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/WpGunCommon/Shell/_Prefab/WpGunShell_Mortar.pfb"
+            },
+            "_MainParam": {
+              "index": 304,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/WpGunCommon/Shell/MainParam/WpGunCompressMortarBlast.user"
+            },
+            "_EffectParam": {
+              "index": 305,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/WpGunCommon/Shell/EffectParam/WpGunCompressMortarBlast_EffectParam.user"
+            },
+            "_ShellNameHash": 4200825187
+          },
+          "_FixedID": 84
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 0,
+            "_ShellPoolMax": 10,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 2,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/WpGunCommon/Shell/_Prefab/WpGunShell_Mortar.pfb"
+            },
+            "_MainParam": {
+              "index": 304,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/WpGunCommon/Shell/MainParam/WpGunCompressMortarBlast.user"
+            },
+            "_EffectParam": {
+              "index": 308,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/WpGunCommon/Shell/EffectParam/WpGunCompressMortarGroundBlast_EffectParam.user"
+            },
+            "_ShellNameHash": 3725056977
+          },
+          "_FixedID": 83
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 0,
+            "_ShellPoolMax": 10,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 2,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/WpGunCommon/Shell/_Prefab/WpGunShell_Mortar.pfb"
+            },
+            "_MainParam": {
+              "index": 304,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/WpGunCommon/Shell/MainParam/WpGunCompressMortarBlast.user"
+            },
+            "_EffectParam": {
+              "index": 311,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/WpGunCommon/Shell/EffectParam/WpGunCompressMortarWallBlast_EffectParam.user"
+            },
+            "_ShellNameHash": 4266741915
+          },
+          "_FixedID": 82
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 1,
+            "_ShellPoolMax": 10,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 0,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/WpGunCommon/Shell/_Prefab/WpGunShell_Ryuugeki.pfb"
+            },
+            "_MainParam": {
+              "index": 314,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/WpGunCommon/Shell/MainParam/WpGunCompressRyuugeki.user"
+            },
+            "_EffectParam": {
+              "index": 315,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/WpGunCommon/Shell/EffectParam/WpGunCompressRyuugeki_EffectParam.user"
+            },
+            "_ShellNameHash": 3621252330
+          },
+          "_FixedID": 88
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 0,
+            "_ShellPoolMax": 10,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 1,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/WpGunCommon/Shell/_Prefab/WpGunShell_Ryuugeki.pfb"
+            },
+            "_MainParam": {
+              "index": 318,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/WpGunCommon/Shell/MainParam/WpGunCompressRyuugekiChild.user"
+            },
+            "_EffectParam": {
+              "index": 319,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/WpGunCommon/Shell/EffectParam/WpGunCompressRyuugekiChild_EffectParam.user"
+            },
+            "_ShellNameHash": 3237353970
+          },
+          "_FixedID": 87
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 2,
+            "_ShellPoolMax": 5,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 0,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/WpGunCommon/Shell/_Prefab/WpGunShell_Boost.pfb"
+            },
+            "_MainParam": {
+              "index": 323,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/Wp12/Shell/MainParam/Wp12Boost.user"
+            },
+            "_EffectParam": {
+              "index": 324,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/Wp12/Shell/EffectParam/Wp12Boost_EffectParam.user"
+            },
+            "_ShellNameHash": 746461638
+          },
+          "_FixedID": 90
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 2,
+            "_ShellPoolMax": 5,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 0,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/WpGunCommon/Shell/_Prefab/WpGunShell_EnergyRailGun.pfb"
+            },
+            "_MainParam": {
+              "index": 328,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/Wp12/Shell/MainParam/WpGunEnergyRailGun.user"
+            },
+            "_EffectParam": {
+              "index": 329,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/Wp12/Shell/EffectParam/WpGunEnergyRailGun_EffectParam.user"
+            },
+            "_ShellNameHash": 927767083
+          },
+          "_FixedID": 91
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 3,
+            "_ShellPoolMax": 6,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 0,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/WpGunCommon/Shell/_Prefab/WpGunShell_EnergyGrenade.pfb"
+            },
+            "_MainParam": {
+              "index": 332,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/Wp12/Shell/MainParam/WpGunEnergyGrenade2.user"
+            },
+            "_EffectParam": {
+              "index": 186,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/Wp12/Shell/EffectParam/WpGunEnergyGrenade_EffectParam.user"
+            },
+            "_ShellNameHash": 936954913
+          },
+          "_FixedID": 94
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 3,
+            "_ShellPoolMax": 6,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 0,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/WpGunCommon/Shell/_Prefab/WpGunShell_EnergyGrenade.pfb"
+            },
+            "_MainParam": {
+              "index": 335,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/Wp12/Shell/MainParam/WpGunEnergyGrenade2_R.user"
+            },
+            "_EffectParam": {
+              "index": 186,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/Wp12/Shell/EffectParam/WpGunEnergyGrenade_EffectParam.user"
+            },
+            "_ShellNameHash": 3510264384
+          },
+          "_FixedID": 97
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 0,
+            "_ShellPoolMax": 12,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 0,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/WpGunCommon/Shell/_Prefab/WpGunShell_EnergyGrenade.pfb"
+            },
+            "_MainParam": {
+              "index": 338,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/Wp12/Shell/MainParam/WpGunEnergyGrenade2Child.user"
+            },
+            "_EffectParam": {
+              "index": 193,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/Wp12/Shell/EffectParam/WpGunEnergyGrenadeChild.user"
+            },
+            "_ShellNameHash": 3095133423
+          },
+          "_FixedID": 95
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 0,
+            "_ShellPoolMax": 12,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 100,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/WpGunCommon/Shell/_Prefab/WpGunShell_EnergyGrenade.pfb"
+            },
+            "_MainParam": {
+              "index": 341,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/Wp12/Shell/MainParam/WpGunEnergyGrenade2Blast.user"
+            },
+            "_EffectParam": {
+              "index": 342,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/Wp12/Shell/EffectParam/WpGunEnergyGrenade2Blast_EffectParam.user"
+            },
+            "_ShellNameHash": 2575332448
+          },
+          "_FixedID": 99
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 0,
+            "_ShellPoolMax": 12,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 100,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/WpGunCommon/Shell/_Prefab/WpGunShell_EnergyGrenade.pfb"
+            },
+            "_MainParam": {
+              "index": 341,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/Wp12/Shell/MainParam/WpGunEnergyGrenade2Blast.user"
+            },
+            "_EffectParam": {
+              "index": 200,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/Wp12/Shell/EffectParam/WpGunEnergyGrenadeWallBlast_EffectParam.user"
+            },
+            "_ShellNameHash": 3617342831
+          },
+          "_FixedID": 100
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 0,
+            "_ShellPoolMax": 12,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 100,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/WpGunCommon/Shell/_Prefab/WpGunShell_EnergyGrenade.pfb"
+            },
+            "_MainParam": {
+              "index": 347,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/Wp12/Shell/MainParam/WpGunEnergyGrenade2GroundBlast.user"
+            },
+            "_EffectParam": {
+              "index": 204,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/Wp12/Shell/EffectParam/WpGunEnergyGrenadeGroundBlast.user"
+            },
+            "_ShellNameHash": 3700262423
+          },
+          "_FixedID": 101
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 3,
+            "_ShellPoolMax": 6,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 101,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/WpGunCommon/Shell/_Prefab/WpGunConstShell_Grenade2.pfb"
+            },
+            "_MainParam": {
+              "index": 351,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/Wp12/Shell/MainParam/WpGunEnergyGrenade2Const.user"
+            },
+            "_EffectParam": {
+              "index": 352,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/Wp12/Shell/EffectParam/WpGunEnergyGrenade2Const_EffectParam.user"
+            },
+            "_ShellNameHash": 1179960379
+          },
+          "_FixedID": 92
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 3,
+            "_ShellPoolMax": 5,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 3,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/WpGunCommon/Shell/_Prefab/WpGunShell_ElementDragon.pfb"
+            },
+            "_MainParam": {
+              "index": 355,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/WpGunCommon/Shell/MainParam/WpGunDragonCharge.user"
+            },
+            "_EffectParam": {
+              "index": 356,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/WpGunCommon/Shell/EffectParam/WpGunDragonCharge_EffectParam.user"
+            },
+            "_ShellNameHash": 1029243698
+          },
+          "_FixedID": 105
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 0,
+            "_ShellPoolMax": 2,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 4,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/WpGunCommon/Shell/_Prefab/WpGunShell_ElementDragon.pfb"
+            },
+            "_MainParam": {
+              "index": 359,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/WpGunCommon/Shell/MainParam/WpGunDragonChargeBlast.user"
+            },
+            "_EffectParam": {
+              "index": 360,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/WpGunCommon/Shell/EffectParam/WpGunDragonChargeBlast_EffectParam.user"
+            },
+            "_ShellNameHash": 3702914622
+          },
+          "_FixedID": 104
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 0,
+            "_ShellPoolMax": 2,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 4,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/WpGunCommon/Shell/_Prefab/WpGunShell_ElementDragon.pfb"
+            },
+            "_MainParam": {
+              "index": 359,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/WpGunCommon/Shell/MainParam/WpGunDragonChargeBlast.user"
+            },
+            "_EffectParam": {
+              "index": 363,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/WpGunCommon/Shell/EffectParam/WpGunDragonChargeGroundBlast_EffectParam.user"
+            },
+            "_ShellNameHash": 2304669423
+          },
+          "_FixedID": 112
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 0,
+            "_ShellPoolMax": 2,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 4,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": "GameDesign/Player/ActionData/WpGunCommon/Shell/_Prefab/WpGunShell_ElementDragon.pfb"
+            },
+            "_MainParam": {
+              "index": 359,
+              "type": "ace.user_data.ShellMainParam",
+              "path": "GameDesign/Player/ActionData/WpGunCommon/Shell/MainParam/WpGunDragonChargeBlast.user"
+            },
+            "_EffectParam": {
+              "index": 366,
+              "type": "ace.user_data.ShellEffectParam",
+              "path": "GameDesign/Player/ActionData/WpGunCommon/Shell/EffectParam/WpGunDragonChargeWallBlast_EffectParam.user"
+            },
+            "_ShellNameHash": 1548879321
+          },
+          "_FixedID": 113
+        },
+        {
+          "_ShellPackage": {
+            "_IsUseSharedPool": false,
+            "_ShellPoolMin": 1,
+            "_ShellPoolMax": 10,
+            "_IsLimitShellReplenish": false,
+            "_IsLimitSameOwnerShell": false,
+            "_IsPrePoolChildShell": false,
+            "_AttackCollisionID": 0,
+            "_ShellPrefab": {
+              "Standby": true,
+              "Path": ""
+            },
+            "_MainParam": {},
+            "_EffectParam": {},
+            "_ShellNameHash": 826065475
+          },
+          "_FixedID": 6
+        }
+      ],
+      "_ShellPrefabDataList": []
+    }
+  ]
+}

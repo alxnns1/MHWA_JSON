@@ -1,0 +1,100 @@
+{
+  "resource_names": [],
+  "children": [],
+  "rsz": [
+    {
+      "_Index": 0,
+      "_MissionId": "MISSION_810001",
+      "_Version": "VER_2000_00_00",
+      "_QuestType": "KILL",
+      "_QuestAttribute": "NORMAL",
+      "_QuestLv": 15,
+      "_ClearCondition": {
+        "_TargetType": "EM_BOSS_KILL",
+        "_TargetInfoArray": [
+          {
+            "_RoleID": "NORMAL",
+            "_LegendaryID": "NONE",
+            "_EmTargetID": 101,
+            "_ConditionalMoveData": {
+              "_IsUse": false,
+              "_RevertOnCompleted": false,
+              "_StartAfterFirstCondition": false,
+              "_DestArray": []
+            },
+            "_TargetIDValue": 18117,
+            "_TargetValue": 1,
+            "_ShowTargetGuide": true
+          }
+        ]
+      },
+      "_IconType": "DEFAULT",
+      "_OrderCondition": {
+        "_MaxPlayerNum": 4,
+        "_OrderHR": 1,
+        "_OrderMR": 1,
+        "_PremiseMission": "INVALID",
+        "_AcceptableFieldSurvey": {
+          "_AcceptableFieldSurveyLevel_ST101": 0,
+          "_AcceptableFieldSurveyLevel_ST102": 0,
+          "_AcceptableFieldSurveyLevel_ST103": 0,
+          "_AcceptableFieldSurveyLevel_ST104": 0,
+          "_AcceptableFieldSurveyLevel_ST105": 0,
+          "_AcceptableFieldSurveyLevel_ST106": 0
+        },
+        "_AcceptableFieldSurveyLevelSummary": 0
+      },
+      "_TimeLimit": 30,
+      "_QuestLife": 3,
+      "_RemMoney": 35280,
+      "_HRPoint": 4327,
+      "_AddPoint": 509,
+      "_IsSettingSupply": true,
+      "_SupplyID": "SUPPLY_0030",
+      "_EnableGuestNpc": false,
+      "_PartnerNpc": "INVALID",
+      "_Stage": "ST103",
+      "_IsOverrideArenaFenceParam": false,
+      "_ArenaFenceStatus": "OPEN",
+      "_ArenaFenceInitWaitTime": 60,
+      "_ArenaFenceCloseTime": 60,
+      "_ArenaFenceReuseableTime": 120,
+      "_IsOverrideArenaPillarParam": false,
+      "_ArenaPillarStatus": "USE",
+      "_BattleBGM": "DEFAULT",
+      "_ClearBGM": "DEFAULT",
+      "_ExOverrideID": "INVALID",
+      "_BossRushParams": [],
+      "_SubBossInfoArray": [],
+      "_EnableSpGimmick": false,
+      "_ST406_GimmickPatternID": "ST406_GM_NONE",
+      "_ST406_GimmickRandomTblIdx": 0,
+      "_QuestMsg": {
+        "_TitleMsg": "9a370676-2f30-41e6-8be3-030697c504f7",
+        "_ClientNameMsg": "a0a89983-0f74-4cb5-8d32-e79356774ba1",
+        "_DetailMsg": "e57178fc-d380-479d-93ae-459995db07f4",
+        "_ClearConditionMsg": {
+          "_IsAuto": true,
+          "_MsgID": "00000000-0000-0000-0000-000000000000"
+        },
+        "_OrderConditionMsg": {
+          "_IsAuto": true,
+          "_MsgIDs": [
+            "00000000-0000-0000-0000-000000000000",
+            "00000000-0000-0000-0000-000000000000"
+          ]
+        },
+        "_OrderConditionMsg_StProgress": "73f59c64-4850-48fc-8fae-c7d203934d6a",
+        "_OrderConditionMsg_Other": "8a2d90d5-92e2-427f-b30b-e962b6b94681",
+        "_FailConditionMsg": {
+          "_IsAuto": true,
+          "_MsgIDs": [
+            "00000000-0000-0000-0000-000000000000",
+            "00000000-0000-0000-0000-000000000000"
+          ]
+        },
+        "_FailConditionMsg_Other": "f8047bea-8154-4abe-9c46-52175648dcb4"
+      }
+    }
+  ]
+}

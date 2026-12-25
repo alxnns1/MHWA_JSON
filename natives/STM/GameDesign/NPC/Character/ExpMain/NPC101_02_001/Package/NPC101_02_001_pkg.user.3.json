@@ -1,0 +1,52 @@
+{
+  "resource_names": [
+    "Motion/Facial/DialogueResource/Basic/Talk_Face_U02001.motbank"
+  ],
+  "children": [
+    {
+      "hash": 2302881126,
+      "name": "GameDesign/NPC/CommonData/ParamPackOverwrite/HumUnq_U02001_ParamPack_ow.user"
+    },
+    {
+      "hash": 4121874154,
+      "name": "Motion/Facial/DialogueResource/Basic/Talk_Face_U02001_meb.user"
+    },
+    {
+      "hash": 3607999196,
+      "name": "Motion/Facial/DialogueResource/Basic/Talk_Face_U02001_mcb.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_OverwriteMainPrefab": {
+        "Standby": false,
+        "Path": ""
+      },
+      "_OverwriteMainPrefabSub": {
+        "Standby": false,
+        "Path": ""
+      },
+      "_ParamPackOverwrite": {
+        "index": 2,
+        "type": "app.user_data.NpcParamPackOverwrite",
+        "path": "GameDesign/NPC/CommonData/ParamPackOverwrite/HumUnq_U02001_ParamPack_ow.user"
+      },
+      "_MotionBankAssetsList_Facial": [
+        {
+          "_MotionBank": "Motion/Facial/DialogueResource/Basic/Talk_Face_U02001.motbank",
+          "_MotionExtendBank": {
+            "index": 3,
+            "type": "ace.user_data.MotionExtendBank",
+            "path": "Motion/Facial/DialogueResource/Basic/Talk_Face_U02001_meb.user"
+          },
+          "_MotionConnectBank": {
+            "index": 4,
+            "type": "ace.user_data.MotionConnectBank",
+            "path": "Motion/Facial/DialogueResource/Basic/Talk_Face_U02001_mcb.user"
+          },
+          "_Order": 0
+        }
+      ]
+    }
+  ]
+}

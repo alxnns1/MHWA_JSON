@@ -1,0 +1,444 @@
+{
+  "resource_names": [],
+  "children": [],
+  "rsz": [
+    {
+      "_GenusInfo": {
+        "_IntermediatePointSearchDist": 40.0,
+        "_WaitPointSearchDist": 30.0,
+        "_InsideParam": [
+          {
+            "_SizeRate": 65,
+            "_Size": [
+              0.9,
+              1.1,
+              0.0,
+              0.0
+            ],
+            "_DeadSelfRate": 10,
+            "_DeadSelfTime": [
+              60.0,
+              300.0,
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "_SizeRate": 25,
+            "_Size": [
+              0.8,
+              1.0,
+              0.0,
+              0.0
+            ],
+            "_DeadSelfRate": 50,
+            "_DeadSelfTime": [
+              10.0,
+              180.0,
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "_SizeRate": 10,
+            "_Size": [
+              0.6,
+              0.8,
+              0.0,
+              0.0
+            ],
+            "_DeadSelfRate": 80,
+            "_DeadSelfTime": [
+              5.0,
+              30.0,
+              0.0,
+              0.0
+            ]
+          }
+        ],
+        "_OutsideParam": [
+          {
+            "_SizeRate": 10,
+            "_Size": [
+              1.0,
+              1.1,
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "_SizeRate": 5,
+            "_Size": [
+              0.9,
+              1.0,
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "_SizeRate": 5,
+            "_Size": [
+              0.8,
+              0.9,
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "_SizeRate": 10,
+            "_Size": [
+              0.7,
+              0.8,
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "_SizeRate": 70,
+            "_Size": [
+              0.6,
+              0.7,
+              0.0,
+              0.0
+            ]
+          }
+        ],
+        "_ToLovePointSearchDist": 100.0,
+        "_LoveMoveRange": [
+          0.5,
+          5.0,
+          0.0,
+          0.0
+        ],
+        "_ToLoveTiming": 0.5,
+        "_UniqueExitStartTiming": 0.5,
+        "_OutSideEntryRate": [
+          0.0,
+          0.1,
+          0.0,
+          0.0
+        ],
+        "_OutSideFlyRate": [
+          0.1,
+          0.7,
+          0.0,
+          0.0
+        ],
+        "_OutSideLoveRate": [
+          0.7,
+          1.0,
+          0.0,
+          0.0
+        ],
+        "_InSideEntryTime": 180,
+        "_HitTornadoSurfaceDist": 15.0,
+        "_ToPredationFlyTimeMin": 1,
+        "_ToPredationFlyTimeMax": 3,
+        "_ColorParam": [
+          {
+            "_UpRate": 100,
+            "_MidRate": 0,
+            "_DownRate": 0
+          },
+          {
+            "_UpRate": 0,
+            "_MidRate": 100,
+            "_DownRate": 0
+          },
+          {
+            "_UpRate": 0,
+            "_MidRate": 0,
+            "_DownRate": 100
+          }
+        ],
+        "_ColorRGB": [
+          [
+            217,
+            60,
+            16,
+            255
+          ],
+          [
+            217,
+            43,
+            67,
+            255
+          ],
+          [
+            161,
+            75,
+            117,
+            255
+          ],
+          [
+            153,
+            119,
+            9,
+            255
+          ],
+          [
+            45,
+            157,
+            40,
+            255
+          ],
+          [
+            26,
+            106,
+            96,
+            255
+          ],
+          [
+            31,
+            110,
+            159,
+            255
+          ],
+          [
+            39,
+            64,
+            164,
+            255
+          ],
+          [
+            78,
+            62,
+            147,
+            255
+          ]
+        ],
+        "_ParkToLoveInterval": [
+          60.0,
+          120.0,
+          0.0,
+          0.0
+        ],
+        "_ParkLoveTime": [
+          60.0,
+          90.0,
+          0.0,
+          0.0
+        ],
+        "_ParkLoveToLifeRate": 50
+      },
+      "_SpeciesInfo": {
+        "_IntermediatePointSearchDist": 40.0,
+        "_WaitPointSearchDist": 30.0,
+        "_InsideParam": [
+          {
+            "_SizeRate": 65,
+            "_Size": [
+              0.9,
+              1.1,
+              0.0,
+              0.0
+            ],
+            "_DeadSelfRate": 10,
+            "_DeadSelfTime": [
+              60.0,
+              300.0,
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "_SizeRate": 25,
+            "_Size": [
+              0.8,
+              1.0,
+              0.0,
+              0.0
+            ],
+            "_DeadSelfRate": 50,
+            "_DeadSelfTime": [
+              10.0,
+              180.0,
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "_SizeRate": 10,
+            "_Size": [
+              0.6,
+              0.8,
+              0.0,
+              0.0
+            ],
+            "_DeadSelfRate": 80,
+            "_DeadSelfTime": [
+              5.0,
+              30.0,
+              0.0,
+              0.0
+            ]
+          }
+        ],
+        "_OutsideParam": [
+          {
+            "_SizeRate": 10,
+            "_Size": [
+              1.0,
+              1.1,
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "_SizeRate": 5,
+            "_Size": [
+              0.9,
+              1.0,
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "_SizeRate": 5,
+            "_Size": [
+              0.8,
+              0.9,
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "_SizeRate": 10,
+            "_Size": [
+              0.7,
+              0.8,
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "_SizeRate": 70,
+            "_Size": [
+              0.6,
+              0.7,
+              0.0,
+              0.0
+            ]
+          }
+        ],
+        "_ToLovePointSearchDist": 100.0,
+        "_LoveMoveRange": [
+          0.5,
+          5.0,
+          0.0,
+          0.0
+        ],
+        "_ToLoveTiming": 0.5,
+        "_UniqueExitStartTiming": 0.5,
+        "_OutSideEntryRate": [
+          0.0,
+          0.1,
+          0.0,
+          0.0
+        ],
+        "_OutSideFlyRate": [
+          0.1,
+          0.7,
+          0.0,
+          0.0
+        ],
+        "_OutSideLoveRate": [
+          0.7,
+          1.0,
+          0.0,
+          0.0
+        ],
+        "_InSideEntryTime": 180,
+        "_HitTornadoSurfaceDist": 15.0,
+        "_ToPredationFlyTimeMin": 1,
+        "_ToPredationFlyTimeMax": 3,
+        "_ColorParam": [
+          {
+            "_UpRate": 100,
+            "_MidRate": 0,
+            "_DownRate": 0
+          },
+          {
+            "_UpRate": 0,
+            "_MidRate": 100,
+            "_DownRate": 0
+          },
+          {
+            "_UpRate": 0,
+            "_MidRate": 0,
+            "_DownRate": 100
+          }
+        ],
+        "_ColorRGB": [
+          [
+            217,
+            60,
+            16,
+            255
+          ],
+          [
+            217,
+            43,
+            67,
+            255
+          ],
+          [
+            161,
+            75,
+            117,
+            255
+          ],
+          [
+            153,
+            119,
+            9,
+            255
+          ],
+          [
+            45,
+            157,
+            40,
+            255
+          ],
+          [
+            26,
+            106,
+            96,
+            255
+          ],
+          [
+            31,
+            110,
+            159,
+            255
+          ],
+          [
+            39,
+            64,
+            164,
+            255
+          ],
+          [
+            78,
+            62,
+            147,
+            255
+          ]
+        ],
+        "_ParkToLoveInterval": [
+          60.0,
+          120.0,
+          0.0,
+          0.0
+        ],
+        "_ParkLoveTime": [
+          60.0,
+          90.0,
+          0.0,
+          0.0
+        ],
+        "_ParkLoveToLifeRate": 50
+      }
+    }
+  ]
+}

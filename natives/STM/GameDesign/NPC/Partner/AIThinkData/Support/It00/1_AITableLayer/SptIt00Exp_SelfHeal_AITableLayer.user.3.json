@@ -1,0 +1,89 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 1102635287,
+      "name": "GameDesign/NPC/Partner/CommonData/Desire/LotteryTable/SelfHeal_DesireLotteryTable_Health.user"
+    },
+    {
+      "hash": 1778747021,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Support/It00/2_AITableAction/SptIt00Exp_SelfHeal_It0003_AITableAction.user"
+    },
+    {
+      "hash": 1778747021,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Support/It00/2_AITableAction/SptIt00Exp_SelfHeal_It0200_AITableAction.user"
+    },
+    {
+      "hash": 1778747021,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Support/It00/2_AITableAction/SptIt00Exp_SelfHeal_It0001_AITableAction.user"
+    },
+    {
+      "hash": 1778747021,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Support/It00/2_AITableAction/SptIt00Exp_SelfHeal_It0000_AITableAction.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_ConditionParams": [
+        {
+          "_Param": {
+            "_DesireFixedID": "CMN_HEAL_ITEM_SELF"
+          },
+          "_Inverse": false,
+          "_IsContinue": false
+        },
+        {
+          "_Param": {
+            "_LotteryTable": {
+              "index": 3,
+              "type": "app.user_data.NpcDesireLotteryTable_Health",
+              "path": "GameDesign/NPC/Partner/CommonData/Desire/LotteryTable/SelfHeal_DesireLotteryTable_Health.user"
+            }
+          },
+          "_Inverse": false,
+          "_IsContinue": false
+        }
+      ],
+      "_TableHolder": {
+        "_Setting": {
+          "_LayerType": "FROM_TOP",
+          "_DisableInterrupt": true
+        },
+        "_TableList": [
+          {
+            "_InstanceGuid": "496e73b3-38d9-0d85-395b-4f43305d3aa7",
+            "_TableData": {
+              "index": 7,
+              "type": "app.user_data.NpcAITableActionData",
+              "path": "GameDesign/NPC/Partner/AIThinkData/Support/It00/2_AITableAction/SptIt00Exp_SelfHeal_It0003_AITableAction.user"
+            }
+          },
+          {
+            "_InstanceGuid": "e8270f05-a0c6-458f-a413-7a09263e2a5c",
+            "_TableData": {
+              "index": 9,
+              "type": "app.user_data.NpcAITableActionData",
+              "path": "GameDesign/NPC/Partner/AIThinkData/Support/It00/2_AITableAction/SptIt00Exp_SelfHeal_It0200_AITableAction.user"
+            }
+          },
+          {
+            "_InstanceGuid": "e9e1106c-04d1-0255-39ff-3996d0a344a3",
+            "_TableData": {
+              "index": 11,
+              "type": "app.user_data.NpcAITableActionData",
+              "path": "GameDesign/NPC/Partner/AIThinkData/Support/It00/2_AITableAction/SptIt00Exp_SelfHeal_It0001_AITableAction.user"
+            }
+          },
+          {
+            "_InstanceGuid": "ac4642c0-0a3b-0cbf-2347-e7f2daf75106",
+            "_TableData": {
+              "index": 13,
+              "type": "app.user_data.NpcAITableActionData",
+              "path": "GameDesign/NPC/Partner/AIThinkData/Support/It00/2_AITableAction/SptIt00Exp_SelfHeal_It0000_AITableAction.user"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

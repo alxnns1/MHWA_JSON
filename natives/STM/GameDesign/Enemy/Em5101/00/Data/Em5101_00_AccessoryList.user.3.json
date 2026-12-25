@@ -1,0 +1,210 @@
+{
+  "resource_names": [
+    "GameDesign/Accessory/_Prefab/Player/Acc001_071.pfb"
+  ],
+  "children": [],
+  "rsz": [
+    {
+      "_Accessories": [
+        {
+          "_Prefab": {
+            "Standby": true,
+            "Path": "GameDesign/Accessory/_Prefab/Player/Acc001_071.pfb"
+          },
+          "_Offset": {
+            "UseOffset": false,
+            "OffsetOrder": "ROT_POS",
+            "STRUCT_Coord_Position": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "STRUCT_Coord_Rotation": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "PositionOffsetCtrl": "LOCAL",
+            "RotationOffsetCtrl": "LOCAL"
+          },
+          "_AllowDisableMotionByAnimationLOD": false,
+          "_DeadStopOnInvisible": false,
+          "_States": [
+            {
+              "_Guid": "38b5c67d-310c-4732-b8c4-65908895ab31",
+              "_Tag": "VISIBLE",
+              "_Actions": [
+                {
+                  "_Visibility": "VISIBLE"
+                },
+                {
+                  "_Visibilities": [
+                    "VISIBLE",
+                    "HIDDEN"
+                  ]
+                },
+                {
+                  "_BankId": 0,
+                  "_MotionId": 4,
+                  "_LayerIndex": 0,
+                  "_ImmediateSetup": false,
+                  "_InterpolationFrame": 0.0,
+                  "_InterpolationMode": "None",
+                  "_InterpolationCurve": "Linear",
+                  "_StartFrameMode": "SPECIFIED",
+                  "_StartFrame": 0.0
+                },
+                {
+                  "_TriggerId": 1972035121
+                }
+              ],
+              "_StandAloneActions": []
+            },
+            {
+              "_Guid": "981fab67-d72c-091d-19a8-e6356e89f9d9",
+              "_Tag": "HIDE",
+              "_Actions": [
+                {
+                  "_Visibility": "HIDDEN"
+                }
+              ],
+              "_StandAloneActions": []
+            },
+            {
+              "_Guid": "5c8acb5c-c8a4-4f38-b343-6fa2d588e68e",
+              "_Tag": "PLAY_EFFECT",
+              "_Actions": [
+                {
+                  "_ContainerId": 0,
+                  "_ElementId": 0,
+                  "_FollowTarget": "NONE",
+                  "_FollowJoint": ""
+                }
+              ],
+              "_StandAloneActions": []
+            },
+            {
+              "_Guid": "a1872d7f-f7a8-4d85-8626-0ca940545e52",
+              "_Tag": "COLLECT_ANIMAL_HAND",
+              "_Actions": [
+                {
+                  "_Motions": [
+                    {
+                      "_MotionType": "DEFAULT",
+                      "_BankId": 0,
+                      "_MotionId": 5,
+                      "_StartFrameMode": "SPECIFIED",
+                      "_StartFrame": 0.0
+                    },
+                    {
+                      "_MotionType": "MIRROR",
+                      "_BankId": 0,
+                      "_MotionId": 6,
+                      "_StartFrameMode": "SPECIFIED",
+                      "_StartFrame": 0.0
+                    }
+                  ],
+                  "_LayerIndex": 0
+                },
+                {
+                  "_Visibilities": [
+                    "VISIBLE",
+                    "VISIBLE"
+                  ]
+                }
+              ],
+              "_StandAloneActions": [
+                {
+                  "_TargetLayerIndex": 0
+                },
+                {
+                  "_Pivot": "OWNER_BASED",
+                  "_TargetRotation": [
+                    0.0,
+                    0.0,
+                    0.0,
+                    1.0
+                  ],
+                  "_Duration": 0.0,
+                  "_EaseType": "Linear"
+                }
+              ]
+            },
+            {
+              "_Guid": "3cfbbb7f-458c-4308-b44b-2f59f60b9236",
+              "_Tag": "COLLECT_ANIMAL_SLINGER",
+              "_Actions": [
+                {
+                  "_Motions": [
+                    {
+                      "_MotionType": "DEFAULT",
+                      "_BankId": 0,
+                      "_MotionId": 5,
+                      "_StartFrameMode": "SPECIFIED",
+                      "_StartFrame": 0.0
+                    },
+                    {
+                      "_MotionType": "MIRROR",
+                      "_BankId": 0,
+                      "_MotionId": 6,
+                      "_StartFrameMode": "SPECIFIED",
+                      "_StartFrame": 0.0
+                    }
+                  ],
+                  "_LayerIndex": 0
+                },
+                {
+                  "_Visibilities": [
+                    "VISIBLE",
+                    "VISIBLE"
+                  ]
+                }
+              ],
+              "_StandAloneActions": [
+                {
+                  "_TargetLayerIndex": 0
+                },
+                {
+                  "_Pivot": "OWNER_BASED",
+                  "_TargetRotation": [
+                    0.0,
+                    0.0,
+                    0.0,
+                    1.0
+                  ],
+                  "_Duration": 0.0,
+                  "_EaseType": "Linear"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "_JointConsts": [
+        {
+          "_Guid": "99391eb4-6012-41b8-9a54-e8ccdbdf060f",
+          "_Data": {
+            "_JointName": {
+              "_Hash": 0
+            },
+            "_OffsetPosition": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "_IgnoreJointRotation": false,
+            "_OffsetRotationDegree": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

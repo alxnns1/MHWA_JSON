@@ -1,0 +1,104 @@
+{
+  "resource_names": [
+    "GameDesign/Mission/Mission001030/_Camera/Ms001030_UserCurve00.ucurve",
+    "GameDesign/Mission/Mission001030/_Camera/Ms001030_UserCurve01.ucurve"
+  ],
+  "children": [
+    {
+      "hash": 4200923540,
+      "name": "GameDesign/Mission/Mission001030/_Camera/Ms001030_CameraRailParam00.user"
+    },
+    {
+      "hash": 103133720,
+      "name": "GameDesign/Mission/Mission001030/_Camera/Ms001030_RailCameraGuide00.user"
+    },
+    {
+      "hash": 4200923540,
+      "name": "GameDesign/Mission/Mission001030/_Camera/Ms001030_CameraRailParam01.user"
+    }
+  ],
+  "rsz": [
+    {
+      "DataArray": [
+        {
+          "PlayType": "TIME",
+          "RailParam": {
+            "index": 1,
+            "type": "app.user_data.CameraRailParam",
+            "path": "GameDesign/Mission/Mission001030/_Camera/Ms001030_CameraRailParam00.user"
+          },
+          "UserCurve": "GameDesign/Mission/Mission001030/_Camera/Ms001030_UserCurve00.ucurve",
+          "Guide": {
+            "index": 2,
+            "type": "app.user_data.RailCameraGuide",
+            "path": "GameDesign/Mission/Mission001030/_Camera/Ms001030_RailCameraGuide00.user"
+          },
+          "Interpolation": 1.5,
+          "InterpolationType": "OutCubic",
+          "InBlendRate": 0.0,
+          "OutBlendRate": 1.0,
+          "Matrix": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "AutoDelete": true,
+          "Loop": false,
+          "WaitCutEnd": false
+        },
+        {
+          "PlayType": "TIME",
+          "RailParam": {
+            "index": 4,
+            "type": "app.user_data.CameraRailParam",
+            "path": "GameDesign/Mission/Mission001030/_Camera/Ms001030_CameraRailParam01.user"
+          },
+          "UserCurve": "GameDesign/Mission/Mission001030/_Camera/Ms001030_UserCurve01.ucurve",
+          "Guide": {
+            "index": 2,
+            "type": "app.user_data.RailCameraGuide",
+            "path": "GameDesign/Mission/Mission001030/_Camera/Ms001030_RailCameraGuide00.user"
+          },
+          "Interpolation": 2.6,
+          "InterpolationType": "OutCubic",
+          "InBlendRate": 0.0,
+          "OutBlendRate": 1.0,
+          "Matrix": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "AutoDelete": true,
+          "Loop": false,
+          "WaitCutEnd": false
+        }
+      ]
+    }
+  ]
+}

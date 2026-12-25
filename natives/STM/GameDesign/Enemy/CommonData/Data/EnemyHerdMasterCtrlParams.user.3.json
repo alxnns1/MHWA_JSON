@@ -1,0 +1,103 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 116824525,
+      "name": "Motion/Enemy/Decorate/Herd/EnemyHerd_ClusterActionParams_PressFrontBack.user"
+    },
+    {
+      "hash": 2797298266,
+      "name": "Motion/Enemy/Decorate/Herd/EnemyHerd_ClusterActionParams_Tackle.user"
+    },
+    {
+      "hash": 1748515370,
+      "name": "Motion/Enemy/Decorate/Herd/EnemyHerd_ClusterActionParams_Shake.user"
+    }
+  ],
+  "rsz": [
+    {
+      "rigSolver": "FrontBackBend",
+      "refreshDepthMatrixCount": 1,
+      "refreshClusterFrames": 2.0,
+      "PairBaseActions": [
+        {
+          "index": 1,
+          "type": "app.herdclusteraction.HerdClusterActionParams_PressFrontBack",
+          "path": "Motion/Enemy/Decorate/Herd/EnemyHerd_ClusterActionParams_PressFrontBack.user"
+        }
+      ],
+      "PairActions": [
+        {
+          "index": 2,
+          "type": "app.herdclusteraction.HerdClusterActionParams_Tackle",
+          "path": "Motion/Enemy/Decorate/Herd/EnemyHerd_ClusterActionParams_Tackle.user"
+        }
+      ],
+      "PairActionCooldownLow": 200.0,
+      "PairActionCooldownHigh": 300.0,
+      "TripleBaseActions": [
+        {
+          "index": 3,
+          "type": "app.herdclusteraction.HerdClusterActionParams_Shake",
+          "path": "Motion/Enemy/Decorate/Herd/EnemyHerd_ClusterActionParams_Shake.user"
+        }
+      ],
+      "ActionSubjectGroups": [
+        {
+          "Comment": "High",
+          "High": true,
+          "Default": true,
+          "Child": false,
+          "Custom1": false,
+          "Custom2": false,
+          "Custom3": false
+        },
+        {
+          "Comment": "Default",
+          "High": false,
+          "Default": true,
+          "Child": false,
+          "Custom1": false,
+          "Custom2": false,
+          "Custom3": false
+        },
+        {
+          "Comment": "Child",
+          "High": false,
+          "Default": false,
+          "Child": true,
+          "Custom1": false,
+          "Custom2": false,
+          "Custom3": false
+        },
+        {
+          "Comment": "Custom1",
+          "High": false,
+          "Default": false,
+          "Child": false,
+          "Custom1": false,
+          "Custom2": false,
+          "Custom3": false
+        },
+        {
+          "Comment": "Custom2",
+          "High": false,
+          "Default": false,
+          "Child": false,
+          "Custom1": false,
+          "Custom2": false,
+          "Custom3": false
+        },
+        {
+          "Comment": "Custom3",
+          "High": false,
+          "Default": false,
+          "Child": false,
+          "Custom1": false,
+          "Custom2": false,
+          "Custom3": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "resource_names": [
+    "GameDesign/Event/EventRailCamera/erc9002/rail9002.ucurve"
+  ],
+  "children": [
+    {
+      "hash": 4200923540,
+      "name": "GameDesign/Event/EventRailCamera/erc9002/rail9002_CRP.user"
+    },
+    {
+      "hash": 103133720,
+      "name": "GameDesign/Event/EventRailCamera/erc9002/rail9002_Guide.user"
+    }
+  ],
+  "rsz": [
+    {
+      "DataArray": [
+        {
+          "PlayType": "GUIDE",
+          "RailParam": {
+            "index": 1,
+            "type": "app.user_data.CameraRailParam",
+            "path": "GameDesign/Event/EventRailCamera/erc9002/rail9002_CRP.user"
+          },
+          "UserCurve": "GameDesign/Event/EventRailCamera/erc9002/rail9002.ucurve",
+          "Guide": {
+            "index": 2,
+            "type": "app.user_data.RailCameraGuide",
+            "path": "GameDesign/Event/EventRailCamera/erc9002/rail9002_Guide.user"
+          },
+          "Interpolation": 1.4,
+          "InterpolationType": "InOutQuad",
+          "InBlendRate": 1.0,
+          "OutBlendRate": 1.0,
+          "Matrix": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "AutoDelete": true,
+          "Loop": false,
+          "WaitCutEnd": false
+        }
+      ]
+    }
+  ]
+}

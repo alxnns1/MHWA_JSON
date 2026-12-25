@@ -1,0 +1,145 @@
+{
+  "resource_names": [
+    "Motion/Enemy/em1167/00/em1167_00.motbank"
+  ],
+  "children": [
+    {
+      "hash": 171102536,
+      "name": "GameDesign/Enemy/Em1167/00/Action/Em1167_00_ActionParam.user"
+    },
+    {
+      "hash": 2804663564,
+      "name": "GameDesign/Enemy/Em1167/00/Action/Em1167_00_ActionID.user"
+    },
+    {
+      "hash": 4121874154,
+      "name": "Motion/Enemy/em1167/00/em1167_00_meb.user"
+    },
+    {
+      "hash": 3607999196,
+      "name": "Motion/Enemy/em1167/00/em1167_00_mcb.user"
+    },
+    {
+      "hash": 1793435899,
+      "name": "GameDesign/Enemy/Em1167/00/Data/Em1167_00_SolverParam_SeamlessClimb.user"
+    },
+    {
+      "hash": 1409813978,
+      "name": "Motion/Enemy/Decorate/AnimationLOD/EmAnimationLod_Zako_Balance.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_ActionDataSetHolder": [
+        {
+          "_DataSet": [
+            {
+              "_Param": {
+                "index": 1,
+                "type": "ace.user_data.ActionParam",
+                "path": "GameDesign/Enemy/Em1167/00/Action/Em1167_00_ActionParam.user"
+              },
+              "_ID": {
+                "_ActionID": {
+                  "index": 2,
+                  "type": "ace.user_data.ActionID",
+                  "path": "GameDesign/Enemy/Em1167/00/Action/Em1167_00_ActionID.user"
+                },
+                "_ExportGuid": "5cade3b6-c6b6-045b-2cd9-070d7b1a40ea"
+              }
+            },
+            {
+              "_Param": {},
+              "_ID": {
+                "_ActionID": {},
+                "_ExportGuid": "00000000-0000-0000-0000-000000000000"
+              }
+            },
+            {
+              "_Param": {},
+              "_ID": {
+                "_ActionID": {},
+                "_ExportGuid": "00000000-0000-0000-0000-000000000000"
+              }
+            },
+            {
+              "_Param": {},
+              "_ID": {
+                "_ActionID": {},
+                "_ExportGuid": "00000000-0000-0000-0000-000000000000"
+              }
+            }
+          ]
+        },
+        {
+          "_DataSet": [
+            {
+              "_Param": {},
+              "_ID": {
+                "_ActionID": {},
+                "_ExportGuid": "00000000-0000-0000-0000-000000000000"
+              }
+            },
+            {
+              "_Param": {},
+              "_ID": {
+                "_ActionID": {},
+                "_ExportGuid": "00000000-0000-0000-0000-000000000000"
+              }
+            },
+            {
+              "_Param": {},
+              "_ID": {
+                "_ActionID": {},
+                "_ExportGuid": "00000000-0000-0000-0000-000000000000"
+              }
+            },
+            {
+              "_Param": {},
+              "_ID": {
+                "_ActionID": {},
+                "_ExportGuid": "00000000-0000-0000-0000-000000000000"
+              }
+            }
+          ]
+        }
+      ],
+      "_MotionBankAssetsList": [
+        {
+          "_MotionBank": "Motion/Enemy/em1167/00/em1167_00.motbank",
+          "_MotionExtendBank": {
+            "index": 9,
+            "type": "ace.user_data.MotionExtendBank",
+            "path": "Motion/Enemy/em1167/00/em1167_00_meb.user"
+          },
+          "_MotionConnectBank": {
+            "index": 10,
+            "type": "ace.user_data.MotionConnectBank",
+            "path": "Motion/Enemy/em1167/00/em1167_00_mcb.user"
+          },
+          "_Order": 0
+        }
+      ],
+      "_JointGroup": {},
+      "_CharacterClimbParam": [
+        {
+          "_IsAutoControl": true,
+          "_ClimbParamUserData": {
+            "index": 12,
+            "type": "app.user_data.SolverParamClimb",
+            "path": "GameDesign/Enemy/Em1167/00/Data/Em1167_00_SolverParam_SeamlessClimb.user"
+          }
+        }
+      ],
+      "_CharacterClimbLandMoveParam": [],
+      "_JointControllerSetupParam": {},
+      "_IkControllerSetupParam": {},
+      "_AnimationLodParam": {
+        "index": 14,
+        "type": "app.user_data.CharacterAnimationLodParameter",
+        "path": "Motion/Enemy/Decorate/AnimationLOD/EmAnimationLod_Zako_Balance.user"
+      },
+      "_KeepOffsetFilter": {}
+    }
+  ]
+}

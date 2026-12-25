@@ -1,0 +1,78 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 1778747021,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Support/It02/2_AITableAction/SptIt02_RollingBombExHold_AITableAction.user"
+    },
+    {
+      "hash": 1778747021,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Hunting/Caution/2_AITableAction/HntCaution_BeyondFence_AITableAction.user"
+    },
+    {
+      "hash": 2297270106,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Combat/Meta/1_AITableLayer/CbtMeta_MetaAction_AITableLayer.user"
+    },
+    {
+      "hash": 1778747021,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Hunting/Caution/2_AITableAction/HntCaution_AvoidArea_AITableAction.user"
+    },
+    {
+      "hash": 1778747021,
+      "name": "GameDesign/NPC/Partner/AIThinkData/Hunting/Caution/2_AITableAction/HntCaution_AvoidHit_AITableAction.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_ConditionParams": [],
+      "_TableHolder": {
+        "_Setting": {
+          "_LayerType": "FROM_TOP",
+          "_DisableInterrupt": false
+        },
+        "_TableList": [
+          {
+            "_InstanceGuid": "1cb23c8f-7cb4-4bd1-ab4c-3e550304a886",
+            "_TableData": {
+              "index": 2,
+              "type": "app.user_data.NpcAITableActionData",
+              "path": "GameDesign/NPC/Partner/AIThinkData/Support/It02/2_AITableAction/SptIt02_RollingBombExHold_AITableAction.user"
+            }
+          },
+          {
+            "_InstanceGuid": "a6056ba9-925e-46df-ae78-8b3dc2c829b4",
+            "_TableData": {
+              "index": 4,
+              "type": "app.user_data.NpcAITableActionData",
+              "path": "GameDesign/NPC/Partner/AIThinkData/Hunting/Caution/2_AITableAction/HntCaution_BeyondFence_AITableAction.user"
+            }
+          },
+          {
+            "_InstanceGuid": "b076ac3e-c41e-4fb7-8100-8143e0cd9037",
+            "_TableData": {
+              "index": 6,
+              "type": "app.user_data.NpcAITableLayerData",
+              "path": "GameDesign/NPC/Partner/AIThinkData/Combat/Meta/1_AITableLayer/CbtMeta_MetaAction_AITableLayer.user"
+            }
+          },
+          {
+            "_InstanceGuid": "1ef652a7-17dc-49a8-b19c-62e67acab354",
+            "_TableData": {
+              "index": 8,
+              "type": "app.user_data.NpcAITableActionData",
+              "path": "GameDesign/NPC/Partner/AIThinkData/Hunting/Caution/2_AITableAction/HntCaution_AvoidArea_AITableAction.user"
+            }
+          },
+          {
+            "_InstanceGuid": "e7d68c17-f504-4667-a2b0-d186de000cbe",
+            "_TableData": {
+              "index": 10,
+              "type": "app.user_data.NpcAITableActionData",
+              "path": "GameDesign/NPC/Partner/AIThinkData/Hunting/Caution/2_AITableAction/HntCaution_AvoidHit_AITableAction.user"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

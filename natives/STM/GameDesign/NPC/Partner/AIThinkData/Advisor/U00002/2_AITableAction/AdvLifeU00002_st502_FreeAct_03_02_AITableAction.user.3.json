@@ -1,0 +1,37 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 3955274629,
+      "name": "GameDesign/NPC/Data/GroupAIEvent/st502/Summer/HumAdl_st502_Summer_FloatMrv_Viewing_Biologist.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_ConditionParams": [
+        {
+          "_Param": {
+            "_EventType": "SUMMER"
+          },
+          "_Inverse": false,
+          "_IsContinue": false
+        }
+      ],
+      "_ActionSetting": {
+        "_ForceInterrupt": false,
+        "_TableEnd": false
+      },
+      "_Param": {
+        "_Param": {
+          "_TaskData": {
+            "index": 4,
+            "type": "app.user_data.NpcTaskData",
+            "path": "GameDesign/NPC/Data/GroupAIEvent/st502/Summer/HumAdl_st502_Summer_FloatMrv_Viewing_Biologist.user"
+          },
+          "_TerminateTime": 120.0,
+          "_IsLifeWait": false
+        }
+      }
+    }
+  ]
+}

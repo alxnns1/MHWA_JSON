@@ -1,0 +1,149 @@
+{
+  "resource_names": [],
+  "children": [
+    {
+      "hash": 3498178241,
+      "name": "Ace/Data/BTable/DefaultBTableOrderList.user"
+    },
+    {
+      "hash": 3498178241,
+      "name": "GameDesign/Player/ActionData/Common/BTable/CommonOrderList.user"
+    },
+    {
+      "hash": 3498178241,
+      "name": "GameDesign/Player/ActionData/WpCommon/BTable/WpBTableOrderList.user"
+    },
+    {
+      "hash": 3498178241,
+      "name": "GameDesign/Player/ActionData/Wp03/BTable/Wp03OderList.user"
+    },
+    {
+      "hash": 2804663564,
+      "name": "GameDesign/Player/ActionData/Wp03/Action/Wp03_ActionID.user"
+    },
+    {
+      "hash": 2804663564,
+      "name": "GameDesign/Player/ActionData/WpCommon/Action/WpCommon_ActionID.user"
+    },
+    {
+      "hash": 2804663564,
+      "name": "GameDesign/Player/ActionData/Common/Action/PlCommon_ActionID.user"
+    },
+    {
+      "hash": 2804663564,
+      "name": "GameDesign/Player/ActionData/Wp03/Action/Wp03Sub_ActionID.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_OperatorWorkFactory": {
+        "_WorkType": "app.cPlayerBTableOperatorWork"
+      },
+      "_CommandWorkFactory": {
+        "_WorkType": "app.cPlayerBTableCommandWork"
+      },
+      "_OrderLists": [
+        {
+          "_OrderList": {
+            "index": 3,
+            "type": "ace.btable.user_data.BTableOrderList",
+            "path": "Ace/Data/BTable/DefaultBTableOrderList.user"
+          }
+        },
+        {
+          "_OrderList": {
+            "index": 5,
+            "type": "ace.btable.user_data.BTableOrderList",
+            "path": "GameDesign/Player/ActionData/Common/BTable/CommonOrderList.user"
+          }
+        },
+        {
+          "_OrderList": {
+            "index": 7,
+            "type": "ace.btable.user_data.BTableOrderList",
+            "path": "GameDesign/Player/ActionData/WpCommon/BTable/WpBTableOrderList.user"
+          }
+        },
+        {
+          "_OrderList": {
+            "index": 9,
+            "type": "ace.btable.user_data.BTableOrderList",
+            "path": "GameDesign/Player/ActionData/Wp03/BTable/Wp03OderList.user"
+          }
+        }
+      ],
+      "_OperatorArgumentSettingList": [],
+      "_CommandArgumentSettingList": [
+        {
+          "_AssetDataList": [
+            {
+              "_Asset": {
+                "_ActionID": {
+                  "index": 11,
+                  "type": "ace.user_data.ActionID",
+                  "path": "GameDesign/Player/ActionData/Wp03/Action/Wp03_ActionID.user"
+                },
+                "_ExportGuid": "78faf5bb-1050-4f3e-b036-eada4164b3b6"
+              },
+              "_ParamAsset": {}
+            },
+            {
+              "_Asset": {
+                "_ActionID": {
+                  "index": 14,
+                  "type": "ace.user_data.ActionID",
+                  "path": "GameDesign/Player/ActionData/WpCommon/Action/WpCommon_ActionID.user"
+                },
+                "_ExportGuid": "fb2d82d1-a439-467b-ac70-c0a533830a91"
+              },
+              "_ParamAsset": {}
+            },
+            {
+              "_Asset": {
+                "_ActionID": {
+                  "index": 17,
+                  "type": "ace.user_data.ActionID",
+                  "path": "GameDesign/Player/ActionData/Common/Action/PlCommon_ActionID.user"
+                },
+                "_ExportGuid": "35694ec8-ed88-43d7-88ce-d76512cbf358"
+              },
+              "_ParamAsset": {}
+            }
+          ]
+        },
+        {
+          "_BaseAssetDataList": [
+            {
+              "_Asset": {
+                "_ActionID": {
+                  "index": 11,
+                  "type": "ace.user_data.ActionID",
+                  "path": "GameDesign/Player/ActionData/Wp03/Action/Wp03_ActionID.user"
+                },
+                "_ExportGuid": "78faf5bb-1050-4f3e-b036-eada4164b3b6"
+              }
+            }
+          ],
+          "_SubAssetDataList": [
+            {
+              "_Asset": {
+                "_ActionID": {
+                  "index": 22,
+                  "type": "ace.user_data.ActionID",
+                  "path": "GameDesign/Player/ActionData/Wp03/Action/Wp03Sub_ActionID.user"
+                },
+                "_ExportGuid": "d8f7d3a6-2e2f-4a5c-abb9-55a0d43751b8"
+              }
+            }
+          ]
+        },
+        {
+          "_PorterAssetDataList": [],
+          "_RiderAssetDataList": []
+        }
+      ],
+      "_VariableAsset": {},
+      "_VariableListAsset": {}
+    }
+  ]
+}

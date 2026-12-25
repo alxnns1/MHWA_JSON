@@ -1,0 +1,81 @@
+{
+  "resource_names": [],
+  "children": [],
+  "rsz": [
+    {
+      "_DefaultParam": {
+        "_CoolTime": {
+          "_Complete": {
+            "start": 5.0,
+            "end": 5.0
+          },
+          "_Cancel": {
+            "start": 2.0,
+            "end": 2.0
+          },
+          "_Group": {
+            "start": 0.0,
+            "end": 0.0
+          }
+        },
+        "_StartConditionParams": [
+          {
+            "_Param": {
+              "_SlingerType": "STRONG"
+            },
+            "_Inverse": false
+          },
+          {
+            "_Param": {
+              "_Range": {
+                "start": 7.0,
+                "end": 23.0
+              }
+            },
+            "_Inverse": false
+          },
+          {
+            "_Param": {
+              "_TargetType": "TARGET_EM",
+              "_IsDungTarget": false,
+              "_TargetEnemyRange": 0.0,
+              "_SlingerTargetRange": 0.0,
+              "_PlToGM039Range": {
+                "start": 0.0,
+                "end": 0.0
+              }
+            },
+            "_Inverse": false
+          },
+          {
+            "_Param": {
+              "_AngleRange": {
+                "start": 0.0,
+                "end": 40.0
+              },
+              "_FrontRange": {
+                "start": -3.0,
+                "end": 11.0
+              },
+              "_BackRange": {
+                "start": -8.0,
+                "end": 11.0
+              }
+            },
+            "_Inverse": false
+          }
+        ],
+        "_EndConditionParams": [
+          {
+            "_Param": {
+              "_SlingerType": "STRONG"
+            },
+            "_Inverse": false
+          }
+        ],
+        "_ContinueConditionParams": []
+      },
+      "_OverwriteKindParams": []
+    }
+  ]
+}

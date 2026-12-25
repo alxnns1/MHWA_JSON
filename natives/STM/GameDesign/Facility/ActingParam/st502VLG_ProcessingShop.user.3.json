@@ -1,0 +1,73 @@
+{
+  "resource_names": [
+    "GameDesign/Facility/ActingParam/st502VLG_ProcessingShop_Collider.pfb"
+  ],
+  "children": [
+    {
+      "hash": 1613944900,
+      "name": "GameDesign/Facility/ActingParam/Common_ProcessingShop_st502.user"
+    }
+  ],
+  "rsz": [
+    {
+      "_FacilityID": "PROCESSING_SHOP",
+      "_FacilityCloseDist": 5.0,
+      "_FacilityCloseTime": 15.0,
+      "_FacilityOpenAngle": 160.0,
+      "_FacilityCloseAngle": 0.0,
+      "_IsWaitLeavePlayer": false,
+      "_IsNaviMovePlayer": false,
+      "_DisableSkipNaviMovePlayer": false,
+      "_UseFadeInOut": true,
+      "_TurnToPlayerInFade": false,
+      "_ColliderPrefab": {
+        "Standby": true,
+        "Path": "GameDesign/Facility/ActingParam/st502VLG_ProcessingShop_Collider.pfb"
+      },
+      "_ActingData": [
+        {
+          "_Position": [
+            80.39533,
+            0.7969231,
+            -161.10599,
+            0.0
+          ],
+          "_AngleY": 144.01447,
+          "_Camera": {
+            "FOV": 35.0,
+            "RollDegree": 0.0,
+            "AttachJoint": {
+              "_Hash": 0
+            },
+            "IsAttachYNull": true,
+            "ControlOffset": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "AttachOffset": [
+              0.4771014,
+              1.2991024,
+              2.4714594,
+              0.0
+            ],
+            "RotationDegree": [
+              -3.5873048,
+              203.56943,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      ],
+      "_Detail": {
+        "_CommonData": {
+          "index": 6,
+          "type": "app.user_data.FacilityActingParam_ProcessingShop",
+          "path": "GameDesign/Facility/ActingParam/Common_ProcessingShop_st502.user"
+        }
+      }
+    }
+  ]
+}

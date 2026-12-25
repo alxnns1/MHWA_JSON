@@ -1,0 +1,734 @@
+{
+  "resource_names": [],
+  "children": [],
+  "rsz": [
+    {
+      "_DataList": [
+        {
+          "_EnumName": "QUEST_START",
+          "_EnumValue": 0,
+          "_FixedID": 0
+        },
+        {
+          "_EnumName": "QUEST_START_TALK_01",
+          "_EnumValue": 1,
+          "_FixedID": 163
+        },
+        {
+          "_EnumName": "QUEST_END",
+          "_EnumValue": 2,
+          "_FixedID": 5
+        },
+        {
+          "_EnumName": "QUEST_END_SEAMLESS",
+          "_EnumValue": 3,
+          "_FixedID": 6
+        },
+        {
+          "_EnumName": "QUEST_END_TALK_01",
+          "_EnumValue": 4,
+          "_FixedID": 162
+        },
+        {
+          "_EnumName": "QUEST_END_SUB",
+          "_EnumValue": 5,
+          "_FixedID": 164
+        },
+        {
+          "_EnumName": "SUPPLY_NOTIFY",
+          "_EnumValue": 6,
+          "_FixedID": 7
+        },
+        {
+          "_EnumName": "SUPPLY_NOTIFY_CAPTURE_ITEM",
+          "_EnumValue": 7,
+          "_FixedID": 8
+        },
+        {
+          "_EnumName": "SUPPLY_NOTIFY_UNIQUE_ITEM",
+          "_EnumValue": 8,
+          "_FixedID": 9
+        },
+        {
+          "_EnumName": "SUPPLY_ADD_NOTIFY",
+          "_EnumValue": 9,
+          "_FixedID": 10
+        },
+        {
+          "_EnumName": "SUPPLY_RECOVER_NOTIFY",
+          "_EnumValue": 10,
+          "_FixedID": 11
+        },
+        {
+          "_EnumName": "REMIND_EM_OTOSHIMONO",
+          "_EnumValue": 11,
+          "_FixedID": 12
+        },
+        {
+          "_EnumName": "REMIND_EM_DROP_OTOSHIMONO",
+          "_EnumValue": 12,
+          "_FixedID": 158
+        },
+        {
+          "_EnumName": "REMIND_EM_TAIL",
+          "_EnumValue": 13,
+          "_FixedID": 13
+        },
+        {
+          "_EnumName": "REMIND_ZAKO_HAGITORI",
+          "_EnumValue": 14,
+          "_FixedID": 14
+        },
+        {
+          "_EnumName": "REMIND_WISHLIST_ITEM_All",
+          "_EnumValue": 15,
+          "_FixedID": 126
+        },
+        {
+          "_EnumName": "REMIND_WISHLIST_ITEM_HALF",
+          "_EnumValue": 16,
+          "_FixedID": 136
+        },
+        {
+          "_EnumName": "PL_STATUS_NOTIFY_HOT",
+          "_EnumValue": 17,
+          "_FixedID": 142
+        },
+        {
+          "_EnumName": "PL_STATUS_NOTIFY_COLD",
+          "_EnumValue": 18,
+          "_FixedID": 143
+        },
+        {
+          "_EnumName": "KIREAJI_NOTIFY_NOT_COMBAT",
+          "_EnumValue": 19,
+          "_FixedID": 156
+        },
+        {
+          "_EnumName": "KIREAJI_NOTIFY_COMBAT",
+          "_EnumValue": 20,
+          "_FixedID": 157
+        },
+        {
+          "_EnumName": "ITEM_BOX_NOTIFY",
+          "_EnumValue": 21,
+          "_FixedID": 159
+        },
+        {
+          "_EnumName": "MEAL_EFFECT_NOTIFY",
+          "_EnumValue": 22,
+          "_FixedID": 160
+        },
+        {
+          "_EnumName": "PICK_ITEM_NOTIFY",
+          "_EnumValue": 23,
+          "_FixedID": 15
+        },
+        {
+          "_EnumName": "FIELD_NPC_EXIT",
+          "_EnumValue": 24,
+          "_FixedID": 16
+        },
+        {
+          "_EnumName": "SURVEY_EM",
+          "_EnumValue": 25,
+          "_FixedID": 17
+        },
+        {
+          "_EnumName": "SURVEY_EM_CAPTUER",
+          "_EnumValue": 26,
+          "_FixedID": 18
+        },
+        {
+          "_EnumName": "SURVEY_EM_ATTACK",
+          "_EnumValue": 27,
+          "_FixedID": 19
+        },
+        {
+          "_EnumName": "ENEMY_ENABLE_CAPTURE_COMBAT",
+          "_EnumValue": 28,
+          "_FixedID": 138
+        },
+        {
+          "_EnumName": "ENEMY_ENABLE_CAPTURE_NOT_COMBAT",
+          "_EnumValue": 29,
+          "_FixedID": 139
+        },
+        {
+          "_EnumName": "FREE_EGG_CARRY",
+          "_EnumValue": 30,
+          "_FixedID": 20
+        },
+        {
+          "_EnumName": "HATED_EGG_CARRING",
+          "_EnumValue": 31,
+          "_FixedID": 21
+        },
+        {
+          "_EnumName": "EGG_DROPED",
+          "_EnumValue": 32,
+          "_FixedID": 22
+        },
+        {
+          "_EnumName": "DELIVERIED_EGG",
+          "_EnumValue": 33,
+          "_FixedID": 23
+        },
+        {
+          "_EnumName": "ENCOUNT_ST101NUSHI",
+          "_EnumValue": 34,
+          "_FixedID": 24
+        },
+        {
+          "_EnumName": "ENCOUNT_ST101NUSHI_FIRST",
+          "_EnumValue": 35,
+          "_FixedID": 108
+        },
+        {
+          "_EnumName": "ENCOUNT_ST102NUSHI",
+          "_EnumValue": 36,
+          "_FixedID": 25
+        },
+        {
+          "_EnumName": "ENCOUNT_ST102NUSHI_FIRST",
+          "_EnumValue": 37,
+          "_FixedID": 109
+        },
+        {
+          "_EnumName": "ENCOUNT_ST103NUSHI",
+          "_EnumValue": 38,
+          "_FixedID": 26
+        },
+        {
+          "_EnumName": "ENCOUNT_ST103NUSHI_FIRST",
+          "_EnumValue": 39,
+          "_FixedID": 110
+        },
+        {
+          "_EnumName": "ENCOUNT_ST104NUSHI",
+          "_EnumValue": 40,
+          "_FixedID": 27
+        },
+        {
+          "_EnumName": "ENCOUNT_ST104NUSHI_FIRST",
+          "_EnumValue": 41,
+          "_FixedID": 111
+        },
+        {
+          "_EnumName": "ENCOUNT_NEWMAIN",
+          "_EnumValue": 42,
+          "_FixedID": 28
+        },
+        {
+          "_EnumName": "ENCOUNT_NEWMAIN_FIRST",
+          "_EnumValue": 43,
+          "_FixedID": 107
+        },
+        {
+          "_EnumName": "ENCOUNT_RYU_EM",
+          "_EnumValue": 44,
+          "_FixedID": 101
+        },
+        {
+          "_EnumName": "ENCOUNT_LEGEND_EM",
+          "_EnumValue": 45,
+          "_FixedID": 102
+        },
+        {
+          "_EnumName": "ENCOUNT_SWARM",
+          "_EnumValue": 46,
+          "_FixedID": 103
+        },
+        {
+          "_EnumName": "ENCOUNT_ZERE",
+          "_EnumValue": 47,
+          "_FixedID": 104
+        },
+        {
+          "_EnumName": "DETECTION_LIGHTING_ROT",
+          "_EnumValue": 48,
+          "_FixedID": 29
+        },
+        {
+          "_EnumName": "DETECTION_PRESS_FACTORY",
+          "_EnumValue": 49,
+          "_FixedID": 31
+        },
+        {
+          "_EnumName": "DETECTION_FLOATING_AREA",
+          "_EnumValue": 50,
+          "_FixedID": 32
+        },
+        {
+          "_EnumName": "DETECTION_COCOON_BOSS",
+          "_EnumValue": 51,
+          "_FixedID": 33
+        },
+        {
+          "_EnumName": "DETECTION_COCOON_ZAKO",
+          "_EnumValue": 52,
+          "_FixedID": 112
+        },
+        {
+          "_EnumName": "DETECTION_RYUNYU_FLOOR",
+          "_EnumValue": 53,
+          "_FixedID": 100
+        },
+        {
+          "_EnumName": "DETECTION_ELECTRICAL_FLOOR",
+          "_EnumValue": 54,
+          "_FixedID": 34
+        },
+        {
+          "_EnumName": "FIELD_INFO_MUDDY_STREAM",
+          "_EnumValue": 55,
+          "_FixedID": 30
+        },
+        {
+          "_EnumName": "FIELDI_INFO_SAND_DUNES",
+          "_EnumValue": 56,
+          "_FixedID": 98
+        },
+        {
+          "_EnumName": "FIELD_INFO_OIL",
+          "_EnumValue": 57,
+          "_FixedID": 97
+        },
+        {
+          "_EnumName": "FIELD_INFO_LAVA",
+          "_EnumValue": 58,
+          "_FixedID": 99
+        },
+        {
+          "_EnumName": "PLAYER_PICK_DECAY",
+          "_EnumValue": 59,
+          "_FixedID": 35
+        },
+        {
+          "_EnumName": "PLAYER_PICK_COIN",
+          "_EnumValue": 60,
+          "_FixedID": 36
+        },
+        {
+          "_EnumName": "LANDMARK_COIL",
+          "_EnumValue": 61,
+          "_FixedID": 37
+        },
+        {
+          "_EnumName": "LANDMARK_DAM",
+          "_EnumValue": 62,
+          "_FixedID": 38
+        },
+        {
+          "_EnumName": "LANDMARK_RUINS_DWELLINGS",
+          "_EnumValue": 63,
+          "_FixedID": 118
+        },
+        {
+          "_EnumName": "LANDMARK_SUBMERGED_RUINS",
+          "_EnumValue": 64,
+          "_FixedID": 119
+        },
+        {
+          "_EnumName": "LANDMARK_FACTORY",
+          "_EnumValue": 65,
+          "_FixedID": 39
+        },
+        {
+          "_EnumName": "LANDMARK_EGG",
+          "_EnumValue": 66,
+          "_FixedID": 40
+        },
+        {
+          "_EnumName": "LANDMARK_BUILDING",
+          "_EnumValue": 67,
+          "_FixedID": 120
+        },
+        {
+          "_EnumName": "LANDMARK_BRIDGE",
+          "_EnumValue": 68,
+          "_FixedID": 41
+        },
+        {
+          "_EnumName": "LANDMARK_INNER_WALL",
+          "_EnumValue": 69,
+          "_FixedID": 121
+        },
+        {
+          "_EnumName": "LANDMARK_RAILGUN",
+          "_EnumValue": 70,
+          "_FixedID": 122
+        },
+        {
+          "_EnumName": "LANDMARK_RURO_DWELLINGS",
+          "_EnumValue": 71,
+          "_FixedID": 123
+        },
+        {
+          "_EnumName": "LANDMARK_BRACE",
+          "_EnumValue": 72,
+          "_FixedID": 42
+        },
+        {
+          "_EnumName": "LADNMARK_LAND_SPINE",
+          "_EnumValue": 73,
+          "_FixedID": 113
+        },
+        {
+          "_EnumName": "LANDMARK_GIATN_TREE",
+          "_EnumValue": 74,
+          "_FixedID": 114
+        },
+        {
+          "_EnumName": "ENCOUNT_NPC_SUNA",
+          "_EnumValue": 75,
+          "_FixedID": 43
+        },
+        {
+          "_EnumName": "ENCOUNT_NPC_MORIBA",
+          "_EnumValue": 76,
+          "_FixedID": 44
+        },
+        {
+          "_EnumName": "ENCOUNT_NPC_ISHI",
+          "_EnumValue": 77,
+          "_FixedID": 45
+        },
+        {
+          "_EnumName": "ENCOUNT_NPC_ABURA",
+          "_EnumValue": 78,
+          "_FixedID": 46
+        },
+        {
+          "_EnumName": "ENCOUNT_NPC_HONE",
+          "_EnumValue": 79,
+          "_FixedID": 47
+        },
+        {
+          "_EnumName": "ENCOUNT_NPC_RURO",
+          "_EnumValue": 80,
+          "_FixedID": 48
+        },
+        {
+          "_EnumName": "ENCOUNT_NPC_MORIBITO",
+          "_EnumValue": 81,
+          "_FixedID": 49
+        },
+        {
+          "_EnumName": "ENCOUNT_ANIMAL_SOURYU",
+          "_EnumValue": 82,
+          "_FixedID": 50
+        },
+        {
+          "_EnumName": "ENCOUNT_ANIMAL_KAERU",
+          "_EnumValue": 83,
+          "_FixedID": 51
+        },
+        {
+          "_EnumName": "ENCOUNT_ANIMAL_SARAMAN",
+          "_EnumValue": 84,
+          "_FixedID": 52
+        },
+        {
+          "_EnumName": "ENCOUNT_ANIMAL_KANABUN",
+          "_EnumValue": 85,
+          "_FixedID": 53
+        },
+        {
+          "_EnumName": "ENCOUNT_ANIMAL_KARAFURU_BIRD",
+          "_EnumValue": 86,
+          "_FixedID": 54
+        },
+        {
+          "_EnumName": "ENCOUNT_ANIMAL_SUNA_NIGHT",
+          "_EnumValue": 87,
+          "_FixedID": 55
+        },
+        {
+          "_EnumName": "ENCOUNT_ANIMAL_KURAGE",
+          "_EnumValue": 88,
+          "_FixedID": 56
+        },
+        {
+          "_EnumName": "ENCOUNT_ANIMAL_DOS_HERA",
+          "_EnumValue": 89,
+          "_FixedID": 57
+        },
+        {
+          "_EnumName": "ENCOUNT_FISH_EM5317_00",
+          "_EnumValue": 90,
+          "_FixedID": 285
+        },
+        {
+          "_EnumName": "ENCOUNT_FISH_EM5317_09",
+          "_EnumValue": 91,
+          "_FixedID": 286
+        },
+        {
+          "_EnumName": "ENCOUNT_FISH_EM5318_00",
+          "_EnumValue": 92,
+          "_FixedID": 287
+        },
+        {
+          "_EnumName": "ENCOUNT_BIG_FISH",
+          "_EnumValue": 93,
+          "_FixedID": 276
+        },
+        {
+          "_EnumName": "ENCOUNT_REAR_FISH",
+          "_EnumValue": 94,
+          "_FixedID": 58
+        },
+        {
+          "_EnumName": "ENCOUNT_ANIMAL_MEDAL_KANI",
+          "_EnumValue": 95,
+          "_FixedID": 59
+        },
+        {
+          "_EnumName": "ENCOUNT_ANIMAL_BIG_MITSU",
+          "_EnumValue": 96,
+          "_FixedID": 93
+        },
+        {
+          "_EnumName": "DENGER_CAMP_IN",
+          "_EnumValue": 97,
+          "_FixedID": 60
+        },
+        {
+          "_EnumName": "DENGER_CAMP_OUT",
+          "_EnumValue": 98,
+          "_FixedID": 61
+        },
+        {
+          "_EnumName": "OTOMO_ACCOMPANY_OFF",
+          "_EnumValue": 99,
+          "_FixedID": 63
+        },
+        {
+          "_EnumName": "GRILL_PERFECT",
+          "_EnumValue": 100,
+          "_FixedID": 65
+        },
+        {
+          "_EnumName": "GRILL_NORMAL",
+          "_EnumValue": 101,
+          "_FixedID": 66
+        },
+        {
+          "_EnumName": "GRILL_FAILD",
+          "_EnumValue": 102,
+          "_FixedID": 67
+        },
+        {
+          "_EnumName": "GRILL_OLD_SUCCESS",
+          "_EnumValue": 103,
+          "_FixedID": 145
+        },
+        {
+          "_EnumName": "GRILL_OLD_FAILD",
+          "_EnumValue": 104,
+          "_FixedID": 146
+        },
+        {
+          "_EnumName": "FISHING_BIG",
+          "_EnumValue": 105,
+          "_FixedID": 68
+        },
+        {
+          "_EnumName": "FISHING_REAR",
+          "_EnumValue": 106,
+          "_FixedID": 69
+        },
+        {
+          "_EnumName": "ENV_TO_ABNOMAL",
+          "_EnumValue": 107,
+          "_FixedID": 87
+        },
+        {
+          "_EnumName": "PLAYER_DEAD",
+          "_EnumValue": 108,
+          "_FixedID": 91
+        },
+        {
+          "_EnumName": "QUEST_FAILD",
+          "_EnumValue": 109,
+          "_FixedID": 92
+        },
+        {
+          "_EnumName": "VISIT_BEFOR_ABNORMAL_VILLAGE",
+          "_EnumValue": 110,
+          "_FixedID": 62
+        },
+        {
+          "_EnumName": "ST101_EXPLROE",
+          "_EnumValue": 111,
+          "_FixedID": 72
+        },
+        {
+          "_EnumName": "ST101_TO_FERTILITY",
+          "_EnumValue": 112,
+          "_FixedID": 70
+        },
+        {
+          "_EnumName": "ST102_EXPLORE",
+          "_EnumValue": 113,
+          "_FixedID": 71
+        },
+        {
+          "_EnumName": "ST103_EXPLORE",
+          "_EnumValue": 114,
+          "_FixedID": 74
+        },
+        {
+          "_EnumName": "ST104_EXPLORE",
+          "_EnumValue": 115,
+          "_FixedID": 76
+        },
+        {
+          "_EnumName": "ST105_EXPLORE",
+          "_EnumValue": 116,
+          "_FixedID": 79
+        },
+        {
+          "_EnumName": "PL_CAMP_ARRIVE",
+          "_EnumValue": 117,
+          "_FixedID": 81
+        },
+        {
+          "_EnumName": "PL_BC_ARRIVE",
+          "_EnumValue": 118,
+          "_FixedID": 82
+        },
+        {
+          "_EnumName": "PL_CAMP_ARRIVE_DENGER",
+          "_EnumValue": 119,
+          "_FixedID": 83
+        },
+        {
+          "_EnumName": "PL_VILLAGE_ARRIVE",
+          "_EnumValue": 120,
+          "_FixedID": 124
+        },
+        {
+          "_EnumName": "PL_ATTACK_DISABLE_QUEST_ENEMY",
+          "_EnumValue": 121,
+          "_FixedID": 94
+        },
+        {
+          "_EnumName": "TARGET_ENEMY_EXIT",
+          "_EnumValue": 122,
+          "_FixedID": 95
+        },
+        {
+          "_EnumName": "DECOMENDATION_ENEMY_POP",
+          "_EnumValue": 123,
+          "_FixedID": 96
+        },
+        {
+          "_EnumName": "STRICT_ENV_STAY",
+          "_EnumValue": 124,
+          "_FixedID": 105
+        },
+        {
+          "_EnumName": "HUNTER_ACTION_SUCCESS",
+          "_EnumValue": 125,
+          "_FixedID": 106
+        },
+        {
+          "_EnumName": "PLAYER_FIRST_HIT",
+          "_EnumValue": 126,
+          "_FixedID": 133
+        },
+        {
+          "_EnumName": "PLAYER_PICK_0097",
+          "_EnumValue": 127,
+          "_FixedID": 130
+        },
+        {
+          "_EnumName": "OPTION_01_REACTION",
+          "_EnumValue": 128,
+          "_FixedID": 131
+        },
+        {
+          "_EnumName": "OPTION_02_ENTER",
+          "_EnumValue": 129,
+          "_FixedID": 150
+        },
+        {
+          "_EnumName": "OPTION_02_COMM",
+          "_EnumValue": 130,
+          "_FixedID": 152
+        },
+        {
+          "_EnumName": "OPTION_02_REACTION",
+          "_EnumValue": 131,
+          "_FixedID": 148
+        },
+        {
+          "_EnumName": "OPTION_03_ENTER",
+          "_EnumValue": 132,
+          "_FixedID": 149
+        },
+        {
+          "_EnumName": "OPTION_03_ENTER_FIRST",
+          "_EnumValue": 133,
+          "_FixedID": 153
+        },
+        {
+          "_EnumName": "OPTION_04_REACTION",
+          "_EnumValue": 134,
+          "_FixedID": 151
+        },
+        {
+          "_EnumName": "OPTION_04_REACTION_RARE",
+          "_EnumValue": 135,
+          "_FixedID": 154
+        },
+        {
+          "_EnumName": "PL_EQUIP_CHANGE",
+          "_EnumValue": 136,
+          "_FixedID": 155
+        },
+        {
+          "_EnumName": "OT_EQUIP_CHANGE",
+          "_EnumValue": 137,
+          "_FixedID": 161
+        },
+        {
+          "_EnumName": "COS_CHANGE",
+          "_EnumValue": 138,
+          "_FixedID": 137
+        },
+        {
+          "_EnumName": "COS_UNIQUE_CHANGE",
+          "_EnumValue": 139,
+          "_FixedID": 141
+        },
+        {
+          "_EnumName": "ADVISOR_CHANGE",
+          "_EnumValue": 140,
+          "_FixedID": 140
+        },
+        {
+          "_EnumName": "FESTIVAL_GUID_VOICE",
+          "_EnumValue": 141,
+          "_FixedID": 132
+        },
+        {
+          "_EnumName": "SIGN_REACTION",
+          "_EnumValue": 142,
+          "_FixedID": 144
+        },
+        {
+          "_EnumName": "MAX",
+          "_EnumValue": 229,
+          "_FixedID": 64
+        }
+      ],
+      "_ExportNamespaceName": "app",
+      "_ExportClassName": "NpcPartnerDef",
+      "_ExportEnumName": "SPEECH_SITUATION_ADVISOR",
+      "_EnumNameOfMaxElementCount": "MAX"
+    }
+  ]
+}
